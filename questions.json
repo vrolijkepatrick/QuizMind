@@ -36,8 +36,8 @@
         "Panama",
         "oceanen"
       ],
-      "verified": true,
-      "verifiedAt": "2026-12-13"
+      "verified": false,
+      "explanation": "Het kanaal vormt een doorvaart tussen beide oceanen."
     },
     {
       "id": "geo-000002",
@@ -56,8 +56,8 @@
         "Afrika",
         "grenzen"
       ],
-      "verified": true,
-      "verifiedAt": "2026-12-13"
+      "verified": false,
+      "explanation": "Lesotho ligt geheel binnen de grenzen van Zuid-Afrika."
     },
     {
       "id": "geo-000003",
@@ -74,8 +74,8 @@
         "Slowakije",
         "grenzen"
       ],
-      "verified": true,
-      "verifiedAt": "2026-12-13"
+      "verified": false,
+      "explanation": "Bratislava ligt aan de Donau."
     },
     {
       "id": "geo-000004",
@@ -92,8 +92,8 @@
         "Oceanië",
         "mijnbouw"
       ],
-      "verified": true,
-      "verifiedAt": "2026-12-13"
+      "verified": false,
+      "explanation": "Fosfaatwinning speelde een belangrijke rol in de economie."
     },
     {
       "id": "geo-000005",
@@ -109,8 +109,8 @@
       "tags": [
         "Zuid-Amerika"
       ],
-      "verified": true,
-      "verifiedAt": "2026-12-13"
+      "verified": false,
+      "explanation": "La Paz is de regeringszetel."
     },
     {
       "id": "geo-000006",
@@ -130,8 +130,8 @@
         "Europa",
         "Slowakije"
       ],
-      "verified": true,
-      "verifiedAt": "2026-12-13"
+      "verified": false,
+      "explanation": "De Donau stroomt door meerdere Europese hoofdsteden."
     },
     {
       "id": "geo-000007",
@@ -147,8 +147,8 @@
       "tags": [
         "Afrika"
       ],
-      "verified": true,
-      "verifiedAt": "2026-12-13"
+      "verified": false,
+      "explanation": "Maseru is de hoofdstad van het geheel door Zuid-Afrika omsloten koninkrijk."
     },
     {
       "id": "geo-000008",
@@ -169,8 +169,1775 @@
         "Panama",
         "meren"
       ],
+      "verified": false,
+      "explanation": "Het meer is onderdeel van de vaarroute door het kanaal."
+    },
+    {
+      "id": "geo-000009",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Frankrijk",
+        "hoofdstad"
+      ],
       "verified": true,
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Makkelijk",
+      "question": "Wat is de hoofdstad van Frankrijk?",
+      "answer": "Paris",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Frankrijk ligt in Europa."
+    },
+    {
+      "id": "geo-000010",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Spanje",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Makkelijk",
+      "question": "Wat is de hoofdstad van Spanje?",
+      "answer": "Madrid",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Spanje ligt in Europa."
+    },
+    {
+      "id": "geo-000011",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Griekenland",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Makkelijk",
+      "question": "Wat is de hoofdstad van Griekenland?",
+      "answer": "Athens",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Griekenland ligt in Europa."
+    },
+    {
+      "id": "geo-000012",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Ierland",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Makkelijk",
+      "question": "Wat is de hoofdstad van Ierland?",
+      "answer": "Dublin",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Ierland ligt in Europa."
+    },
+    {
+      "id": "geo-000013",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Canada",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Makkelijk",
+      "question": "Wat is de hoofdstad van Canada?",
+      "answer": "Ottawa",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Canada ligt in Amerika."
+    },
+    {
+      "id": "geo-000014",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Australië",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is de hoofdstad van Australië?",
+      "answer": "Canberra",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Australië ligt in Oceanië."
+    },
+    {
+      "id": "geo-000015",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Nieuw-Zeeland",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is de hoofdstad van Nieuw-Zeeland?",
+      "answer": "Wellington",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Nieuw-Zeeland ligt in Oceanië."
+    },
+    {
+      "id": "geo-000016",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Marokko",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is de hoofdstad van Marokko?",
+      "answer": "Rabat",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Marokko ligt in Afrika."
+    },
+    {
+      "id": "geo-000017",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Brazilië",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is de hoofdstad van Brazilië?",
+      "answer": "Brasília",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Brazilië ligt in Amerika."
+    },
+    {
+      "id": "geo-000018",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "IJsland",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is de hoofdstad van IJsland?",
+      "answer": "Reykjavik",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "IJsland ligt in Europa."
+    },
+    {
+      "id": "geo-000019",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Mongolië",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is de hoofdstad van Mongolië?",
+      "answer": "Ulan Bator",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Mongolië ligt in Azië en heeft geen zeekust."
+    },
+    {
+      "id": "geo-000020",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Kazachstan",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is de hoofdstad van Kazachstan?",
+      "answer": "Astana",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Kazachstan ligt in Azië en heeft geen zeekust."
+    },
+    {
+      "id": "geo-000021",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Bhutan",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is de hoofdstad van Bhutan?",
+      "answer": "Thimphu",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Bhutan ligt in Azië en heeft geen zeekust."
+    },
+    {
+      "id": "geo-000022",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Burkina Faso",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Moeilijk",
+      "question": "Wat is de hoofdstad van Burkina Faso?",
+      "answer": "Ouagadougou",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Burkina Faso ligt in Afrika en heeft geen zeekust."
+    },
+    {
+      "id": "geo-000023",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Suriname",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Moeilijk",
+      "question": "Wat is de hoofdstad van Suriname?",
+      "answer": "Paramaribo",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Suriname ligt in Amerika."
+    },
+    {
+      "id": "geo-000024",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Kirgizië",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Moeilijk",
+      "question": "Wat is de hoofdstad van Kirgizië?",
+      "answer": "Bishkek",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Kirgizië ligt in Azië en heeft geen zeekust."
+    },
+    {
+      "id": "geo-000025",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Armenië",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Moeilijk",
+      "question": "Wat is de hoofdstad van Armenië?",
+      "answer": "Yerevan",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Armenië ligt in Azië en heeft geen zeekust."
+    },
+    {
+      "id": "geo-000026",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Georgië",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Moeilijk",
+      "question": "Wat is de hoofdstad van Georgië?",
+      "answer": "Tbilisi",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Georgië ligt in Azië."
+    },
+    {
+      "id": "geo-000027",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Laos",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Moeilijk",
+      "question": "Wat is de hoofdstad van Laos?",
+      "answer": "Vientiane",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Laos ligt in Azië en heeft geen zeekust."
+    },
+    {
+      "id": "geo-000028",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Oman",
+        "hoofdstad"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Moeilijk",
+      "question": "Wat is de hoofdstad van Oman?",
+      "answer": "Muscat",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Oman ligt in Azië."
+    },
+    {
+      "id": "geo-000029",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Portugal",
+        "grenzen"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Makkelijk",
+      "question": "Met welk land heeft Portugal zijn enige landgrens?",
+      "answer": "Spanje",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van Portugal is Lisbon."
+    },
+    {
+      "id": "geo-000030",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Zuid-Korea",
+        "grenzen"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Makkelijk",
+      "question": "Met welk land heeft Zuid-Korea zijn enige landgrens?",
+      "answer": "Noord-Korea",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van Zuid-Korea is Seoul."
+    },
+    {
+      "id": "geo-000031",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Qatar",
+        "grenzen"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Makkelijk",
+      "question": "Met welk land heeft Qatar zijn enige landgrens?",
+      "answer": "Saoedi-Arabië",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van Qatar is Doha."
+    },
+    {
+      "id": "geo-000032",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Brunei",
+        "grenzen"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Gemiddeld",
+      "question": "Met welk land heeft Brunei zijn enige landgrens?",
+      "answer": "Maleisië",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van Brunei is Bandar Seri Begawan."
+    },
+    {
+      "id": "geo-000033",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Haïti",
+        "grenzen"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Gemiddeld",
+      "question": "Met welk land heeft Haïti zijn enige landgrens?",
+      "answer": "Dominicaanse Republiek",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van Haïti is Port-au-Prince."
+    },
+    {
+      "id": "geo-000034",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Dominicaanse Republiek",
+        "grenzen"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Gemiddeld",
+      "question": "Met welk land heeft Dominicaanse Republiek zijn enige landgrens?",
+      "answer": "Haïti",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van Dominicaanse Republiek is Santo Domingo."
+    },
+    {
+      "id": "geo-000035",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Gambia",
+        "grenzen"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Gemiddeld",
+      "question": "Met welk land heeft Gambia zijn enige landgrens?",
+      "answer": "Senegal",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van Gambia is Banjul."
+    },
+    {
+      "id": "geo-000036",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Denemarken",
+        "grenzen"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Gemiddeld",
+      "question": "Met welk land heeft Denemarken zijn enige landgrens?",
+      "answer": "Duitsland",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van Denemarken is Copenhagen."
+    },
+    {
+      "id": "geo-000037",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Papoea-Nieuw-Guinea",
+        "grenzen"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Moeilijk",
+      "question": "Met welk land heeft Papoea-Nieuw-Guinea zijn enige landgrens?",
+      "answer": "Indonesië",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van Papoea-Nieuw-Guinea is Port Moresby."
+    },
+    {
+      "id": "geo-000038",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Oost-Timor",
+        "grenzen"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Moeilijk",
+      "question": "Met welk land heeft Oost-Timor zijn enige landgrens?",
+      "answer": "Indonesië",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van Oost-Timor is Dili."
+    },
+    {
+      "id": "geo-000039",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Verenigd Koninkrijk",
+        "grenzen"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Moeilijk",
+      "question": "Met welk land heeft Verenigd Koninkrijk zijn enige landgrens?",
+      "answer": "Ierland",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van Verenigd Koninkrijk is London."
+    },
+    {
+      "id": "geo-000040",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "binnenstaat",
+        "Zwitserland"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Makkelijk",
+      "question": "Welk van deze drie landen heeft geen toegang tot de zee: Italië, Zwitserland, Frankrijk?",
+      "answer": "Zwitserland",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Zwitserland is een binnenstaat; de andere twee hebben een zeekust."
+    },
+    {
+      "id": "geo-000041",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "binnenstaat",
+        "Mongolië"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Makkelijk",
+      "question": "Welk van deze drie landen heeft geen toegang tot de zee: Vietnam, China, Mongolië?",
+      "answer": "Mongolië",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Mongolië is een binnenstaat; de andere twee hebben een zeekust."
+    },
+    {
+      "id": "geo-000042",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "binnenstaat",
+        "Nepal"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Makkelijk",
+      "question": "Welk van deze drie landen heeft geen toegang tot de zee: Nepal, Bangladesh, Sri Lanka?",
+      "answer": "Nepal",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Nepal is een binnenstaat; de andere twee hebben een zeekust."
+    },
+    {
+      "id": "geo-000043",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "binnenstaat",
+        "Bolivia"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Gemiddeld",
+      "question": "Welk van deze drie landen heeft geen toegang tot de zee: Peru, Bolivia, Chili?",
+      "answer": "Bolivia",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Bolivia is een binnenstaat; de andere twee hebben een zeekust."
+    },
+    {
+      "id": "geo-000044",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "binnenstaat",
+        "Paraguay"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Gemiddeld",
+      "question": "Welk van deze drie landen heeft geen toegang tot de zee: Ecuador, Uruguay, Paraguay?",
+      "answer": "Paraguay",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Paraguay is een binnenstaat; de andere twee hebben een zeekust."
+    },
+    {
+      "id": "geo-000045",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "binnenstaat",
+        "Botswana"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Gemiddeld",
+      "question": "Welk van deze drie landen heeft geen toegang tot de zee: Botswana, Namibië, Mozambique?",
+      "answer": "Botswana",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Botswana is een binnenstaat; de andere twee hebben een zeekust."
+    },
+    {
+      "id": "geo-000046",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "binnenstaat",
+        "Oeganda"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Gemiddeld",
+      "question": "Welk van deze drie landen heeft geen toegang tot de zee: Kenia, Oeganda, Tanzania?",
+      "answer": "Oeganda",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Oeganda is een binnenstaat; de andere twee hebben een zeekust."
+    },
+    {
+      "id": "geo-000047",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "binnenstaat",
+        "Rwanda"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Gemiddeld",
+      "question": "Welk van deze drie landen heeft geen toegang tot de zee: Somalië, Kenia, Rwanda?",
+      "answer": "Rwanda",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Rwanda is een binnenstaat; de andere twee hebben een zeekust."
+    },
+    {
+      "id": "geo-000048",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "binnenstaat",
+        "Zambia"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Moeilijk",
+      "question": "Welk van deze drie landen heeft geen toegang tot de zee: Zambia, Angola, Mauritius?",
+      "answer": "Zambia",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Zambia is een binnenstaat; de andere twee hebben een zeekust."
+    },
+    {
+      "id": "geo-000049",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "binnenstaat",
+        "Mali"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landen en grenzen",
+      "difficulty": "Moeilijk",
+      "question": "Welk van deze drie landen heeft geen toegang tot de zee: Senegal, Mali, Ghana?",
+      "answer": "Mali",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Mali is een binnenstaat; de andere twee hebben een zeekust."
+    },
+    {
+      "id": "geo-000050",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "oppervlakte"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Oppervlakte",
+      "difficulty": "Makkelijk",
+      "question": "Welk land heeft volgens de totale oppervlakte een groter grondgebied: Brazilië of Argentinië?",
+      "answer": "Brazilië",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Brazilië beslaat volgens deze dataset circa 8.516 duizend km² en Argentinië circa 2.780 duizend km²."
+    },
+    {
+      "id": "geo-000051",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "oppervlakte"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Oppervlakte",
+      "difficulty": "Makkelijk",
+      "question": "Welk land heeft volgens de totale oppervlakte een groter grondgebied: Canada of Verenigde Staten?",
+      "answer": "Canada",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Canada beslaat volgens deze dataset circa 9.985 duizend km² en Verenigde Staten circa 9.373 duizend km²."
+    },
+    {
+      "id": "geo-000052",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "oppervlakte"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Oppervlakte",
+      "difficulty": "Makkelijk",
+      "question": "Welk land heeft volgens de totale oppervlakte een groter grondgebied: China of India?",
+      "answer": "China",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "China beslaat volgens deze dataset circa 9.707 duizend km² en India circa 3.288 duizend km²."
+    },
+    {
+      "id": "geo-000053",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "oppervlakte"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Oppervlakte",
+      "difficulty": "Gemiddeld",
+      "question": "Welk land heeft volgens de totale oppervlakte een groter grondgebied: Algerije of Egypte?",
+      "answer": "Algerije",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Algerije beslaat volgens deze dataset circa 2.382 duizend km² en Egypte circa 1.002 duizend km²."
+    },
+    {
+      "id": "geo-000054",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "oppervlakte"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Oppervlakte",
+      "difficulty": "Gemiddeld",
+      "question": "Welk land heeft volgens de totale oppervlakte een groter grondgebied: Kazachstan of Mongolië?",
+      "answer": "Kazachstan",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Kazachstan beslaat volgens deze dataset circa 2.725 duizend km² en Mongolië circa 1.564 duizend km²."
+    },
+    {
+      "id": "geo-000055",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "oppervlakte"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Oppervlakte",
+      "difficulty": "Gemiddeld",
+      "question": "Welk land heeft volgens de totale oppervlakte een groter grondgebied: Finland of Noorwegen?",
+      "answer": "Finland",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Finland beslaat volgens deze dataset circa 338 duizend km² en Noorwegen circa 324 duizend km²."
+    },
+    {
+      "id": "geo-000056",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "oppervlakte"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Oppervlakte",
+      "difficulty": "Gemiddeld",
+      "question": "Welk land heeft volgens de totale oppervlakte een groter grondgebied: Zweden of Duitsland?",
+      "answer": "Zweden",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Zweden beslaat volgens deze dataset circa 450 duizend km² en Duitsland circa 357 duizend km²."
+    },
+    {
+      "id": "geo-000057",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "oppervlakte"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Oppervlakte",
+      "difficulty": "Gemiddeld",
+      "question": "Welk land heeft volgens de totale oppervlakte een groter grondgebied: Oekraïne of Polen?",
+      "answer": "Oekraïne",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Oekraïne beslaat volgens deze dataset circa 604 duizend km² en Polen circa 313 duizend km²."
+    },
+    {
+      "id": "geo-000058",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "oppervlakte"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Oppervlakte",
+      "difficulty": "Moeilijk",
+      "question": "Welk land heeft volgens de totale oppervlakte een groter grondgebied: Oman of Jordanië?",
+      "answer": "Oman",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Oman beslaat volgens deze dataset circa 310 duizend km² en Jordanië circa 89 duizend km²."
+    },
+    {
+      "id": "geo-000059",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "oppervlakte"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Oppervlakte",
+      "difficulty": "Moeilijk",
+      "question": "Welk land heeft volgens de totale oppervlakte een groter grondgebied: Angola of Zambia?",
+      "answer": "Angola",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Angola beslaat volgens deze dataset circa 1.247 duizend km² en Zambia circa 753 duizend km²."
+    },
+    {
+      "id": "geo-000060",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Brazilië",
+        "taal"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Taal en cultuur",
+      "difficulty": "Makkelijk",
+      "question": "Welke taal is de officiële taal van Brazilië?",
+      "answer": "Portugees",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van dit land is Brasília."
+    },
+    {
+      "id": "geo-000061",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Angola",
+        "taal"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Taal en cultuur",
+      "difficulty": "Makkelijk",
+      "question": "Welke taal is de officiële taal van Angola?",
+      "answer": "Portugees",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van dit land is Luanda."
+    },
+    {
+      "id": "geo-000062",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Mozambique",
+        "taal"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Taal en cultuur",
+      "difficulty": "Makkelijk",
+      "question": "Welke taal is de officiële taal van Mozambique?",
+      "answer": "Portugees",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van dit land is Maputo."
+    },
+    {
+      "id": "geo-000063",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Suriname",
+        "taal"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Taal en cultuur",
+      "difficulty": "Gemiddeld",
+      "question": "Welke taal is de officiële taal van Suriname?",
+      "answer": "Nederlands",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van dit land is Paramaribo."
+    },
+    {
+      "id": "geo-000064",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Iran",
+        "taal"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Taal en cultuur",
+      "difficulty": "Gemiddeld",
+      "question": "Welke taal is de officiële taal van Iran?",
+      "answer": "Perzisch",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van dit land is Tehran."
+    },
+    {
+      "id": "geo-000065",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Ethiopië",
+        "taal"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Taal en cultuur",
+      "difficulty": "Gemiddeld",
+      "question": "Welke taal is de officiële taal van Ethiopië?",
+      "answer": "Amhaars",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van dit land is Addis Ababa."
+    },
+    {
+      "id": "geo-000066",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Armenië",
+        "taal"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Taal en cultuur",
+      "difficulty": "Gemiddeld",
+      "question": "Welke taal is de officiële taal van Armenië?",
+      "answer": "Armeens",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van dit land is Yerevan."
+    },
+    {
+      "id": "geo-000067",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Georgië",
+        "taal"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Taal en cultuur",
+      "difficulty": "Moeilijk",
+      "question": "Welke taal is de officiële taal van Georgië?",
+      "answer": "Georgisch",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van dit land is Tbilisi."
+    },
+    {
+      "id": "geo-000068",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "IJsland",
+        "taal"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Taal en cultuur",
+      "difficulty": "Moeilijk",
+      "question": "Welke taal is de officiële taal van IJsland?",
+      "answer": "IJslands",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van dit land is Reykjavik."
+    },
+    {
+      "id": "geo-000069",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "Mongolië",
+        "taal"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Taal en cultuur",
+      "difficulty": "Moeilijk",
+      "question": "Welke taal is de officiële taal van Mongolië?",
+      "answer": "Mongools",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "De hoofdstad van dit land is Ulan Bator."
+    },
+    {
+      "id": "geo-000070",
+      "category": "Aardrijkskunde",
+      "type": "Open vraag",
+      "alternatives": [],
+      "tags": [
+        "dubbel binnenland"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Bijzondere geografische weetjes",
+      "difficulty": "Moeilijk",
+      "question": "Welk Centraal-Aziatisch land wordt uitsluitend omringd door landen die zelf ook geen zeekust hebben?",
+      "answer": "Oezbekistan",
+      "source": "World countries dataset",
+      "sourceUrl": "https://github.com/mledoze/countries/blob/master/countries.json",
+      "explanation": "Ook de buurlanden Afghanistan, Kazachstan, Kirgizië, Tadzjikistan, Turkmenistan zijn binnenstaten."
+    },
+    {
+      "id": "geo-000071",
+      "category": "Aardrijkskunde",
+      "type": "Vlaggenvraag",
+      "alternatives": [],
+      "tags": [
+        "Japan",
+        "vlag"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Vlaggen",
+      "difficulty": "Makkelijk",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Japan",
+      "imageUrl": "https://flagcdn.com/w640/jp.png",
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "explanation": "De hoofdstad is Tokyo."
+    },
+    {
+      "id": "geo-000072",
+      "category": "Aardrijkskunde",
+      "type": "Vlaggenvraag",
+      "alternatives": [],
+      "tags": [
+        "Canada",
+        "vlag"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Vlaggen",
+      "difficulty": "Makkelijk",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Canada",
+      "imageUrl": "https://flagcdn.com/w640/ca.png",
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "explanation": "De hoofdstad is Ottawa."
+    },
+    {
+      "id": "geo-000073",
+      "category": "Aardrijkskunde",
+      "type": "Vlaggenvraag",
+      "alternatives": [],
+      "tags": [
+        "Brazilië",
+        "vlag"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Vlaggen",
+      "difficulty": "Makkelijk",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Brazilië",
+      "imageUrl": "https://flagcdn.com/w640/br.png",
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "explanation": "De hoofdstad is Brasília."
+    },
+    {
+      "id": "geo-000074",
+      "category": "Aardrijkskunde",
+      "type": "Vlaggenvraag",
+      "alternatives": [],
+      "tags": [
+        "Zuid-Afrika",
+        "vlag"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Vlaggen",
+      "difficulty": "Makkelijk",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Zuid-Afrika",
+      "imageUrl": "https://flagcdn.com/w640/za.png",
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "explanation": "De hoofdstad is Pretoria / Bloemfontein / Cape Town."
+    },
+    {
+      "id": "geo-000075",
+      "category": "Aardrijkskunde",
+      "type": "Vlaggenvraag",
+      "alternatives": [],
+      "tags": [
+        "Nepal",
+        "vlag"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Vlaggen",
+      "difficulty": "Gemiddeld",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Nepal",
+      "imageUrl": "https://flagcdn.com/w640/np.png",
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "explanation": "De hoofdstad is Kathmandu."
+    },
+    {
+      "id": "geo-000076",
+      "category": "Aardrijkskunde",
+      "type": "Vlaggenvraag",
+      "alternatives": [],
+      "tags": [
+        "Bhutan",
+        "vlag"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Vlaggen",
+      "difficulty": "Gemiddeld",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Bhutan",
+      "imageUrl": "https://flagcdn.com/w640/bt.png",
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "explanation": "De hoofdstad is Thimphu."
+    },
+    {
+      "id": "geo-000077",
+      "category": "Aardrijkskunde",
+      "type": "Vlaggenvraag",
+      "alternatives": [],
+      "tags": [
+        "Sri Lanka",
+        "vlag"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Vlaggen",
+      "difficulty": "Gemiddeld",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Sri Lanka",
+      "imageUrl": "https://flagcdn.com/w640/lk.png",
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "explanation": "De hoofdstad is Colombo."
+    },
+    {
+      "id": "geo-000078",
+      "category": "Aardrijkskunde",
+      "type": "Vlaggenvraag",
+      "alternatives": [],
+      "tags": [
+        "Kazachstan",
+        "vlag"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Vlaggen",
+      "difficulty": "Gemiddeld",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Kazachstan",
+      "imageUrl": "https://flagcdn.com/w640/kz.png",
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "explanation": "De hoofdstad is Astana."
+    },
+    {
+      "id": "geo-000079",
+      "category": "Aardrijkskunde",
+      "type": "Vlaggenvraag",
+      "alternatives": [],
+      "tags": [
+        "Georgië",
+        "vlag"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Vlaggen",
+      "difficulty": "Gemiddeld",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Georgië",
+      "imageUrl": "https://flagcdn.com/w640/ge.png",
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "explanation": "De hoofdstad is Tbilisi."
+    },
+    {
+      "id": "geo-000080",
+      "category": "Aardrijkskunde",
+      "type": "Vlaggenvraag",
+      "alternatives": [],
+      "tags": [
+        "Jamaica",
+        "vlag"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Vlaggen",
+      "difficulty": "Gemiddeld",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Jamaica",
+      "imageUrl": "https://flagcdn.com/w640/jm.png",
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "explanation": "De hoofdstad is Kingston."
+    },
+    {
+      "id": "geo-000081",
+      "category": "Aardrijkskunde",
+      "type": "Vlaggenvraag",
+      "alternatives": [],
+      "tags": [
+        "Barbados",
+        "vlag"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Vlaggen",
+      "difficulty": "Gemiddeld",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Barbados",
+      "imageUrl": "https://flagcdn.com/w640/bb.png",
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "explanation": "De hoofdstad is Bridgetown."
+    },
+    {
+      "id": "geo-000082",
+      "category": "Aardrijkskunde",
+      "type": "Vlaggenvraag",
+      "alternatives": [],
+      "tags": [
+        "Seychellen",
+        "vlag"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Vlaggen",
+      "difficulty": "Moeilijk",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Seychellen",
+      "imageUrl": "https://flagcdn.com/w640/sc.png",
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "explanation": "De hoofdstad is Victoria."
+    },
+    {
+      "id": "geo-000083",
+      "category": "Aardrijkskunde",
+      "type": "Vlaggenvraag",
+      "alternatives": [],
+      "tags": [
+        "Kiribati",
+        "vlag"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Vlaggen",
+      "difficulty": "Moeilijk",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Kiribati",
+      "imageUrl": "https://flagcdn.com/w640/ki.png",
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "explanation": "De hoofdstad is South Tarawa."
+    },
+    {
+      "id": "geo-000084",
+      "category": "Aardrijkskunde",
+      "type": "Vlaggenvraag",
+      "alternatives": [],
+      "tags": [
+        "Belize",
+        "vlag"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Vlaggen",
+      "difficulty": "Moeilijk",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Belize",
+      "imageUrl": "https://flagcdn.com/w640/bz.png",
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "explanation": "De hoofdstad is Belmopan."
+    },
+    {
+      "id": "geo-000085",
+      "category": "Aardrijkskunde",
+      "type": "Vlaggenvraag",
+      "alternatives": [],
+      "tags": [
+        "Vanuatu",
+        "vlag"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Vlaggen",
+      "difficulty": "Moeilijk",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Vanuatu",
+      "imageUrl": "https://flagcdn.com/w640/vu.png",
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "explanation": "De hoofdstad is Port Vila."
+    },
+    {
+      "id": "geo-000086",
+      "category": "Aardrijkskunde",
+      "type": "Silhouetvraag",
+      "alternatives": [],
+      "tags": [
+        "Italië",
+        "silhouet"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Makkelijk",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Italië",
+      "imageUrl": "images/geo-000086.svg",
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "explanation": "De hoofdstad is Rome. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-000087",
+      "category": "Aardrijkskunde",
+      "type": "Silhouetvraag",
+      "alternatives": [],
+      "tags": [
+        "Australië",
+        "silhouet"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Makkelijk",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Australië",
+      "imageUrl": "images/geo-000087.svg",
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "explanation": "De hoofdstad is Canberra. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-000088",
+      "category": "Aardrijkskunde",
+      "type": "Silhouetvraag",
+      "alternatives": [],
+      "tags": [
+        "India",
+        "silhouet"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Makkelijk",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "India",
+      "imageUrl": "images/geo-000088.svg",
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "explanation": "De hoofdstad is New Delhi. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-000089",
+      "category": "Aardrijkskunde",
+      "type": "Silhouetvraag",
+      "alternatives": [],
+      "tags": [
+        "IJsland",
+        "silhouet"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Makkelijk",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "IJsland",
+      "imageUrl": "images/geo-000089.svg",
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "explanation": "De hoofdstad is Reykjavik. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-000090",
+      "category": "Aardrijkskunde",
+      "type": "Silhouetvraag",
+      "alternatives": [],
+      "tags": [
+        "Portugal",
+        "silhouet"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Gemiddeld",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Portugal",
+      "imageUrl": "images/geo-000090.svg",
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "explanation": "De hoofdstad is Lisbon. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-000091",
+      "category": "Aardrijkskunde",
+      "type": "Silhouetvraag",
+      "alternatives": [],
+      "tags": [
+        "Chili",
+        "silhouet"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Gemiddeld",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Chili",
+      "imageUrl": "images/geo-000091.svg",
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "explanation": "De hoofdstad is Santiago. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-000092",
+      "category": "Aardrijkskunde",
+      "type": "Silhouetvraag",
+      "alternatives": [],
+      "tags": [
+        "Cuba",
+        "silhouet"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Gemiddeld",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Cuba",
+      "imageUrl": "images/geo-000092.svg",
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "explanation": "De hoofdstad is Havana. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-000093",
+      "category": "Aardrijkskunde",
+      "type": "Silhouetvraag",
+      "alternatives": [],
+      "tags": [
+        "Madagaskar",
+        "silhouet"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Gemiddeld",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Madagaskar",
+      "imageUrl": "images/geo-000093.svg",
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "explanation": "De hoofdstad is Antananarivo. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-000094",
+      "category": "Aardrijkskunde",
+      "type": "Silhouetvraag",
+      "alternatives": [],
+      "tags": [
+        "Zweden",
+        "silhouet"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Gemiddeld",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Zweden",
+      "imageUrl": "images/geo-000094.svg",
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "explanation": "De hoofdstad is Stockholm. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-000095",
+      "category": "Aardrijkskunde",
+      "type": "Silhouetvraag",
+      "alternatives": [],
+      "tags": [
+        "Finland",
+        "silhouet"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Gemiddeld",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Finland",
+      "imageUrl": "images/geo-000095.svg",
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "explanation": "De hoofdstad is Helsinki. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-000096",
+      "category": "Aardrijkskunde",
+      "type": "Silhouetvraag",
+      "alternatives": [],
+      "tags": [
+        "Griekenland",
+        "silhouet"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Gemiddeld",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Griekenland",
+      "imageUrl": "images/geo-000096.svg",
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "explanation": "De hoofdstad is Athens. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-000097",
+      "category": "Aardrijkskunde",
+      "type": "Silhouetvraag",
+      "alternatives": [],
+      "tags": [
+        "Thailand",
+        "silhouet"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Moeilijk",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Thailand",
+      "imageUrl": "images/geo-000097.svg",
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "explanation": "De hoofdstad is Bangkok. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-000098",
+      "category": "Aardrijkskunde",
+      "type": "Silhouetvraag",
+      "alternatives": [],
+      "tags": [
+        "Vietnam",
+        "silhouet"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Moeilijk",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Vietnam",
+      "imageUrl": "images/geo-000098.svg",
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "explanation": "De hoofdstad is Hanoi. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-000099",
+      "category": "Aardrijkskunde",
+      "type": "Silhouetvraag",
+      "alternatives": [],
+      "tags": [
+        "Nieuw-Zeeland",
+        "silhouet"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Moeilijk",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Nieuw-Zeeland",
+      "imageUrl": "images/geo-000099.svg",
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "explanation": "De hoofdstad is Wellington. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-000100",
+      "category": "Aardrijkskunde",
+      "type": "Silhouetvraag",
+      "alternatives": [],
+      "tags": [
+        "Noorwegen",
+        "silhouet"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Moeilijk",
+      "question": "Welk land herken je aan deze landsomtrek? (Europees vasteland en nabije eilanden)",
+      "answer": "Noorwegen",
+      "imageUrl": "images/geo-000100.svg",
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "explanation": "De hoofdstad is Oslo. De kaart is vereenvoudigd."
     }
   ]
 }
