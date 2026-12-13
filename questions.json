@@ -18,5 +18,159 @@
     "Technologie & gaming",
     "Bijzondere weetjes"
   ],
-  "questions": []
+  "questions": [
+    {
+      "id": "geo-000001",
+      "category": "Aardrijkskunde",
+      "subcategory": "Kanalen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Welk kanaal verbindt de Atlantische Oceaan met de Grote Oceaan door Midden-Amerika?",
+      "answer": "Panamakanaal",
+      "alternatives": [
+        "Panama Canal"
+      ],
+      "source": "Autoridad del Canal de Panamá",
+      "sourceUrl": "https://pancanal.com/en/connectivity/",
+      "tags": [
+        "Panama",
+        "oceanen"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "geo-000002",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Door welk land wordt Lesotho volledig omsloten?",
+      "answer": "Zuid-Afrika",
+      "alternatives": [
+        "South Africa"
+      ],
+      "source": "Central Bank of Lesotho",
+      "sourceUrl": "https://centralbank.org.ls/about-the-kingdom-of-lesotho/",
+      "tags": [
+        "Afrika",
+        "grenzen"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "geo-000003",
+      "category": "Aardrijkskunde",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Europese hoofdstad grenst direct aan zowel Oostenrijk als Hongarije?",
+      "answer": "Bratislava",
+      "alternatives": [],
+      "source": "Comenius Universiteit Bratislava",
+      "sourceUrl": "https://fns.uniba.sk/en/study/bachelor-studies/bachelor-study-programmes/study-programmes-in-english/bratislava-city/about-bratislava/",
+      "tags": [
+        "Slowakije",
+        "grenzen"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "geo-000004",
+      "category": "Aardrijkskunde",
+      "subcategory": "Grondstoffen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke kleine eilandstaat in de Stille Oceaan werd in de twintigste eeuw rijk door de winning van fosfaat?",
+      "answer": "Nauru",
+      "alternatives": [],
+      "source": "Regering van Nauru",
+      "sourceUrl": "https://www.nauru.gov.nr/government-information-office/media-release/nauru-celebrates-50-years-of-phosphate-handover.aspx",
+      "tags": [
+        "Oceanië",
+        "mijnbouw"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "geo-000005",
+      "category": "Aardrijkskunde",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke stad is de grondwettelijke hoofdstad van Bolivia, hoewel de regering in La Paz zetelt?",
+      "answer": "Sucre",
+      "alternatives": [],
+      "source": "The World Factbook (archiefspiegel)",
+      "sourceUrl": "https://theworldfactbook.org/country/bolivia.html",
+      "tags": [
+        "Zuid-Amerika"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "geo-000006",
+      "category": "Aardrijkskunde",
+      "subcategory": "Rivieren",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke grote Europese rivier stroomt door Bratislava?",
+      "answer": "Donau",
+      "alternatives": [
+        "Danube",
+        "Dunaj"
+      ],
+      "source": "Slovakia.travel",
+      "sourceUrl": "https://slovakia.travel/en/bratislava-administrative-region",
+      "tags": [
+        "Europa",
+        "Slowakije"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "geo-000007",
+      "category": "Aardrijkskunde",
+      "subcategory": "Hoofdsteden",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Hoe heet de hoofdstad van Lesotho?",
+      "answer": "Maseru",
+      "alternatives": [],
+      "source": "Central Bank of Lesotho",
+      "sourceUrl": "https://centralbank.org.ls/about-the-kingdom-of-lesotho/",
+      "tags": [
+        "Afrika"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "geo-000008",
+      "category": "Aardrijkskunde",
+      "subcategory": "Kanalen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Hoe heet het grote meer waar schepen doorheen varen tussen de sluizen van het Panamakanaal?",
+      "answer": "Gatúnmeer",
+      "alternatives": [
+        "Gatunmeer",
+        "Gatun Lake",
+        "Lago Gatún"
+      ],
+      "source": "Autoridad del Canal de Panamá",
+      "sourceUrl": "https://pancanal.com/en/history-of-the-panama-canal/",
+      "tags": [
+        "Panama",
+        "meren"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-13"
+    }
+  ]
 }
