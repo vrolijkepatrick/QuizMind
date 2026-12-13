@@ -20531,14 +20531,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🦁👑",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "The Lion King",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🦁👑",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A6%81%F0%9F%91%91%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-002",
@@ -20546,14 +20548,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🦈🌊",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Jaws",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🦈🌊",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A6%88%F0%9F%8C%8A%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-003",
@@ -20561,14 +20565,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🧊🚢💔",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Titanic",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🧊🚢💔",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A7%8A%F0%9F%9A%A2%F0%9F%92%94%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-004",
@@ -20576,14 +20582,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n👻🚫",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Ghostbusters",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "👻🚫",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%91%BB%F0%9F%9A%AB%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-005",
@@ -20591,14 +20599,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🦖🏞️",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Jurassic Park",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🦖🏞️",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A6%96%F0%9F%8F%9E%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-006",
@@ -20606,14 +20616,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n👽🚲🌕",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "E.T.",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "👽🚲🌕",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%91%BD%F0%9F%9A%B2%F0%9F%8C%95%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-007",
@@ -20621,14 +20633,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🏠👦🎄",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Home Alone",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🏠👦🎄",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8F%A0%F0%9F%91%A6%F0%9F%8E%84%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-008",
@@ -20636,14 +20650,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🕷️🧑",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Spider-Man",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🕷️🧑",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%95%B7%EF%B8%8F%F0%9F%A7%91%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-009",
@@ -20651,14 +20667,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🦇🧑",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Batman",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🦇🧑",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A6%87%F0%9F%A7%91%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-010",
@@ -20666,14 +20684,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🧙‍♂️💍🌋",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "The Lord of the Rings",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🧙‍♂️💍🌋",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A7%99%E2%80%8D%E2%99%82%EF%B8%8F%F0%9F%92%8D%F0%9F%8C%8B%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-011",
@@ -20681,14 +20701,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n⚡👓🧙",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Harry Potter",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "⚡👓🧙",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%E2%9A%A1%F0%9F%91%93%F0%9F%A7%99%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-012",
@@ -20696,14 +20718,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🐀👨‍🍳",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Ratatouille",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🐀👨‍🍳",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%90%80%F0%9F%91%A8%E2%80%8D%F0%9F%8D%B3%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-013",
@@ -20711,14 +20735,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🐠🔍",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Finding Nemo",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🐠🔍",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%90%A0%F0%9F%94%8D%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-014",
@@ -20726,14 +20752,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🤖🌱🚀",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "WALL-E",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🤖🌱🚀",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A4%96%F0%9F%8C%B1%F0%9F%9A%80%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-015",
@@ -20741,14 +20769,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🎈🏠👴",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Up",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🎈🏠👴",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8E%88%F0%9F%8F%A0%F0%9F%91%B4%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-016",
@@ -20756,14 +20786,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n👸❄️⛄",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Frozen",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "👸❄️⛄",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%91%B8%E2%9D%84%EF%B8%8F%E2%9B%84%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-017",
@@ -20771,14 +20803,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🐼🥋",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Kung Fu Panda",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🐼🥋",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%90%BC%F0%9F%A5%8B%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-018",
@@ -20786,14 +20820,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🏎️⚡🏁",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Cars",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🏎️⚡🏁",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8F%8E%EF%B8%8F%E2%9A%A1%F0%9F%8F%81%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-019",
@@ -20801,14 +20837,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🧸🤠🚀",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Toy Story",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🧸🤠🚀",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A7%B8%F0%9F%A4%A0%F0%9F%9A%80%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-020",
@@ -20816,14 +20854,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n👹🧅👸",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Shrek",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "👹🧅👸",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%91%B9%F0%9F%A7%85%F0%9F%91%B8%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-021",
@@ -20831,14 +20871,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film wordt uitgebeeld?\n🐝 🍯 ⚖️ 🌸",
+      "question": "Welke film wordt uitgebeeld?",
       "answer": "Bee Movie",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🐝 🍯 ⚖️ 🌸",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%90%9D%20%F0%9F%8D%AF%20%E2%9A%96%EF%B8%8F%20%F0%9F%8C%B8%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-022",
@@ -20846,14 +20888,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🐉👦🔥",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "How to Train Your Dragon",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🐉👦🔥",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%90%89%F0%9F%91%A6%F0%9F%94%A5%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-023",
@@ -20861,14 +20905,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🐧💃",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Happy Feet",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🐧💃",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%90%A7%F0%9F%92%83%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-024",
@@ -20876,14 +20922,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🐘👂🎪",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Dumbo",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🐘👂🎪",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%90%98%F0%9F%91%82%F0%9F%8E%AA%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-025",
@@ -20891,14 +20939,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n👠🎃🕛",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Cinderella",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "👠🎃🕛",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%91%A0%F0%9F%8E%83%F0%9F%95%9B%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-026",
@@ -20906,14 +20956,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🍎👸🪞",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Snow White",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🍎👸🪞",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8D%8E%F0%9F%91%B8%F0%9F%AA%9E%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-027",
@@ -20921,14 +20973,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🧞‍♂️🪔🕌",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Aladdin",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🧞‍♂️🪔🕌",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A7%9E%E2%80%8D%E2%99%82%EF%B8%8F%F0%9F%AA%94%F0%9F%95%8C%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-028",
@@ -20936,14 +20990,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🦍🏙️✈️",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "King Kong",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🦍🏙️✈️",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A6%8D%F0%9F%8F%99%EF%B8%8F%E2%9C%88%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-029",
@@ -20951,14 +21007,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🏴‍☠️⚓💀",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Pirates of the Caribbean",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🏴‍☠️⚓💀",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F%E2%9A%93%F0%9F%92%80%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-030",
@@ -20966,14 +21024,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🥊🥩🏃‍♂️",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Rocky",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🥊🥩🏃‍♂️",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A5%8A%F0%9F%A5%A9%F0%9F%8F%83%E2%80%8D%E2%99%82%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-031",
@@ -20981,14 +21041,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🕶️💊💻",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "The Matrix",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🕶️💊💻",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%95%B6%EF%B8%8F%F0%9F%92%8A%F0%9F%92%BB%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-032",
@@ -20996,14 +21058,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🚗⏰⚡",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Back to the Future",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🚗⏰⚡",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%9A%97%E2%8F%B0%E2%9A%A1%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-033",
@@ -21011,14 +21075,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n👨‍🚀🥔🔴",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "The Martian",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "👨‍🚀🥔🔴",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%91%A8%E2%80%8D%F0%9F%9A%80%F0%9F%A5%94%F0%9F%94%B4%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-034",
@@ -21026,14 +21092,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🌪️👠🦁",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "The Wizard of Oz",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🌪️👠🦁",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8C%AA%EF%B8%8F%F0%9F%91%A0%F0%9F%A6%81%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-035",
@@ -21041,14 +21109,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🎶☔",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Singin' in the Rain",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🎶☔",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8E%B6%E2%98%94%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-036",
@@ -21056,14 +21126,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🎼🏔️👩‍👧‍👦",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "The Sound of Music",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🎼🏔️👩‍👧‍👦",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8E%BC%F0%9F%8F%94%EF%B8%8F%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-037",
@@ -21071,14 +21143,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n💃🕺🍉",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Dirty Dancing",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "💃🕺🍉",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%92%83%F0%9F%95%BA%F0%9F%8D%89%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-038",
@@ -21086,14 +21160,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🏃‍♂️🍫🪶",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Forrest Gump",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🏃‍♂️🍫🪶",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8F%83%E2%80%8D%E2%99%82%EF%B8%8F%F0%9F%8D%AB%F0%9F%AA%B6%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-039",
@@ -21101,14 +21177,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🤫🐑",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "The Silence of the Lambs",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🤫🐑",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A4%AB%F0%9F%90%91%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-040",
@@ -21116,14 +21194,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🦌🔫",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "The Deer Hunter",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🦌🔫",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A6%8C%F0%9F%94%AB%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-041",
@@ -21131,14 +21211,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🦢⚫🩰",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Black Swan",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🦢⚫🩰",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A6%A2%E2%9A%AB%F0%9F%A9%B0%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-042",
@@ -21146,14 +21228,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🌙💡🎷",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "La La Land",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🌙💡🎷",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8C%99%F0%9F%92%A1%F0%9F%8E%B7%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-043",
@@ -21161,14 +21245,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🏝️🏐📦",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Cast Away",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🏝️🏐📦",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8F%9D%EF%B8%8F%F0%9F%8F%90%F0%9F%93%A6%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-044",
@@ -21176,14 +21262,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n👨‍🍳🍫🏭",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Charlie and the Chocolate Factory",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "👨‍🍳🍫🏭",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%91%A8%E2%80%8D%F0%9F%8D%B3%F0%9F%8D%AB%F0%9F%8F%AD%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-045",
@@ -21191,14 +21279,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🤠🐍🏺",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Indiana Jones",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🤠🐍🏺",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A4%A0%F0%9F%90%8D%F0%9F%8F%BA%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-046",
@@ -21206,14 +21296,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film wordt uitgebeeld?\n🌹 🏰 🐗 👸",
+      "question": "Welke film wordt uitgebeeld?",
       "answer": "Beauty and the Beast",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🌹 🏰 🐗 👸",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8C%B9%20%F0%9F%8F%B0%20%F0%9F%90%97%20%F0%9F%91%B8%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-047",
@@ -21221,14 +21313,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🏹👧🔥",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "The Hunger Games",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🏹👧🔥",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8F%B9%F0%9F%91%A7%F0%9F%94%A5%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-048",
@@ -21236,14 +21330,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🚀🌌🕳️",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Interstellar",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🚀🌌🕳️",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%9A%80%F0%9F%8C%8C%F0%9F%95%B3%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-049",
@@ -21251,14 +21347,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🧑‍🚀🌕13️⃣",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "Apollo 13",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🧑‍🚀🌕13️⃣",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A7%91%E2%80%8D%F0%9F%9A%80%F0%9F%8C%9513%EF%B8%8F%E2%83%A3%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-emojipuzzel-050",
@@ -21266,14 +21364,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film of filmreeks wordt uitgebeeld?\n🐺💵📈",
+      "question": "Welke film of filmreeks wordt uitgebeeld?",
       "answer": "The Wolf of Wall Street",
       "alternatives": [],
       "verified": false,
       "source": "Conceptvraag – broncontrole vereist",
       "tags": [
         "emoji-puzzel"
-      ]
+      ],
+      "emojiClue": "🐺💵📈",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%90%BA%F0%9F%92%B5%F0%9F%93%88%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-special-ontbrekendeletters-001",
@@ -26277,14 +26377,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke nummer zoeken we?\n☔ 🟣",
+      "question": "Welke nummer zoeken we?",
       "answer": "Purple Rain",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "☔ 🟣",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%E2%98%94%20%F0%9F%9F%A3%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-002",
@@ -26292,14 +26394,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke nummer zoeken we?\n👁️ 🐅",
+      "question": "Welke nummer zoeken we?",
       "answer": "Eye of the Tiger",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "👁️ 🐅",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%91%81%EF%B8%8F%20%F0%9F%90%85%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-003",
@@ -26307,14 +26411,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke nummer zoeken we?\n🕺 👑",
+      "question": "Welke nummer zoeken we?",
       "answer": "Dancing Queen",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🕺 👑",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%95%BA%20%F0%9F%91%91%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-004",
@@ -26322,14 +26428,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke nummer zoeken we?\n🌉 💧 😟",
+      "question": "Welke nummer zoeken we?",
       "answer": "Bridge over Troubled Water",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🌉 💧 😟",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8C%89%20%F0%9F%92%A7%20%F0%9F%98%9F%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-005",
@@ -26337,14 +26445,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke nummer zoeken we?\n🚶‍♂️ 🌙",
+      "question": "Welke nummer zoeken we?",
       "answer": "Walking on the Moon",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🚶‍♂️ 🌙",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%9A%B6%E2%80%8D%E2%99%82%EF%B8%8F%20%F0%9F%8C%99%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-006",
@@ -26352,14 +26462,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke nummer zoeken we?\n🧱 🧱 🧒 🏫",
+      "question": "Welke nummer zoeken we?",
       "answer": "Another Brick in the Wall",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🧱 🧱 🧒 🏫",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A7%B1%20%F0%9F%A7%B1%20%F0%9F%A7%92%20%F0%9F%8F%AB%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-007",
@@ -26367,14 +26479,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke nummer zoeken we?\n💰 🚫 🎸 📺",
+      "question": "Welke nummer zoeken we?",
       "answer": "Money for Nothing",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "💰 🚫 🎸 📺",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%92%B0%20%F0%9F%9A%AB%20%F0%9F%8E%B8%20%F0%9F%93%BA%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-008",
@@ -26382,14 +26496,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke band zoeken we?\n🚪 🌞",
+      "question": "Welke band zoeken we?",
       "answer": "The Doors",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🚪 🌞",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%9A%AA%20%F0%9F%8C%9E%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-009",
@@ -26397,14 +26513,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke band zoeken we?\n🦂 🦂",
+      "question": "Welke band zoeken we?",
       "answer": "Scorpions",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🦂 🦂",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A6%82%20%F0%9F%A6%82%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-010",
@@ -26412,14 +26530,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film zoeken we?\n🧼 🥊 👥 🏢",
+      "question": "Welke film zoeken we?",
       "answer": "Fight Club",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🧼 🥊 👥 🏢",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A7%BC%20%F0%9F%A5%8A%20%F0%9F%91%A5%20%F0%9F%8F%A2%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-011",
@@ -26427,14 +26547,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film zoeken we?\n🎩 ⚡ 🎭 👯",
+      "question": "Welke film zoeken we?",
       "answer": "The Prestige",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🎩 ⚡ 🎭 👯",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8E%A9%20%E2%9A%A1%20%F0%9F%8E%AD%20%F0%9F%91%AF%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-012",
@@ -26442,14 +26564,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film zoeken we?\n📸 📝 🧠 🔙",
+      "question": "Welke film zoeken we?",
       "answer": "Memento",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "📸 📝 🧠 🔙",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%93%B8%20%F0%9F%93%9D%20%F0%9F%A7%A0%20%F0%9F%94%99%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-013",
@@ -26457,14 +26581,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film zoeken we?\n🚕 🌃 🪞",
+      "question": "Welke film zoeken we?",
       "answer": "Taxi Driver",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🚕 🌃 🪞",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%9A%95%20%F0%9F%8C%83%20%F0%9F%AA%9E%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-014",
@@ -26472,14 +26598,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film zoeken we?\n🧳 💵 🏜️ 🪙",
+      "question": "Welke film zoeken we?",
       "answer": "No Country for Old Men",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🧳 💵 🏜️ 🪙",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A7%B3%20%F0%9F%92%B5%20%F0%9F%8F%9C%EF%B8%8F%20%F0%9F%AA%99%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-015",
@@ -26487,14 +26615,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke film zoeken we?\n🎹 🏙️ 🥫 🎶",
+      "question": "Welke film zoeken we?",
       "answer": "The Pianist",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🎹 🏙️ 🥫 🎶",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8E%B9%20%F0%9F%8F%99%EF%B8%8F%20%F0%9F%A5%AB%20%F0%9F%8E%B6%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-016",
@@ -26502,14 +26632,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke film zoeken we?\n🚂 ❄️ 🕵️ 🔪",
+      "question": "Welke film zoeken we?",
       "answer": "Murder on the Orient Express",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🚂 ❄️ 🕵️ 🔪",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%9A%82%20%E2%9D%84%EF%B8%8F%20%F0%9F%95%B5%EF%B8%8F%20%F0%9F%94%AA%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-017",
@@ -26517,14 +26649,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke spreekwoord of uitdrukking zoeken we?\n🐱 🌳 👀",
+      "question": "Welk spreekwoord of uitdrukking zoeken we?",
       "answer": "De kat uit de boom kijken",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🐱 🌳 👀",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%90%B1%20%F0%9F%8C%B3%20%F0%9F%91%80%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-018",
@@ -26532,14 +26666,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke spreekwoord of uitdrukking zoeken we?\n🐎 🎁 🦷 🚫",
+      "question": "Welk spreekwoord of uitdrukking zoeken we?",
       "answer": "Een gegeven paard niet in de bek kijken",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🐎 🎁 🦷 🚫",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%90%8E%20%F0%9F%8E%81%20%F0%9F%A6%B7%20%F0%9F%9A%AB%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-019",
@@ -26547,14 +26683,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke spreekwoord of uitdrukking zoeken we?\n🐻 🛣️ 👀",
+      "question": "Welk spreekwoord of uitdrukking zoeken we?",
       "answer": "Beren op de weg zien",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🐻 🛣️ 👀",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%90%BB%20%F0%9F%9B%A3%EF%B8%8F%20%F0%9F%91%80%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-020",
@@ -26562,14 +26700,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke spreekwoord of uitdrukking zoeken we?\n🪰 🪰 👏 1️⃣",
+      "question": "Welk spreekwoord of uitdrukking zoeken we?",
       "answer": "Twee vliegen in één klap",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🪰 🪰 👏 1️⃣",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%AA%B0%20%F0%9F%AA%B0%20%F0%9F%91%8F%201%EF%B8%8F%E2%83%A3%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-021",
@@ -26577,14 +26717,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke spreekwoord of uitdrukking zoeken we?\n🧂 🩹",
+      "question": "Welk spreekwoord of uitdrukking zoeken we?",
       "answer": "Zout in de wond strooien",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🧂 🩹",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A7%82%20%F0%9F%A9%B9%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-022",
@@ -26592,14 +26734,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Makkelijk",
-      "question": "Welke spreekwoord of uitdrukking zoeken we?\n🍎 🌳 ⬇️",
+      "question": "Welk spreekwoord of uitdrukking zoeken we?",
       "answer": "De appel valt niet ver van de boom",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🍎 🌳 ⬇️",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%8D%8E%20%F0%9F%8C%B3%20%E2%AC%87%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-023",
@@ -26607,14 +26751,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke spreekwoord of uitdrukking zoeken we?\n🐺 🐑 🧥",
+      "question": "Welk spreekwoord of uitdrukking zoeken we?",
       "answer": "Een wolf in schaapskleren",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🐺 🐑 🧥",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%90%BA%20%F0%9F%90%91%20%F0%9F%A7%A5%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-024",
@@ -26622,14 +26768,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Moeilijk",
-      "question": "Welke spreekwoord of uitdrukking zoeken we?\n🐄 🕳️ 💧 🧱",
+      "question": "Welk spreekwoord of uitdrukking zoeken we?",
       "answer": "Als het kalf verdronken is, dempt men de put",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🐄 🕳️ 💧 🧱",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%90%84%20%F0%9F%95%B3%EF%B8%8F%20%F0%9F%92%A7%20%F0%9F%A7%B1%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "id": "qm-emoji-extra-025",
@@ -26637,14 +26785,16 @@
       "subcategory": "Emoji-puzzel",
       "type": "Emoji-puzzel",
       "difficulty": "Gemiddeld",
-      "question": "Welke spreekwoord of uitdrukking zoeken we?\n🥚 🥚 💰",
+      "question": "Welk spreekwoord of uitdrukking zoeken we?",
       "answer": "Eieren voor je geld kiezen",
       "alternatives": [],
       "verified": false,
       "source": "Conceptpuzzel – controle vereist",
       "tags": [
         "emoji"
-      ]
+      ],
+      "emojiClue": "🥚 🥚 💰",
+      "imageUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221000%22%20height%3D%22240%22%20viewBox%3D%220%200%201000%20240%22%3E%3Crect%20width%3D%221000%22%20height%3D%22240%22%20rx%3D%2222%22%20fill%3D%22%23fff5df%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22994%22%20height%3D%22234%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23c49a51%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22500%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Segoe%20UI%20Emoji%2C%20Apple%20Color%20Emoji%2C%20Noto%20Color%20Emoji%2C%20sans-serif%22%20font-size%3D%22110%22%3E%F0%9F%A5%9A%20%F0%9F%A5%9A%20%F0%9F%92%B0%3C%2Ftext%3E%3C%2Fsvg%3E"
     }
   ]
 }
