@@ -24670,6 +24670,1606 @@
         "Severus Snape"
       ],
       "explanation": "Voorbeeldantwoorden; quizmaster beoordeelt andere juiste antwoorden."
+    },
+    {
+      "id": "qm-hard-rd-001",
+      "category": "Film & series",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nAnthony Hopkins · Brian Cox · Mads Mikkelsen · Gaspard Ulliel",
+      "answer": "Acteurs die Hannibal Lecter vertolkten",
+      "alternatives": [],
+      "explanation": "Acteurs die Hannibal Lecter vertolkten",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-001",
+      "category": "Film & series",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Gemiddeld",
+      "question": "Welk begrip hoort niet in dit rijtje?\nGary Oldman · Anthony Hopkins · Brian Cox · Mads Mikkelsen · Gaspard Ulliel",
+      "answer": "Gary Oldman",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Acteurs die Hannibal Lecter vertolkten",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-002",
+      "category": "Film & series",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nHeat · Righteous Kill · The Irishman · The Godfather Part II",
+      "answer": "Films met zowel Robert De Niro als Al Pacino",
+      "alternatives": [],
+      "explanation": "Films met zowel Robert De Niro als Al Pacino",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-002",
+      "category": "Film & series",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nHeat · Casino · Righteous Kill · The Irishman · The Godfather Part II",
+      "answer": "Casino",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Films met zowel Robert De Niro als Al Pacino",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-003",
+      "category": "Film & series",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nMystic River · Million Dollar Baby · Gran Torino · Unforgiven",
+      "answer": "Films geregisseerd door Clint Eastwood",
+      "alternatives": [],
+      "explanation": "Films geregisseerd door Clint Eastwood",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-003",
+      "category": "Film & series",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nMystic River · Million Dollar Baby · The Bridges at Toko-Ri · Gran Torino · Unforgiven",
+      "answer": "The Bridges at Toko-Ri",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Films geregisseerd door Clint Eastwood",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-004",
+      "category": "Film & series",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nSeven · The Usual Suspects · American Beauty · L.A. Confidential",
+      "answer": "Films met Kevin Spacey",
+      "alternatives": [],
+      "explanation": "Films met Kevin Spacey",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-004",
+      "category": "Film & series",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nSeven · The Usual Suspects · American Beauty · The Green Mile · L.A. Confidential",
+      "answer": "The Green Mile",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Films met Kevin Spacey",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-005",
+      "category": "Film & series",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nZodiac · Fight Club · Gone Girl · The Social Network",
+      "answer": "Films geregisseerd door David Fincher",
+      "alternatives": [],
+      "explanation": "Films geregisseerd door David Fincher",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-005",
+      "category": "Film & series",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nZodiac · Fight Club · Gone Girl · The Social Network · Memento",
+      "answer": "Memento",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Films geregisseerd door David Fincher",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-006",
+      "category": "Film & series",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nLéon · True Romance · Air Force One · Darkest Hour",
+      "answer": "Films met Gary Oldman",
+      "alternatives": [],
+      "explanation": "Films met Gary Oldman",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-006",
+      "category": "Film & series",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Gemiddeld",
+      "question": "Welk begrip hoort niet in dit rijtje?\nThe Departed · Léon · True Romance · Air Force One · Darkest Hour",
+      "answer": "The Departed",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Films met Gary Oldman",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-007",
+      "category": "Film & series",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nThe Conversation · The French Connection · Mississippi Burning · Unforgiven",
+      "answer": "Films met Gene Hackman",
+      "alternatives": [],
+      "explanation": "Films met Gene Hackman",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-007",
+      "category": "Film & series",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nThe Conversation · The Untouchables · The French Connection · Mississippi Burning · Unforgiven",
+      "answer": "The Untouchables",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Films met Gene Hackman",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-008",
+      "category": "Film & series",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nThe Mission · Cinema Paradiso · The Untouchables · Once Upon a Time in the West",
+      "answer": "Films met muziek van Ennio Morricone",
+      "alternatives": [],
+      "explanation": "Films met muziek van Ennio Morricone",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-008",
+      "category": "Film & series",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nThe Mission · Cinema Paradiso · The Godfather · The Untouchables · Once Upon a Time in the West",
+      "answer": "The Godfather",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Films met muziek van Ennio Morricone",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-009",
+      "category": "Muziek",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nThe Yardbirds · Cream · Blind Faith · Derek and the Dominos",
+      "answer": "Bands waarin Eric Clapton speelde",
+      "alternatives": [],
+      "explanation": "Bands waarin Eric Clapton speelde",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-009",
+      "category": "Muziek",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nThe Yardbirds · Cream · Blind Faith · Led Zeppelin · Derek and the Dominos",
+      "answer": "Led Zeppelin",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Bands waarin Eric Clapton speelde",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-010",
+      "category": "Muziek",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nLow · Heroes · Lodger · Station to Station",
+      "answer": "Albums van David Bowie",
+      "alternatives": [],
+      "explanation": "Albums van David Bowie",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-010",
+      "category": "Muziek",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nLow · Heroes · Lodger · Station to Station · Transformer",
+      "answer": "Transformer",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Albums van David Bowie",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-011",
+      "category": "Muziek",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nThe Chain · Sara · Gypsy · Little Lies",
+      "answer": "Nummers van Fleetwood Mac",
+      "alternatives": [],
+      "explanation": "Nummers van Fleetwood Mac",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-011",
+      "category": "Muziek",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Gemiddeld",
+      "question": "Welk begrip hoort niet in dit rijtje?\nDreamer · The Chain · Sara · Gypsy · Little Lies",
+      "answer": "Dreamer",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Nummers van Fleetwood Mac",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-012",
+      "category": "Muziek",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nManic Monday · Nothing Compares 2 U · I Feel for You · The Glamorous Life",
+      "answer": "Nummers geschreven door Prince en uitgebracht door andere artiesten",
+      "alternatives": [],
+      "explanation": "Nummers geschreven door Prince en uitgebracht door andere artiesten",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-012",
+      "category": "Muziek",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nManic Monday · Like a Prayer · Nothing Compares 2 U · I Feel for You · The Glamorous Life",
+      "answer": "Like a Prayer",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Nummers geschreven door Prince en uitgebracht door andere artiesten",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-013",
+      "category": "Muziek",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nBeggars Banquet · Let It Bleed · Sticky Fingers · Exile on Main St.",
+      "answer": "Albums van The Rolling Stones",
+      "alternatives": [],
+      "explanation": "Albums van The Rolling Stones",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-013",
+      "category": "Muziek",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nBeggars Banquet · Let It Bleed · Who's Next · Sticky Fingers · Exile on Main St.",
+      "answer": "Who's Next",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Albums van The Rolling Stones",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-014",
+      "category": "Muziek",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nTelephone Line · Living Thing · Turn to Stone · Mr. Blue Sky",
+      "answer": "Nummers van Electric Light Orchestra",
+      "alternatives": [],
+      "explanation": "Nummers van Electric Light Orchestra",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-014",
+      "category": "Muziek",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nTelephone Line · Living Thing · Turn to Stone · Logical Song · Mr. Blue Sky",
+      "answer": "Logical Song",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Nummers van Electric Light Orchestra",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-015",
+      "category": "Sport",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nJari Litmanen · Michael Reiziger · Winston Bogarde · Patrick Kluivert",
+      "answer": "Spelers die voor Ajax én Barcelona uitkwamen",
+      "alternatives": [],
+      "explanation": "Spelers die voor Ajax én Barcelona uitkwamen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-015",
+      "category": "Sport",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nJari Litmanen · Michael Reiziger · Winston Bogarde · Patrick Kluivert · Roy Makaay",
+      "answer": "Roy Makaay",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Spelers die voor Ajax én Barcelona uitkwamen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-016",
+      "category": "Sport",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nRuud Gullit · Jaap Stam · Mark van Bommel · Ronaldo Nazário",
+      "answer": "Spelers die voor PSV én AC Milan uitkwamen",
+      "alternatives": [],
+      "explanation": "Spelers die voor PSV én AC Milan uitkwamen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-016",
+      "category": "Sport",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Gemiddeld",
+      "question": "Welk begrip hoort niet in dit rijtje?\nDennis Bergkamp · Ruud Gullit · Jaap Stam · Mark van Bommel · Ronaldo Nazário",
+      "answer": "Dennis Bergkamp",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Spelers die voor PSV én AC Milan uitkwamen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-017",
+      "category": "Sport",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nHenrik Larsson · Pierre van Hooijdonk · John Guidetti · Glenn Loovens",
+      "answer": "Spelers die voor Feyenoord én Celtic uitkwamen",
+      "alternatives": [],
+      "explanation": "Spelers die voor Feyenoord én Celtic uitkwamen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-017",
+      "category": "Sport",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nHenrik Larsson · Ronald de Boer · Pierre van Hooijdonk · John Guidetti · Glenn Loovens",
+      "answer": "Ronald de Boer",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Spelers die voor Feyenoord én Celtic uitkwamen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-018",
+      "category": "Sport",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nNicolas Anelka · Emmanuel Petit · William Gallas · Olivier Giroud",
+      "answer": "Spelers die zowel voor Arsenal als Chelsea uitkwamen",
+      "alternatives": [],
+      "explanation": "Spelers die zowel voor Arsenal als Chelsea uitkwamen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-018",
+      "category": "Sport",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nNicolas Anelka · Emmanuel Petit · Robert Pirès · William Gallas · Olivier Giroud",
+      "answer": "Robert Pirès",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Spelers die zowel voor Arsenal als Chelsea uitkwamen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-019",
+      "category": "Sport",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nAlain Prost · Lewis Hamilton · Michael Schumacher · Nelson Piquet",
+      "answer": "Formule 1-coureurs met een wereldtitel voor twee verschillende constructeurs",
+      "alternatives": [],
+      "explanation": "Formule 1-coureurs met een wereldtitel voor twee verschillende constructeurs",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-019",
+      "category": "Sport",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nAlain Prost · Lewis Hamilton · Michael Schumacher · Ayrton Senna · Nelson Piquet",
+      "answer": "Ayrton Senna",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Formule 1-coureurs met een wereldtitel voor twee verschillende constructeurs",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-020",
+      "category": "Sport",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nMario Zagallo · Franz Beckenbauer · Didier Deschamps",
+      "answer": "Wereldkampioenen voetbal als speler én bondscoach",
+      "alternatives": [],
+      "explanation": "Wereldkampioenen voetbal als speler én bondscoach",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-020",
+      "category": "Sport",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nMario Zagallo · Franz Beckenbauer · Didier Deschamps · Johan Cruijff",
+      "answer": "Johan Cruijff",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Wereldkampioenen voetbal als speler én bondscoach",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-021",
+      "category": "Auto’s",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nNSU Ro 80 · Mazda RX-7 · Mazda RX-8 · Citroën GS Birotor",
+      "answer": "Auto's met een wankelmotor in serieproductie",
+      "alternatives": [],
+      "explanation": "Auto's met een wankelmotor in serieproductie",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-021",
+      "category": "Auto’s",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Gemiddeld",
+      "question": "Welk begrip hoort niet in dit rijtje?\nNSU Prinz 4 · NSU Ro 80 · Mazda RX-7 · Mazda RX-8 · Citroën GS Birotor",
+      "answer": "NSU Prinz 4",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Auto's met een wankelmotor in serieproductie",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-022",
+      "category": "Auto’s",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nVolkswagen Golf I · Lotus Esprit · Fiat Panda I · DeLorean DMC-12",
+      "answer": "Modellen ontworpen door Giorgetto Giugiaro",
+      "alternatives": [],
+      "explanation": "Modellen ontworpen door Giorgetto Giugiaro",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-022",
+      "category": "Auto’s",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nVolkswagen Golf I · Lamborghini Countach · Lotus Esprit · Fiat Panda I · DeLorean DMC-12",
+      "answer": "Lamborghini Countach",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Modellen ontworpen door Giorgetto Giugiaro",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-023",
+      "category": "Auto’s",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nVolkswagen Kever · Fiat 500 Nuova · Chevrolet Corvair · Porsche 911 uit 1965",
+      "answer": "Auto's met een luchtgekoelde motor achterin",
+      "alternatives": [],
+      "explanation": "Auto's met een luchtgekoelde motor achterin",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-023",
+      "category": "Auto’s",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nVolkswagen Kever · Fiat 500 Nuova · Citroën 2CV · Chevrolet Corvair · Porsche 911 uit 1965",
+      "answer": "Citroën 2CV",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Auto's met een luchtgekoelde motor achterin",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-024",
+      "category": "Auto’s",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nBeta · Gamma · Delta · Thema",
+      "answer": "Modellen van het merk Lancia",
+      "alternatives": [],
+      "explanation": "Modellen van het merk Lancia",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-024",
+      "category": "Auto’s",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nBeta · Gamma · Delta · Argenta · Thema",
+      "answer": "Argenta",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Modellen van het merk Lancia",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-025",
+      "category": "Aardrijkskunde",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nWenen · Bratislava · Boedapest · Belgrado",
+      "answer": "Hoofdsteden aan de Donau",
+      "alternatives": [],
+      "explanation": "Hoofdsteden aan de Donau",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-025",
+      "category": "Aardrijkskunde",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nWenen · Bratislava · Boedapest · Belgrado · Praag",
+      "answer": "Praag",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Hoofdsteden aan de Donau",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-026",
+      "category": "Aardrijkskunde",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nSpanje · Frankrijk · Marokko",
+      "answer": "Landen die zowel aan de Atlantische als de Middellandse Zee grenzen",
+      "alternatives": [],
+      "explanation": "Landen die zowel aan de Atlantische als de Middellandse Zee grenzen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-026",
+      "category": "Aardrijkskunde",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Gemiddeld",
+      "question": "Welk begrip hoort niet in dit rijtje?\nSpanje · Portugal · Frankrijk · Marokko",
+      "answer": "Portugal",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Landen die zowel aan de Atlantische als de Middellandse Zee grenzen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-027",
+      "category": "Aardrijkskunde",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nDenemarken · Polen · Tsjechië · Luxemburg",
+      "answer": "Landen met een landgrens met Duitsland",
+      "alternatives": [],
+      "explanation": "Landen met een landgrens met Duitsland",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-027",
+      "category": "Aardrijkskunde",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nDenemarken · Slovenië · Polen · Tsjechië · Luxemburg",
+      "answer": "Slovenië",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Landen met een landgrens met Duitsland",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-028",
+      "category": "Geschiedenis",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nAusterlitz · Jena · Wagram · Waterloo",
+      "answer": "Slagen uit de napoleontische oorlogen",
+      "alternatives": [],
+      "explanation": "Slagen uit de napoleontische oorlogen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-028",
+      "category": "Geschiedenis",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nAusterlitz · Jena · Blenheim · Wagram · Waterloo",
+      "answer": "Blenheim",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Slagen uit de napoleontische oorlogen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-029",
+      "category": "Geschiedenis",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nAbraham Lincoln · James Garfield · William McKinley · John F. Kennedy",
+      "answer": "Amerikaanse presidenten die in functie werden vermoord",
+      "alternatives": [],
+      "explanation": "Amerikaanse presidenten die in functie werden vermoord",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-029",
+      "category": "Geschiedenis",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nAbraham Lincoln · James Garfield · William McKinley · Robert F. Kennedy · John F. Kennedy",
+      "answer": "Robert F. Kennedy",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Amerikaanse presidenten die in functie werden vermoord",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-030",
+      "category": "Geschiedenis",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nTiberius · Caligula · Claudius · Nero",
+      "answer": "Romeinse keizers uit de Julisch-Claudische dynastie",
+      "alternatives": [],
+      "explanation": "Romeinse keizers uit de Julisch-Claudische dynastie",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-030",
+      "category": "Geschiedenis",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nTiberius · Caligula · Claudius · Nero · Vespasianus",
+      "answer": "Vespasianus",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Romeinse keizers uit de Julisch-Claudische dynastie",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-031",
+      "category": "Wetenschap",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nNatrium · Kalium · Zilver · Goud",
+      "answer": "Chemische elementen met een symbool gebaseerd op hun Latijnse naam",
+      "alternatives": [],
+      "explanation": "Chemische elementen met een symbool gebaseerd op hun Latijnse naam",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-031",
+      "category": "Wetenschap",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Gemiddeld",
+      "question": "Welk begrip hoort niet in dit rijtje?\nHelium · Natrium · Kalium · Zilver · Goud",
+      "answer": "Helium",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Chemische elementen met een symbool gebaseerd op hun Latijnse naam",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-032",
+      "category": "Wetenschap",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nIo · Europa · Ganymedes · Callisto",
+      "answer": "Manen van Jupiter",
+      "alternatives": [],
+      "explanation": "Manen van Jupiter",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-032",
+      "category": "Wetenschap",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nIo · Titan · Europa · Ganymedes · Callisto",
+      "answer": "Titan",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Manen van Jupiter",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-033",
+      "category": "Wetenschap",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nMax Planck · Niels Bohr · Paul Dirac · Richard Feynman",
+      "answer": "Nobelprijswinnaars natuurkunde",
+      "alternatives": [],
+      "explanation": "Nobelprijswinnaars natuurkunde",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-033",
+      "category": "Wetenschap",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nMax Planck · Niels Bohr · Dmitri Mendelejev · Paul Dirac · Richard Feynman",
+      "answer": "Dmitri Mendelejev",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Nobelprijswinnaars natuurkunde",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-034",
+      "category": "Taal & literatuur",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nAnimal Farm · Nineteen Eighty-Four · Coming Up for Air · Burmese Days",
+      "answer": "Romans van George Orwell",
+      "alternatives": [],
+      "explanation": "Romans van George Orwell",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-034",
+      "category": "Taal & literatuur",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nAnimal Farm · Nineteen Eighty-Four · Coming Up for Air · Brave New World · Burmese Days",
+      "answer": "Brave New World",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Romans van George Orwell",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-035",
+      "category": "Taal & literatuur",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nHercule Poirot · Miss Marple · Tommy Beresford · Parker Pyne",
+      "answer": "Detectives gecreëerd door Agatha Christie",
+      "alternatives": [],
+      "explanation": "Detectives gecreëerd door Agatha Christie",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-035",
+      "category": "Taal & literatuur",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nHercule Poirot · Miss Marple · Tommy Beresford · Parker Pyne · Lord Peter Wimsey",
+      "answer": "Lord Peter Wimsey",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Detectives gecreëerd door Agatha Christie",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-036",
+      "category": "Taal & literatuur",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nOthello · Macbeth · King Lear · The Tempest",
+      "answer": "Toneelstukken van Shakespeare",
+      "alternatives": [],
+      "explanation": "Toneelstukken van Shakespeare",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-036",
+      "category": "Taal & literatuur",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Gemiddeld",
+      "question": "Welk begrip hoort niet in dit rijtje?\nDoctor Faustus · Othello · Macbeth · King Lear · The Tempest",
+      "answer": "Doctor Faustus",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Toneelstukken van Shakespeare",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-037",
+      "category": "Eten & drinken",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nTaleggio · Asiago · Grana Padano · Gorgonzola",
+      "answer": "Italiaanse beschermde kaassoorten",
+      "alternatives": [],
+      "explanation": "Italiaanse beschermde kaassoorten",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-037",
+      "category": "Eten & drinken",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nTaleggio · Manchego · Asiago · Grana Padano · Gorgonzola",
+      "answer": "Manchego",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Italiaanse beschermde kaassoorten",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-038",
+      "category": "Eten & drinken",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nChardonnay · Pinot Noir · Meunier",
+      "answer": "Druivenrassen traditioneel gebruikt voor champagne",
+      "alternatives": [],
+      "explanation": "Druivenrassen traditioneel gebruikt voor champagne",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-038",
+      "category": "Eten & drinken",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nChardonnay · Gamay · Pinot Noir · Meunier",
+      "answer": "Gamay",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Druivenrassen traditioneel gebruikt voor champagne",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-039",
+      "category": "Eten & drinken",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nNegroni · Tom Collins · Martini · Gimlet",
+      "answer": "Cocktails met gin in het klassieke recept",
+      "alternatives": [],
+      "explanation": "Cocktails met gin in het klassieke recept",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-039",
+      "category": "Eten & drinken",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nNegroni · Tom Collins · Martini · Manhattan · Gimlet",
+      "answer": "Manhattan",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Cocktails met gin in het klassieke recept",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-040",
+      "category": "Nederland",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nLeiden · Groningen · Utrecht · Amsterdam",
+      "answer": "Nederlandse steden met een universiteit opgericht vóór 1900",
+      "alternatives": [],
+      "explanation": "Nederlandse steden met een universiteit opgericht vóór 1900",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-040",
+      "category": "Nederland",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nLeiden · Groningen · Utrecht · Amsterdam · Rotterdam",
+      "answer": "Rotterdam",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Nederlandse steden met een universiteit opgericht vóór 1900",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-041",
+      "category": "Nederland",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nPiet de Jong · Jo Cals · Jelle Zijlstra · Barend Biesheuvel",
+      "answer": "Voormalige Nederlandse premiers",
+      "alternatives": [],
+      "explanation": "Voormalige Nederlandse premiers",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-041",
+      "category": "Nederland",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Gemiddeld",
+      "question": "Welk begrip hoort niet in dit rijtje?\nHenk Vredeling · Piet de Jong · Jo Cals · Jelle Zijlstra · Barend Biesheuvel",
+      "answer": "Henk Vredeling",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Voormalige Nederlandse premiers",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-042",
+      "category": "Technologie & gaming",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nDoom · Quake · Wolfenstein 3D · Commander Keen",
+      "answer": "Games ontwikkeld door id Software",
+      "alternatives": [],
+      "explanation": "Games ontwikkeld door id Software",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-042",
+      "category": "Technologie & gaming",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nDoom · Duke Nukem 3D · Quake · Wolfenstein 3D · Commander Keen",
+      "answer": "Duke Nukem 3D",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Games ontwikkeld door id Software",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-043",
+      "category": "Technologie & gaming",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nA500 · A600 · A1200 · A4000",
+      "answer": "Computers uit de Commodore Amiga-serie",
+      "alternatives": [],
+      "explanation": "Computers uit de Commodore Amiga-serie",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-043",
+      "category": "Technologie & gaming",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nA500 · A600 · Atari 1040ST · A1200 · A4000",
+      "answer": "Atari 1040ST",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Computers uit de Commodore Amiga-serie",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-044",
+      "category": "Technologie & gaming",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nPascal · Modula-2 · Oberon",
+      "answer": "Programmeertalen ontworpen door Niklaus Wirth",
+      "alternatives": [],
+      "explanation": "Programmeertalen ontworpen door Niklaus Wirth",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-044",
+      "category": "Technologie & gaming",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nPascal · Modula-2 · Oberon · Ada",
+      "answer": "Ada",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Programmeertalen ontworpen door Niklaus Wirth",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-045",
+      "category": "Dieren & natuur",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nDas · Otter · Wezel · Fret",
+      "answer": "Dieren uit de familie marterachtigen",
+      "alternatives": [],
+      "explanation": "Dieren uit de familie marterachtigen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-045",
+      "category": "Dieren & natuur",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nDas · Otter · Wezel · Fret · Mangoest",
+      "answer": "Mangoest",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Dieren uit de familie marterachtigen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-046",
+      "category": "Dieren & natuur",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Gemiddeld",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nGaai · Ekster · Kauw · Raaf",
+      "answer": "Vogels uit de kraaienfamilie",
+      "alternatives": [],
+      "explanation": "Vogels uit de kraaienfamilie",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-046",
+      "category": "Dieren & natuur",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Gemiddeld",
+      "question": "Welk begrip hoort niet in dit rijtje?\nSpreeuw · Gaai · Ekster · Kauw · Raaf",
+      "answer": "Spreeuw",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Vogels uit de kraaienfamilie",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-047",
+      "category": "Film & series",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\n12 Angry Men · Dog Day Afternoon · Network · Serpico",
+      "answer": "Films geregisseerd door Sidney Lumet",
+      "alternatives": [],
+      "explanation": "Films geregisseerd door Sidney Lumet",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-047",
+      "category": "Film & series",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\n12 Angry Men · The Sting · Dog Day Afternoon · Network · Serpico",
+      "answer": "The Sting",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Films geregisseerd door Sidney Lumet",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-048",
+      "category": "Muziek",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nNebraska · The River · Darkness on the Edge of Town · Tunnel of Love",
+      "answer": "Albums van Bruce Springsteen",
+      "alternatives": [],
+      "explanation": "Albums van Bruce Springsteen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-048",
+      "category": "Muziek",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nNebraska · The River · Harvest · Darkness on the Edge of Town · Tunnel of Love",
+      "answer": "Harvest",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Albums van Bruce Springsteen",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-049",
+      "category": "Aardrijkskunde",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nPeru · Bolivia",
+      "answer": "Landen aan het Titicacameer",
+      "alternatives": [],
+      "explanation": "Landen aan het Titicacameer",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-049",
+      "category": "Aardrijkskunde",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nEcuador · Peru · Bolivia",
+      "answer": "Ecuador",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Landen aan het Titicacameer",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
+    },
+    {
+      "id": "qm-hard-rd-050",
+      "category": "Geschiedenis",
+      "subcategory": "Rode draad",
+      "type": "Rode draad",
+      "difficulty": "Moeilijk",
+      "question": "Wat is het specifieke verband tussen deze begrippen?\nGettysburg · Antietam · Shiloh · Chickamauga",
+      "answer": "Slagen uit de Amerikaanse Burgeroorlog",
+      "alternatives": [],
+      "explanation": "Slagen uit de Amerikaanse Burgeroorlog",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "rode draad"
+      ]
+    },
+    {
+      "id": "qm-hard-in-050",
+      "category": "Geschiedenis",
+      "subcategory": "Indringer",
+      "type": "Indringer",
+      "difficulty": "Moeilijk",
+      "question": "Welk begrip hoort niet in dit rijtje?\nGettysburg · Antietam · Shiloh · Chickamauga · Little Bighorn",
+      "answer": "Little Bighorn",
+      "alternatives": [],
+      "explanation": "De andere begrippen horen bij: Slagen uit de Amerikaanse Burgeroorlog",
+      "verified": false,
+      "source": "Conceptvraag – broncontrole vereist",
+      "tags": [
+        "indringer"
+      ]
     }
   ]
 }
