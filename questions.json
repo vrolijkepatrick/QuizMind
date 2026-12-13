@@ -6685,17 +6685,18 @@
       "subcategory": "Landen",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk land zoeken we? RUEP \nAntwoordpatroon: ....",
+      "question": "Welk land zoeken we? PURE\nAntwoordpatroon: ....",
       "answer": "Peru",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Landen",
         "anagram"
       ],
-      "answerPattern": "...."
+      "answerPattern": "....",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00032",
@@ -6973,17 +6974,18 @@
       "subcategory": "Landen",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk land zoeken we? NAPEL \nAntwoordpatroon: .....",
+      "question": "Welk land zoeken we? PANEL\nAntwoordpatroon: .....",
       "answer": "Nepal",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Landen",
         "anagram"
       ],
-      "answerPattern": "....."
+      "answerPattern": ".....",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00048",
@@ -7045,17 +7047,18 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? MMAERDTAS \nAntwoordpatroon: .........",
+      "question": "Welke hoofdstad zoeken we? DAM MASTER\nAntwoordpatroon: .........",
       "answer": "Amsterdam",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Hoofdsteden",
         "anagram"
       ],
-      "answerPattern": "........."
+      "answerPattern": ".........",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00052",
@@ -7153,17 +7156,18 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? RMEO \nAntwoordpatroon: ....",
+      "question": "Welke hoofdstad zoeken we? MORE\nAntwoordpatroon: ....",
       "answer": "Rome",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Hoofdsteden",
         "anagram"
       ],
-      "answerPattern": "...."
+      "answerPattern": "....",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00058",
@@ -7189,17 +7193,18 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? OLSO \nAntwoordpatroon: ....",
+      "question": "Welke hoofdstad zoeken we? SOLO\nAntwoordpatroon: ....",
       "answer": "Oslo",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Hoofdsteden",
         "anagram"
       ],
-      "answerPattern": "...."
+      "answerPattern": "....",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00060",
@@ -7441,17 +7446,18 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? MALI \nAntwoordpatroon: ....",
+      "question": "Welke hoofdstad zoeken we? MAIL\nAntwoordpatroon: ....",
       "answer": "Lima",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Hoofdsteden",
         "anagram"
       ],
-      "answerPattern": "...."
+      "answerPattern": "....",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00074",
@@ -7927,17 +7933,18 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? ALPCNIOA \nAntwoordpatroon: .. ......",
+      "question": "Welke acteur of actrice zoeken we? A COAL PIN\nAntwoordpatroon: .. ......",
       "answer": "Al Pacino",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Acteurs en actrices",
         "anagram"
       ],
-      "answerPattern": ".. ......"
+      "answerPattern": ".. ......",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00101",
@@ -7999,17 +8006,18 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? OMISCRUTE \nAntwoordpatroon: ... ......",
+      "question": "Welke acteur of actrice zoeken we? SO I'M CUTER\nAntwoordpatroon: ... ......",
       "answer": "Tom Cruise",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Acteurs en actrices",
         "anagram"
       ],
-      "answerPattern": "... ......"
+      "answerPattern": "... ......",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00105",
@@ -8593,17 +8601,18 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? CTNOOSTEALIDW \nAntwoordpatroon: ..... ........",
+      "question": "Welke acteur of actrice zoeken we? OLD WEST ACTION\nAntwoordpatroon: ..... ........",
       "answer": "Clint Eastwood",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Acteurs en actrices",
         "anagram"
       ],
-      "answerPattern": "..... ........"
+      "answerPattern": "..... ........",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00138",
@@ -8701,17 +8710,18 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? ADBWIOVEID \nAntwoordpatroon: ..... .....",
+      "question": "Welke artiest of band zoeken we? I BOWED AVID\nAntwoordpatroon: ..... .....",
       "answer": "David Bowie",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Artiesten en bands",
         "anagram"
       ],
-      "answerPattern": "..... ....."
+      "answerPattern": "..... .....",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00144",
@@ -9277,17 +9287,18 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? ETESTHBAEL \nAntwoordpatroon: ... .......",
+      "question": "Welke artiest of band zoeken we? BEETLE HATS\nAntwoordpatroon: ... .......",
       "answer": "The Beatles",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Artiesten en bands",
         "anagram"
       ],
-      "answerPattern": "... ......."
+      "answerPattern": "... .......",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00176",
@@ -9673,17 +9684,18 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? NCAIAL \nAntwoordpatroon: ......",
+      "question": "Welk automerk zoeken we? CAN AIL\nAntwoordpatroon: ......",
       "answer": "Lancia",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Automerken",
         "anagram"
       ],
-      "answerPattern": "......"
+      "answerPattern": "......",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00198",
@@ -9709,17 +9721,18 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? ALENURT \nAntwoordpatroon: .......",
+      "question": "Welk automerk zoeken we? NEUTRAL\nAntwoordpatroon: .......",
       "answer": "Renault",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Automerken",
         "anagram"
       ],
-      "answerPattern": "......."
+      "answerPattern": ".......",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00200",
@@ -9781,17 +9794,18 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? PELO \nAntwoordpatroon: ....",
+      "question": "Welk automerk zoeken we? LOEP\nAntwoordpatroon: ....",
       "answer": "Opel",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Automerken",
         "anagram"
       ],
-      "answerPattern": "...."
+      "answerPattern": "....",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00204",
@@ -9943,17 +9957,18 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? ADHON \nAntwoordpatroon: .....",
+      "question": "Welk automerk zoeken we? OH DAN\nAntwoordpatroon: .....",
       "answer": "Honda",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Automerken",
         "anagram"
       ],
-      "answerPattern": "....."
+      "answerPattern": ".....",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00213",
@@ -10285,17 +10300,18 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? ATSE \nAntwoordpatroon: ....",
+      "question": "Welk automerk zoeken we? EAST\nAntwoordpatroon: ....",
       "answer": "SEAT",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Automerken",
         "anagram"
       ],
-      "answerPattern": "...."
+      "answerPattern": "....",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00232",
@@ -10465,17 +10481,18 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? LHODRADAL \nAntwoordpatroon: ..... ....",
+      "question": "Welke schrijver zoeken we? A HARD DOLL\nAntwoordpatroon: ..... ....",
       "answer": "Roald Dahl",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Schrijvers",
         "anagram"
       ],
-      "answerPattern": "..... ...."
+      "answerPattern": "..... ....",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00242",
@@ -10555,17 +10572,18 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? ILWHLKSRAEEAPSMAEI \nAntwoordpatroon: ....... ...........",
+      "question": "Welke schrijver zoeken we? I AM A WEAKISH SPELLER\nAntwoordpatroon: ....... ...........",
       "answer": "William Shakespeare",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Schrijvers",
         "anagram"
       ],
-      "answerPattern": "....... ..........."
+      "answerPattern": "....... ...........",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00247",
@@ -10609,17 +10627,18 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? SETINPNGHEK \nAntwoordpatroon: ....... ....",
+      "question": "Welke schrijver zoeken we? THE KING PENS\nAntwoordpatroon: ....... ....",
       "answer": "Stephen King",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Schrijvers",
         "anagram"
       ],
-      "answerPattern": "....... ...."
+      "answerPattern": "....... ....",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00250",
@@ -10663,17 +10682,18 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? MRWNTAAIK \nAntwoordpatroon: .... .....",
+      "question": "Welke schrijver zoeken we? A WARM KNIT\nAntwoordpatroon: .... .....",
       "answer": "Mark Twain",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Schrijvers",
         "anagram"
       ],
-      "answerPattern": ".... ....."
+      "answerPattern": ".... .....",
+      "anagramStyle": "woordcombinatie"
     },
     {
       "id": "qm-a-00253",
@@ -10843,17 +10863,3583 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? RBNWDANO \nAntwoordpatroon: ... .....",
+      "question": "Welke schrijver zoeken we? BROWN DNA\nAntwoordpatroon: ... .....",
       "answer": "Dan Brown",
       "alternatives": [],
-      "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee.",
       "source": "QuizMind – lettercontrole",
       "verified": true,
       "tags": [
         "Schrijvers",
         "anagram"
       ],
-      "answerPattern": "... ....."
+      "answerPattern": "... .....",
+      "anagramStyle": "woordcombinatie"
+    },
+    {
+      "id": "qm-word-0001",
+      "category": "Muziek",
+      "subcategory": "Artiesten en bands",
+      "type": "Anagram",
+      "answer": "Britney Spears",
+      "alternatives": [],
+      "difficulty": "Gemiddeld",
+      "verified": true,
+      "source": "QuizMind – lettercontrole",
+      "tags": [
+        "Artiesten en bands",
+        "anagram"
+      ],
+      "answerPattern": "....... ......",
+      "question": "Welke artiest of band zoeken we? PRESBYTERIANS\nAntwoordpatroon: ....... ......",
+      "anagramStyle": "woordcombinatie",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee."
+    },
+    {
+      "id": "qm-word-0002",
+      "category": "Muziek",
+      "subcategory": "Artiesten en bands",
+      "type": "Anagram",
+      "answer": "Elvis Presley",
+      "alternatives": [],
+      "difficulty": "Gemiddeld",
+      "verified": true,
+      "source": "QuizMind – lettercontrole",
+      "tags": [
+        "Artiesten en bands",
+        "anagram"
+      ],
+      "answerPattern": "..... .......",
+      "question": "Welke artiest of band zoeken we? PRESLEY LIVES\nAntwoordpatroon: ..... .......",
+      "anagramStyle": "woordcombinatie",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee."
+    },
+    {
+      "id": "qm-word-0003",
+      "category": "Muziek",
+      "subcategory": "Artiesten en bands",
+      "type": "Anagram",
+      "answer": "Diana Ross",
+      "alternatives": [],
+      "difficulty": "Gemiddeld",
+      "verified": true,
+      "source": "QuizMind – lettercontrole",
+      "tags": [
+        "Artiesten en bands",
+        "anagram"
+      ],
+      "answerPattern": "..... ....",
+      "question": "Welke artiest of band zoeken we? A SAD SIR ON\nAntwoordpatroon: ..... ....",
+      "anagramStyle": "woordcombinatie",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee."
+    },
+    {
+      "id": "qm-word-0004",
+      "category": "Muziek",
+      "subcategory": "Artiesten en bands",
+      "type": "Anagram",
+      "answer": "The Doors",
+      "alternatives": [],
+      "difficulty": "Gemiddeld",
+      "verified": true,
+      "source": "QuizMind – lettercontrole",
+      "tags": [
+        "Artiesten en bands",
+        "anagram"
+      ],
+      "answerPattern": "... .....",
+      "question": "Welke artiest of band zoeken we? THE ODORS\nAntwoordpatroon: ... .....",
+      "anagramStyle": "woordcombinatie",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee."
+    },
+    {
+      "id": "qm-word-0005",
+      "category": "Muziek",
+      "subcategory": "Artiesten en bands",
+      "type": "Anagram",
+      "answer": "Jim Morrison",
+      "alternatives": [],
+      "difficulty": "Gemiddeld",
+      "verified": true,
+      "source": "QuizMind – lettercontrole",
+      "tags": [
+        "Artiesten en bands",
+        "anagram"
+      ],
+      "answerPattern": "... ........",
+      "question": "Welke artiest of band zoeken we? MR MOJO RISIN\nAntwoordpatroon: ... ........",
+      "anagramStyle": "woordcombinatie",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee."
+    },
+    {
+      "id": "qm-word-0006",
+      "category": "Film & series",
+      "subcategory": "Acteurs en actrices",
+      "type": "Anagram",
+      "answer": "Alan Rickman",
+      "alternatives": [],
+      "difficulty": "Gemiddeld",
+      "verified": true,
+      "source": "QuizMind – lettercontrole",
+      "tags": [
+        "Acteurs en actrices",
+        "anagram"
+      ],
+      "answerPattern": ".... .......",
+      "question": "Welke acteur of actrice zoeken we? AN ALARM NICK\nAntwoordpatroon: .... .......",
+      "anagramStyle": "woordcombinatie",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee."
+    },
+    {
+      "id": "qm-word-0007",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landen",
+      "type": "Anagram",
+      "answer": "Iran",
+      "alternatives": [],
+      "difficulty": "Gemiddeld",
+      "verified": true,
+      "source": "QuizMind – lettercontrole",
+      "tags": [
+        "Landen",
+        "anagram"
+      ],
+      "answerPattern": "....",
+      "question": "Welk land zoeken we? RAIN\nAntwoordpatroon: ....",
+      "anagramStyle": "woordcombinatie",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee."
+    },
+    {
+      "id": "qm-word-0008",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landen",
+      "type": "Anagram",
+      "answer": "Oman",
+      "alternatives": [],
+      "difficulty": "Gemiddeld",
+      "verified": true,
+      "source": "QuizMind – lettercontrole",
+      "tags": [
+        "Landen",
+        "anagram"
+      ],
+      "answerPattern": "....",
+      "question": "Welk land zoeken we? MOAN\nAntwoordpatroon: ....",
+      "anagramStyle": "woordcombinatie",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee."
+    },
+    {
+      "id": "qm-word-0009",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landen",
+      "type": "Anagram",
+      "answer": "Mali",
+      "alternatives": [],
+      "difficulty": "Gemiddeld",
+      "verified": true,
+      "source": "QuizMind – lettercontrole",
+      "tags": [
+        "Landen",
+        "anagram"
+      ],
+      "answerPattern": "....",
+      "question": "Welk land zoeken we? MAIL\nAntwoordpatroon: ....",
+      "anagramStyle": "woordcombinatie",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee."
+    },
+    {
+      "id": "qm-word-0010",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landen",
+      "type": "Anagram",
+      "answer": "Niger",
+      "alternatives": [],
+      "difficulty": "Gemiddeld",
+      "verified": true,
+      "source": "QuizMind – lettercontrole",
+      "tags": [
+        "Landen",
+        "anagram"
+      ],
+      "answerPattern": ".....",
+      "question": "Welk land zoeken we? REIGN\nAntwoordpatroon: .....",
+      "anagramStyle": "woordcombinatie",
+      "explanation": "Alle letters komen exact overeen; spaties en leestekens tellen niet mee."
+    },
+    {
+      "id": "qm-k2-00001",
+      "category": "Geschiedenis",
+      "subcategory": "Wereldgeschiedenis",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke Engelse koning had zes echtgenotes?",
+      "answer": "Hendrik VIII",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldgeschiedenis"
+      ]
+    },
+    {
+      "id": "qm-k2-00002",
+      "category": "Geschiedenis",
+      "subcategory": "Wereldgeschiedenis",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke Egyptische koningin had een relatie met Marcus Antonius?",
+      "answer": "Cleopatra",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldgeschiedenis"
+      ]
+    },
+    {
+      "id": "qm-k2-00003",
+      "category": "Geschiedenis",
+      "subcategory": "Wereldgeschiedenis",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke zeevaarder bereikte India vanuit Europa via Kaap de Goede Hoop?",
+      "answer": "Vasco da Gama",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldgeschiedenis"
+      ]
+    },
+    {
+      "id": "qm-k2-00004",
+      "category": "Geschiedenis",
+      "subcategory": "Wereldgeschiedenis",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke Franse gevangenis werd tijdens de Franse Revolutie bestormd?",
+      "answer": "Bastille",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldgeschiedenis"
+      ]
+    },
+    {
+      "id": "qm-k2-00005",
+      "category": "Geschiedenis",
+      "subcategory": "Wereldgeschiedenis",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Wie was de eerste vrouwelijke premier van het Verenigd Koninkrijk?",
+      "answer": "Margaret Thatcher",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldgeschiedenis"
+      ]
+    },
+    {
+      "id": "qm-k2-00006",
+      "category": "Geschiedenis",
+      "subcategory": "Wereldgeschiedenis",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke stad was het centrum van het Azteekse rijk?",
+      "answer": "Tenochtitlan",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldgeschiedenis"
+      ]
+    },
+    {
+      "id": "qm-k2-00007",
+      "category": "Geschiedenis",
+      "subcategory": "Wereldgeschiedenis",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Duitse stad gaf haar naam aan de processen tegen nazileiders na de Tweede Wereldoorlog?",
+      "answer": "Neurenberg",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldgeschiedenis"
+      ]
+    },
+    {
+      "id": "qm-k2-00008",
+      "category": "Geschiedenis",
+      "subcategory": "Wereldgeschiedenis",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Italiaanse ontdekkingsreiziger gaf zijn naam aan Amerika?",
+      "answer": "Amerigo Vespucci",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldgeschiedenis"
+      ]
+    },
+    {
+      "id": "qm-k2-00009",
+      "category": "Geschiedenis",
+      "subcategory": "Wereldgeschiedenis",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Wie was de eerste keizer van het Romeinse Rijk?",
+      "answer": "Augustus",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldgeschiedenis"
+      ]
+    },
+    {
+      "id": "qm-k2-00010",
+      "category": "Geschiedenis",
+      "subcategory": "Wereldgeschiedenis",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Engelse wetenschapper schreef de Principia Mathematica?",
+      "answer": "Isaac Newton",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldgeschiedenis"
+      ]
+    },
+    {
+      "id": "qm-k2-00011",
+      "category": "Geschiedenis",
+      "subcategory": "Wereldgeschiedenis",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Franse militaire leider werd in het Huis van de Invaliden begraven?",
+      "answer": "Napoleon Bonaparte",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldgeschiedenis"
+      ]
+    },
+    {
+      "id": "qm-k2-00012",
+      "category": "Geschiedenis",
+      "subcategory": "Wereldgeschiedenis",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Mongoolse leider stichtte het Mongoolse Rijk?",
+      "answer": "Dzjengis Khan",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldgeschiedenis"
+      ]
+    },
+    {
+      "id": "qm-k2-00013",
+      "category": "Geschiedenis",
+      "subcategory": "Wereldgeschiedenis",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welk rijk had als hoofdstad de stad Cusco?",
+      "answer": "Incarijk",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldgeschiedenis"
+      ]
+    },
+    {
+      "id": "qm-k2-00014",
+      "category": "Geschiedenis",
+      "subcategory": "Wereldgeschiedenis",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke Britse verpleegkundige stond bekend als de dame met de lamp?",
+      "answer": "Florence Nightingale",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldgeschiedenis"
+      ]
+    },
+    {
+      "id": "qm-k2-00015",
+      "category": "Geschiedenis",
+      "subcategory": "Wereldgeschiedenis",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke Duitse stad werd door een muur verdeeld tijdens de Koude Oorlog?",
+      "answer": "Berlijn",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldgeschiedenis"
+      ]
+    },
+    {
+      "id": "qm-k2-00016",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Wie regisseerde Pulp Fiction?",
+      "answer": "Quentin Tarantino",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00017",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Wie regisseerde Jaws?",
+      "answer": "Steven Spielberg",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00018",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Wie regisseerde Titanic met Leonardo DiCaprio en Kate Winslet?",
+      "answer": "James Cameron",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00019",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Wie regisseerde The Godfather?",
+      "answer": "Francis Ford Coppola",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00020",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Wie regisseerde de film Psycho uit 1960?",
+      "answer": "Alfred Hitchcock",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00021",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Wie regisseerde Inception?",
+      "answer": "Christopher Nolan",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00022",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Wie regisseerde Gladiator met Russell Crowe?",
+      "answer": "Ridley Scott",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00023",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Wie regisseerde Goodfellas?",
+      "answer": "Martin Scorsese",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00024",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Wie regisseerde The Grand Budapest Hotel?",
+      "answer": "Wes Anderson",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00025",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Wie regisseerde Parasite?",
+      "answer": "Bong Joon-ho",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00026",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke acteur speelt Andy Dufresne in The Shawshank Redemption?",
+      "answer": "Tim Robbins",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00027",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke acteur speelt John Coffey in The Green Mile?",
+      "answer": "Michael Clarke Duncan",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00028",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke actrice speelt Clarice Starling in The Silence of the Lambs?",
+      "answer": "Jodie Foster",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00029",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke acteur speelt Forrest Gump?",
+      "answer": "Tom Hanks",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00030",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke actrice speelt Elle Woods in Legally Blonde?",
+      "answer": "Reese Witherspoon",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00031",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke acteur speelt de Joker in The Dark Knight?",
+      "answer": "Heath Ledger",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00032",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke acteur speelt Jack Sparrow?",
+      "answer": "Johnny Depp",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00033",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke actrice speelt Hermione Granger in de Harry Potter-films?",
+      "answer": "Emma Watson",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00034",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke acteur speelt Aragorn in de Lord of the Rings-trilogie van Peter Jackson?",
+      "answer": "Viggo Mortensen",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00035",
+      "category": "Film & series",
+      "subcategory": "Regisseurs en acteurs",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke acteur speelt Maximus in Gladiator?",
+      "answer": "Russell Crowe",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Regisseurs en acteurs"
+      ]
+    },
+    {
+      "id": "qm-k2-00036",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke band bracht het album Abbey Road uit?",
+      "answer": "The Beatles",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00037",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke band bracht het album The Dark Side of the Moon uit?",
+      "answer": "Pink Floyd",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00038",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke band bracht het album Rumours uit?",
+      "answer": "Fleetwood Mac",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00039",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke artiest bracht het album Thriller uit?",
+      "answer": "Michael Jackson",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00040",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke band bracht het album Nevermind uit?",
+      "answer": "Nirvana",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00041",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke artiest bracht het album Born in the U.S.A. uit?",
+      "answer": "Bruce Springsteen",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00042",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke band bracht het album The Joshua Tree uit?",
+      "answer": "U2",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00043",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke band bracht het album Back in Black uit?",
+      "answer": "AC/DC",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00044",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke band bracht het album OK Computer uit?",
+      "answer": "Radiohead",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00045",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke zangeres bracht het album 21 uit?",
+      "answer": "Adele",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00046",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Wie was de drummer van The Beatles in hun bekendste bezetting?",
+      "answer": "Ringo Starr",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00047",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Wie was de zanger van Queen in de oorspronkelijke bezetting?",
+      "answer": "Freddie Mercury",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00048",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Wie was de zanger van The Doors?",
+      "answer": "Jim Morrison",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00049",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke zanger was frontman van The Police?",
+      "answer": "Sting",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00050",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke gitarist is bekend van de band Queen?",
+      "answer": "Brian May",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00051",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke zanger is frontman van Bon Jovi?",
+      "answer": "Jon Bon Jovi",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00052",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke muzikant was de zanger van Nirvana?",
+      "answer": "Kurt Cobain",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00053",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke band bracht Radar Love uit?",
+      "answer": "Golden Earring",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00054",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke Nederlandse band bracht Venus uit?",
+      "answer": "Shocking Blue",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00055",
+      "category": "Muziek",
+      "subcategory": "Albums en bands",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke Nederlandse zanger bracht het lied Het is een nacht uit?",
+      "answer": "Guus Meeuwis",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Albums en bands"
+      ]
+    },
+    {
+      "id": "qm-k2-00056",
+      "category": "Sport",
+      "subcategory": "Sporters",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke Argentijnse voetballer kreeg de bijnaam La Pulga?",
+      "answer": "Lionel Messi",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Sporters"
+      ]
+    },
+    {
+      "id": "qm-k2-00057",
+      "category": "Sport",
+      "subcategory": "Sporters",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke Nederlandse voetballer stond bekend als nummer 14?",
+      "answer": "Johan Cruijff",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Sporters"
+      ]
+    },
+    {
+      "id": "qm-k2-00058",
+      "category": "Sport",
+      "subcategory": "Sporters",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke Jamaicaanse sprinter kreeg de bijnaam Lightning Bolt?",
+      "answer": "Usain Bolt",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Sporters"
+      ]
+    },
+    {
+      "id": "qm-k2-00059",
+      "category": "Sport",
+      "subcategory": "Sporters",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke Amerikaanse bokser werd geboren als Cassius Clay?",
+      "answer": "Muhammad Ali",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Sporters"
+      ]
+    },
+    {
+      "id": "qm-k2-00060",
+      "category": "Sport",
+      "subcategory": "Sporters",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke Zwitserse tennisser won Wimbledon meerdere keren en stond bekend om zijn eenhandige backhand?",
+      "answer": "Roger Federer",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Sporters"
+      ]
+    },
+    {
+      "id": "qm-k2-00061",
+      "category": "Sport",
+      "subcategory": "Sporters",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Spaanse tennisser kreeg de bijnaam King of Clay?",
+      "answer": "Rafael Nadal",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Sporters"
+      ]
+    },
+    {
+      "id": "qm-k2-00062",
+      "category": "Sport",
+      "subcategory": "Sporters",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Amerikaanse basketballer droeg bij de Chicago Bulls meestal rugnummer 23?",
+      "answer": "Michael Jordan",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Sporters"
+      ]
+    },
+    {
+      "id": "qm-k2-00063",
+      "category": "Sport",
+      "subcategory": "Sporters",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Duitse Formule 1-coureur is de vader van Mick Schumacher?",
+      "answer": "Michael Schumacher",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Sporters"
+      ]
+    },
+    {
+      "id": "qm-k2-00064",
+      "category": "Sport",
+      "subcategory": "Sporters",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Braziliaanse Formule 1-coureur reed voor McLaren en Williams?",
+      "answer": "Ayrton Senna",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Sporters"
+      ]
+    },
+    {
+      "id": "qm-k2-00065",
+      "category": "Sport",
+      "subcategory": "Sporters",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Belgische wielrenner kreeg de bijnaam De Kannibaal?",
+      "answer": "Eddy Merckx",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Sporters"
+      ]
+    },
+    {
+      "id": "qm-k2-00066",
+      "category": "Sport",
+      "subcategory": "Sporters",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke Amerikaanse zwemmer is bekend onder de bijnaam Baltimore Bullet?",
+      "answer": "Michael Phelps",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Sporters"
+      ]
+    },
+    {
+      "id": "qm-k2-00067",
+      "category": "Sport",
+      "subcategory": "Sporters",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke Nederlandse voetballer scoorde de beroemde volley in de EK-finale van 1988?",
+      "answer": "Marco van Basten",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Sporters"
+      ]
+    },
+    {
+      "id": "qm-k2-00068",
+      "category": "Taal & literatuur",
+      "subcategory": "Taalbegrippen",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet een woord dat een geluid nabootst?",
+      "answer": "Onomatopee",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Taalbegrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00069",
+      "category": "Taal & literatuur",
+      "subcategory": "Taalbegrippen",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet een mildere uitdrukking voor iets onaangenaams?",
+      "answer": "Eufemisme",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Taalbegrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00070",
+      "category": "Taal & literatuur",
+      "subcategory": "Taalbegrippen",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet een sterke overdrijving als stijlfiguur?",
+      "answer": "Hyperbool",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Taalbegrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00071",
+      "category": "Taal & literatuur",
+      "subcategory": "Taalbegrippen",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet een vergelijking zonder het woord als, waarbij iets direct als iets anders wordt voorgesteld?",
+      "answer": "Metafoor",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Taalbegrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00072",
+      "category": "Taal & literatuur",
+      "subcategory": "Taalbegrippen",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet een tegenstelling binnen een korte woordcombinatie zoals oorverdovende stilte?",
+      "answer": "Oxymoron",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Taalbegrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00073",
+      "category": "Taal & literatuur",
+      "subcategory": "Taalbegrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet een gedicht met veertien regels volgens de klassieke vorm?",
+      "answer": "Sonnet",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Taalbegrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00074",
+      "category": "Taal & literatuur",
+      "subcategory": "Taalbegrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet de herhaling van dezelfde beginklank in opeenvolgende woorden?",
+      "answer": "Alliteratie",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Taalbegrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00075",
+      "category": "Taal & literatuur",
+      "subcategory": "Taalbegrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet een woord dat hetzelfde klinkt als een ander woord maar een andere betekenis heeft?",
+      "answer": "Homofoon",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Taalbegrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00076",
+      "category": "Taal & literatuur",
+      "subcategory": "Taalbegrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet een afkorting die als één woord wordt uitgesproken?",
+      "answer": "Acroniem",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Taalbegrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00077",
+      "category": "Taal & literatuur",
+      "subcategory": "Taalbegrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet het leesteken boven de i in het woord naïef?",
+      "answer": "Trema",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Taalbegrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00078",
+      "category": "Taal & literatuur",
+      "subcategory": "Taalbegrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet het weglaten van een klank of letter, vaak aangeduid met een apostrof?",
+      "answer": "Elisie",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Taalbegrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00079",
+      "category": "Taal & literatuur",
+      "subcategory": "Taalbegrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet de taal waaruit een woord oorspronkelijk afkomstig is?",
+      "answer": "Brontaal",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Taalbegrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00080",
+      "category": "Taal & literatuur",
+      "subcategory": "Taalbegrippen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet een tekst waarin de schrijver iemand of iets bespot met humor en kritiek?",
+      "answer": "Satire",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Taalbegrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00081",
+      "category": "Taal & literatuur",
+      "subcategory": "Taalbegrippen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet een verhaal over goden en de oorsprong van verschijnselen?",
+      "answer": "Mythe",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Taalbegrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00082",
+      "category": "Taal & literatuur",
+      "subcategory": "Taalbegrippen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet het centrale personage in een verhaal?",
+      "answer": "Protagonist",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Taalbegrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00083",
+      "category": "Auto’s",
+      "subcategory": "Autotechniek",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Waarvoor staat de afkorting ABS in de auto?",
+      "answer": "Antiblokkeersysteem",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Autotechniek"
+      ]
+    },
+    {
+      "id": "qm-k2-00084",
+      "category": "Auto’s",
+      "subcategory": "Autotechniek",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welk onderdeel zet uitlaatgassen om in minder schadelijke stoffen?",
+      "answer": "Katalysator",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Autotechniek"
+      ]
+    },
+    {
+      "id": "qm-k2-00085",
+      "category": "Auto’s",
+      "subcategory": "Autotechniek",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welk onderdeel zorgt dat de wielen op dezelfde as in bochten verschillende snelheden kunnen draaien?",
+      "answer": "Differentieel",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Autotechniek"
+      ]
+    },
+    {
+      "id": "qm-k2-00086",
+      "category": "Auto’s",
+      "subcategory": "Autotechniek",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet het onderdeel dat lucht samenperst met behulp van uitlaatgassen?",
+      "answer": "Turbo",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Autotechniek"
+      ]
+    },
+    {
+      "id": "qm-k2-00087",
+      "category": "Auto’s",
+      "subcategory": "Autotechniek",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welk onderdeel levert elektrische stroom wanneer een traditionele verbrandingsmotor draait?",
+      "answer": "Dynamo",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Autotechniek"
+      ]
+    },
+    {
+      "id": "qm-k2-00088",
+      "category": "Auto’s",
+      "subcategory": "Autotechniek",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk onderdeel koelt de koelvloeistof door warmte aan de buitenlucht af te geven?",
+      "answer": "Radiateur",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Autotechniek"
+      ]
+    },
+    {
+      "id": "qm-k2-00089",
+      "category": "Auto’s",
+      "subcategory": "Autotechniek",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk onderdeel ontsteekt het lucht-brandstofmengsel in een benzinemotor?",
+      "answer": "Bougie",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Autotechniek"
+      ]
+    },
+    {
+      "id": "qm-k2-00090",
+      "category": "Auto’s",
+      "subcategory": "Autotechniek",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet de verbinding waarmee je de motor tijdelijk van de versnellingsbak loskoppelt?",
+      "answer": "Koppeling",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Autotechniek"
+      ]
+    },
+    {
+      "id": "qm-k2-00091",
+      "category": "Auto’s",
+      "subcategory": "Autotechniek",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke aanduiding gebruikt BMW traditioneel voor zijn vierwielaandrijving?",
+      "answer": "xDrive",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Autotechniek"
+      ]
+    },
+    {
+      "id": "qm-k2-00092",
+      "category": "Auto’s",
+      "subcategory": "Autotechniek",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke aanduiding gebruikt Audi voor zijn vierwielaandrijving?",
+      "answer": "quattro",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Autotechniek"
+      ]
+    },
+    {
+      "id": "qm-k2-00093",
+      "category": "Auto’s",
+      "subcategory": "Autotechniek",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk merk maakte de klassieke 2CV?",
+      "answer": "Citroën",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Autotechniek"
+      ]
+    },
+    {
+      "id": "qm-k2-00094",
+      "category": "Auto’s",
+      "subcategory": "Autotechniek",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk merk maakte de klassieke 4L?",
+      "answer": "Renault",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Autotechniek"
+      ]
+    },
+    {
+      "id": "qm-k2-00095",
+      "category": "Auto’s",
+      "subcategory": "Autotechniek",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welk merk maakte de klassieke Miura?",
+      "answer": "Lamborghini",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Autotechniek"
+      ]
+    },
+    {
+      "id": "qm-k2-00096",
+      "category": "Auto’s",
+      "subcategory": "Autotechniek",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welk merk maakte de klassieke Testarossa?",
+      "answer": "Ferrari",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Autotechniek"
+      ]
+    },
+    {
+      "id": "qm-k2-00097",
+      "category": "Auto’s",
+      "subcategory": "Autotechniek",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welk merk maakte de klassieke E-Type?",
+      "answer": "Jaguar",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Autotechniek"
+      ]
+    },
+    {
+      "id": "qm-k2-00098",
+      "category": "Wetenschap",
+      "subcategory": "Natuurkunde en biologie",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet de overgang van een vaste stof naar een vloeistof?",
+      "answer": "Smelten",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuurkunde en biologie"
+      ]
+    },
+    {
+      "id": "qm-k2-00099",
+      "category": "Wetenschap",
+      "subcategory": "Natuurkunde en biologie",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet de overgang van een gas naar een vloeistof?",
+      "answer": "Condenseren",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuurkunde en biologie"
+      ]
+    },
+    {
+      "id": "qm-k2-00100",
+      "category": "Wetenschap",
+      "subcategory": "Natuurkunde en biologie",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke kracht houdt planeten in een baan rond de zon?",
+      "answer": "Zwaartekracht",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuurkunde en biologie"
+      ]
+    },
+    {
+      "id": "qm-k2-00101",
+      "category": "Wetenschap",
+      "subcategory": "Natuurkunde en biologie",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke eenheid wordt gebruikt voor frequentie?",
+      "answer": "Hertz",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuurkunde en biologie"
+      ]
+    },
+    {
+      "id": "qm-k2-00102",
+      "category": "Wetenschap",
+      "subcategory": "Natuurkunde en biologie",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke eenheid wordt gebruikt voor elektrische spanning?",
+      "answer": "Volt",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuurkunde en biologie"
+      ]
+    },
+    {
+      "id": "qm-k2-00103",
+      "category": "Wetenschap",
+      "subcategory": "Natuurkunde en biologie",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke eenheid wordt gebruikt voor druk in het SI-stelsel?",
+      "answer": "Pascal",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuurkunde en biologie"
+      ]
+    },
+    {
+      "id": "qm-k2-00104",
+      "category": "Wetenschap",
+      "subcategory": "Natuurkunde en biologie",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk gas nemen mensen bij hun ademhaling op voor de celademhaling?",
+      "answer": "Zuurstof",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuurkunde en biologie"
+      ]
+    },
+    {
+      "id": "qm-k2-00105",
+      "category": "Wetenschap",
+      "subcategory": "Natuurkunde en biologie",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke bloedcellen vervoeren vooral zuurstof?",
+      "answer": "Rode bloedcellen",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuurkunde en biologie"
+      ]
+    },
+    {
+      "id": "qm-k2-00106",
+      "category": "Wetenschap",
+      "subcategory": "Natuurkunde en biologie",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk orgaan produceert insuline?",
+      "answer": "Alvleesklier",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuurkunde en biologie"
+      ]
+    },
+    {
+      "id": "qm-k2-00107",
+      "category": "Wetenschap",
+      "subcategory": "Natuurkunde en biologie",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke organen filteren bloed en produceren urine?",
+      "answer": "Nieren",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuurkunde en biologie"
+      ]
+    },
+    {
+      "id": "qm-k2-00108",
+      "category": "Wetenschap",
+      "subcategory": "Natuurkunde en biologie",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welk deel van een plant neemt meestal water uit de grond op?",
+      "answer": "Wortels",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuurkunde en biologie"
+      ]
+    },
+    {
+      "id": "qm-k2-00109",
+      "category": "Wetenschap",
+      "subcategory": "Natuurkunde en biologie",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet de groene kleurstof in planten?",
+      "answer": "Chlorofyl",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuurkunde en biologie"
+      ]
+    },
+    {
+      "id": "qm-k2-00110",
+      "category": "Wetenschap",
+      "subcategory": "Natuurkunde en biologie",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet de kleinste structurele en functionele eenheid van een levend organisme?",
+      "answer": "Cel",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuurkunde en biologie"
+      ]
+    },
+    {
+      "id": "qm-k2-00111",
+      "category": "Eten & drinken",
+      "subcategory": "Wereldkeuken",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Uit welk land komt de traditionele pizza napoletana?",
+      "answer": "Italië",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldkeuken"
+      ]
+    },
+    {
+      "id": "qm-k2-00112",
+      "category": "Eten & drinken",
+      "subcategory": "Wereldkeuken",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Uit welk land komt de traditionele paella?",
+      "answer": "Spanje",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldkeuken"
+      ]
+    },
+    {
+      "id": "qm-k2-00113",
+      "category": "Eten & drinken",
+      "subcategory": "Wereldkeuken",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Uit welk land komt de klassieke boeuf bourguignon?",
+      "answer": "Frankrijk",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldkeuken"
+      ]
+    },
+    {
+      "id": "qm-k2-00114",
+      "category": "Eten & drinken",
+      "subcategory": "Wereldkeuken",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Uit welk land komt de traditionele moussaka met aubergine en bechamelsaus in haar Griekse variant?",
+      "answer": "Griekenland",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldkeuken"
+      ]
+    },
+    {
+      "id": "qm-k2-00115",
+      "category": "Eten & drinken",
+      "subcategory": "Wereldkeuken",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Uit welk land komt het gerecht bibimbap?",
+      "answer": "Zuid-Korea",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldkeuken"
+      ]
+    },
+    {
+      "id": "qm-k2-00116",
+      "category": "Eten & drinken",
+      "subcategory": "Wereldkeuken",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Uit welk land komt de soep pho?",
+      "answer": "Vietnam",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldkeuken"
+      ]
+    },
+    {
+      "id": "qm-k2-00117",
+      "category": "Eten & drinken",
+      "subcategory": "Wereldkeuken",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Uit welk land komt het gerecht pad thai?",
+      "answer": "Thailand",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldkeuken"
+      ]
+    },
+    {
+      "id": "qm-k2-00118",
+      "category": "Eten & drinken",
+      "subcategory": "Wereldkeuken",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Uit welk land komt de traditionele Japanse noedelsoep ramen in haar moderne vorm?",
+      "answer": "Japan",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldkeuken"
+      ]
+    },
+    {
+      "id": "qm-k2-00119",
+      "category": "Eten & drinken",
+      "subcategory": "Wereldkeuken",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Uit welk land komt het gerecht gado gado?",
+      "answer": "Indonesië",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldkeuken"
+      ]
+    },
+    {
+      "id": "qm-k2-00120",
+      "category": "Eten & drinken",
+      "subcategory": "Wereldkeuken",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Uit welk land komt de traditionele Mexicaanse mole poblano?",
+      "answer": "Mexico",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldkeuken"
+      ]
+    },
+    {
+      "id": "qm-k2-00121",
+      "category": "Eten & drinken",
+      "subcategory": "Wereldkeuken",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet een Spaanse koude tomatensoep?",
+      "answer": "Gazpacho",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldkeuken"
+      ]
+    },
+    {
+      "id": "qm-k2-00122",
+      "category": "Eten & drinken",
+      "subcategory": "Wereldkeuken",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet de Italiaanse dessertklassieker met lange vingers, koffie en mascarpone?",
+      "answer": "Tiramisu",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldkeuken"
+      ]
+    },
+    {
+      "id": "qm-k2-00123",
+      "category": "Eten & drinken",
+      "subcategory": "Wereldkeuken",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet de Franse dessertklassieker met een gebrande suikerlaag?",
+      "answer": "Crème brûlée",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldkeuken"
+      ]
+    },
+    {
+      "id": "qm-k2-00124",
+      "category": "Eten & drinken",
+      "subcategory": "Wereldkeuken",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet de Italiaanse rijstschotel die romig wordt door de bereiding?",
+      "answer": "Risotto",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldkeuken"
+      ]
+    },
+    {
+      "id": "qm-k2-00125",
+      "category": "Eten & drinken",
+      "subcategory": "Wereldkeuken",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet de Griekse saus met yoghurt, knoflook en komkommer?",
+      "answer": "Tzatziki",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Wereldkeuken"
+      ]
+    },
+    {
+      "id": "qm-k2-00126",
+      "category": "Nederland",
+      "subcategory": "Kunst en cultuur",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Wie schilderde De Nachtwacht?",
+      "answer": "Rembrandt van Rijn",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Kunst en cultuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00127",
+      "category": "Nederland",
+      "subcategory": "Kunst en cultuur",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Wie schilderde Het meisje met de parel?",
+      "answer": "Johannes Vermeer",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Kunst en cultuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00128",
+      "category": "Nederland",
+      "subcategory": "Kunst en cultuur",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke Nederlandse schilder maakte de serie Zonnebloemen?",
+      "answer": "Vincent van Gogh",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Kunst en cultuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00129",
+      "category": "Nederland",
+      "subcategory": "Kunst en cultuur",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke Nederlandse kunstenaar is bekend om zijn composities met primaire kleuren en zwarte lijnen?",
+      "answer": "Piet Mondriaan",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Kunst en cultuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00130",
+      "category": "Nederland",
+      "subcategory": "Kunst en cultuur",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke Nederlandse graficus maakte beroemde onmogelijke trappen en gebouwen?",
+      "answer": "M.C. Escher",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Kunst en cultuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00131",
+      "category": "Nederland",
+      "subcategory": "Kunst en cultuur",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke architect ontwierp het Rietveld Schröderhuis?",
+      "answer": "Gerrit Rietveld",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Kunst en cultuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00132",
+      "category": "Nederland",
+      "subcategory": "Kunst en cultuur",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Nederlandse schrijver bedacht Jip en Janneke?",
+      "answer": "Annie M.G. Schmidt",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Kunst en cultuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00133",
+      "category": "Nederland",
+      "subcategory": "Kunst en cultuur",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Wie tekende de illustraties bij Jip en Janneke?",
+      "answer": "Fiep Westendorp",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Kunst en cultuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00134",
+      "category": "Nederland",
+      "subcategory": "Kunst en cultuur",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Nederlandse tekenaar bedacht Nijntje?",
+      "answer": "Dick Bruna",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Kunst en cultuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00135",
+      "category": "Nederland",
+      "subcategory": "Kunst en cultuur",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "In welke stad staat het Mauritshuis?",
+      "answer": "Den Haag",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Kunst en cultuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00136",
+      "category": "Nederland",
+      "subcategory": "Kunst en cultuur",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "In welke stad staat het Van Gogh Museum?",
+      "answer": "Amsterdam",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Kunst en cultuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00137",
+      "category": "Nederland",
+      "subcategory": "Kunst en cultuur",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "In welke stad staat het Spoorwegmuseum?",
+      "answer": "Utrecht",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Kunst en cultuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00138",
+      "category": "Nederland",
+      "subcategory": "Kunst en cultuur",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "In welke stad staat het Groninger Museum?",
+      "answer": "Groningen",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Kunst en cultuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00139",
+      "category": "Nederland",
+      "subcategory": "Kunst en cultuur",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "In welke stad staat de Grote of Sint-Bavokerk aan de Grote Markt?",
+      "answer": "Haarlem",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Kunst en cultuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00140",
+      "category": "Nederland",
+      "subcategory": "Kunst en cultuur",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke Nederlandse stad staat bekend om de Vierdaagse?",
+      "answer": "Nijmegen",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Kunst en cultuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00141",
+      "category": "Dieren & natuur",
+      "subcategory": "Natuur",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke boom draagt eikels?",
+      "answer": "Eik",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00142",
+      "category": "Dieren & natuur",
+      "subcategory": "Natuur",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke boom draagt beukennootjes?",
+      "answer": "Beuk",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00143",
+      "category": "Dieren & natuur",
+      "subcategory": "Natuur",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke boom heeft karakteristieke witte schors met donkere markeringen?",
+      "answer": "Berk",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00144",
+      "category": "Dieren & natuur",
+      "subcategory": "Natuur",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke plant is bekend om zijn stekende haren?",
+      "answer": "Brandnetel",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00145",
+      "category": "Dieren & natuur",
+      "subcategory": "Natuur",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke bloem draait als jonge plant met de zon mee en vormt later eetbare zaden?",
+      "answer": "Zonnebloem",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00146",
+      "category": "Dieren & natuur",
+      "subcategory": "Natuur",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke vrucht groeit aan een kastanjeboom?",
+      "answer": "Kastanje",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00147",
+      "category": "Dieren & natuur",
+      "subcategory": "Natuur",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet het proces waarbij bomen in de herfst hun bladeren verliezen?",
+      "answer": "Bladval",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00148",
+      "category": "Dieren & natuur",
+      "subcategory": "Natuur",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet de lange winterslaap van sommige dieren?",
+      "answer": "Winterslaap",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00149",
+      "category": "Dieren & natuur",
+      "subcategory": "Natuur",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet de jaarlijkse verplaatsing van vogels tussen broed- en overwinteringsgebieden?",
+      "answer": "Vogeltrek",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00150",
+      "category": "Dieren & natuur",
+      "subcategory": "Natuur",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk dier leeft in een kolonie en heeft een koningin, werksters en darren?",
+      "answer": "Honingbij",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00151",
+      "category": "Dieren & natuur",
+      "subcategory": "Natuur",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke vogel is een bekende imitator van menselijke spraak?",
+      "answer": "Papegaai",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00152",
+      "category": "Dieren & natuur",
+      "subcategory": "Natuur",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke katachtige is bekend om zijn manen bij volwassen mannetjes?",
+      "answer": "Leeuw",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00153",
+      "category": "Dieren & natuur",
+      "subcategory": "Natuur",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke vis is bekend om zijn vermogen stroomstoten te geven en heeft een langgerekt lichaam?",
+      "answer": "Elektrische paling",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00154",
+      "category": "Dieren & natuur",
+      "subcategory": "Natuur",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke zoogdieren hebben meestal echolocatie om in het donker insecten te vinden?",
+      "answer": "Vleermuizen",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Natuur"
+      ]
+    },
+    {
+      "id": "qm-k2-00155",
+      "category": "Technologie & gaming",
+      "subcategory": "Computers en games",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke spelserie heeft het personage Kratos als hoofdrolspeler?",
+      "answer": "God of War",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Computers en games"
+      ]
+    },
+    {
+      "id": "qm-k2-00156",
+      "category": "Technologie & gaming",
+      "subcategory": "Computers en games",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke spelserie heeft Nathan Drake als hoofdpersonage in de eerste delen?",
+      "answer": "Uncharted",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Computers en games"
+      ]
+    },
+    {
+      "id": "qm-k2-00157",
+      "category": "Technologie & gaming",
+      "subcategory": "Computers en games",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke game heeft Arthur Morgan als hoofdpersonage?",
+      "answer": "Red Dead Redemption 2",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Computers en games"
+      ]
+    },
+    {
+      "id": "qm-k2-00158",
+      "category": "Technologie & gaming",
+      "subcategory": "Computers en games",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke spelserie speelt zich af in een conflict tussen Assassijnen en Tempeliers?",
+      "answer": "Assassin's Creed",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Computers en games"
+      ]
+    },
+    {
+      "id": "qm-k2-00159",
+      "category": "Technologie & gaming",
+      "subcategory": "Computers en games",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke PlayStation-racegameserie werd ontwikkeld door Polyphony Digital?",
+      "answer": "Gran Turismo",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Computers en games"
+      ]
+    },
+    {
+      "id": "qm-k2-00160",
+      "category": "Technologie & gaming",
+      "subcategory": "Computers en games",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke gameserie heeft het personage Lara Croft?",
+      "answer": "Tomb Raider",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Computers en games"
+      ]
+    },
+    {
+      "id": "qm-k2-00161",
+      "category": "Technologie & gaming",
+      "subcategory": "Computers en games",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke spelserie heeft het personage Master Chief?",
+      "answer": "Halo",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Computers en games"
+      ]
+    },
+    {
+      "id": "qm-k2-00162",
+      "category": "Technologie & gaming",
+      "subcategory": "Computers en games",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke spelserie heeft het personage Solid Snake?",
+      "answer": "Metal Gear",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Computers en games"
+      ]
+    },
+    {
+      "id": "qm-k2-00163",
+      "category": "Technologie & gaming",
+      "subcategory": "Computers en games",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke spelserie heeft het personage Geralt of Rivia?",
+      "answer": "The Witcher",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Computers en games"
+      ]
+    },
+    {
+      "id": "qm-k2-00164",
+      "category": "Technologie & gaming",
+      "subcategory": "Computers en games",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke puzzelgame heeft de kunstmatige intelligentie GLaDOS?",
+      "answer": "Portal",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Computers en games"
+      ]
+    },
+    {
+      "id": "qm-k2-00165",
+      "category": "Technologie & gaming",
+      "subcategory": "Computers en games",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk bedrijf bracht de Commodore 64 op de markt?",
+      "answer": "Commodore",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Computers en games"
+      ]
+    },
+    {
+      "id": "qm-k2-00166",
+      "category": "Technologie & gaming",
+      "subcategory": "Computers en games",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke spelcomputer van Atari werd bekend met verwisselbare cartridges en joysticks?",
+      "answer": "Atari 2600",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Computers en games"
+      ]
+    },
+    {
+      "id": "qm-k2-00167",
+      "category": "Technologie & gaming",
+      "subcategory": "Computers en games",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welk invoerapparaat is vernoemd naar een klein knaagdier?",
+      "answer": "Muis",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Computers en games"
+      ]
+    },
+    {
+      "id": "qm-k2-00168",
+      "category": "Technologie & gaming",
+      "subcategory": "Computers en games",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke term beschrijft het nabootsen van een ander computersysteem?",
+      "answer": "Emulatie",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Computers en games"
+      ]
+    },
+    {
+      "id": "qm-k2-00169",
+      "category": "Technologie & gaming",
+      "subcategory": "Computers en games",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke term staat voor ongewenste elektronische reclameberichten?",
+      "answer": "Spam",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Computers en games"
+      ]
+    },
+    {
+      "id": "qm-k2-00170",
+      "category": "Nostalgie",
+      "subcategory": "Speelgoed en media",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welk spel bestaat uit houten blokjes die je uit een toren trekt?",
+      "answer": "Jenga",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Speelgoed en media"
+      ]
+    },
+    {
+      "id": "qm-k2-00171",
+      "category": "Nostalgie",
+      "subcategory": "Speelgoed en media",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welk gezelschapsspel draait om het kopen van straten en bouwen van hotels?",
+      "answer": "Monopoly",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Speelgoed en media"
+      ]
+    },
+    {
+      "id": "qm-k2-00172",
+      "category": "Nostalgie",
+      "subcategory": "Speelgoed en media",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welk gezelschapsspel draait om het vinden van een moordenaar, een wapen en een locatie?",
+      "answer": "Cluedo",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Speelgoed en media"
+      ]
+    },
+    {
+      "id": "qm-k2-00173",
+      "category": "Nostalgie",
+      "subcategory": "Speelgoed en media",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welk spel heeft een bord met vakken waarin je woorden met lettersteentjes legt?",
+      "answer": "Scrabble",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Speelgoed en media"
+      ]
+    },
+    {
+      "id": "qm-k2-00174",
+      "category": "Nostalgie",
+      "subcategory": "Speelgoed en media",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welk spel van MB gebruikt een plastic bord waarin je gekleurde schijfjes laat vallen?",
+      "answer": "Vier op een rij",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Speelgoed en media"
+      ]
+    },
+    {
+      "id": "qm-k2-00175",
+      "category": "Nostalgie",
+      "subcategory": "Speelgoed en media",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk tekenfilmfiguurtje is een gele muisachtige Pokémon?",
+      "answer": "Pikachu",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Speelgoed en media"
+      ]
+    },
+    {
+      "id": "qm-k2-00176",
+      "category": "Nostalgie",
+      "subcategory": "Speelgoed en media",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk speelgoed bestaat uit metalen plaatjes, boutjes en moertjes voor constructies?",
+      "answer": "Meccano",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Speelgoed en media"
+      ]
+    },
+    {
+      "id": "qm-k2-00177",
+      "category": "Nostalgie",
+      "subcategory": "Speelgoed en media",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk speelgoedmerk is bekend van kleurrijke ponypoppetjes met manen?",
+      "answer": "My Little Pony",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Speelgoed en media"
+      ]
+    },
+    {
+      "id": "qm-k2-00178",
+      "category": "Nostalgie",
+      "subcategory": "Speelgoed en media",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet het apparaat waarmee je videobanden afspeelde?",
+      "answer": "Videorecorder",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Speelgoed en media"
+      ]
+    },
+    {
+      "id": "qm-k2-00179",
+      "category": "Nostalgie",
+      "subcategory": "Speelgoed en media",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet het ronde grote analoge muziekmedium dat met een naald wordt afgespeeld?",
+      "answer": "Grammofoonplaat",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Speelgoed en media"
+      ]
+    },
+    {
+      "id": "qm-k2-00180",
+      "category": "Nostalgie",
+      "subcategory": "Speelgoed en media",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke spelcomputer van Sega had Sonic als mascotte en heette in Europa Mega Drive?",
+      "answer": "Sega Mega Drive",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Speelgoed en media"
+      ]
+    },
+    {
+      "id": "qm-k2-00181",
+      "category": "Nostalgie",
+      "subcategory": "Speelgoed en media",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk spel draait om het vinden van paren omgedraaide kaartjes?",
+      "answer": "Memory",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Speelgoed en media"
+      ]
+    },
+    {
+      "id": "qm-k2-00182",
+      "category": "Nostalgie",
+      "subcategory": "Speelgoed en media",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welk spel gebruikt een zoemer om lichaamsdelen uit een patiënt te halen?",
+      "answer": "Dokter Bibber",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Speelgoed en media"
+      ]
+    },
+    {
+      "id": "qm-k2-00183",
+      "category": "Nostalgie",
+      "subcategory": "Speelgoed en media",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welk spel gebruikt gekleurde pinnetjes om een geheime code te raden?",
+      "answer": "Mastermind",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Speelgoed en media"
+      ]
+    },
+    {
+      "id": "qm-k2-00184",
+      "category": "Nostalgie",
+      "subcategory": "Speelgoed en media",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welk speelgoedmerk is bekend van de bordjes waarop je gekleurde strijkkralen legt?",
+      "answer": "Hama",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Speelgoed en media"
+      ]
+    },
+    {
+      "id": "qm-k2-00185",
+      "category": "Televisie & media",
+      "subcategory": "Series",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke Britse comedy draait om de familie Trotter?",
+      "answer": "Only Fools and Horses",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Series"
+      ]
+    },
+    {
+      "id": "qm-k2-00186",
+      "category": "Televisie & media",
+      "subcategory": "Series",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke serie heeft de personages Mulder en Scully?",
+      "answer": "The X-Files",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Series"
+      ]
+    },
+    {
+      "id": "qm-k2-00187",
+      "category": "Televisie & media",
+      "subcategory": "Series",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke serie heeft een forensisch onderzoeker genaamd Dexter Morgan?",
+      "answer": "Dexter",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Series"
+      ]
+    },
+    {
+      "id": "qm-k2-00188",
+      "category": "Televisie & media",
+      "subcategory": "Series",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke serie speelt zich grotendeels af in het ziekenhuis Sacred Heart?",
+      "answer": "Scrubs",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Series"
+      ]
+    },
+    {
+      "id": "qm-k2-00189",
+      "category": "Televisie & media",
+      "subcategory": "Series",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke serie heeft een arts genaamd Gregory House?",
+      "answer": "House",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Series"
+      ]
+    },
+    {
+      "id": "qm-k2-00190",
+      "category": "Televisie & media",
+      "subcategory": "Series",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke serie draait om de familie Soprano?",
+      "answer": "The Sopranos",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Series"
+      ]
+    },
+    {
+      "id": "qm-k2-00191",
+      "category": "Televisie & media",
+      "subcategory": "Series",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke serie heeft het fictieve reclamebureau Sterling Cooper?",
+      "answer": "Mad Men",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Series"
+      ]
+    },
+    {
+      "id": "qm-k2-00192",
+      "category": "Televisie & media",
+      "subcategory": "Series",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke serie heeft een personage genaamd Tyrion Lannister?",
+      "answer": "Game of Thrones",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Series"
+      ]
+    },
+    {
+      "id": "qm-k2-00193",
+      "category": "Televisie & media",
+      "subcategory": "Series",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke serie heeft de personages Ross, Rachel, Monica, Chandler, Joey en Phoebe?",
+      "answer": "Friends",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Series"
+      ]
+    },
+    {
+      "id": "qm-k2-00194",
+      "category": "Televisie & media",
+      "subcategory": "Series",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke serie draait om de fictieve familie Dunphy en hun familieleden?",
+      "answer": "Modern Family",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Series"
+      ]
+    },
+    {
+      "id": "qm-k2-00195",
+      "category": "Televisie & media",
+      "subcategory": "Series",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke serie heeft de personages Sheldon Cooper en Leonard Hofstadter?",
+      "answer": "The Big Bang Theory",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Series"
+      ]
+    },
+    {
+      "id": "qm-k2-00196",
+      "category": "Televisie & media",
+      "subcategory": "Series",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke serie draait om een groep overlevenden van de crash van Oceanic Flight 815?",
+      "answer": "Lost",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Series"
+      ]
+    },
+    {
+      "id": "qm-k2-00197",
+      "category": "Televisie & media",
+      "subcategory": "Series",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke serie heeft de personages Rick Grimes en Daryl Dixon?",
+      "answer": "The Walking Dead",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Series"
+      ]
+    },
+    {
+      "id": "qm-k2-00198",
+      "category": "Televisie & media",
+      "subcategory": "Series",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke serie draait om de familie Roy en hun mediabedrijf?",
+      "answer": "Succession",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Series"
+      ]
+    },
+    {
+      "id": "qm-k2-00199",
+      "category": "Televisie & media",
+      "subcategory": "Series",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke serie speelt zich af op het fictieve politiebureau Sun Hill?",
+      "answer": "The Bill",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Series"
+      ]
+    },
+    {
+      "id": "qm-k2-00200",
+      "category": "Algemene kennis",
+      "subcategory": "Spellen en begrippen",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke kleur ontstaat bij het mengen van rode en gele verf?",
+      "answer": "Oranje",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Spellen en begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00201",
+      "category": "Algemene kennis",
+      "subcategory": "Spellen en begrippen",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Welke kleur ontstaat bij het mengen van blauwe en gele verf volgens de traditionele kleurenleer?",
+      "answer": "Groen",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Spellen en begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00202",
+      "category": "Algemene kennis",
+      "subcategory": "Spellen en begrippen",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet een periode van honderd jaar?",
+      "answer": "Eeuw",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Spellen en begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00203",
+      "category": "Algemene kennis",
+      "subcategory": "Spellen en begrippen",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet een periode van duizend jaar?",
+      "answer": "Millennium",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Spellen en begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00204",
+      "category": "Algemene kennis",
+      "subcategory": "Spellen en begrippen",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet het instrument waarmee je luchtdruk meet?",
+      "answer": "Barometer",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Spellen en begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00205",
+      "category": "Algemene kennis",
+      "subcategory": "Spellen en begrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet het instrument waarmee je temperatuur meet?",
+      "answer": "Thermometer",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Spellen en begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00206",
+      "category": "Algemene kennis",
+      "subcategory": "Spellen en begrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet het instrument waarmee je windrichting aangeeft?",
+      "answer": "Windvaan",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Spellen en begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00207",
+      "category": "Algemene kennis",
+      "subcategory": "Spellen en begrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet het instrument waarmee je de luchtvochtigheid meet?",
+      "answer": "Hygrometer",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Spellen en begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00208",
+      "category": "Algemene kennis",
+      "subcategory": "Spellen en begrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet het instrument waarmee je windkracht of windsnelheid meet?",
+      "answer": "Anemometer",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Spellen en begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00209",
+      "category": "Algemene kennis",
+      "subcategory": "Spellen en begrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet het instrument waarmee je de hoogte ten opzichte van een referentieniveau meet?",
+      "answer": "Hoogtemeter",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Spellen en begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00210",
+      "category": "Algemene kennis",
+      "subcategory": "Spellen en begrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke schaakterm beschrijft de situatie waarin de koning niet schaak staat maar geen legale zet meer mogelijk is?",
+      "answer": "Pat",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Spellen en begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00211",
+      "category": "Algemene kennis",
+      "subcategory": "Spellen en begrippen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke vorm heeft een traditioneel stopbord in het verkeer?",
+      "answer": "Achthoek",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Spellen en begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00212",
+      "category": "Algemene kennis",
+      "subcategory": "Spellen en begrippen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet het deel van een cirkel dat twee stralen en een boog begrenzen?",
+      "answer": "Sector",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Spellen en begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00213",
+      "category": "Bijzondere weetjes",
+      "subcategory": "Begrippen",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet de angst voor spinnen?",
+      "answer": "Arachnofobie",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00214",
+      "category": "Bijzondere weetjes",
+      "subcategory": "Begrippen",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet de angst voor kleine afgesloten ruimtes?",
+      "answer": "Claustrofobie",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00215",
+      "category": "Bijzondere weetjes",
+      "subcategory": "Begrippen",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet het verschijnsel waarbij een eerder meegemaakte situatie nieuw lijkt maar vertrouwd voelt?",
+      "answer": "Déjà vu",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00216",
+      "category": "Bijzondere weetjes",
+      "subcategory": "Begrippen",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet een dier dat zowel plantaardig als dierlijk voedsel eet?",
+      "answer": "Omnivoor",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00217",
+      "category": "Bijzondere weetjes",
+      "subcategory": "Begrippen",
+      "type": "Open vraag",
+      "difficulty": "Makkelijk",
+      "question": "Hoe heet een dier dat uitsluitend of hoofdzakelijk planten eet?",
+      "answer": "Herbivoor",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00218",
+      "category": "Bijzondere weetjes",
+      "subcategory": "Begrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet een dier dat hoofdzakelijk andere dieren eet?",
+      "answer": "Carnivoor",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00219",
+      "category": "Bijzondere weetjes",
+      "subcategory": "Begrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet de kunst van het vouwen van papier in de Japanse traditie?",
+      "answer": "Origami",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00220",
+      "category": "Bijzondere weetjes",
+      "subcategory": "Begrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet de Japanse kunst waarbij gebroken keramiek met zichtbare goudkleurige naden wordt hersteld?",
+      "answer": "Kintsugi",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00221",
+      "category": "Bijzondere weetjes",
+      "subcategory": "Begrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet het verzamelen en bestuderen van munten en penningen?",
+      "answer": "Numismatiek",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00222",
+      "category": "Bijzondere weetjes",
+      "subcategory": "Begrippen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet een woord dat uit de naam van een persoon is ontstaan?",
+      "answer": "Eponiem",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00223",
+      "category": "Bijzondere weetjes",
+      "subcategory": "Begrippen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet de wetenschap die slaap bestudeert?",
+      "answer": "Somnologie",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00224",
+      "category": "Bijzondere weetjes",
+      "subcategory": "Begrippen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet de wetenschap die vogels bestudeert?",
+      "answer": "Ornithologie",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Begrippen"
+      ]
+    },
+    {
+      "id": "qm-k2-00225",
+      "category": "Bijzondere weetjes",
+      "subcategory": "Begrippen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet de wetenschap die insecten bestudeert?",
+      "answer": "Entomologie",
+      "alternatives": [],
+      "source": "Conceptvraag – broncontrole vereist",
+      "verified": false,
+      "tags": [
+        "Begrippen"
+      ]
     }
   ]
 }
