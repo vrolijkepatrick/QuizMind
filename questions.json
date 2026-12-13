@@ -14440,6 +14440,186 @@
       "tags": [
         "Begrippen"
       ]
+    },
+    {
+      "id": "qm-rebus-001",
+      "category": "Taal & literatuur",
+      "subcategory": "Klassieke rebussen",
+      "type": "Rebus",
+      "difficulty": "Gemiddeld",
+      "question": "Welk woord zoeken we?",
+      "answer": "daarbij",
+      "alternatives": [],
+      "imageUrl": "images/qm-rebus-001.svg",
+      "verified": true,
+      "source": "QuizMind – gecontroleerde letterbewerking",
+      "explanation": "haar (h=d) → daar + bij → bij",
+      "tags": [
+        "rebus"
+      ],
+      "answerPattern": "......."
+    },
+    {
+      "id": "qm-rebus-002",
+      "category": "Taal & literatuur",
+      "subcategory": "Klassieke rebussen",
+      "type": "Rebus",
+      "difficulty": "Makkelijk",
+      "question": "Welk woord zoeken we?",
+      "answer": "oorbel",
+      "alternatives": [],
+      "imageUrl": "images/qm-rebus-002.svg",
+      "verified": true,
+      "source": "QuizMind – gecontroleerde letterbewerking",
+      "explanation": "oor → oor + bel → bel",
+      "tags": [
+        "rebus"
+      ],
+      "answerPattern": "......"
+    },
+    {
+      "id": "qm-rebus-003",
+      "category": "Taal & literatuur",
+      "subcategory": "Klassieke rebussen",
+      "type": "Rebus",
+      "difficulty": "Makkelijk",
+      "question": "Welk woord zoeken we?",
+      "answer": "oogappel",
+      "alternatives": [],
+      "imageUrl": "images/qm-rebus-003.svg",
+      "verified": true,
+      "source": "QuizMind – gecontroleerde letterbewerking",
+      "explanation": "oog → oog + appel → appel",
+      "tags": [
+        "rebus"
+      ],
+      "answerPattern": "........"
+    },
+    {
+      "id": "qm-rebus-004",
+      "category": "Taal & literatuur",
+      "subcategory": "Klassieke rebussen",
+      "type": "Rebus",
+      "difficulty": "Gemiddeld",
+      "question": "Welk woord zoeken we?",
+      "answer": "daarom",
+      "alternatives": [],
+      "imageUrl": "images/qm-rebus-004.svg",
+      "verified": true,
+      "source": "QuizMind – gecontroleerde letterbewerking",
+      "explanation": "haar (h=d) → daar + om → om",
+      "tags": [
+        "rebus"
+      ],
+      "answerPattern": "......"
+    },
+    {
+      "id": "qm-rebus-005",
+      "category": "Taal & literatuur",
+      "subcategory": "Klassieke rebussen",
+      "type": "Rebus",
+      "difficulty": "Makkelijk",
+      "question": "Welk woord zoeken we?",
+      "answer": "baan",
+      "alternatives": [],
+      "imageUrl": "images/qm-rebus-005.svg",
+      "verified": true,
+      "source": "QuizMind – gecontroleerde letterbewerking",
+      "explanation": "maan (m=b) → baan",
+      "tags": [
+        "rebus"
+      ],
+      "answerPattern": "...."
+    },
+    {
+      "id": "qm-rebus-006",
+      "category": "Taal & literatuur",
+      "subcategory": "Klassieke rebussen",
+      "type": "Rebus",
+      "difficulty": "Makkelijk",
+      "question": "Welk woord zoeken we?",
+      "answer": "doos",
+      "alternatives": [],
+      "imageUrl": "images/qm-rebus-006.svg",
+      "verified": true,
+      "source": "QuizMind – gecontroleerde letterbewerking",
+      "explanation": "roos (r=d) → doos",
+      "tags": [
+        "rebus"
+      ],
+      "answerPattern": "...."
+    },
+    {
+      "id": "qm-rebus-007",
+      "category": "Taal & literatuur",
+      "subcategory": "Spreekwoorden",
+      "type": "Rebus",
+      "difficulty": "Gemiddeld",
+      "question": "Welk spreekwoord of welke uitdrukking zoeken we?",
+      "answer": "boter bij de vis",
+      "alternatives": [],
+      "imageUrl": "images/qm-rebus-007.svg",
+      "verified": true,
+      "source": "QuizMind – gecontroleerde letterbewerking",
+      "explanation": "boter → boter + bij → bij + de → de + vis → vis",
+      "tags": [
+        "rebus"
+      ],
+      "answerPattern": "..... ... .. ..."
+    },
+    {
+      "id": "qm-rebus-008",
+      "category": "Taal & literatuur",
+      "subcategory": "Spreekwoorden",
+      "type": "Rebus",
+      "difficulty": "Makkelijk",
+      "question": "Welk spreekwoord of welke uitdrukking zoeken we?",
+      "answer": "de appel valt niet ver van de boom",
+      "alternatives": [],
+      "imageUrl": "images/qm-rebus-008.svg",
+      "verified": true,
+      "source": "QuizMind – gecontroleerde letterbewerking",
+      "explanation": "de → de + appel → appel + valt niet ver van de → valt niet ver van de + boom → boom",
+      "tags": [
+        "rebus"
+      ],
+      "answerPattern": ".. ..... .... .... ... ... .. ...."
+    },
+    {
+      "id": "qm-rebus-009",
+      "category": "Taal & literatuur",
+      "subcategory": "Spreekwoorden",
+      "type": "Rebus",
+      "difficulty": "Makkelijk",
+      "question": "Welk spreekwoord of welke uitdrukking zoeken we?",
+      "answer": "met de deur in huis vallen",
+      "alternatives": [],
+      "imageUrl": "images/qm-rebus-009.svg",
+      "verified": true,
+      "source": "QuizMind – gecontroleerde letterbewerking",
+      "explanation": "met de → met de + deur → deur + in → in + huis → huis + vallen → vallen",
+      "tags": [
+        "rebus"
+      ],
+      "answerPattern": "... .. .... .. .... ......"
+    },
+    {
+      "id": "qm-rebus-010",
+      "category": "Taal & literatuur",
+      "subcategory": "Spreekwoorden",
+      "type": "Rebus",
+      "difficulty": "Makkelijk",
+      "question": "Welk spreekwoord of welke uitdrukking zoeken we?",
+      "answer": "een kat in de zak kopen",
+      "alternatives": [],
+      "imageUrl": "images/qm-rebus-010.svg",
+      "verified": true,
+      "source": "QuizMind – gecontroleerde letterbewerking",
+      "explanation": "een → een + kat → kat + in de → in de + zak → zak + kopen → kopen",
+      "tags": [
+        "rebus"
+      ],
+      "answerPattern": "... ... .. .. ... ....."
     }
   ]
 }
