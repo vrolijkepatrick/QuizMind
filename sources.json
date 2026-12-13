@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "name": "De Grote Podcastlas – Kroegfeitjes",
+      "url": "https://www.grotepodcastlas.nl/generator",
+      "category": "Aardrijkskunde",
+      "role": "Inspiratie",
+      "note": "Verrassende landenweetjes; onafhankelijk controleren."
+    },
+    {
+      "name": "De Grote Podcastlas – Landen",
+      "url": "https://www.grotepodcastlas.nl/landen",
+      "category": "Aardrijkskunde",
+      "role": "Inspiratie",
+      "note": "Afleveringen per land."
+    },
+    {
+      "name": "Central Bank of Lesotho",
+      "url": "https://centralbank.org.ls/about-the-kingdom-of-lesotho/",
+      "category": "Aardrijkskunde",
+      "role": "Controle",
+      "note": "Landinformatie over Lesotho."
+    },
+    {
+      "name": "Comenius Universiteit Bratislava",
+      "url": "https://fns.uniba.sk/en/study/bachelor-studies/bachelor-study-programmes/study-programmes-in-english/bratislava-city/about-bratislava/",
+      "category": "Aardrijkskunde",
+      "role": "Controle",
+      "note": "Geografie van Bratislava."
+    },
+    {
+      "name": "Slovakia.travel",
+      "url": "https://slovakia.travel/en/bratislava-administrative-region",
+      "category": "Aardrijkskunde",
+      "role": "Controle",
+      "note": "Officiële toeristische informatie."
+    },
+    {
+      "name": "Regering van Nauru",
+      "url": "https://www.nauru.gov.nr/government-information-office/media-release/nauru-celebrates-50-years-of-phosphate-handover.aspx",
+      "category": "Aardrijkskunde",
+      "role": "Controle",
+      "note": "Geschiedenis van fosfaatwinning."
+    },
+    {
+      "name": "Autoridad del Canal de Panamá",
+      "url": "https://pancanal.com/en/history-of-the-panama-canal/",
+      "category": "Aardrijkskunde",
+      "role": "Controle",
+      "note": "Werking en geschiedenis van het kanaal."
+    },
+    {
+      "name": "The World Factbook (archiefspiegel)",
+      "url": "https://theworldfactbook.org/country/bolivia.html",
+      "category": "Aardrijkskunde",
+      "role": "Controle",
+      "note": "Historische landeninformatie; veranderlijke gegevens opnieuw controleren."
+    }
+  ]
+}
