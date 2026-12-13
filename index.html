@@ -3,4 +3,437 @@
 :root{--teal:#164b51;--cream:#fff0d1;--gold:#e5ad36;--red:#b84530}*{box-sizing:border-box}body{margin:0;color:var(--cream);font:16px system-ui,sans-serif;background:#123d42}button,input,select{font:inherit}button{cursor:pointer}header{text-align:center;padding:35px 16px 27px;background:repeating-conic-gradient(from -8deg at 50% 100%,#1d6468 0deg 12deg,#14474e 12deg 24deg);border-bottom:5px solid var(--gold)}.logo{display:inline-block;background:var(--red);border:7px dotted #ffe5a0;border-radius:44px;padding:12px 30px;box-shadow:0 0 24px #e5ad3677;color:var(--cream);font:bold italic clamp(40px,7vw,85px) Georgia;text-shadow:3px 4px #163b40}.tag{font-weight:bold;letter-spacing:2px;margin:15px 0 0}.layout{display:grid;grid-template-columns:220px 1fr;min-height:60vh}nav{background:#10373c;padding:22px 12px;border-right:2px solid var(--gold)}nav button{display:block;width:100%;text-align:left;background:none;color:var(--cream);border:0;border-radius:10px;padding:12px;margin:4px 0}nav button.active,nav button:hover{background:var(--gold);color:#163b40}main{padding:26px;max-width:1400px;width:100%;margin:auto}h2{font:italic bold 30px Georgia;text-align:center;margin:15px 0 22px} .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.tile{min-height:145px;border:5px dotted #ffe5a0;border-radius:20px;background:var(--red);color:var(--cream);box-shadow:0 5px 0 #092e32;padding:15px;font-weight:bold;font-size:19px}.tile:nth-child(2){background:#216369}.tile:nth-child(3){background:#94600d}.tile span{display:block;font-size:38px;margin-bottom:8px}.tile:hover,.cat:hover{filter:brightness(1.15);transform:translateY(-2px)}.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.cat{border:3px solid var(--gold);border-radius:14px;background:var(--cream);color:#173e43;padding:12px 5px;font-weight:bold}.cat span{display:block;font-size:28px;background:#1f5a60;color:var(--cream);border-radius:8px;margin:0 5px 8px;padding:8px}.cat:nth-child(3n+2) span{background:var(--red)}.cat:nth-child(3n) span{background:#a86a11}footer{text-align:center;background:var(--red);border-top:4px solid var(--gold);padding:16px;font:bold italic 20px Georgia}.panel{background:var(--cream);color:#173e43;padding:22px;border-radius:15px;border:3px solid var(--gold)}.panel label{display:block;margin:12px 0}.panel input,.panel select{max-width:100%;padding:9px;border:1px solid #9a8b70;border-radius:6px}.panel button{background:var(--teal);color:white;border:0;border-radius:8px;padding:10px 18px}.note{opacity:.85;font-size:14px}button:focus-visible{outline:3px solid #fff;outline-offset:3px}@media(max-width:850px){.layout{grid-template-columns:1fr}nav{display:flex;overflow:auto;gap:4px;border-right:0;border-bottom:1px solid var(--gold);padding:7px}nav button{width:auto;white-space:nowrap}main{padding:16px}.tiles,.cats{grid-template-columns:repeat(2,1fr)}.tile{font-size:16px;min-height:120px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body><header><div class="logo">QuizMind <span>?</span></div><p class="tag">DE SLIMME PUBQUIZGENERATOR</p></header><div class="layout"><nav id="nav" aria-label="Hoofdmenu"></nav><main id="main"></main></div><footer>QuizMind · Create · Play · Challenge</footer><script>
 const categories=[['🌍','Aardrijkskunde'],['🏛','Geschiedenis'],['🎬','Film & series'],['♫','Muziek'],['⚽','Sport'],['⚛','Wetenschap'],['🚗','Auto’s'],['★','Algemene kennis']];const pages=['Home','Quizgenerator','Vragenbank','Vragenlab','Mijn quizzen','Categorieën','Statistieken','Instellingen','Quiz spelen'];const nav=document.getElementById('nav'),main=document.getElementById('main');let selected='';let questions=[];try{questions=JSON.parse(localStorage.getItem('quizmind-questions')||'[]')}catch{};function el(tag,txt,cls){const e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e}function btn(txt,fn,cls){const b=el('button',txt,cls);b.onclick=fn;return b}function show(page){nav.replaceChildren();pages.forEach(p=>nav.append(btn(p,()=>{selected='';show(p)},p===page?'active':'')));main.replaceChildren();if(page==='Home'){let tiles=el('div','','tiles');[['▶','Nieuwe quiz maken','Quizgenerator'],['▤','Vragenbank bekijken','Vragenbank'],['✦','Vragenlab','Vragenlab'],['♟','Quiz spelen (live)','Quiz spelen']].forEach(([i,t,p])=>{let b=btn('',()=>show(p),'tile');b.append(el('span',i),document.createTextNode(t));tiles.append(b)});main.append(tiles,el('h2','★ Populaire categorieën ★'));renderCats();return}main.append(el('h2',page));if(page==='Categorieën'){renderCats();return}const panel=el('section','','panel');main.append(panel);if(page==='Vragenbank'){panel.append(el('p',selected?'Categorie: '+selected:'Opgeslagen vragen: '+questions.length));let list=questions.filter(q=>!selected||q.category===selected);if(!list.length)panel.append(el('p','Nog geen vragen in deze selectie. Voeg er een toe in het Vragenlab.'));list.forEach(q=>{panel.append(el('h3',q.question),el('p','Antwoord: '+q.answer),el('p','Bron: '+q.source))});panel.append(btn('Naar Vragenlab',()=>show('Vragenlab')))}else if(page==='Vragenlab'){panel.append(el('p','Voeg een zelf gecontroleerde vraag toe. Automatische generatie volgt later.'));const form=document.createElement('form');let fields={};[['question','Vraag'],['answer','Antwoord'],['source','Bron (URL of titel)']].forEach(([k,l])=>{let label=el('label',l+' '),input=document.createElement('input');input.required=true;label.append(input);form.append(label);fields[k]=input});let label=el('label','Categorie '),s=document.createElement('select');categories.forEach(([i,c])=>s.append(new Option(c,c)));label.append(s);form.append(label);let save=el('button','Vraag opslaan');save.type='submit';form.append(save);form.onsubmit=e=>{e.preventDefault();let q={category:s.value};Object.keys(fields).forEach(k=>q[k]=fields[k].value.trim());if(Object.keys(fields).some(k=>!q[k]))return;questions.push(q);try{localStorage.setItem('quizmind-questions',JSON.stringify(questions))}catch{questions.pop();alert('Opslaan mislukt');return}selected='';show('Vragenbank')};panel.append(form)}else if(page==='Statistieken'){panel.append(el('p','Aantal lokaal opgeslagen vragen: '+questions.length))}else if(page==='Quizgenerator'){panel.append(el('p','De generator wordt in de volgende bouwfase toegevoegd. We beginnen met een gecontroleerde vragenbank.'),btn('Vragen toevoegen',()=>show('Vragenlab')))}else{panel.append(el('p','Dit onderdeel is in ontwikkeling.'))}panel.append(el('p','Prototype · vragen worden alleen in deze browser bewaard.','note'))}function renderCats(){let grid=el('div','','cats');categories.forEach(([i,c])=>{let b=btn('',()=>{selected=c;show('Vragenbank')},'cat');b.append(el('span',i),document.createTextNode(c));grid.append(b)});main.append(grid)}show('Home');
-</script></body></html>
+</script></body></html><!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuizMind – De slimme pubquizgenerator</title>
+  <meta name="theme-color" content="#0f4c54">
+  <style>
+    :root{
+      --bg:#0d4147;
+      --bg-dark:#0a3036;
+      --teal:#0f5d66;
+      --teal-light:#18a4b0;
+      --cream:#fff1d2;
+      --gold:#e7aa31;
+      --gold-soft:#ffd674;
+      --red:#cb523a;
+      --red-dark:#992f24;
+      --mustard:#cf971c;
+      --card:#11535a;
+      --shadow:0 10px 26px rgba(0,0,0,.26);
+      --radius:22px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Georgia,"Trebuchet MS",system-ui,serif;
+      color:var(--cream);
+      background:
+      radial-gradient(circle at 50% -10%, rgba(255,214,116,.18), transparent 25%),
+      linear-gradient(180deg,#0c4a52 0%,#09343a 100%);
+      min-height:100vh;
+    }
+    .top-stage{
+      position:relative;
+      overflow:hidden;
+      background:
+        repeating-conic-gradient(from -10deg at 50% 100%, #13809a 0deg 12deg, #0b5d6e 12deg 24deg),
+        linear-gradient(180deg, #17798a 0%, #0e5966 50%, #0b4750 100%);
+      border-bottom:5px solid var(--gold);
+      box-shadow: inset 0 -12px 30px rgba(0,0,0,.2);
+    }
+    .curtain{
+      position:absolute;top:0;bottom:0;width:140px;pointer-events:none;
+      background:
+        linear-gradient(90deg, #6f1010 0%, #991e1d 16%, #7d1415 32%, #b72a27 48%, #7d1415 64%, #991e1d 80%, #651212 100%);
+      filter:drop-shadow(10px 0 8px rgba(0,0,0,.22));
+      z-index:1;
+    }
+    .curtain.left{left:0;border-right:4px solid rgba(255,222,152,.25)}
+    .curtain.right{right:0;transform:scaleX(-1);border-left:4px solid rgba(255,222,152,.25)}
+    .hero{
+      position:relative;
+      z-index:2;
+      max-width:1280px;
+      margin:0 auto;
+      padding:24px 20px 16px;
+      text-align:center;
+    }
+    .hero-props{
+      display:flex;justify-content:space-between;align-items:flex-end;gap:20px;
+      min-height:120px;margin-bottom:6px;
+    }
+    .prop-mic,.prop-buzzer,.prop-spotlight,.prop-ticket{display:flex;align-items:center;justify-content:center}
+    .prop-mic{font-size:86px;transform:rotate(-8deg)}
+    .prop-buzzer{font-size:74px;align-self:center}
+    .prop-spotlight{font-size:76px;transform:rotate(10deg)}
+    .prop-ticket{
+      align-self:center;font-family:"Trebuchet MS",sans-serif;font-weight:800;
+      color:#3e2313;background:#f6e2b5;border:3px solid #d6a35d;border-radius:14px;
+      padding:12px 16px;max-width:250px;line-height:1.25;box-shadow:var(--shadow);font-size:20px;
+    }
+    .stars{position:absolute;inset:0;pointer-events:none}
+    .stars span{position:absolute;color:#ffd777;font-size:36px;text-shadow:0 0 18px rgba(255,227,148,.5)}
+    .stars span:nth-child(1){left:17%;top:26%}
+    .stars span:nth-child(2){right:19%;top:22%}
+    .stars span:nth-child(3){left:28%;top:10%;font-size:26px}
+    .stars span:nth-child(4){right:32%;top:12%;font-size:26px}
+    .logo-wrap{display:flex;justify-content:center;align-items:center;flex-direction:column;margin-bottom:10px}
+    .logo{
+      position:relative;
+      display:inline-flex;align-items:center;gap:10px;
+      padding:18px 38px 18px 36px;
+      border-radius:52px;
+      color:var(--cream);
+      background:linear-gradient(180deg,#d95c43 0%, #bb422c 100%);
+      border:5px solid #f6d48a;
+      box-shadow: 0 0 0 7px rgba(254,214,115,.18), inset 0 -6px 12px rgba(0,0,0,.18), var(--shadow);
+      font-size:clamp(48px,8vw,92px);
+      font-weight:900;
+      font-style:italic;
+      letter-spacing:.5px;
+      text-shadow:3px 3px 0 rgba(0,0,0,.25);
+    }
+    .logo::before{
+      content:"";position:absolute;inset:8px;border-radius:40px;pointer-events:none;
+      border:6px dotted #ffe7a3;opacity:.95;
+    }
+    .question-badge{
+      width:74px;height:74px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+      background:linear-gradient(180deg,#db5b44,#a53124);border:5px solid #f8d58b;
+      color:#fff4d4;font-size:48px;line-height:1;margin-left:6px;box-shadow:inset 0 -5px 8px rgba(0,0,0,.18);
+    }
+    .tagline{
+      display:inline-block;margin-top:10px;padding:10px 22px;border-radius:999px;
+      background:rgba(10,41,46,.28);font-family:"Trebuchet MS",sans-serif;
+      font-weight:900;letter-spacing:1.4px;text-transform:uppercase;
+      border:2px solid rgba(245,208,118,.4);
+    }
+    .container{
+      max-width:1280px;margin:0 auto;padding:18px 18px 30px;
+      display:grid;grid-template-columns:260px 1fr;gap:22px;
+    }
+    .sidebar{
+      background:linear-gradient(180deg,#0b4650 0%,#08343b 100%);
+      border:4px solid #b7892a;border-radius:24px;padding:18px 14px 18px;box-shadow:var(--shadow);
+      position:sticky;top:16px;height:fit-content;
+    }
+    .side-title{font-size:42px;font-weight:900;font-style:italic;text-align:center;margin:8px 0 14px;color:#fff0d2;text-shadow:2px 2px 0 rgba(0,0,0,.25)}
+    .nav-btn{
+      width:100%;display:flex;align-items:center;gap:12px;
+      border:none;border-radius:16px;padding:13px 16px;margin:8px 0;color:var(--cream);
+      background:transparent;font-family:"Trebuchet MS",sans-serif;font-weight:800;font-size:18px;text-align:left;
+      transition:.2s ease;
+    }
+    .nav-btn:hover,.nav-btn.active{background:linear-gradient(180deg,#f2c53d 0%,#dbab26 100%);color:#312111;box-shadow:0 6px 14px rgba(0,0,0,.22)}
+    .main{min-width:0}
+    .action-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:18px}
+    .action-card{
+      border-radius:26px;padding:18px 16px;text-align:center;box-shadow:var(--shadow);
+      border:5px solid #f6d48a;position:relative;overflow:hidden;
+      background:#115862;
+    }
+    .action-card::before{content:"";position:absolute;inset:9px;border-radius:18px;border:4px dotted #ffe09f;pointer-events:none}
+    .action-card.red{background:linear-gradient(180deg,#c84c38,#a8392a)}
+    .action-card.teal{background:linear-gradient(180deg,#127f92,#0b5f6d)}
+    .action-card.gold{background:linear-gradient(180deg,#dda527,#bd8417)}
+    .action-card.coral{background:linear-gradient(180deg,#d96146,#bb422b)}
+    .action-icon{font-size:42px;display:block;margin-bottom:6px}
+    .action-title{font-size:20px;font-weight:900;margin-bottom:7px}
+    .action-sub{font-family:"Trebuchet MS",sans-serif;font-size:14px;opacity:.95;min-height:34px}
+    .panel{
+      background:linear-gradient(180deg,#0d4a52 0%,#093740 100%);
+      border:4px solid #b7892a;border-radius:28px;padding:18px;box-shadow:var(--shadow);margin-bottom:18px;
+    }
+    .ribbon{
+      display:inline-block;margin:0 auto 16px;padding:10px 28px;border-radius:999px;
+      background:linear-gradient(180deg,#c44631,#9f3224);color:#fff1d2;border:4px solid #efcb7a;
+      font-size:clamp(24px,4vw,44px);font-weight:900;font-style:italic;box-shadow:var(--shadow);
+    }
+    .center{text-align:center}
+    .cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .cat-card{
+      background:linear-gradient(180deg,#fff8eb 0%,#f8e7c4 100%);color:#26393e;border-radius:20px;border:4px solid #d9b469;
+      padding:0 0 12px;box-shadow:0 8px 18px rgba(0,0,0,.22);text-align:center;font-family:"Trebuchet MS",sans-serif;
+      overflow:hidden;
+    }
+    .cat-top{padding:11px 10px;font-size:28px;font-weight:900;color:#fff;display:flex;align-items:center;justify-content:center;min-height:62px}
+    .cat-card:nth-child(8n+1) .cat-top,.tag-a{background:linear-gradient(180deg,#1a8ea0,#0f6980)}
+    .cat-card:nth-child(8n+2) .cat-top,.tag-b{background:linear-gradient(180deg,#db5f4b,#b84431)}
+    .cat-card:nth-child(8n+3) .cat-top,.tag-c{background:linear-gradient(180deg,#e0aa29,#c48b18)}
+    .cat-card:nth-child(8n+4) .cat-top,.tag-d{background:linear-gradient(180deg,#1a8ea0,#0f6980)}
+    .cat-card:nth-child(8n+5) .cat-top,.tag-e{background:linear-gradient(180deg,#db5f4b,#b84431)}
+    .cat-card:nth-child(8n+6) .cat-top,.tag-f{background:linear-gradient(180deg,#e0aa29,#c48b18)}
+    .cat-card:nth-child(8n+7) .cat-top,.tag-g{background:linear-gradient(180deg,#1a8ea0,#0f6980)}
+    .cat-card:nth-child(8n) .cat-top,.tag-h{background:linear-gradient(180deg,#db5f4b,#b84431)}
+    .cat-name{padding:12px 12px 4px;font-size:20px;font-weight:800;line-height:1.15}
+    .cat-meta{color:#695235;font-size:13px}
+    .intro{
+      display:grid;grid-template-columns:1.3fr .9fr;gap:18px;align-items:stretch;
+    }
+    .showcase{
+      background:linear-gradient(180deg,rgba(255,223,162,.18),rgba(255,223,162,.07));
+      border:3px solid rgba(241,197,95,.34);border-radius:24px;padding:18px;
+    }
+    .showcase p,.copy,.small{font-family:"Trebuchet MS",sans-serif}
+    .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+    .button{
+      border:none;border-radius:999px;padding:14px 24px;font-family:"Trebuchet MS",sans-serif;font-weight:900;font-size:16px;
+      background:linear-gradient(180deg,#f2c53d,#d9a41f);color:#2e200f;box-shadow:0 7px 14px rgba(0,0,0,.18)
+    }
+    .button.alt{background:linear-gradient(180deg,#d85b43,#b53f2d);color:#fff3d6}
+    .stats-box{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .stat{background:rgba(255,255,255,.08);border:2px solid rgba(255,211,127,.22);border-radius:18px;padding:14px;text-align:center}
+    .stat strong{display:block;font-size:28px;margin-bottom:6px}
+    .list{display:grid;gap:12px}
+    .question-item{background:rgba(255,255,255,.08);border-radius:16px;padding:14px;border:2px solid rgba(255,208,116,.16)}
+    .question-item h4{margin:0 0 8px;font-size:18px;color:#fff1d2}
+    .pill{display:inline-block;padding:6px 12px;border-radius:999px;margin:0 8px 8px 0;color:#2e200f;background:#f2c53d;font-family:"Trebuchet MS",sans-serif;font-weight:800;font-size:13px}
+    .form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .field{display:grid;gap:8px}
+    .field.full{grid-column:1/-1}
+    label{font-family:"Trebuchet MS",sans-serif;font-weight:800}
+    input, select, textarea{
+      width:100%;border:none;border-radius:14px;padding:14px 16px;background:#fff8eb;color:#1b2a2f;font-family:"Trebuchet MS",sans-serif;
+      box-shadow: inset 0 0 0 2px #d8b26c;
+    }
+    textarea{min-height:110px;resize:vertical}
+    .footer-marquee{
+      max-width:1280px;margin:0 auto 28px;padding:0 18px;
+    }
+    .footer-sign{
+      display:block;text-align:center;padding:18px 22px;border-radius:999px;background:linear-gradient(180deg,#c44731,#9e3222);
+      border:5px solid #f7d588;color:#fff4d8;font-size:clamp(22px,3vw,42px);font-weight:900;font-style:italic;
+      box-shadow:var(--shadow);letter-spacing:1px
+    }
+    @media (max-width: 1100px){
+      .container{grid-template-columns:1fr}
+      .sidebar{position:static}
+      .action-grid,.cat-grid{grid-template-columns:repeat(2,1fr)}
+      .intro{grid-template-columns:1fr}
+      .hero-props{min-height:unset}
+    }
+    @media (max-width: 760px){
+      .curtain{display:none}
+      .logo{padding:16px 22px;font-size:clamp(40px,12vw,58px)}
+      .question-badge{width:58px;height:58px;font-size:38px}
+      .hero-props{display:grid;grid-template-columns:1fr 1fr;gap:10px;justify-items:center}
+      .prop-ticket{grid-column:1/-1;max-width:none;font-size:18px}
+      .action-grid,.cat-grid,.form-grid,.stats-box{grid-template-columns:1fr}
+      .side-title{font-size:34px}
+      .nav-btn{font-size:17px}
+      .ribbon{font-size:28px}
+      .cat-name{font-size:18px}
+    }
+  </style>
+</head>
+<body>
+  <header class="top-stage">
+    <div class="curtain left"></div>
+    <div class="curtain right"></div>
+    <div class="stars"><span>✦</span><span>✦</span><span>✦</span><span>✦</span></div>
+    <div class="hero">
+      <div class="hero-props">
+        <div class="prop-mic" aria-hidden="true">🎙️</div>
+        <div class="prop-buzzer" aria-hidden="true">🔴</div>
+        <div class="logo-wrap">
+          <div class="logo">QuizMind <span class="question-badge">?</span></div>
+          <div class="tagline">DE SLIMME PUBQUIZ GENERATOR</div>
+        </div>
+        <div class="prop-ticket">✓ Quizzen maken<br>✓ Duizenden vragen<br>✓ Eigen categorieën<br>✓ Voor live of thuis</div>
+        <div class="prop-spotlight" aria-hidden="true">💡</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <div class="side-title">QuizMind</div>
+      <button class="nav-btn active" data-page="home">🏠 Home</button>
+      <button class="nav-btn" data-page="generator">▶️ Quizgenerator</button>
+      <button class="nav-btn" data-page="bank">📚 Vragenbank</button>
+      <button class="nav-btn" data-page="lab">💡 Vragenlab</button>
+      <button class="nav-btn" data-page="saved">🗂 Mijn quizzen</button>
+      <button class="nav-btn" data-page="categories">🎯 Categorieën</button>
+      <button class="nav-btn" data-page="stats">📊 Statistieken</button>
+      <button class="nav-btn" data-page="settings">⚙️ Instellingen</button>
+      <button class="nav-btn" data-page="live">👥 Quiz spelen</button>
+    </aside>
+
+    <main class="main" id="app"></main>
+  </div>
+
+  <div class="footer-marquee">
+    <div class="footer-sign">QuizMind · Create · Play · Challenge</div>
+  </div>
+
+  <script>
+    const categories = [
+      {icon:'🌍', name:'Aardrijkskunde'},
+      {icon:'🏛️', name:'Geschiedenis'},
+      {icon:'🎬', name:'Film & series'},
+      {icon:'🎵', name:'Muziek'},
+      {icon:'⚽', name:'Sport'},
+      {icon:'⚛️', name:'Wetenschap'},
+      {icon:'🚗', name:'Auto’s'},
+      {icon:'👑', name:'Algemene kennis'}
+    ];
+
+    const defaultQuestions = [
+      {
+        category:'Aardrijkskunde', difficulty:'Gemiddeld',
+        question:'Welk land is volledig omringd door Zuid-Afrika?',
+        answer:'Lesotho', source:'De Grote Podcastlas'
+      },
+      {
+        category:'Film & series', difficulty:'Makkelijk',
+        question:'Welke film van Christopher Nolan speelt zich af in een wereld van dromen binnen dromen?',
+        answer:'Inception', source:'Eigen vragenbank'
+      },
+      {
+        category:'Muziek', difficulty:'Makkelijk',
+        question:'Welke Britse band scoorde hits met zowel “Bohemian Rhapsody” als “Don’t Stop Me Now”?',
+        answer:'Queen', source:'Eigen vragenbank'
+      }
+    ];
+
+    let questions = [];
+    try {
+      questions = JSON.parse(localStorage.getItem('quizmind-questions') || 'null') || defaultQuestions;
+    } catch(e){ questions = defaultQuestions; }
+    persist();
+
+    const app = document.getElementById('app');
+    const navButtons = [...document.querySelectorAll('.nav-btn')];
+    let currentPage = 'home';
+
+    function persist(){
+      localStorage.setItem('quizmind-questions', JSON.stringify(questions));
+    }
+
+    function catGrid(){
+      return `<div class="cat-grid">${categories.map((c,i)=>`
+        <div class="cat-card">
+          <div class="cat-top">${c.icon}</div>
+          <div class="cat-name">${c.name}</div>
+          <div class="cat-meta">${questions.filter(q=>q.category===c.name).length} vragen</div>
+        </div>`).join('')}</div>`;
+    }
+
+    function actionGrid(){
+      return `<section class="action-grid">
+        <article class="action-card red"><div class="action-icon">🎬</div><div class="action-title">Nieuwe quiz maken</div><div class="action-sub">Start meteen een nieuwe quizavond met jouw eigen rondes.</div></article>
+        <article class="action-card teal"><div class="action-icon">📚</div><div class="action-title">Vragenbank bekijken</div><div class="action-sub">Bekijk, filter en beheer alle opgeslagen quizvragen.</div></article>
+        <article class="action-card gold"><div class="action-icon">💡</div><div class="action-title">Vragenlab</div><div class="action-sub">Maak nieuwe vragen en sla antwoord + bron direct op.</div></article>
+        <article class="action-card coral"><div class="action-icon">👥</div><div class="action-title">Quiz spelen (live)</div><div class="action-sub">Gebruik QuizMind straks live op het grote scherm.</div></article>
+      </section>`;
+    }
+
+    function homePage(){
+      return `
+        ${actionGrid()}
+        <section class="panel intro">
+          <div class="showcase">
+            <div class="ribbon">Welkom bij QuizMind</div>
+            <p class="copy">De slimme pubquizgenerator met een warme retro game show-uitstraling. Hier bouwen we stap voor stap aan jouw eigen quizmachine: van losse weetjes en bronnen tot complete quizavonden.</p>
+            <p class="copy">De basis staat live. Nu draait het om twee dingen: <strong>mooie presentatie</strong> en <strong>een sterke vragenbank</strong>.</p>
+            <div class="cta-row">
+              <button class="button" onclick="goTo('lab')">Ga naar Vragenlab</button>
+              <button class="button alt" onclick="goTo('bank')">Open Vragenbank</button>
+            </div>
+          </div>
+          <div class="showcase">
+            <div class="ribbon" style="font-size:28px">Stand van zaken</div>
+            <div class="stats-box">
+              <div class="stat"><strong>${questions.length}</strong> Vragen</div>
+              <div class="stat"><strong>${categories.length}</strong> Categorieën</div>
+              <div class="stat"><strong>1</strong> Live homepage</div>
+              <div class="stat"><strong>0.2</strong> Huidige versie</div>
+            </div>
+          </div>
+        </section>
+        <section class="panel center">
+          <div class="ribbon">Populaire categorieën</div>
+          ${catGrid()}
+        </section>`;
+    }
+
+    function bankPage(){
+      return `<section class="panel"><div class="ribbon">Vragenbank</div>
+      <p class="small">Hier staan de vragen die nu lokaal in jouw browser zijn opgeslagen.</p>
+      <div class="list">
+      ${questions.map((q,idx)=>`<article class="question-item">
+        <div><span class="pill">${q.category}</span><span class="pill">${q.difficulty}</span></div>
+        <h4>${q.question}</h4>
+        <div class="small"><strong>Antwoord:</strong> ${q.answer}</div>
+        <div class="small"><strong>Bron:</strong> ${q.source || '—'}</div>
+      </article>`).join('')}
+      </div></section>`;
+    }
+
+    function labPage(){
+      return `<section class="panel"><div class="ribbon">Vragenlab</div>
+      <p class="small">Voeg hier nieuwe quizvragen toe. Ze worden voorlopig opgeslagen in de browser op dit apparaat.</p>
+      <form id="questionForm" class="form-grid">
+        <div class="field"><label for="category">Categorie</label><select id="category" required>${categories.map(c=>`<option>${c.name}</option>`).join('')}</select></div>
+        <div class="field"><label for="difficulty">Moeilijkheid</label><select id="difficulty" required><option>Makkelijk</option><option selected>Gemiddeld</option><option>Moeilijk</option></select></div>
+        <div class="field full"><label for="question">Vraag</label><textarea id="question" required placeholder="Bijvoorbeeld: Welk land is volledig omringd door Zuid-Afrika?"></textarea></div>
+        <div class="field full"><label for="answer">Antwoord</label><input id="answer" required placeholder="Bijvoorbeeld: Lesotho"></div>
+        <div class="field full"><label for="source">Bron / notitie</label><input id="source" placeholder="Bijvoorbeeld: De Grote Podcastlas"></div>
+        <div class="field full"><button class="button" type="submit">Vraag opslaan</button></div>
+      </form></section>`;
+    }
+
+    function categoriesPage(){
+      return `<section class="panel center"><div class="ribbon">Categorieën</div>${catGrid()}</section>`;
+    }
+
+    function placeholderPage(title, text){
+      return `<section class="panel"><div class="ribbon">${title}</div><div class="showcase"><p class="copy">${text}</p></div></section>`;
+    }
+
+    function render(){
+      navButtons.forEach(btn=>btn.classList.toggle('active', btn.dataset.page===currentPage));
+      if(currentPage==='home') app.innerHTML = homePage();
+      if(currentPage==='generator') app.innerHTML = placeholderPage('Quizgenerator','Hier komt straks de echte quizgenerator waarmee je rondes, aantallen vragen en moeilijkheid kiest.');
+      if(currentPage==='bank') app.innerHTML = bankPage();
+      if(currentPage==='lab') app.innerHTML = labPage();
+      if(currentPage==='saved') app.innerHTML = placeholderPage('Mijn quizzen','Hier bewaren we straks complete quizsets, thema-avonden en conceptquizzen.');
+      if(currentPage==='categories') app.innerHTML = categoriesPage();
+      if(currentPage==='stats') app.innerHTML = placeholderPage('Statistieken',`Op termijn tonen we hier aantallen vragen per categorie, favoriete rondes en meest gebruikte vraagtypes. Nu zitten er ${questions.length} vragen in jouw lokale opslag.`);
+      if(currentPage==='settings') app.innerHTML = placeholderPage('Instellingen','Hier komen later voorkeuren zoals thema, taal, exportopties en presentatie-instellingen.');
+      if(currentPage==='live') app.innerHTML = placeholderPage('Quiz spelen (live)','Dit onderdeel wordt later het presentatiescherm voor een echte quizavond.');
+
+      const form = document.getElementById('questionForm');
+      if(form){
+        form.addEventListener('submit', e=>{
+          e.preventDefault();
+          const newQuestion = {
+            category: document.getElementById('category').value,
+            difficulty: document.getElementById('difficulty').value,
+            question: document.getElementById('question').value.trim(),
+            answer: document.getElementById('answer').value.trim(),
+            source: document.getElementById('source').value.trim()
+          };
+          questions.unshift(newQuestion);
+          persist();
+          currentPage = 'bank';
+          render();
+          window.scrollTo({top:0,behavior:'smooth'});
+        });
+      }
+    }
+
+    function goTo(page){ currentPage = page; render(); }
+    window.goTo = goTo;
+
+    navButtons.forEach(btn=>btn.addEventListener('click', ()=>{ currentPage = btn.dataset.page; render(); }));
+
+    render();
+  </script>
+</body>
+</html>
