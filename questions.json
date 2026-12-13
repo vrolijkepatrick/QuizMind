@@ -6145,7 +6145,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? ENDNEDLAR",
+      "question": "Welk land zoeken we? ENDNEDLAR \nAntwoordpatroon: .........",
       "answer": "Nederland",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6154,7 +6154,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........."
     },
     {
       "id": "qm-a-00002",
@@ -6162,7 +6163,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? UGOLTAPR",
+      "question": "Welk land zoeken we? UGOLTAPR \nAntwoordpatroon: ........",
       "answer": "Portugal",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6171,7 +6172,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00003",
@@ -6179,7 +6181,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? SJAEPN",
+      "question": "Welk land zoeken we? SJAEPN \nAntwoordpatroon: ......",
       "answer": "Spanje",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6188,7 +6190,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00004",
@@ -6196,7 +6199,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? KRFRAIKNJ",
+      "question": "Welk land zoeken we? KRFRAIKNJ \nAntwoordpatroon: .........",
       "answer": "Frankrijk",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6205,7 +6208,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........."
     },
     {
       "id": "qm-a-00005",
@@ -6213,7 +6217,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? DASDIULTN",
+      "question": "Welk land zoeken we? DASDIULTN \nAntwoordpatroon: .........",
       "answer": "Duitsland",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6222,7 +6226,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........."
     },
     {
       "id": "qm-a-00006",
@@ -6230,7 +6235,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? NRADEKEMNE",
+      "question": "Welk land zoeken we? NRADEKEMNE \nAntwoordpatroon: ..........",
       "answer": "Denemarken",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6239,7 +6244,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".........."
     },
     {
       "id": "qm-a-00007",
@@ -6247,7 +6253,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? ZEWDEN",
+      "question": "Welk land zoeken we? ZEWDEN \nAntwoordpatroon: ......",
       "answer": "Zweden",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6256,7 +6262,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00008",
@@ -6264,7 +6271,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? OENGROWNE",
+      "question": "Welk land zoeken we? OENGROWNE \nAntwoordpatroon: .........",
       "answer": "Noorwegen",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6273,7 +6280,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........."
     },
     {
       "id": "qm-a-00009",
@@ -6281,7 +6289,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? NNAIDLF",
+      "question": "Welk land zoeken we? NNAIDLF \nAntwoordpatroon: .......",
       "answer": "Finland",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6290,7 +6298,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00010",
@@ -6298,7 +6307,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? DNAILSJ",
+      "question": "Welk land zoeken we? DNAILSJ \nAntwoordpatroon: .......",
       "answer": "IJsland",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6307,7 +6316,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00011",
@@ -6315,7 +6325,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? TLAIEI",
+      "question": "Welk land zoeken we? TLAIEI \nAntwoordpatroon: ......",
       "answer": "Italië",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6324,7 +6334,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00012",
@@ -6332,7 +6343,7 @@
       "subcategory": "Landen",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welk land zoeken we? INDAREKELNG",
+      "question": "Welk land zoeken we? INDAREKELNG \nAntwoordpatroon: ...........",
       "answer": "Griekenland",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6341,7 +6352,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..........."
     },
     {
       "id": "qm-a-00013",
@@ -6349,7 +6361,7 @@
       "subcategory": "Landen",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk land zoeken we? PLOEN",
+      "question": "Welk land zoeken we? PLOEN \nAntwoordpatroon: .....",
       "answer": "Polen",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6358,7 +6370,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00014",
@@ -6366,7 +6379,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? EMNEEROI",
+      "question": "Welk land zoeken we? EMNEEROI \nAntwoordpatroon: ........",
       "answer": "Roemenië",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6375,7 +6388,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00015",
@@ -6383,7 +6397,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? BLNEAIA",
+      "question": "Welk land zoeken we? BLNEAIA \nAntwoordpatroon: .......",
       "answer": "Albanië",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6392,7 +6406,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00016",
@@ -6400,7 +6415,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? SOVEEILN",
+      "question": "Welk land zoeken we? SOVEEILN \nAntwoordpatroon: ........",
       "answer": "Slovenië",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6409,7 +6424,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00017",
@@ -6417,7 +6433,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? ETROIKA",
+      "question": "Welk land zoeken we? ETROIKA \nAntwoordpatroon: .......",
       "answer": "Kroatië",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6426,7 +6442,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00018",
@@ -6434,7 +6451,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? MKROKOA",
+      "question": "Welk land zoeken we? MKROKOA \nAntwoordpatroon: .......",
       "answer": "Marokko",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6443,7 +6460,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00019",
@@ -6451,7 +6469,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? ETGEPY",
+      "question": "Welk land zoeken we? ETGEPY \nAntwoordpatroon: ......",
       "answer": "Egypte",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6460,7 +6478,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00020",
@@ -6468,7 +6487,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? UTESIEN",
+      "question": "Welk land zoeken we? UTESIEN \nAntwoordpatroon: .......",
       "answer": "Tunesië",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6477,7 +6496,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00021",
@@ -6485,7 +6505,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? ELEGSNA",
+      "question": "Welk land zoeken we? ELEGSNA \nAntwoordpatroon: .......",
       "answer": "Senegal",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6494,7 +6514,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00022",
@@ -6502,7 +6523,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? AEERONMK",
+      "question": "Welk land zoeken we? AEERONMK \nAntwoordpatroon: ........",
       "answer": "Kameroen",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6511,7 +6532,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00023",
@@ -6519,7 +6541,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? GOLANA",
+      "question": "Welk land zoeken we? GOLANA \nAntwoordpatroon: ......",
       "answer": "Angola",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6528,7 +6550,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00024",
@@ -6536,7 +6559,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? ENIIAMB",
+      "question": "Welk land zoeken we? ENIIAMB \nAntwoordpatroon: .......",
       "answer": "Namibië",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6545,7 +6568,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00025",
@@ -6553,7 +6577,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? TNBAASWO",
+      "question": "Welk land zoeken we? TNBAASWO \nAntwoordpatroon: ........",
       "answer": "Botswana",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6562,7 +6586,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00026",
@@ -6570,7 +6595,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? NERAIITEGN",
+      "question": "Welk land zoeken we? NERAIITEGN \nAntwoordpatroon: ..........",
       "answer": "Argentinië",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6579,7 +6604,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".........."
     },
     {
       "id": "qm-a-00027",
@@ -6587,7 +6613,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? UUUAYRG",
+      "question": "Welk land zoeken we? UUUAYRG \nAntwoordpatroon: .......",
       "answer": "Uruguay",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6596,7 +6622,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00028",
@@ -6604,7 +6631,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? AGAUPYAR",
+      "question": "Welk land zoeken we? AGAUPYAR \nAntwoordpatroon: ........",
       "answer": "Paraguay",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6613,7 +6640,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00029",
@@ -6621,7 +6649,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? LMOBOIAC",
+      "question": "Welk land zoeken we? LMOBOIAC \nAntwoordpatroon: ........",
       "answer": "Colombia",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6630,7 +6658,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00030",
@@ -6638,7 +6667,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? RDUOAEC",
+      "question": "Welk land zoeken we? RDUOAEC \nAntwoordpatroon: .......",
       "answer": "Ecuador",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6647,7 +6676,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00031",
@@ -6655,7 +6685,7 @@
       "subcategory": "Landen",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk land zoeken we? RUEP",
+      "question": "Welk land zoeken we? RUEP \nAntwoordpatroon: ....",
       "answer": "Peru",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6664,7 +6694,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...."
     },
     {
       "id": "qm-a-00032",
@@ -6672,7 +6703,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? BLOIVAI",
+      "question": "Welk land zoeken we? BLOIVAI \nAntwoordpatroon: .......",
       "answer": "Bolivia",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6681,7 +6712,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00033",
@@ -6689,7 +6721,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? AAACDN",
+      "question": "Welk land zoeken we? AAACDN \nAntwoordpatroon: ......",
       "answer": "Canada",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6698,7 +6730,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00034",
@@ -6706,7 +6739,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? MCEIXO",
+      "question": "Welk land zoeken we? MCEIXO \nAntwoordpatroon: ......",
       "answer": "Mexico",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6715,7 +6748,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00035",
@@ -6723,7 +6757,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? AGMAUELAT",
+      "question": "Welk land zoeken we? AGMAUELAT \nAntwoordpatroon: .........",
       "answer": "Guatemala",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6732,7 +6766,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........."
     },
     {
       "id": "qm-a-00036",
@@ -6740,7 +6775,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? ORAUSNDH",
+      "question": "Welk land zoeken we? ORAUSNDH \nAntwoordpatroon: ........",
       "answer": "Honduras",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6749,7 +6784,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00037",
@@ -6757,7 +6793,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? APMAAN",
+      "question": "Welk land zoeken we? APMAAN \nAntwoordpatroon: ......",
       "answer": "Panama",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6766,7 +6802,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00038",
@@ -6774,7 +6811,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? AAMAICJ",
+      "question": "Welk land zoeken we? AAMAICJ \nAntwoordpatroon: .......",
       "answer": "Jamaica",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6783,7 +6820,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00039",
@@ -6791,7 +6829,7 @@
       "subcategory": "Landen",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk land zoeken we? NAJAP",
+      "question": "Welk land zoeken we? NAJAP \nAntwoordpatroon: .....",
       "answer": "Japan",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6800,7 +6838,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00040",
@@ -6808,7 +6847,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? AHNALITD",
+      "question": "Welk land zoeken we? AHNALITD \nAntwoordpatroon: ........",
       "answer": "Thailand",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6817,7 +6856,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00041",
@@ -6825,7 +6865,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? MNATEIV",
+      "question": "Welk land zoeken we? MNATEIV \nAntwoordpatroon: .......",
       "answer": "Vietnam",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6834,7 +6874,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00042",
@@ -6842,7 +6883,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? MJCBDAOA",
+      "question": "Welk land zoeken we? MJCBDAOA \nAntwoordpatroon: ........",
       "answer": "Cambodja",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6851,7 +6892,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00043",
@@ -6859,7 +6901,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? MLAEISIE",
+      "question": "Welk land zoeken we? MLAEISIE \nAntwoordpatroon: ........",
       "answer": "Maleisië",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6868,7 +6910,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00044",
@@ -6876,7 +6919,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? EDOINEINS",
+      "question": "Welk land zoeken we? EDOINEINS \nAntwoordpatroon: .........",
       "answer": "Indonesië",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6885,7 +6928,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........."
     },
     {
       "id": "qm-a-00045",
@@ -6893,7 +6937,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? STALRUEAI",
+      "question": "Welk land zoeken we? STALRUEAI \nAntwoordpatroon: .........",
       "answer": "Australië",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6902,7 +6946,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........."
     },
     {
       "id": "qm-a-00046",
@@ -6910,7 +6955,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? NGOLIOEM",
+      "question": "Welk land zoeken we? NGOLIOEM \nAntwoordpatroon: ........",
       "answer": "Mongolië",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6919,7 +6964,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00047",
@@ -6927,7 +6973,7 @@
       "subcategory": "Landen",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk land zoeken we? NAPEL",
+      "question": "Welk land zoeken we? NAPEL \nAntwoordpatroon: .....",
       "answer": "Nepal",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6936,7 +6982,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00048",
@@ -6944,7 +6991,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? NTHBAU",
+      "question": "Welk land zoeken we? NTHBAU \nAntwoordpatroon: ......",
       "answer": "Bhutan",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6953,7 +7000,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00049",
@@ -6961,7 +7009,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? PIKSAANT",
+      "question": "Welk land zoeken we? PIKSAANT \nAntwoordpatroon: ........",
       "answer": "Pakistan",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6970,7 +7018,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00050",
@@ -6978,7 +7027,7 @@
       "subcategory": "Landen",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk land zoeken we? AANZHCASTK",
+      "question": "Welk land zoeken we? AANZHCASTK \nAntwoordpatroon: ..........",
       "answer": "Kazachstan",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -6987,7 +7036,8 @@
       "tags": [
         "Landen",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".........."
     },
     {
       "id": "qm-a-00051",
@@ -6995,7 +7045,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? MMAERDTAS",
+      "question": "Welke hoofdstad zoeken we? MMAERDTAS \nAntwoordpatroon: .........",
       "answer": "Amsterdam",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7004,7 +7054,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........."
     },
     {
       "id": "qm-a-00052",
@@ -7012,7 +7063,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? JSPIRA",
+      "question": "Welke hoofdstad zoeken we? JSPIRA \nAntwoordpatroon: ......",
       "answer": "Parijs",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7021,7 +7072,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00053",
@@ -7029,7 +7081,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? OEDLNN",
+      "question": "Welke hoofdstad zoeken we? OEDLNN \nAntwoordpatroon: ......",
       "answer": "Londen",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7038,7 +7090,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00054",
@@ -7046,7 +7099,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? BRENIJL",
+      "question": "Welke hoofdstad zoeken we? BRENIJL \nAntwoordpatroon: .......",
       "answer": "Berlijn",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7055,7 +7108,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00055",
@@ -7063,7 +7117,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? MIDRDA",
+      "question": "Welke hoofdstad zoeken we? MIDRDA \nAntwoordpatroon: ......",
       "answer": "Madrid",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7072,7 +7126,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00056",
@@ -7080,7 +7135,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? SNOILSAB",
+      "question": "Welke hoofdstad zoeken we? SNOILSAB \nAntwoordpatroon: ........",
       "answer": "Lissabon",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7089,7 +7144,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00057",
@@ -7097,7 +7153,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? RMEO",
+      "question": "Welke hoofdstad zoeken we? RMEO \nAntwoordpatroon: ....",
       "answer": "Rome",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7106,7 +7162,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...."
     },
     {
       "id": "qm-a-00058",
@@ -7114,7 +7171,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? HEATNE",
+      "question": "Welke hoofdstad zoeken we? HEATNE \nAntwoordpatroon: ......",
       "answer": "Athene",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7123,7 +7180,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00059",
@@ -7131,7 +7189,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? OLSO",
+      "question": "Welke hoofdstad zoeken we? OLSO \nAntwoordpatroon: ....",
       "answer": "Oslo",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7140,7 +7198,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...."
     },
     {
       "id": "qm-a-00060",
@@ -7148,7 +7207,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? SKMOTCHLO",
+      "question": "Welke hoofdstad zoeken we? SKMOTCHLO \nAntwoordpatroon: .........",
       "answer": "Stockholm",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7157,7 +7216,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........."
     },
     {
       "id": "qm-a-00061",
@@ -7165,7 +7225,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? INLSKEHI",
+      "question": "Welke hoofdstad zoeken we? INLSKEHI \nAntwoordpatroon: ........",
       "answer": "Helsinki",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7174,7 +7234,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00062",
@@ -7182,7 +7243,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? AENHOGNKPE",
+      "question": "Welke hoofdstad zoeken we? AENHOGNKPE \nAntwoordpatroon: ..........",
       "answer": "Kopenhagen",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7191,7 +7252,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".........."
     },
     {
       "id": "qm-a-00063",
@@ -7199,7 +7261,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? AHAUSRCW",
+      "question": "Welke hoofdstad zoeken we? AHAUSRCW \nAntwoordpatroon: ........",
       "answer": "Warschau",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7208,7 +7270,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00064",
@@ -7216,7 +7279,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? RGPAA",
+      "question": "Welke hoofdstad zoeken we? RGPAA \nAntwoordpatroon: .....",
       "answer": "Praag",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7225,7 +7288,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00065",
@@ -7233,7 +7297,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? SPDTOEEAB",
+      "question": "Welke hoofdstad zoeken we? SPDTOEEAB \nAntwoordpatroon: .........",
       "answer": "Boedapest",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7242,7 +7306,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........."
     },
     {
       "id": "qm-a-00066",
@@ -7250,7 +7315,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? ENWNE",
+      "question": "Welke hoofdstad zoeken we? ENWNE \nAntwoordpatroon: .....",
       "answer": "Wenen",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7259,7 +7324,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00067",
@@ -7267,7 +7333,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? ZGBAER",
+      "question": "Welke hoofdstad zoeken we? ZGBAER \nAntwoordpatroon: ......",
       "answer": "Zagreb",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7276,7 +7342,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00068",
@@ -7284,7 +7351,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? JEROVASA",
+      "question": "Welke hoofdstad zoeken we? JEROVASA \nAntwoordpatroon: ........",
       "answer": "Sarajevo",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7293,7 +7360,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00069",
@@ -7301,7 +7369,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? TNRAAI",
+      "question": "Welke hoofdstad zoeken we? TNRAAI \nAntwoordpatroon: ......",
       "answer": "Tirana",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7310,7 +7378,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00070",
@@ -7318,7 +7387,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? UNDBLI",
+      "question": "Welke hoofdstad zoeken we? UNDBLI \nAntwoordpatroon: ......",
       "answer": "Dublin",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7327,7 +7396,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00071",
@@ -7335,7 +7405,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? AATWTO",
+      "question": "Welke hoofdstad zoeken we? AATWTO \nAntwoordpatroon: ......",
       "answer": "Ottawa",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7344,7 +7414,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00072",
@@ -7352,7 +7423,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? ISARIABL",
+      "question": "Welke hoofdstad zoeken we? ISARIABL \nAntwoordpatroon: ........",
       "answer": "Brasilia",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7361,7 +7432,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00073",
@@ -7369,7 +7441,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? MALI",
+      "question": "Welke hoofdstad zoeken we? MALI \nAntwoordpatroon: ....",
       "answer": "Lima",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7378,7 +7450,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...."
     },
     {
       "id": "qm-a-00074",
@@ -7386,7 +7459,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? OGOTAB",
+      "question": "Welke hoofdstad zoeken we? OGOTAB \nAntwoordpatroon: ......",
       "answer": "Bogotá",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7395,7 +7468,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00075",
@@ -7403,7 +7477,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? IOQUT",
+      "question": "Welke hoofdstad zoeken we? IOQUT \nAntwoordpatroon: .....",
       "answer": "Quito",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7412,7 +7486,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00076",
@@ -7420,7 +7495,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? SCRUE",
+      "question": "Welke hoofdstad zoeken we? SCRUE \nAntwoordpatroon: .....",
       "answer": "Sucre",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7429,7 +7504,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00077",
@@ -7437,7 +7513,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? DTNVOEIEOM",
+      "question": "Welke hoofdstad zoeken we? DTNVOEIEOM \nAntwoordpatroon: ..........",
       "answer": "Montevideo",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7446,7 +7522,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".........."
     },
     {
       "id": "qm-a-00078",
@@ -7454,7 +7531,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? SUNIONAC",
+      "question": "Welke hoofdstad zoeken we? SUNIONAC \nAntwoordpatroon: ........",
       "answer": "Asunción",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7463,7 +7540,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00079",
@@ -7471,7 +7549,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? CIRAO",
+      "question": "Welke hoofdstad zoeken we? CIRAO \nAntwoordpatroon: .....",
       "answer": "Caïro",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7480,7 +7558,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00080",
@@ -7488,7 +7567,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? IIBAORN",
+      "question": "Welke hoofdstad zoeken we? IIBAORN \nAntwoordpatroon: .......",
       "answer": "Nairobi",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7497,7 +7576,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00081",
@@ -7505,7 +7585,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? RKADA",
+      "question": "Welke hoofdstad zoeken we? RKADA \nAntwoordpatroon: .....",
       "answer": "Dakar",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7514,7 +7594,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00082",
@@ -7522,7 +7603,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? CRACA",
+      "question": "Welke hoofdstad zoeken we? CRACA \nAntwoordpatroon: .....",
       "answer": "Accra",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7531,7 +7612,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00083",
@@ -7539,7 +7621,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? LNADAU",
+      "question": "Welke hoofdstad zoeken we? LNADAU \nAntwoordpatroon: ......",
       "answer": "Luanda",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7548,7 +7630,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00084",
@@ -7556,7 +7639,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? WDHINEKO",
+      "question": "Welke hoofdstad zoeken we? WDHINEKO \nAntwoordpatroon: ........",
       "answer": "Windhoek",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7565,7 +7648,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00085",
@@ -7573,7 +7657,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? GBNEROAO",
+      "question": "Welke hoofdstad zoeken we? GBNEROAO \nAntwoordpatroon: ........",
       "answer": "Gaborone",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7582,7 +7666,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00086",
@@ -7590,7 +7675,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? KOTOI",
+      "question": "Welke hoofdstad zoeken we? KOTOI \nAntwoordpatroon: .....",
       "answer": "Tokio",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7599,7 +7684,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00087",
@@ -7607,7 +7693,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? OELES",
+      "question": "Welke hoofdstad zoeken we? OELES \nAntwoordpatroon: .....",
       "answer": "Seoel",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7616,7 +7702,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00088",
@@ -7624,7 +7711,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? AOKNGBK",
+      "question": "Welke hoofdstad zoeken we? AOKNGBK \nAntwoordpatroon: .......",
       "answer": "Bangkok",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7633,7 +7720,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00089",
@@ -7641,7 +7729,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? ANIHO",
+      "question": "Welke hoofdstad zoeken we? ANIHO \nAntwoordpatroon: .....",
       "answer": "Hanoi",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7650,7 +7738,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00090",
@@ -7658,7 +7747,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? MNLAILA",
+      "question": "Welke hoofdstad zoeken we? MNLAILA \nAntwoordpatroon: .......",
       "answer": "Manilla",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7667,7 +7756,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00091",
@@ -7675,7 +7765,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? BRAEACRN",
+      "question": "Welke hoofdstad zoeken we? BRAEACRN \nAntwoordpatroon: ........",
       "answer": "Canberra",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7684,7 +7774,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00092",
@@ -7692,7 +7783,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? WNOGNTIELL",
+      "question": "Welke hoofdstad zoeken we? WNOGNTIELL \nAntwoordpatroon: ..........",
       "answer": "Wellington",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7701,7 +7792,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".........."
     },
     {
       "id": "qm-a-00093",
@@ -7709,7 +7801,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? AARANK",
+      "question": "Welke hoofdstad zoeken we? AARANK \nAntwoordpatroon: ......",
       "answer": "Ankara",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7718,7 +7810,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00094",
@@ -7726,7 +7819,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? ILISTIB",
+      "question": "Welke hoofdstad zoeken we? ILISTIB \nAntwoordpatroon: .......",
       "answer": "Tbilisi",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7735,7 +7828,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00095",
@@ -7743,7 +7837,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? VERANJE",
+      "question": "Welke hoofdstad zoeken we? VERANJE \nAntwoordpatroon: .......",
       "answer": "Jerevan",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7752,7 +7846,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00096",
@@ -7760,7 +7855,7 @@
       "subcategory": "Hoofdsteden",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke hoofdstad zoeken we? TASAAN",
+      "question": "Welke hoofdstad zoeken we? TASAAN \nAntwoordpatroon: ......",
       "answer": "Astana",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7769,7 +7864,8 @@
       "tags": [
         "Hoofdsteden",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00097",
@@ -7777,7 +7873,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? RPAIDTTB",
+      "question": "Welke acteur of actrice zoeken we? RPAIDTTB \nAntwoordpatroon: .... ....",
       "answer": "Brad Pitt",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7786,7 +7882,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ...."
     },
     {
       "id": "qm-a-00098",
@@ -7794,7 +7891,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? MOANTKSH",
+      "question": "Welke acteur of actrice zoeken we? MOANTKSH \nAntwoordpatroon: ... .....",
       "answer": "Tom Hanks",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7803,7 +7900,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "... ....."
     },
     {
       "id": "qm-a-00099",
@@ -7811,7 +7909,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? RBRNRTDEIOOE",
+      "question": "Welke acteur of actrice zoeken we? RBRNRTDEIOOE \nAntwoordpatroon: ...... .. ....",
       "answer": "Robert De Niro",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7820,7 +7918,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... .. ...."
     },
     {
       "id": "qm-a-00100",
@@ -7828,7 +7927,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? ALPCNIOA",
+      "question": "Welke acteur of actrice zoeken we? ALPCNIOA \nAntwoordpatroon: .. ......",
       "answer": "Al Pacino",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7837,7 +7936,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".. ......"
     },
     {
       "id": "qm-a-00101",
@@ -7845,7 +7945,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? MTSPLEREERY",
+      "question": "Welke acteur of actrice zoeken we? MTSPLEREERY \nAntwoordpatroon: ..... ......",
       "answer": "Meryl Streep",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7854,7 +7954,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ......"
     },
     {
       "id": "qm-a-00102",
@@ -7862,7 +7963,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? UIOBRELRASTJ",
+      "question": "Welke acteur of actrice zoeken we? UIOBRELRASTJ \nAntwoordpatroon: ..... .......",
       "answer": "Julia Roberts",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7871,7 +7972,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ......."
     },
     {
       "id": "qm-a-00103",
@@ -7879,7 +7981,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? IKONMCELINAD",
+      "question": "Welke acteur of actrice zoeken we? IKONMCELINAD \nAntwoordpatroon: ...... ......",
       "answer": "Nicole Kidman",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7888,7 +7990,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ......"
     },
     {
       "id": "qm-a-00104",
@@ -7896,7 +7999,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? OMISCRUTE",
+      "question": "Welke acteur of actrice zoeken we? OMISCRUTE \nAntwoordpatroon: ... ......",
       "answer": "Tom Cruise",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7905,7 +8008,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "... ......"
     },
     {
       "id": "qm-a-00105",
@@ -7913,7 +8017,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? LINAETHSNNGEZOWD",
+      "question": "Welke acteur of actrice zoeken we? LINAETHSNNGEZOWD \nAntwoordpatroon: ...... ..........",
       "answer": "Denzel Washington",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7922,7 +8026,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... .........."
     },
     {
       "id": "qm-a-00106",
@@ -7930,7 +8035,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? LCJMAOASUKNLES",
+      "question": "Welke acteur of actrice zoeken we? LCJMAOASUKNLES \nAntwoordpatroon: ...... . .......",
       "answer": "Samuel L Jackson",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7939,7 +8044,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... . ......."
     },
     {
       "id": "qm-a-00107",
@@ -7947,7 +8053,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? ROMAMENRFNEAG",
+      "question": "Welke acteur of actrice zoeken we? ROMAMENRFNEAG \nAntwoordpatroon: ...... .......",
       "answer": "Morgan Freeman",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7956,7 +8062,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ......."
     },
     {
       "id": "qm-a-00108",
@@ -7964,7 +8071,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? PEKCNYVAISE",
+      "question": "Welke acteur of actrice zoeken we? PEKCNYVAISE \nAntwoordpatroon: ..... ......",
       "answer": "Kevin Spacey",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7973,7 +8080,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ......"
     },
     {
       "id": "qm-a-00109",
@@ -7981,7 +8089,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? ALHRICEITSNAB",
+      "question": "Welke acteur of actrice zoeken we? ALHRICEITSNAB \nAntwoordpatroon: ......... ....",
       "answer": "Christian Bale",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -7990,7 +8098,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......... ...."
     },
     {
       "id": "qm-a-00110",
@@ -7998,7 +8107,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? OTMMATAND",
+      "question": "Welke acteur of actrice zoeken we? OTMMATAND \nAntwoordpatroon: .... .....",
       "answer": "Matt Damon",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8007,7 +8116,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ....."
     },
     {
       "id": "qm-a-00111",
@@ -8015,7 +8125,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? BFNFLEAKCE",
+      "question": "Welke acteur of actrice zoeken we? BFNFLEAKCE \nAntwoordpatroon: ... .......",
       "answer": "Ben Affleck",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8024,7 +8134,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "... ......."
     },
     {
       "id": "qm-a-00112",
@@ -8032,7 +8143,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? IDICARDPOEROANLO",
+      "question": "Welke acteur of actrice zoeken we? IDICARDPOEROANLO \nAntwoordpatroon: ........ ........",
       "answer": "Leonardo DiCaprio",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8041,7 +8152,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........ ........"
     },
     {
       "id": "qm-a-00113",
@@ -8049,7 +8161,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? AWEIENSKTTL",
+      "question": "Welke acteur of actrice zoeken we? AWEIENSKTTL \nAntwoordpatroon: .... .......",
       "answer": "Kate Winslet",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8058,7 +8170,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ......."
     },
     {
       "id": "qm-a-00114",
@@ -8066,7 +8179,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? CTBTAHLCNTAEE",
+      "question": "Welke acteur of actrice zoeken we? CTBTAHLCNTAEE \nAntwoordpatroon: .... .........",
       "answer": "Cate Blanchett",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8075,7 +8188,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ........."
     },
     {
       "id": "qm-a-00115",
@@ -8083,7 +8197,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? TAEOESNMM",
+      "question": "Welke acteur of actrice zoeken we? TAEOESNMM \nAntwoordpatroon: .... .....",
       "answer": "Emma Stone",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8092,7 +8206,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ....."
     },
     {
       "id": "qm-a-00116",
@@ -8100,7 +8215,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? JECASTLOAORSNNSTH",
+      "question": "Welke acteur of actrice zoeken we? JECASTLOAORSNNSTH \nAntwoordpatroon: ........ .........",
       "answer": "Scarlett Johansson",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8109,7 +8224,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........ ........."
     },
     {
       "id": "qm-a-00117",
@@ -8117,7 +8233,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? ATAANHHWAENY",
+      "question": "Welke acteur of actrice zoeken we? ATAANHHWAENY \nAntwoordpatroon: .... ........",
       "answer": "Anne Hathaway",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8126,7 +8242,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ........"
     },
     {
       "id": "qm-a-00118",
@@ -8134,7 +8251,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? UGHANKAHMJC",
+      "question": "Welke acteur of actrice zoeken we? UGHANKAHMJC \nAntwoordpatroon: .... .......",
       "answer": "Hugh Jackman",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8143,7 +8260,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ......."
     },
     {
       "id": "qm-a-00119",
@@ -8151,7 +8269,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? ILSHWTMLI",
+      "question": "Welke acteur of actrice zoeken we? ILSHWTMLI \nAntwoordpatroon: .... .....",
       "answer": "Will Smith",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8160,7 +8278,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ....."
     },
     {
       "id": "qm-a-00120",
@@ -8168,7 +8287,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? OCEGRYNOGLOEE",
+      "question": "Welke acteur of actrice zoeken we? OCEGRYNOGLOEE \nAntwoordpatroon: ...... .......",
       "answer": "George Clooney",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8177,7 +8296,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ......."
     },
     {
       "id": "qm-a-00121",
@@ -8185,7 +8305,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? OIJSCACKNLHON",
+      "question": "Welke acteur of actrice zoeken we? OIJSCACKNLHON \nAntwoordpatroon: .... .........",
       "answer": "Jack Nicholson",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8194,7 +8314,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ........."
     },
     {
       "id": "qm-a-00122",
@@ -8202,7 +8323,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? OHAYTINNNKHPOS",
+      "question": "Welke acteur of actrice zoeken we? OHAYTINNNKHPOS \nAntwoordpatroon: ....... .......",
       "answer": "Anthony Hopkins",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8211,7 +8332,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....... ......."
     },
     {
       "id": "qm-a-00123",
@@ -8219,7 +8341,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? DYNLOMARAG",
+      "question": "Welke acteur of actrice zoeken we? DYNLOMARAG \nAntwoordpatroon: .... ......",
       "answer": "Gary Oldman",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8228,7 +8350,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ......"
     },
     {
       "id": "qm-a-00124",
@@ -8236,7 +8359,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? ANYEENOCRSN",
+      "question": "Welke acteur of actrice zoeken we? ANYEENOCRSN \nAntwoordpatroon: .... .......",
       "answer": "Sean Connery",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8245,7 +8368,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ......."
     },
     {
       "id": "qm-a-00125",
@@ -8253,7 +8377,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? GINRACIELDA",
+      "question": "Welke acteur of actrice zoeken we? GINRACIELDA \nAntwoordpatroon: ...... .....",
       "answer": "Daniel Craig",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8262,7 +8386,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ....."
     },
     {
       "id": "qm-a-00126",
@@ -8270,7 +8395,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? KEASEVUNERE",
+      "question": "Welke acteur of actrice zoeken we? KEASEVUNERE \nAntwoordpatroon: ..... ......",
       "answer": "Keanu Reeves",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8279,7 +8404,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ......"
     },
     {
       "id": "qm-a-00127",
@@ -8287,7 +8413,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? JNYDHNEPPO",
+      "question": "Welke acteur of actrice zoeken we? JNYDHNEPPO \nAntwoordpatroon: ...... ....",
       "answer": "Johnny Depp",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8296,7 +8422,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ...."
     },
     {
       "id": "qm-a-00128",
@@ -8304,7 +8431,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? SNBIAWILLIOMR",
+      "question": "Welke acteur of actrice zoeken we? SNBIAWILLIOMR \nAntwoordpatroon: ..... ........",
       "answer": "Robin Williams",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8313,7 +8440,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ........"
     },
     {
       "id": "qm-a-00129",
@@ -8321,7 +8449,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? SEMUECEIBVTS",
+      "question": "Welke acteur of actrice zoeken we? SEMUECEIBVTS \nAntwoordpatroon: ..... .......",
       "answer": "Steve Buscemi",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8330,7 +8458,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ......."
     },
     {
       "id": "qm-a-00130",
@@ -8338,7 +8467,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? LENATUTCCSIY",
+      "question": "Welke acteur of actrice zoeken we? LENATUTCCSIY \nAntwoordpatroon: ....... .....",
       "answer": "Stanley Tucci",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8347,7 +8476,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....... ....."
     },
     {
       "id": "qm-a-00131",
@@ -8355,7 +8485,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? RNOURRUOHTTJ",
+      "question": "Welke acteur of actrice zoeken we? RNOURRUOHTTJ \nAntwoordpatroon: .... ........",
       "answer": "John Turturro",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8364,7 +8494,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ........"
     },
     {
       "id": "qm-a-00132",
@@ -8372,7 +8503,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? ARCAFMSOCMRDENDN",
+      "question": "Welke acteur of actrice zoeken we? ARCAFMSOCMRDENDN \nAntwoordpatroon: ....... .........",
       "answer": "Frances McDormand",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8381,7 +8512,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....... ........."
     },
     {
       "id": "qm-a-00133",
@@ -8389,7 +8521,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? JALEIONUMERNO",
+      "question": "Welke acteur of actrice zoeken we? JALEIONUMERNO \nAntwoordpatroon: ........ .....",
       "answer": "Julianne Moore",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8398,7 +8530,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........ ....."
     },
     {
       "id": "qm-a-00134",
@@ -8406,7 +8539,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? LFELEFIRICFPHMEE",
+      "question": "Welke acteur of actrice zoeken we? LFELEFIRICFPHMEE \nAntwoordpatroon: ........ ........",
       "answer": "Michelle Pfeiffer",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8415,7 +8548,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........ ........"
     },
     {
       "id": "qm-a-00135",
@@ -8423,7 +8557,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? LSAKRNOLDCABU",
+      "question": "Welke acteur of actrice zoeken we? LSAKRNOLDCABU \nAntwoordpatroon: ...... .......",
       "answer": "Sandra Bullock",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8432,7 +8566,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ......."
     },
     {
       "id": "qm-a-00136",
@@ -8440,7 +8575,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? RRHORFODSNIA",
+      "question": "Welke acteur of actrice zoeken we? RRHORFODSNIA \nAntwoordpatroon: ........ ....",
       "answer": "Harrison Ford",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8449,7 +8584,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........ ...."
     },
     {
       "id": "qm-a-00137",
@@ -8457,7 +8593,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? CTNOOSTEALIDW",
+      "question": "Welke acteur of actrice zoeken we? CTNOOSTEALIDW \nAntwoordpatroon: ..... ........",
       "answer": "Clint Eastwood",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8466,7 +8602,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ........"
     },
     {
       "id": "qm-a-00138",
@@ -8474,7 +8611,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? IHCAMDLUSLGAEO",
+      "question": "Welke acteur of actrice zoeken we? IHCAMDLUSLGAEO \nAntwoordpatroon: ....... .......",
       "answer": "Michael Douglas",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8483,7 +8620,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....... ......."
     },
     {
       "id": "qm-a-00139",
@@ -8491,7 +8629,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? DRODFERRBORET",
+      "question": "Welke acteur of actrice zoeken we? DRODFERRBORET \nAntwoordpatroon: ...... .......",
       "answer": "Robert Redford",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8500,7 +8638,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ......."
     },
     {
       "id": "qm-a-00140",
@@ -8508,7 +8647,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? IVAAUCERETHOCNN",
+      "question": "Welke acteur of actrice zoeken we? IVAAUCERETHOCNN \nAntwoordpatroon: ...... ... ......",
       "answer": "Carice van Houten",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8517,7 +8656,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ... ......"
     },
     {
       "id": "qm-a-00141",
@@ -8525,7 +8665,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? AMRKSRFNLEAM",
+      "question": "Welke acteur of actrice zoeken we? AMRKSRFNLEAM \nAntwoordpatroon: ..... .......",
       "answer": "Frank Lammers",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8534,7 +8674,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ......."
     },
     {
       "id": "qm-a-00142",
@@ -8542,7 +8683,7 @@
       "subcategory": "Acteurs en actrices",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke acteur of actrice zoeken we? KEBPEORAIRM",
+      "question": "Welke acteur of actrice zoeken we? KEBPEORAIRM \nAntwoordpatroon: ...... .....",
       "answer": "Pierre Bokma",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8551,7 +8692,8 @@
       "tags": [
         "Acteurs en actrices",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ....."
     },
     {
       "id": "qm-a-00143",
@@ -8559,7 +8701,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? ADBWIOVEID",
+      "question": "Welke artiest of band zoeken we? ADBWIOVEID \nAntwoordpatroon: ..... .....",
       "answer": "David Bowie",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8568,7 +8710,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ....."
     },
     {
       "id": "qm-a-00144",
@@ -8576,7 +8719,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? OONJTNLEH",
+      "question": "Welke artiest of band zoeken we? OONJTNLEH \nAntwoordpatroon: ..... ....",
       "answer": "Elton John",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8585,7 +8728,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ...."
     },
     {
       "id": "qm-a-00145",
@@ -8593,7 +8737,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? BJLLOIYLE",
+      "question": "Welke artiest of band zoeken we? BJLLOIYLE \nAntwoordpatroon: ..... ....",
       "answer": "Billy Joel",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8602,7 +8746,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ...."
     },
     {
       "id": "qm-a-00146",
@@ -8610,7 +8755,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? IGUSBCSNTEPNERER",
+      "question": "Welke artiest of band zoeken we? IGUSBCSNTEPNERER \nAntwoordpatroon: ..... ...........",
       "answer": "Bruce Springsteen",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8619,7 +8764,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ..........."
     },
     {
       "id": "qm-a-00147",
@@ -8627,7 +8773,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? EHMCCAJSIAKLNO",
+      "question": "Welke artiest of band zoeken we? EHMCCAJSIAKLNO \nAntwoordpatroon: ....... .......",
       "answer": "Michael Jackson",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8636,7 +8782,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....... ......."
     },
     {
       "id": "qm-a-00148",
@@ -8644,7 +8791,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? TEHONUOIHTWSYN",
+      "question": "Welke artiest of band zoeken we? TEHONUOIHTWSYN \nAntwoordpatroon: ....... .......",
       "answer": "Whitney Houston",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8653,7 +8800,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....... ......."
     },
     {
       "id": "qm-a-00149",
@@ -8661,7 +8809,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? IAETURNTNR",
+      "question": "Welke artiest of band zoeken we? IAETURNTNR \nAntwoordpatroon: .... ......",
       "answer": "Tina Turner",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8670,7 +8818,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ......"
     },
     {
       "id": "qm-a-00150",
@@ -8678,7 +8827,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? SWNRIOVEETED",
+      "question": "Welke artiest of band zoeken we? SWNRIOVEETED \nAntwoordpatroon: ...... ......",
       "answer": "Stevie Wonder",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8687,7 +8836,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ......"
     },
     {
       "id": "qm-a-00151",
@@ -8695,7 +8845,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? LOLLCPSINIH",
+      "question": "Welke artiest of band zoeken we? LOLLCPSINIH \nAntwoordpatroon: .... .......",
       "answer": "Phil Collins",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8704,7 +8854,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ......."
     },
     {
       "id": "qm-a-00152",
@@ -8712,7 +8863,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? RRGBEILTEAPE",
+      "question": "Welke artiest of band zoeken we? RRGBEILTEAPE \nAntwoordpatroon: ..... .......",
       "answer": "Peter Gabriel",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8721,7 +8872,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ......."
     },
     {
       "id": "qm-a-00153",
@@ -8729,7 +8881,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? YEERRMDFIUDERC",
+      "question": "Welke artiest of band zoeken we? YEERRMDFIUDERC \nAntwoordpatroon: ....... .......",
       "answer": "Freddie Mercury",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8738,7 +8890,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....... ......."
     },
     {
       "id": "qm-a-00154",
@@ -8746,7 +8899,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? GOMECRHEGIALE",
+      "question": "Welke artiest of band zoeken we? GOMECRHEGIALE \nAntwoordpatroon: ...... .......",
       "answer": "George Michael",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8755,7 +8908,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ......."
     },
     {
       "id": "qm-a-00155",
@@ -8763,7 +8917,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? PCYNMLURACATE",
+      "question": "Welke artiest of band zoeken we? PCYNMLURACATE \nAntwoordpatroon: .... .........",
       "answer": "Paul McCartney",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8772,7 +8926,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ........."
     },
     {
       "id": "qm-a-00156",
@@ -8780,7 +8935,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? JONLNNNEHO",
+      "question": "Welke artiest of band zoeken we? JONLNNNEHO \nAntwoordpatroon: .... ......",
       "answer": "John Lennon",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8789,7 +8944,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ......"
     },
     {
       "id": "qm-a-00157",
@@ -8797,7 +8953,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? KMIGACRGEJ",
+      "question": "Welke artiest of band zoeken we? KMIGACRGEJ \nAntwoordpatroon: .... ......",
       "answer": "Mick Jagger",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8806,7 +8962,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ......"
     },
     {
       "id": "qm-a-00158",
@@ -8814,7 +8971,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? EIOCTNAPLRC",
+      "question": "Welke artiest of band zoeken we? EIOCTNAPLRC \nAntwoordpatroon: .... .......",
       "answer": "Eric Clapton",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8823,7 +8980,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ......."
     },
     {
       "id": "qm-a-00159",
@@ -8831,7 +8989,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? GSTIN",
+      "question": "Welke artiest of band zoeken we? GSTIN \nAntwoordpatroon: .....",
       "answer": "Sting",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8840,7 +8998,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00160",
@@ -8848,7 +9007,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? ANNAMOD",
+      "question": "Welke artiest of band zoeken we? ANNAMOD \nAntwoordpatroon: .......",
       "answer": "Madonna",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8857,7 +9016,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00161",
@@ -8865,7 +9025,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? CIRNPE",
+      "question": "Welke artiest of band zoeken we? CIRNPE \nAntwoordpatroon: ......",
       "answer": "Prince",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8874,7 +9034,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00162",
@@ -8882,7 +9043,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? ELDAE",
+      "question": "Welke artiest of band zoeken we? ELDAE \nAntwoordpatroon: .....",
       "answer": "Adele",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8891,7 +9052,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00163",
@@ -8899,7 +9061,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? ENOCBYE",
+      "question": "Welke artiest of band zoeken we? ENOCBYE \nAntwoordpatroon: .......",
       "answer": "Beyoncé",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8908,7 +9070,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00164",
@@ -8916,7 +9079,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? NNIAAHR",
+      "question": "Welke artiest of band zoeken we? NNIAAHR \nAntwoordpatroon: .......",
       "answer": "Rihanna",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8925,7 +9088,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00165",
@@ -8933,7 +9097,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? AGGAYLAD",
+      "question": "Welke artiest of band zoeken we? AGGAYLAD \nAntwoordpatroon: .... ....",
       "answer": "Lady Gaga",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8942,7 +9106,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ...."
     },
     {
       "id": "qm-a-00166",
@@ -8950,7 +9115,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? MAUBRRNSO",
+      "question": "Welke artiest of band zoeken we? MAUBRRNSO \nAntwoordpatroon: ..... ....",
       "answer": "Bruno Mars",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8959,7 +9124,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ...."
     },
     {
       "id": "qm-a-00167",
@@ -8967,7 +9133,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? TOYRAISFTLW",
+      "question": "Welke artiest of band zoeken we? TOYRAISFTLW \nAntwoordpatroon: ...... .....",
       "answer": "Taylor Swift",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8976,7 +9142,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ....."
     },
     {
       "id": "qm-a-00168",
@@ -8984,7 +9151,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? QEUEN",
+      "question": "Welke artiest of band zoeken we? QEUEN \nAntwoordpatroon: .....",
       "answer": "Queen",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -8993,7 +9160,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00169",
@@ -9001,7 +9169,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? ILMLECTAA",
+      "question": "Welke artiest of band zoeken we? ILMLECTAA \nAntwoordpatroon: .........",
       "answer": "Metallica",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9010,7 +9178,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........."
     },
     {
       "id": "qm-a-00170",
@@ -9018,7 +9187,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? INVNRAA",
+      "question": "Welke artiest of band zoeken we? INVNRAA \nAntwoordpatroon: .......",
       "answer": "Nirvana",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9027,7 +9196,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00171",
@@ -9035,7 +9205,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? DHAEIDROA",
+      "question": "Welke artiest of band zoeken we? DHAEIDROA \nAntwoordpatroon: .........",
       "answer": "Radiohead",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9044,7 +9214,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........."
     },
     {
       "id": "qm-a-00172",
@@ -9052,7 +9223,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? OLAYCLDP",
+      "question": "Welke artiest of band zoeken we? OLAYCLDP \nAntwoordpatroon: ........",
       "answer": "Coldplay",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9061,7 +9232,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00173",
@@ -9069,7 +9241,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? SRISATDEITR",
+      "question": "Welke artiest of band zoeken we? SRISATDEITR \nAntwoordpatroon: .... .......",
       "answer": "Dire Straits",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9078,7 +9250,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ......."
     },
     {
       "id": "qm-a-00174",
@@ -9086,7 +9259,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? OHEMEDEDPEC",
+      "question": "Welke artiest of band zoeken we? OHEMEDEDPEC \nAntwoordpatroon: ....... ....",
       "answer": "Depeche Mode",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9095,7 +9268,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....... ...."
     },
     {
       "id": "qm-a-00175",
@@ -9103,7 +9277,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? ETESTHBAEL",
+      "question": "Welke artiest of band zoeken we? ETESTHBAEL \nAntwoordpatroon: ... .......",
       "answer": "The Beatles",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9112,7 +9286,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "... ......."
     },
     {
       "id": "qm-a-00176",
@@ -9120,7 +9295,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? SORNGEISLOHNTETL",
+      "question": "Welke artiest of band zoeken we? SORNGEISLOHNTETL \nAntwoordpatroon: ... ....... ......",
       "answer": "The Rolling Stones",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9129,7 +9304,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "... ....... ......"
     },
     {
       "id": "qm-a-00177",
@@ -9137,7 +9313,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? HPLCIEOET",
+      "question": "Welke artiest of band zoeken we? HPLCIEOET \nAntwoordpatroon: ... ......",
       "answer": "The Police",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9146,7 +9322,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "... ......"
     },
     {
       "id": "qm-a-00178",
@@ -9154,7 +9331,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? LEEACOWTOFMD",
+      "question": "Welke artiest of band zoeken we? LEEACOWTOFMD \nAntwoordpatroon: ......... ...",
       "answer": "Fleetwood Mac",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9163,7 +9340,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......... ..."
     },
     {
       "id": "qm-a-00179",
@@ -9171,7 +9349,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? NJOVBIO",
+      "question": "Welke artiest of band zoeken we? NJOVBIO \nAntwoordpatroon: ... ....",
       "answer": "Bon Jovi",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9180,7 +9358,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "... ...."
     },
     {
       "id": "qm-a-00180",
@@ -9188,7 +9367,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? EEPELDPRUP",
+      "question": "Welke artiest of band zoeken we? EEPELDPRUP \nAntwoordpatroon: .... ......",
       "answer": "Deep Purple",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9197,7 +9376,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ......"
     },
     {
       "id": "qm-a-00181",
@@ -9205,7 +9385,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? DLLEPEZPEIN",
+      "question": "Welke artiest of band zoeken we? DLLEPEZPEIN \nAntwoordpatroon: ... ........",
       "answer": "Led Zeppelin",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9214,7 +9394,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "... ........"
     },
     {
       "id": "qm-a-00182",
@@ -9222,7 +9403,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? ONILFKPYD",
+      "question": "Welke artiest of band zoeken we? ONILFKPYD \nAntwoordpatroon: .... .....",
       "answer": "Pink Floyd",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9231,7 +9412,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ....."
     },
     {
       "id": "qm-a-00183",
@@ -9239,7 +9421,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? BABA",
+      "question": "Welke artiest of band zoeken we? BABA \nAntwoordpatroon: ....",
       "answer": "ABBA",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9248,7 +9430,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...."
     },
     {
       "id": "qm-a-00184",
@@ -9256,7 +9439,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? RARIIWHNEATFENDD",
+      "question": "Welke artiest of band zoeken we? RARIIWHNEATFENDD \nAntwoordpatroon: ..... .... ... ....",
       "answer": "Earth Wind and Fire",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9265,7 +9448,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... .... ... ...."
     },
     {
       "id": "qm-a-00185",
@@ -9273,7 +9457,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? CTBSKBREYSAETO",
+      "question": "Welke artiest of band zoeken we? CTBSKBREYSAETO \nAntwoordpatroon: .......... ....",
       "answer": "Backstreet Boys",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9282,7 +9466,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".......... ...."
     },
     {
       "id": "qm-a-00186",
@@ -9290,7 +9475,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? ISELSGRCIP",
+      "question": "Welke artiest of band zoeken we? ISELSGRCIP \nAntwoordpatroon: ..... .....",
       "answer": "Spice Girls",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9299,7 +9484,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ....."
     },
     {
       "id": "qm-a-00187",
@@ -9307,7 +9493,7 @@
       "subcategory": "Artiesten en bands",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke artiest of band zoeken we? EPYDIMRLS",
+      "question": "Welke artiest of band zoeken we? EPYDIMRLS \nAntwoordpatroon: ...... ...",
       "answer": "Simply Red",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9316,7 +9502,8 @@
       "tags": [
         "Artiesten en bands",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ..."
     },
     {
       "id": "qm-a-00188",
@@ -9324,7 +9511,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? VLKEANGWSO",
+      "question": "Welk automerk zoeken we? VLKEANGWSO \nAntwoordpatroon: ..........",
       "answer": "Volkswagen",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9333,7 +9520,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".........."
     },
     {
       "id": "qm-a-00189",
@@ -9341,7 +9529,7 @@
       "subcategory": "Automerken",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? MREEEBDZSNCE",
+      "question": "Welk automerk zoeken we? MREEEBDZSNCE \nAntwoordpatroon: ........ ....",
       "answer": "Mercedes Benz",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9350,7 +9538,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........ ...."
     },
     {
       "id": "qm-a-00190",
@@ -9358,7 +9547,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? WMB",
+      "question": "Welk automerk zoeken we? WMB \nAntwoordpatroon: ...",
       "answer": "BMW",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9367,7 +9556,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..."
     },
     {
       "id": "qm-a-00191",
@@ -9375,7 +9565,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? ADIU",
+      "question": "Welk automerk zoeken we? ADIU \nAntwoordpatroon: ....",
       "answer": "Audi",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9384,7 +9574,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...."
     },
     {
       "id": "qm-a-00192",
@@ -9392,7 +9583,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? COEHRSP",
+      "question": "Welk automerk zoeken we? COEHRSP \nAntwoordpatroon: .......",
       "answer": "Porsche",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9401,7 +9592,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00193",
@@ -9409,7 +9601,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? RRERAFI",
+      "question": "Welk automerk zoeken we? RRERAFI \nAntwoordpatroon: .......",
       "answer": "Ferrari",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9418,7 +9610,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00194",
@@ -9426,7 +9619,7 @@
       "subcategory": "Automerken",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? OIGNIHLABRM",
+      "question": "Welk automerk zoeken we? OIGNIHLABRM \nAntwoordpatroon: ...........",
       "answer": "Lamborghini",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9435,7 +9628,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..........."
     },
     {
       "id": "qm-a-00195",
@@ -9443,7 +9637,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? AIRAMSET",
+      "question": "Welk automerk zoeken we? AIRAMSET \nAntwoordpatroon: ........",
       "answer": "Maserati",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9452,7 +9646,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00196",
@@ -9460,7 +9655,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? AERLFAMOO",
+      "question": "Welk automerk zoeken we? AERLFAMOO \nAntwoordpatroon: .... .....",
       "answer": "Alfa Romeo",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9469,7 +9664,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ....."
     },
     {
       "id": "qm-a-00197",
@@ -9477,7 +9673,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? NCAIAL",
+      "question": "Welk automerk zoeken we? NCAIAL \nAntwoordpatroon: ......",
       "answer": "Lancia",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9486,7 +9682,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00198",
@@ -9494,7 +9691,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? TFIA",
+      "question": "Welk automerk zoeken we? TFIA \nAntwoordpatroon: ....",
       "answer": "Fiat",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9503,7 +9700,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...."
     },
     {
       "id": "qm-a-00199",
@@ -9511,7 +9709,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? ALENURT",
+      "question": "Welk automerk zoeken we? ALENURT \nAntwoordpatroon: .......",
       "answer": "Renault",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9520,7 +9718,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00200",
@@ -9528,7 +9727,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? EPOUGET",
+      "question": "Welk automerk zoeken we? EPOUGET \nAntwoordpatroon: .......",
       "answer": "Peugeot",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9537,7 +9736,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00201",
@@ -9545,7 +9745,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? CTIONRE",
+      "question": "Welk automerk zoeken we? CTIONRE \nAntwoordpatroon: .......",
       "answer": "Citroën",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9554,7 +9754,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00202",
@@ -9562,7 +9763,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? TUGIBTA",
+      "question": "Welk automerk zoeken we? TUGIBTA \nAntwoordpatroon: .......",
       "answer": "Bugatti",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9571,7 +9772,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00203",
@@ -9579,7 +9781,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? PELO",
+      "question": "Welk automerk zoeken we? PELO \nAntwoordpatroon: ....",
       "answer": "Opel",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9588,7 +9790,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...."
     },
     {
       "id": "qm-a-00204",
@@ -9596,7 +9799,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? ORDF",
+      "question": "Welk automerk zoeken we? ORDF \nAntwoordpatroon: ....",
       "answer": "Ford",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9605,7 +9808,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...."
     },
     {
       "id": "qm-a-00205",
@@ -9613,7 +9817,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? ROELCVTHE",
+      "question": "Welk automerk zoeken we? ROELCVTHE \nAntwoordpatroon: .........",
       "answer": "Chevrolet",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9622,7 +9826,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........."
     },
     {
       "id": "qm-a-00206",
@@ -9630,7 +9835,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? ADLCIACL",
+      "question": "Welk automerk zoeken we? ADLCIACL \nAntwoordpatroon: ........",
       "answer": "Cadillac",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9639,7 +9844,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00207",
@@ -9647,7 +9853,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? IONLCNL",
+      "question": "Welk automerk zoeken we? IONLCNL \nAntwoordpatroon: .......",
       "answer": "Lincoln",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9656,7 +9862,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00208",
@@ -9664,7 +9871,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? HSCLRRYE",
+      "question": "Welk automerk zoeken we? HSCLRRYE \nAntwoordpatroon: ........",
       "answer": "Chrysler",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9673,7 +9880,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........"
     },
     {
       "id": "qm-a-00209",
@@ -9681,7 +9889,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? OGEDD",
+      "question": "Welk automerk zoeken we? OGEDD \nAntwoordpatroon: .....",
       "answer": "Dodge",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9690,7 +9898,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00210",
@@ -9698,7 +9907,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? EPJE",
+      "question": "Welk automerk zoeken we? EPJE \nAntwoordpatroon: ....",
       "answer": "Jeep",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9707,7 +9916,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...."
     },
     {
       "id": "qm-a-00211",
@@ -9715,7 +9925,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? OOYATT",
+      "question": "Welk automerk zoeken we? OOYATT \nAntwoordpatroon: ......",
       "answer": "Toyota",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9724,7 +9934,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00212",
@@ -9732,7 +9943,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? ADHON",
+      "question": "Welk automerk zoeken we? ADHON \nAntwoordpatroon: .....",
       "answer": "Honda",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9741,7 +9952,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00213",
@@ -9749,7 +9961,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? AZDMA",
+      "question": "Welk automerk zoeken we? AZDMA \nAntwoordpatroon: .....",
       "answer": "Mazda",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9758,7 +9970,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00214",
@@ -9766,7 +9979,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? INSANS",
+      "question": "Welk automerk zoeken we? INSANS \nAntwoordpatroon: ......",
       "answer": "Nissan",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9775,7 +9988,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00215",
@@ -9783,7 +9997,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? SUZIKU",
+      "question": "Welk automerk zoeken we? SUZIKU \nAntwoordpatroon: ......",
       "answer": "Suzuki",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9792,7 +10006,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00216",
@@ -9800,7 +10015,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? USABUR",
+      "question": "Welk automerk zoeken we? USABUR \nAntwoordpatroon: ......",
       "answer": "Subaru",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9809,7 +10024,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00217",
@@ -9817,7 +10033,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? TUMIISHISB",
+      "question": "Welk automerk zoeken we? TUMIISHISB \nAntwoordpatroon: ..........",
       "answer": "Mitsubishi",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9826,7 +10042,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".........."
     },
     {
       "id": "qm-a-00218",
@@ -9834,7 +10051,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? UNIDAYH",
+      "question": "Welk automerk zoeken we? UNIDAYH \nAntwoordpatroon: .......",
       "answer": "Hyundai",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9843,7 +10060,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00219",
@@ -9851,7 +10069,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? IKA",
+      "question": "Welk automerk zoeken we? IKA \nAntwoordpatroon: ...",
       "answer": "Kia",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9860,7 +10078,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..."
     },
     {
       "id": "qm-a-00220",
@@ -9868,7 +10087,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? VVLOO",
+      "question": "Welk automerk zoeken we? VVLOO \nAntwoordpatroon: .....",
       "answer": "Volvo",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9877,7 +10096,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00221",
@@ -9885,7 +10105,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? AABS",
+      "question": "Welk automerk zoeken we? AABS \nAntwoordpatroon: ....",
       "answer": "Saab",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9894,7 +10114,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...."
     },
     {
       "id": "qm-a-00222",
@@ -9902,7 +10123,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? ARUAJG",
+      "question": "Welk automerk zoeken we? ARUAJG \nAntwoordpatroon: ......",
       "answer": "Jaguar",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9911,7 +10132,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......"
     },
     {
       "id": "qm-a-00223",
@@ -9919,7 +10141,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? AODRVNERL",
+      "question": "Welk automerk zoeken we? AODRVNERL \nAntwoordpatroon: .... .....",
       "answer": "Land Rover",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9928,7 +10150,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ....."
     },
     {
       "id": "qm-a-00224",
@@ -9936,7 +10159,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? TBEELYN",
+      "question": "Welk automerk zoeken we? TBEELYN \nAntwoordpatroon: .......",
       "answer": "Bentley",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9945,7 +10168,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00225",
@@ -9953,7 +10177,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? OLYRCLSERO",
+      "question": "Welk automerk zoeken we? OLYRCLSERO \nAntwoordpatroon: ..... .....",
       "answer": "Rolls Royce",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9962,7 +10186,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ....."
     },
     {
       "id": "qm-a-00226",
@@ -9970,7 +10195,7 @@
       "subcategory": "Automerken",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? TNNOAISRAMT",
+      "question": "Welk automerk zoeken we? TNNOAISRAMT \nAntwoordpatroon: ..... ......",
       "answer": "Aston Martin",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9979,7 +10204,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ......"
     },
     {
       "id": "qm-a-00227",
@@ -9987,7 +10213,7 @@
       "subcategory": "Automerken",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? LCMERNA",
+      "question": "Welk automerk zoeken we? LCMERNA \nAntwoordpatroon: .......",
       "answer": "McLaren",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -9996,7 +10222,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......."
     },
     {
       "id": "qm-a-00228",
@@ -10004,7 +10231,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? OSULT",
+      "question": "Welk automerk zoeken we? OSULT \nAntwoordpatroon: .....",
       "answer": "Lotus",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10013,7 +10240,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00229",
@@ -10021,7 +10249,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? AODKS",
+      "question": "Welk automerk zoeken we? AODKS \nAntwoordpatroon: .....",
       "answer": "Škoda",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10030,7 +10258,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00230",
@@ -10038,7 +10267,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? ACIAD",
+      "question": "Welk automerk zoeken we? ACIAD \nAntwoordpatroon: .....",
       "answer": "Dacia",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10047,7 +10276,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00231",
@@ -10055,7 +10285,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? ATSE",
+      "question": "Welk automerk zoeken we? ATSE \nAntwoordpatroon: ....",
       "answer": "SEAT",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10064,7 +10294,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...."
     },
     {
       "id": "qm-a-00232",
@@ -10072,7 +10303,7 @@
       "subcategory": "Automerken",
       "difficulty": "Makkelijk",
       "type": "Anagram",
-      "question": "Welk automerk zoeken we? RCAPU",
+      "question": "Welk automerk zoeken we? RCAPU \nAntwoordpatroon: .....",
       "answer": "Cupra",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10081,7 +10312,8 @@
       "tags": [
         "Automerken",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....."
     },
     {
       "id": "qm-a-00233",
@@ -10089,7 +10321,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? RERRGDEVEA",
+      "question": "Welke schrijver zoeken we? RERRGDEVEA \nAntwoordpatroon: ...... ....",
       "answer": "Gerard Reve",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10098,7 +10330,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ...."
     },
     {
       "id": "qm-a-00234",
@@ -10106,7 +10339,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? HRYIMUASCHRL",
+      "question": "Welke schrijver zoeken we? HRYIMUASCHRL \nAntwoordpatroon: ..... .......",
       "answer": "Harry Mulisch",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10115,7 +10348,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ......."
     },
     {
       "id": "qm-a-00235",
@@ -10123,7 +10357,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? ULITLAUMT",
+      "question": "Welke schrijver zoeken we? ULITLAUMT \nAntwoordpatroon: .........",
       "answer": "Multatuli",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10132,7 +10366,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........."
     },
     {
       "id": "qm-a-00236",
@@ -10140,7 +10375,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? ASWELRNKOJ",
+      "question": "Welke schrijver zoeken we? ASWELRNKOJ \nAntwoordpatroon: ... .......",
       "answer": "Jan Wolkers",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10149,7 +10384,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "... ......."
     },
     {
       "id": "qm-a-00237",
@@ -10157,7 +10393,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? LRESFDINELWRHAMRIKMEE",
+      "question": "Welke schrijver zoeken we? LRESFDINELWRHAMRIKMEE \nAntwoordpatroon: ...... ........ .......",
       "answer": "Willem Frederik Hermans",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10166,7 +10402,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ........ ......."
     },
     {
       "id": "qm-a-00238",
@@ -10174,7 +10411,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? ASEHHAESLAL",
+      "question": "Welke schrijver zoeken we? ASEHHAESLAL \nAntwoordpatroon: ..... ......",
       "answer": "Hella Haasse",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10183,7 +10420,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ......"
     },
     {
       "id": "qm-a-00239",
@@ -10191,7 +10429,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? CGAMEHTIDNSINM",
+      "question": "Welke schrijver zoeken we? CGAMEHTIDNSINM \nAntwoordpatroon: ..... . . .......",
       "answer": "Annie M G Schmidt",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10200,7 +10438,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... . . ......."
     },
     {
       "id": "qm-a-00240",
@@ -10208,7 +10447,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? YEEALRRSC",
+      "question": "Welke schrijver zoeken we? YEEALRRSC \nAntwoordpatroon: ..... ....",
       "answer": "Carry Slee",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10217,7 +10456,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ...."
     },
     {
       "id": "qm-a-00241",
@@ -10225,7 +10465,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? LHODRADAL",
+      "question": "Welke schrijver zoeken we? LHODRADAL \nAntwoordpatroon: ..... ....",
       "answer": "Roald Dahl",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10234,7 +10474,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ...."
     },
     {
       "id": "qm-a-00242",
@@ -10242,7 +10483,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? ERSULEJVNE",
+      "question": "Welke schrijver zoeken we? ERSULEJVNE \nAntwoordpatroon: ..... .....",
       "answer": "Jules Verne",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10251,7 +10492,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ....."
     },
     {
       "id": "qm-a-00243",
@@ -10259,7 +10501,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? AJAUETNNES",
+      "question": "Welke schrijver zoeken we? AJAUETNNES \nAntwoordpatroon: .... ......",
       "answer": "Jane Austen",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10268,7 +10510,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ......"
     },
     {
       "id": "qm-a-00244",
@@ -10276,7 +10519,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? ERORELOEGGLW",
+      "question": "Welke schrijver zoeken we? ERORELOEGGLW \nAntwoordpatroon: ...... ......",
       "answer": "George Orwell",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10285,7 +10528,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ......"
     },
     {
       "id": "qm-a-00245",
@@ -10293,7 +10537,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? ALSRECCNIKSEDH",
+      "question": "Welke schrijver zoeken we? ALSRECCNIKSEDH \nAntwoordpatroon: ....... .......",
       "answer": "Charles Dickens",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10302,7 +10546,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....... ......."
     },
     {
       "id": "qm-a-00246",
@@ -10310,7 +10555,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? ILWHLKSRAEEAPSMAEI",
+      "question": "Welke schrijver zoeken we? ILWHLKSRAEEAPSMAEI \nAntwoordpatroon: ....... ...........",
       "answer": "William Shakespeare",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10319,7 +10564,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....... ..........."
     },
     {
       "id": "qm-a-00247",
@@ -10327,7 +10573,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? AAECSIHRTGAIHT",
+      "question": "Welke schrijver zoeken we? AAECSIHRTGAIHT \nAntwoordpatroon: ...... ........",
       "answer": "Agatha Christie",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10336,7 +10582,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ........"
     },
     {
       "id": "qm-a-00248",
@@ -10344,7 +10591,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? ROHUREOADNYCATNL",
+      "question": "Welke schrijver zoeken we? ROHUREOADNYCATNL \nAntwoordpatroon: ...... ..... .....",
       "answer": "Arthur Conan Doyle",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10353,7 +10600,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ..... ....."
     },
     {
       "id": "qm-a-00249",
@@ -10361,7 +10609,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? SETINPNGHEK",
+      "question": "Welke schrijver zoeken we? SETINPNGHEK \nAntwoordpatroon: ....... ....",
       "answer": "Stephen King",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10370,7 +10618,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....... ...."
     },
     {
       "id": "qm-a-00250",
@@ -10378,7 +10627,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? KGRLINWJO",
+      "question": "Welke schrijver zoeken we? KGRLINWJO \nAntwoordpatroon: . . .......",
       "answer": "J K Rowling",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10387,7 +10636,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": ". . ......."
     },
     {
       "id": "qm-a-00251",
@@ -10395,7 +10645,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? RTNJLKIEOR",
+      "question": "Welke schrijver zoeken we? RTNJLKIEOR \nAntwoordpatroon: . . . .......",
       "answer": "J R R Tolkien",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10404,7 +10654,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": ". . . ......."
     },
     {
       "id": "qm-a-00252",
@@ -10412,7 +10663,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? MRWNTAAIK",
+      "question": "Welke schrijver zoeken we? MRWNTAAIK \nAntwoordpatroon: .... .....",
       "answer": "Mark Twain",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10421,7 +10672,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ....."
     },
     {
       "id": "qm-a-00253",
@@ -10429,7 +10681,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? EYSMNNHEWARGETI",
+      "question": "Welke schrijver zoeken we? EYSMNNHEWARGETI \nAntwoordpatroon: ...... .........",
       "answer": "Ernest Hemingway",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10438,7 +10690,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ........."
     },
     {
       "id": "qm-a-00254",
@@ -10446,7 +10699,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? VRWAIOLOFIING",
+      "question": "Welke schrijver zoeken we? VRWAIOLOFIING \nAntwoordpatroon: ........ .....",
       "answer": "Virginia Woolf",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10455,7 +10708,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "........ ....."
     },
     {
       "id": "qm-a-00255",
@@ -10463,7 +10717,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? LERHAYESYLM",
+      "question": "Welke schrijver zoeken we? LERHAYESYLM \nAntwoordpatroon: .... .......",
       "answer": "Mary Shelley",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10472,7 +10726,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ......."
     },
     {
       "id": "qm-a-00256",
@@ -10480,7 +10735,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? ERTBOKMSRA",
+      "question": "Welke schrijver zoeken we? ERTBOKMSRA \nAntwoordpatroon: .... ......",
       "answer": "Bram Stoker",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10489,7 +10744,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": ".... ......"
     },
     {
       "id": "qm-a-00257",
@@ -10497,7 +10753,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? KRAAZKAFFN",
+      "question": "Welke schrijver zoeken we? KRAAZKAFFN \nAntwoordpatroon: ..... .....",
       "answer": "Franz Kafka",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10506,7 +10762,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "..... ....."
     },
     {
       "id": "qm-a-00258",
@@ -10514,7 +10771,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? CTLASMUARBE",
+      "question": "Welke schrijver zoeken we? CTLASMUARBE \nAntwoordpatroon: ...... .....",
       "answer": "Albert Camus",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10523,7 +10780,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ....."
     },
     {
       "id": "qm-a-00259",
@@ -10531,7 +10789,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? IOOGVUTCRH",
+      "question": "Welke schrijver zoeken we? IOOGVUTCRH \nAntwoordpatroon: ...... ....",
       "answer": "Victor Hugo",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10540,7 +10798,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "...... ...."
     },
     {
       "id": "qm-a-00260",
@@ -10548,7 +10807,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Moeilijk",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? RMENLADAXUSEDA",
+      "question": "Welke schrijver zoeken we? RMENLADAXUSEDA \nAntwoordpatroon: ......... .....",
       "answer": "Alexandre Dumas",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10557,7 +10816,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "......... ....."
     },
     {
       "id": "qm-a-00261",
@@ -10565,7 +10825,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? UOCRTEBMOE",
+      "question": "Welke schrijver zoeken we? UOCRTEBMOE \nAntwoordpatroon: ....... ...",
       "answer": "Umberto Eco",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10574,7 +10834,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "....... ..."
     },
     {
       "id": "qm-a-00262",
@@ -10582,7 +10843,7 @@
       "subcategory": "Schrijvers",
       "difficulty": "Gemiddeld",
       "type": "Anagram",
-      "question": "Welke schrijver zoeken we? RBNWDANO",
+      "question": "Welke schrijver zoeken we? RBNWDANO \nAntwoordpatroon: ... .....",
       "answer": "Dan Brown",
       "alternatives": [],
       "explanation": "Alle letters van de oplossing komen exact één keer per voorkomen terug in het anagram. Spaties en accenten tellen niet mee.",
@@ -10591,7 +10852,8 @@
       "tags": [
         "Schrijvers",
         "anagram"
-      ]
+      ],
+      "answerPattern": "... ....."
     }
   ]
 }
