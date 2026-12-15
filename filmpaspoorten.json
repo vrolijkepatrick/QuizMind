@@ -1,0 +1,905 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "film-pass-01",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Tom Hanks",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-01.webp",
+      "explanation": "Films: Forrest Gump; The Green Mile; Cast Away; Saving Private Ryan; Philadelphia; Apollo 13; The Terminal; Captain Phillips; Road to Perdition.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-02",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Brad Pitt",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-02.webp",
+      "explanation": "Films: Fight Club; Se7en; Troy; Ocean's Eleven; World War Z; Mr. & Mrs. Smith; Fury; Bullet Train; Snatch.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-03",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Leonardo DiCaprio",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-03.webp",
+      "explanation": "Films: Titanic; Inception; The Wolf of Wall Street; The Departed; Shutter Island; The Revenant; Catch Me If You Can; Gangs of New York; Once Upon a Time... in Hollywood.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-04",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Tom Cruise",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-04.webp",
+      "explanation": "Films: Top Gun; Mission: Impossible; Cocktail; Rain Man; Jerry Maguire; Minority Report; The Last Samurai; War of the Worlds; Jack Reacher.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-05",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Arnold Schwarzenegger",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-05.webp",
+      "explanation": "Films: The Terminator; Predator; Commando; Total Recall; True Lies; Kindergarten Cop; Twins; Eraser; Conan the Barbarian.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-06",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Sylvester Stallone",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-06.webp",
+      "explanation": "Films: Rocky; First Blood; Cobra; Cliffhanger; Demolition Man; Tango & Cash; The Expendables; Over the Top; Judge Dredd.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-07",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Bruce Willis",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-07.webp",
+      "explanation": "Films: Die Hard; The Sixth Sense; Armageddon; The Fifth Element; Pulp Fiction; Unbreakable; 12 Monkeys; RED; The Last Boy Scout.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-08",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Jim Carrey",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-08.webp",
+      "explanation": "Films: The Mask; Ace Ventura: Pet Detective; Dumb and Dumber; Liar Liar; The Truman Show; Bruce Almighty; Yes Man; The Cable Guy; The Number 23.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-09",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Johnny Depp",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-09.webp",
+      "explanation": "Films: Pirates of the Caribbean: The Curse of the Black Pearl; Edward Scissorhands; Sleepy Hollow; Charlie and the Chocolate Factory; Donnie Brasco; Blow; Public Enemies; Sweeney Todd: The Demon Barber of Fleet Street; Finding Neverland.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-10",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Will Smith",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-10.webp",
+      "explanation": "Films: Men in Black; Independence Day; Bad Boys; I, Robot; I Am Legend; Hancock; Hitch; The Pursuit of Happyness; Ali.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-11",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Eddie Murphy",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-11.webp",
+      "explanation": "Films: Beverly Hills Cop; Coming to America; Trading Places; The Nutty Professor; Doctor Dolittle; Norbit; 48 Hrs.; The Golden Child; Daddy Day Care.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-12",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Dwayne Johnson",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-12.webp",
+      "explanation": "Films: Jumanji: Welcome to the Jungle; San Andreas; Rampage; Skyscraper; Black Adam; Baywatch; The Scorpion King; Hercules; Pain & Gain.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-13",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Julia Roberts",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-13.webp",
+      "explanation": "Films: Pretty Woman; Notting Hill; Erin Brockovich; Runaway Bride; My Best Friend's Wedding; Sleeping with the Enemy; Ocean's Eleven; Stepmom; Eat Pray Love.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-14",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Sandra Bullock",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-14.webp",
+      "explanation": "Films: Speed; The Net; Miss Congeniality; The Proposal; Gravity; The Blind Side; Bird Box; While You Were Sleeping; The Heat.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-15",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Cameron Diaz",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-15.webp",
+      "explanation": "Films: The Mask; There's Something About Mary; Charlie's Angels; Bad Teacher; The Holiday; Sex Tape; The Other Woman; Vanilla Sky; Knight and Day.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-16",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Angelina Jolie",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-16.webp",
+      "explanation": "Films: Lara Croft: Tomb Raider; Maleficent; Salt; Wanted; Mr. & Mrs. Smith; The Bone Collector; Gone in 60 Seconds; Changeling; The Tourist.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-17",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Adam Sandler",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-17.webp",
+      "explanation": "Films: Happy Gilmore; Billy Madison; Big Daddy; 50 First Dates; Click; Grown Ups; The Waterboy; The Wedding Singer; Anger Management.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-18",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Harrison Ford",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-18.webp",
+      "explanation": "Films: Raiders of the Lost Ark; Star Wars: Episode IV – A New Hope (1977); The Fugitive; Air Force One; Blade Runner; Witness; Patriot Games; The Mosquito Coast; Six Days, Seven Nights.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-19",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Robin Williams",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-19.webp",
+      "explanation": "Films: Mrs. Doubtfire; Jumanji (1995); Good Will Hunting; Dead Poets Society; Hook; Patch Adams; Good Morning, Vietnam; One Hour Photo; Bicentennial Man.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-20",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Makkelijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Keanu Reeves",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-20.webp",
+      "explanation": "Films: The Matrix; Speed; John Wick; Point Break; The Devil's Advocate; Constantine; Johnny Mnemonic; The Lake House; The Day the Earth Stood Still (2008).",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-21",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Gemiddeld",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Denzel Washington",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-21.webp",
+      "explanation": "Films: Training Day; The Equalizer; Man on Fire; American Gangster; John Q; Fallen; Out of Time; The Bone Collector; The Hurricane.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-22",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Gemiddeld",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Nicolas Cage",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-22.webp",
+      "explanation": "Films: Con Air; Face/Off; The Rock; National Treasure; Snake Eyes; 8MM; Matchstick Men; Lord of War; Adaptation.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-23",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Gemiddeld",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Matt Damon",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-23.webp",
+      "explanation": "Films: The Bourne Identity; The Martian; Good Will Hunting; The Departed; The Informant!; Green Zone; Hereafter; The Adjustment Bureau; The Rainmaker.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-24",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Gemiddeld",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "George Clooney",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-24.webp",
+      "explanation": "Films: Ocean's Eleven; From Dusk Till Dawn; The Perfect Storm; Gravity; Syriana; Michael Clayton; The American; Up in the Air; The Descendants.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-25",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Gemiddeld",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Morgan Freeman",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-25.webp",
+      "explanation": "Films: Se7en; The Shawshank Redemption; Bruce Almighty; Million Dollar Baby; Kiss the Girls; Along Came a Spider; High Crimes; The Bucket List; Invictus.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-26",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Gemiddeld",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Robert De Niro",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-26.webp",
+      "explanation": "Films: Taxi Driver; Goodfellas; Casino; Heat; Ronin; Cape Fear; The Fan; Awakenings; Backdraft.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-27",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Gemiddeld",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Al Pacino",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-27.webp",
+      "explanation": "Films: Scarface; The Godfather; Scent of a Woman; The Devil's Advocate; Carlito's Way; Insomnia; Serpico; The Recruit; Any Given Sunday.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-28",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Gemiddeld",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Russell Crowe",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-28.webp",
+      "explanation": "Films: Gladiator; A Beautiful Mind; Robin Hood (2010); L.A. Confidential; Cinderella Man; The Insider; Master and Commander: The Far Side of the World; State of Play; The Next Three Days.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-29",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Gemiddeld",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Liam Neeson",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-29.webp",
+      "explanation": "Films: Taken; Schindler's List; Non-Stop; Unknown; The Grey; The Commuter; Rob Roy; Michael Collins; Run All Night.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-30",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Gemiddeld",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Nicole Kidman",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-30.webp",
+      "explanation": "Films: Moulin Rouge!; The Others; Eyes Wide Shut; Australia; Cold Mountain; The Hours; Dogville; The Interpreter; The Stepford Wives.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-31",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Gemiddeld",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Meryl Streep",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-31.webp",
+      "explanation": "Films: Mamma Mia!; The Devil Wears Prada; Sophie's Choice; Kramer vs. Kramer; The Iron Lady; Doubt; Julie & Julia; Silkwood; The River Wild.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-32",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Gemiddeld",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Charlize Theron",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-32.webp",
+      "explanation": "Films: Monster; Atomic Blonde; Mad Max: Fury Road; Hancock; The Italian Job (2003); North Country; Young Adult; The Road; The Old Guard.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-33",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Gemiddeld",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Kate Winslet",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-33.webp",
+      "explanation": "Films: Titanic; The Reader; The Holiday; Revolutionary Road; Eternal Sunshine of the Spotless Mind; Little Children; The Dressmaker; Steve Jobs; Finding Neverland.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-34",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Gemiddeld",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Jason Statham",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-34.webp",
+      "explanation": "Films: The Transporter; Crank; The Mechanic; The Meg; Safe; Parker; Blitz; Redemption / Hummingbird (2013); The Bank Job.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-35",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Gemiddeld",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Hugh Jackman",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-35.webp",
+      "explanation": "Films: Logan; The Greatest Showman; Les Misérables; Van Helsing; The Prestige; Prisoners; Real Steel; Swordfish; Australia.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-36",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Moeilijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Edward Norton",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-36.webp",
+      "explanation": "Films: American History X; Fight Club; Primal Fear; 25th Hour; The Illusionist; The Painted Veil; Rounders; Keeping the Faith; The Score.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-37",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Moeilijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Christian Bale",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-37.webp",
+      "explanation": "Films: American Psycho; The Dark Knight; The Machinist; Equilibrium; Rescue Dawn; The Fighter; Hostiles; Out of the Furnace; The Pale Blue Eye.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-38",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Moeilijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Joaquin Phoenix",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-38.webp",
+      "explanation": "Films: Joker; Gladiator; Walk the Line; The Master; Inherent Vice; Two Lovers; The Immigrant; We Own the Night; The Yards.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-39",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Moeilijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Gary Oldman",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-39.webp",
+      "explanation": "Films: Léon: The Professional (1994); Darkest Hour; Sid and Nancy; State of Grace; Immortal Beloved; The Contender; Tinker Tailor Soldier Spy; Romeo Is Bleeding; Mank.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-40",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Moeilijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Anthony Hopkins",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-40.webp",
+      "explanation": "Films: The Silence of the Lambs; The Father; The Remains of the Day; Shadowlands; Nixon; The Edge; Instinct; Hearts in Atlantis; Fracture.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-41",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Moeilijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Willem Dafoe",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-41.webp",
+      "explanation": "Films: Platoon; Spider-Man; The Lighthouse; Mississippi Burning; The Florida Project; At Eternity's Gate; Shadow of the Vampire; The Hunter; Light Sleeper.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-42",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Moeilijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "John Travolta",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-42.webp",
+      "explanation": "Films: Grease; Pulp Fiction; Blow Out; Phenomenon; Michael; A Civil Action; Primary Colors; Basic; The General's Daughter.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-43",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Moeilijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Jodie Foster",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-43.webp",
+      "explanation": "Films: The Silence of the Lambs; Panic Room; Contact; Nell; Sommersby; Little Man Tate; The Accused; Flightplan; The Brave One.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-44",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Moeilijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Cate Blanchett",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-44.webp",
+      "explanation": "Films: Elizabeth; Blue Jasmine; Carol; Tár; Notes on a Scandal; Veronica Guerin; The Gift; Heaven; Little Fish.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-45",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Moeilijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Rutger Hauer",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-45.webp",
+      "explanation": "Films: Turks Fruit; Blade Runner; Soldaat van Oranje; Spetters; Keetje Tippel; Flesh+Blood; Blind Fury; Ladyhawke; The Blood of Heroes / The Salute of the Jugger (1989).",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-46",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Moeilijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Carice van Houten",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-46.webp",
+      "explanation": "Films: Zwartboek; Komt een vrouw bij de dokter; Minoes; Valkyrie; Black Death; Jackie (2012); De gelukkige huisvrouw; Alles is liefde; Brimstone.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-47",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Moeilijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Jeroen Krabbé",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-47.webp",
+      "explanation": "Films: Soldaat van Oranje; De vierde man; The Fugitive; The Living Daylights; De ontdekking van de hemel; Farinelli; The Prince of Tides; No Mercy; Crossing Delancey.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-48",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Moeilijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Monic Hendrickx",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-48.webp",
+      "explanation": "Films: De Poolse bruid; Nynke; De storm; Kenau; Nadine; Unfinished Sky; Het zuiden; God Only Knows; Penoza: The Final Chapter.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-49",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Moeilijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Frank Lammers",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-49.webp",
+      "explanation": "Films: Michiel de Ruyter; Ferry; Nachtrit; De marathon; Zwartboek; De bende van Oss; Wilde Mossels; De Dominee; D-Railed.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    },
+    {
+      "id": "film-pass-50",
+      "category": "Film & series",
+      "subcategory": "Filmpaspoorten",
+      "difficulty": "Moeilijk",
+      "type": "Filmpaspoort",
+      "question": "Welke acteur of actrice speelde in alle negen films?",
+      "answer": "Barry Atsma",
+      "alternatives": [],
+      "imageUrl": "images/filmpaspoorten/QuizMind-Filmpaspoort-50.webp",
+      "explanation": "Films: Komt een vrouw bij de dokter; Bankier van het Verzet; Michiel de Ruyter; Loft (2010, Nederland); Taped; Kenau; Mannenharten; De storm; Hector and the Search for Happiness.",
+      "tags": [
+        "filmpaspoort"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "Gecontroleerde filmografieën en castlijsten"
+    }
+  ]
+}
