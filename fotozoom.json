@@ -1,0 +1,992 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "fotozoom-01",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Tandenborstel",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/01-vraag.webp",
+      "hintImageUrl": "images/fotozoom/01-hint.webp",
+      "answerImageUrl": "images/fotozoom/01-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-02",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Schuurspons",
+      "alternatives": [
+        "Schuursponsje",
+        "Schuurspons"
+      ],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/02-vraag.webp",
+      "hintImageUrl": "images/fotozoom/02-hint.webp",
+      "answerImageUrl": "images/fotozoom/02-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-09",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Naaienaald",
+      "alternatives": [
+        "Naald",
+        "Naald en draad"
+      ],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/09-vraag.webp",
+      "hintImageUrl": "images/fotozoom/09-hint.webp",
+      "answerImageUrl": "images/fotozoom/09-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-03",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Klittenband",
+      "alternatives": [
+        "Velcro"
+      ],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/03-vraag.webp",
+      "hintImageUrl": "images/fotozoom/03-hint.webp",
+      "answerImageUrl": "images/fotozoom/03-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-07",
+      "category": "Dieren & natuur",
+      "subcategory": "Fotozoom",
+      "difficulty": "Moeilijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Kattensnorhaar",
+      "alternatives": [
+        "Snorhaar",
+        "Snorhaar van een kat"
+      ],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/07-vraag.webp",
+      "hintImageUrl": "images/fotozoom/07-hint.webp",
+      "answerImageUrl": "images/fotozoom/07-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-08",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Schuurpapier",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/08-vraag.webp",
+      "hintImageUrl": "images/fotozoom/08-hint.webp",
+      "answerImageUrl": "images/fotozoom/08-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-04",
+      "category": "Dieren & natuur",
+      "subcategory": "Fotozoom",
+      "difficulty": "Moeilijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Fruitvlieg",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/04-vraag.webp",
+      "hintImageUrl": "images/fotozoom/04-hint.webp",
+      "answerImageUrl": "images/fotozoom/04-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-10",
+      "category": "Dieren & natuur",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Paardenbloem",
+      "alternatives": [
+        "Paardenbloempluis",
+        "Pluizenbol van een paardenbloem"
+      ],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/10-vraag.webp",
+      "hintImageUrl": "images/fotozoom/10-hint.webp",
+      "answerImageUrl": "images/fotozoom/10-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-06",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Moeilijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Tafelzout",
+      "alternatives": [
+        "Zout",
+        "Zoutkorrel",
+        "Keukenzout"
+      ],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/06-vraag.webp",
+      "hintImageUrl": "images/fotozoom/06-hint.webp",
+      "answerImageUrl": "images/fotozoom/06-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-05",
+      "category": "Dieren & natuur",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Mier",
+      "alternatives": [
+        "Een mier"
+      ],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "credits": [
+        {
+          "name": "Adolfo Ruiz de Segovia / Wellcome Collection",
+          "url": "https://wellcomecollection.org/works/tpm6aaaw"
+        },
+        {
+          "name": "April Nobile / AntWeb, CASENT0178774",
+          "url": "https://www.antweb.org/specimen.do?code=casent0178774"
+        }
+      ],
+      "imageUrl": "images/fotozoom/05-vraag.webp",
+      "hintImageUrl": "images/fotozoom/05-hint.webp",
+      "answerImageUrl": "images/fotozoom/05-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-11",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Kurk",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/11-vraag.webp",
+      "hintImageUrl": "images/fotozoom/11-hint.webp",
+      "answerImageUrl": "images/fotozoom/11-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-12",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Ritssluiting",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/12-vraag.webp",
+      "hintImageUrl": "images/fotozoom/12-hint.webp",
+      "answerImageUrl": "images/fotozoom/12-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-13",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Veiligheidsspeld",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/13-vraag.webp",
+      "hintImageUrl": "images/fotozoom/13-hint.webp",
+      "answerImageUrl": "images/fotozoom/13-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-14",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Potlood",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/14-vraag.webp",
+      "hintImageUrl": "images/fotozoom/14-hint.webp",
+      "answerImageUrl": "images/fotozoom/14-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-15",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Puntenslijper",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/15-vraag.webp",
+      "hintImageUrl": "images/fotozoom/15-hint.webp",
+      "answerImageUrl": "images/fotozoom/15-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-16",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Meetlint",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/16-vraag.webp",
+      "hintImageUrl": "images/fotozoom/16-hint.webp",
+      "answerImageUrl": "images/fotozoom/16-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-17",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Wasknijper",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/17-vraag.webp",
+      "hintImageUrl": "images/fotozoom/17-hint.webp",
+      "answerImageUrl": "images/fotozoom/17-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-18",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Stekker",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/18-vraag.webp",
+      "hintImageUrl": "images/fotozoom/18-hint.webp",
+      "answerImageUrl": "images/fotozoom/18-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-19",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Schroef",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/19-vraag.webp",
+      "hintImageUrl": "images/fotozoom/19-hint.webp",
+      "answerImageUrl": "images/fotozoom/19-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-20",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Fietsketting",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/20-vraag.webp",
+      "hintImageUrl": "images/fotozoom/20-hint.webp",
+      "answerImageUrl": "images/fotozoom/20-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-21",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Moeilijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Fietsventiel",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/21-vraag.webp",
+      "hintImageUrl": "images/fotozoom/21-hint.webp",
+      "answerImageUrl": "images/fotozoom/21-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-22",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Tennisbal",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/22-vraag.webp",
+      "hintImageUrl": "images/fotozoom/22-hint.webp",
+      "answerImageUrl": "images/fotozoom/22-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-23",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Speelkaart",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/23-vraag.webp",
+      "hintImageUrl": "images/fotozoom/23-hint.webp",
+      "answerImageUrl": "images/fotozoom/23-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-24",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Dobbelsteen",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/24-vraag.webp",
+      "hintImageUrl": "images/fotozoom/24-hint.webp",
+      "answerImageUrl": "images/fotozoom/24-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-25",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Lucifer",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/25-vraag.webp",
+      "hintImageUrl": "images/fotozoom/25-hint.webp",
+      "answerImageUrl": "images/fotozoom/25-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-26",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Kaarslont",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/26-vraag.webp",
+      "hintImageUrl": "images/fotozoom/26-hint.webp",
+      "answerImageUrl": "images/fotozoom/26-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-27",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Papierklem",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/27-vraag.webp",
+      "hintImageUrl": "images/fotozoom/27-hint.webp",
+      "answerImageUrl": "images/fotozoom/27-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-28",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Moeilijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Gaatjesperforator",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/28-vraag.webp",
+      "hintImageUrl": "images/fotozoom/28-hint.webp",
+      "answerImageUrl": "images/fotozoom/28-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-29",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Nietje",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/29-vraag.webp",
+      "hintImageUrl": "images/fotozoom/29-hint.webp",
+      "answerImageUrl": "images/fotozoom/29-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-30",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Afstandsbediening",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/30-vraag.webp",
+      "hintImageUrl": "images/fotozoom/30-hint.webp",
+      "answerImageUrl": "images/fotozoom/30-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-31",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Luidspreker",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/31-vraag.webp",
+      "hintImageUrl": "images/fotozoom/31-hint.webp",
+      "answerImageUrl": "images/fotozoom/31-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-32",
+      "category": "Algemene kennis",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Vergiet",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/32-vraag.webp",
+      "hintImageUrl": "images/fotozoom/32-hint.webp",
+      "answerImageUrl": "images/fotozoom/32-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-33",
+      "category": "Eten & drinken",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Theezakje",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/33-vraag.webp",
+      "hintImageUrl": "images/fotozoom/33-hint.webp",
+      "answerImageUrl": "images/fotozoom/33-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-34",
+      "category": "Eten & drinken",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Koffieboon",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/34-vraag.webp",
+      "hintImageUrl": "images/fotozoom/34-hint.webp",
+      "answerImageUrl": "images/fotozoom/34-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-35",
+      "category": "Eten & drinken",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Maïskorrel",
+      "alternatives": [
+        "Maïs",
+        "Maiskorrel"
+      ],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/35-vraag.webp",
+      "hintImageUrl": "images/fotozoom/35-hint.webp",
+      "answerImageUrl": "images/fotozoom/35-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-36",
+      "category": "Eten & drinken",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Aardbei",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/36-vraag.webp",
+      "hintImageUrl": "images/fotozoom/36-hint.webp",
+      "answerImageUrl": "images/fotozoom/36-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-37",
+      "category": "Eten & drinken",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Sinaasappelschil",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/37-vraag.webp",
+      "hintImageUrl": "images/fotozoom/37-hint.webp",
+      "answerImageUrl": "images/fotozoom/37-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-38",
+      "category": "Eten & drinken",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Kiwi",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/38-vraag.webp",
+      "hintImageUrl": "images/fotozoom/38-hint.webp",
+      "answerImageUrl": "images/fotozoom/38-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-39",
+      "category": "Eten & drinken",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Pindadop",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/39-vraag.webp",
+      "hintImageUrl": "images/fotozoom/39-hint.webp",
+      "answerImageUrl": "images/fotozoom/39-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-40",
+      "category": "Eten & drinken",
+      "subcategory": "Fotozoom",
+      "difficulty": "Moeilijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Steranijs",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/40-vraag.webp",
+      "hintImageUrl": "images/fotozoom/40-hint.webp",
+      "answerImageUrl": "images/fotozoom/40-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-41",
+      "category": "Eten & drinken",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Kaneelstokje",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/41-vraag.webp",
+      "hintImageUrl": "images/fotozoom/41-hint.webp",
+      "answerImageUrl": "images/fotozoom/41-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-42",
+      "category": "Eten & drinken",
+      "subcategory": "Fotozoom",
+      "difficulty": "Moeilijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Peperkorrel",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/42-vraag.webp",
+      "hintImageUrl": "images/fotozoom/42-hint.webp",
+      "answerImageUrl": "images/fotozoom/42-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-43",
+      "category": "Dieren & natuur",
+      "subcategory": "Fotozoom",
+      "difficulty": "Moeilijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Zandkorrel",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/43-vraag.webp",
+      "hintImageUrl": "images/fotozoom/43-hint.webp",
+      "answerImageUrl": "images/fotozoom/43-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-44",
+      "category": "Dieren & natuur",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Lieveheersbeestje",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/44-vraag.webp",
+      "hintImageUrl": "images/fotozoom/44-hint.webp",
+      "answerImageUrl": "images/fotozoom/44-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-45",
+      "category": "Dieren & natuur",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Slakkenhuis",
+      "alternatives": [
+        "Slakkenhuisje"
+      ],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/45-vraag.webp",
+      "hintImageUrl": "images/fotozoom/45-hint.webp",
+      "answerImageUrl": "images/fotozoom/45-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-46",
+      "category": "Dieren & natuur",
+      "subcategory": "Fotozoom",
+      "difficulty": "Moeilijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Vlindervleugel",
+      "alternatives": [
+        "Vlinder"
+      ],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/46-vraag.webp",
+      "hintImageUrl": "images/fotozoom/46-hint.webp",
+      "answerImageUrl": "images/fotozoom/46-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-47",
+      "category": "Dieren & natuur",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Bij",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/47-vraag.webp",
+      "hintImageUrl": "images/fotozoom/47-hint.webp",
+      "answerImageUrl": "images/fotozoom/47-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-48",
+      "category": "Dieren & natuur",
+      "subcategory": "Fotozoom",
+      "difficulty": "Moeilijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Pissebed",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/48-vraag.webp",
+      "hintImageUrl": "images/fotozoom/48-hint.webp",
+      "answerImageUrl": "images/fotozoom/48-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-49",
+      "category": "Dieren & natuur",
+      "subcategory": "Fotozoom",
+      "difficulty": "Gemiddeld",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Dennenappel",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/49-vraag.webp",
+      "hintImageUrl": "images/fotozoom/49-hint.webp",
+      "answerImageUrl": "images/fotozoom/49-antwoord.webp"
+    },
+    {
+      "id": "fotozoom-50",
+      "category": "Dieren & natuur",
+      "subcategory": "Fotozoom",
+      "difficulty": "Makkelijk",
+      "type": "Fotozoom",
+      "question": "Wat zie je op deze close-up?",
+      "answer": "Zonnebloem",
+      "alternatives": [],
+      "tags": [
+        "fotozoom"
+      ],
+      "verified": true,
+      "verifiedAt": "2026-12-15",
+      "source": "QuizMind-beeldproef",
+      "imageUrl": "images/fotozoom/50-vraag.webp",
+      "hintImageUrl": "images/fotozoom/50-hint.webp",
+      "answerImageUrl": "images/fotozoom/50-antwoord.webp"
+    }
+  ]
+}
