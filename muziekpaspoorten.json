@@ -589,6 +589,202 @@
       ],
       "verified": false,
       "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-31",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Makkelijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Taylor Swift",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-31.jpg",
+      "explanation": "Rode sjaal, vriendschapsarmbandjes, slang, cardigan, discobal en typemachine (All Too Well, Eras Tour, Reputation, Cardigan, Mirrorball en The Tortured Poets Department).",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-32",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Makkelijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Billie Eilish",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-32.jpg",
+      "explanation": "Neongroene en zwarte muts, gele hoodie, oceaanblauw sieraad (Ocean Eyes), zwarte vloeistof, kroon (You Should See Me in a Crown) en twee vogels (Birds of a Feather).",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-33",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Makkelijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Harry Styles",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-33.jpg",
+      "explanation": "Watermeloen en suiker (Watermelon Sugar), roze verenboa, glitterkleding, klok (Sign of the Times), sushi (Music for a Sushi Restaurant) en zon (Golden).",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-34",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Gemiddeld",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Chappell Roan",
+      "alternatives": [
+        "Chapel Roan"
+      ],
+      "imageUrl": "images/muziekpaspoorten/vitrine-34.jpg",
+      "explanation": "Roze pony (Pink Pony Club), rode wijn (Red Wine Supernova), hoefijzer en klavertje (Good Luck, Babe!), friet (Hot to Go!), zeemeerminstaart en kroon met roze laarzen.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-35",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Gemiddeld",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Snelle",
+      "alternatives": [
+        "Lars Bos"
+      ],
+      "imageUrl": "images/muziekpaspoorten/vitrine-35.jpg",
+      "explanation": "Schoolbank (Reünie), rokend hart (Smoorverliefd), bed (Blijven Slapen), rivier (De Overkant), verfpalet (Kleur) en schuur (In De Schuur).",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-36",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Gemiddeld",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Dua Lipa",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-36.jpg",
+      "explanation": "Discobal, slot en ketting (Houdini), zwevende maan (Levitating), rolschaatsen, bokshandschoen en stopwatch (Training Season) en telefoon (New Rules).",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-37",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Moeilijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Olivia Rodrigo",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-37.jpg",
+      "explanation": "Autosleutel en pasje (Drivers License), vampiertanden (Vampire), zuur snoep en citroen (Sour), paarse gitaar, gebroken hart en twee gelijke ijsjes (Deja Vu).",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-38",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Moeilijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "RAYE",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-38.jpg",
+      "explanation": "Zwarte mascara (Black Mascara), filmprijs en traan (Oscar Winning Tears), ijswagen (Ice Cream Man), doolhof (Escapism), bluesplaten en blauwe roos (My 21st Century Blues), diamant (Worth It).",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-39",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Moeilijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Froukje",
+      "alternatives": [
+        "Froukje Veenstra"
+      ],
+      "imageUrl": "images/muziekpaspoorten/vitrine-39.jpg",
+      "explanation": "Brandende wereldbol (Groter Dan Ik), dansschoenen (Ik Wil Dansen), lichte en donkere lamp (Licht en Donker), zakdoek (Noodzakelijk Verdriet), wegwijzer (Een Teken) en toetseninstrument.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-40",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Moeilijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Roxy Dekker",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-40.jpg",
+      "explanation": "Vakantiekoffer (Anne-Fleur Vakantie), suiker en gouden betaalkaart (Sugardaddy), Satisfyer, taxi (Gaan We Weg?), racewagen en feestaccessoires.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
     }
   ]
 }
