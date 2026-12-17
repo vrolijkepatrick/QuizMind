@@ -1,0 +1,609 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "audio-pilot-01",
+      "category": "Muziek",
+      "subcategory": "Muziekintro",
+      "difficulty": "Makkelijk",
+      "type": "Muziekintro",
+      "question": "Welke titel en artiest herken je aan de intro?",
+      "answer": "Michael Jackson – Billie Jean",
+      "alternatives": [],
+      "youtubeId": "Kr4EQDVETuA",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "Epic (officiële audio)",
+      "sourceUrl": "https://www.youtube.com/watch?v=Kr4EQDVETuA",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-02",
+      "category": "Muziek",
+      "subcategory": "Muziekintro",
+      "difficulty": "Makkelijk",
+      "type": "Muziekintro",
+      "question": "Welke titel en artiest herken je aan de intro?",
+      "answer": "ABBA – Dancing Queen",
+      "alternatives": [],
+      "youtubeId": "YkLLcIKhJ64",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "Universal Music Group (officiële audio)",
+      "sourceUrl": "https://www.youtube.com/watch?v=YkLLcIKhJ64",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-03",
+      "category": "Muziek",
+      "subcategory": "Muziekintro",
+      "difficulty": "Makkelijk",
+      "type": "Muziekintro",
+      "question": "Welke titel en artiest herken je aan de intro?",
+      "answer": "Europe – The Final Countdown",
+      "alternatives": [],
+      "youtubeId": "EL59YFTKXII",
+      "audioStart": 0,
+      "audioLength": 18,
+      "source": "Sony Music (officiële audio)",
+      "sourceUrl": "https://www.youtube.com/watch?v=EL59YFTKXII",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-04",
+      "category": "Televisie & media",
+      "subcategory": "Seriestune",
+      "difficulty": "Makkelijk",
+      "type": "Seriestune",
+      "question": "Uit welke televisieserie komt deze tune?",
+      "answer": "Friends",
+      "alternatives": [],
+      "youtubeId": "412qIuUfhak",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "Rhino Atlantic – The Rembrandts",
+      "sourceUrl": "https://www.youtube.com/watch?v=412qIuUfhak",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-05",
+      "category": "Televisie & media",
+      "subcategory": "Kinderprogrammatune",
+      "difficulty": "Makkelijk",
+      "type": "Kinderprogrammatune",
+      "question": "Welk kinderprogramma of welke tekenfilm herken je?",
+      "answer": "Bassie & Adriaan",
+      "alternatives": [],
+      "youtubeId": "5s2z-FZX0gA",
+      "audioStart": 0,
+      "audioLength": 12,
+      "source": "Universal Music Group",
+      "sourceUrl": "https://www.youtube.com/watch?v=5s2z-FZX0gA",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-06",
+      "category": "Televisie & media",
+      "subcategory": "Tv-programmatune",
+      "difficulty": "Makkelijk",
+      "type": "Tv-programmatune",
+      "question": "Welk Nederlands televisieprogramma of welke serie herken je?",
+      "answer": "Flodder",
+      "alternatives": [],
+      "youtubeId": "RMoLfRH5Rwk",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "Dick Maas – Parachute Music Factory",
+      "sourceUrl": "https://www.youtube.com/watch?v=RMoLfRH5Rwk",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-07",
+      "category": "Televisie & media",
+      "subcategory": "Kinderprogrammatune",
+      "difficulty": "Makkelijk",
+      "type": "Kinderprogrammatune",
+      "question": "Welk kinderprogramma of welke tekenfilm herken je?",
+      "answer": "Pokémon",
+      "alternatives": [],
+      "youtubeId": "sC0fttPh-As",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "Officieel Pokémon-kanaal",
+      "sourceUrl": "https://www.youtube.com/watch?v=sC0fttPh-As",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-08",
+      "category": "Film & series",
+      "subcategory": "Filmmuziek",
+      "difficulty": "Makkelijk",
+      "type": "Filmmuziek",
+      "question": "Uit welke film of filmstudio komt deze muziek?",
+      "answer": "Jurassic Park",
+      "alternatives": [],
+      "youtubeId": "lDlU08RU7Tk",
+      "audioStart": 0,
+      "audioLength": 20,
+      "source": "John Williams – Geffen Records",
+      "sourceUrl": "https://www.youtube.com/watch?v=lDlU08RU7Tk",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-09",
+      "category": "Televisie & media",
+      "subcategory": "Seriestune",
+      "difficulty": "Gemiddeld",
+      "type": "Seriestune",
+      "question": "Uit welke televisieserie komt deze tune?",
+      "answer": "The A-Team",
+      "alternatives": [],
+      "youtubeId": "UAO2JBjRRBk",
+      "audioStart": 12,
+      "audioLength": 18,
+      "source": "Officieel The A-Team-kanaal",
+      "sourceUrl": "https://www.youtube.com/watch?v=UAO2JBjRRBk",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-10",
+      "category": "Televisie & media",
+      "subcategory": "Tv-programmatune",
+      "difficulty": "Gemiddeld",
+      "type": "Tv-programmatune",
+      "question": "Welk Nederlands televisieprogramma of welke serie herken je?",
+      "answer": "Baantjer",
+      "alternatives": [],
+      "youtubeId": "i_K3lsoKVos",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "YouTube – Baantjer intro seizoen 1",
+      "sourceUrl": "https://www.youtube.com/watch?v=i_K3lsoKVos",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-11",
+      "category": "Televisie & media",
+      "subcategory": "Seriestune",
+      "difficulty": "Gemiddeld",
+      "type": "Seriestune",
+      "question": "Uit welke televisieserie komt deze tune?",
+      "answer": "Stranger Things",
+      "alternatives": [],
+      "youtubeId": "-RcPZdihrp4",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "Netflix",
+      "sourceUrl": "https://www.youtube.com/watch?v=-RcPZdihrp4",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-12",
+      "category": "Televisie & media",
+      "subcategory": "Kinderprogrammatune",
+      "difficulty": "Gemiddeld",
+      "type": "Kinderprogrammatune",
+      "question": "Welk kinderprogramma of welke tekenfilm herken je?",
+      "answer": "DuckTales",
+      "alternatives": [],
+      "youtubeId": "6U9nhv4D56o",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "YouTube – Nederlandstalige opening",
+      "sourceUrl": "https://www.youtube.com/watch?v=6U9nhv4D56o",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-13",
+      "category": "Muziek",
+      "subcategory": "8-bit muziek",
+      "difficulty": "Gemiddeld",
+      "type": "8-bit muziek",
+      "question": "Welke titel en originele artiest hoor je in deze 8-bitversie?",
+      "answer": "a-ha – Take On Me",
+      "alternatives": [],
+      "youtubeId": "Uu8WP-Se90w",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "8 Bit Universe",
+      "sourceUrl": "https://www.youtube.com/watch?v=Uu8WP-Se90w",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-14",
+      "category": "Muziek",
+      "subcategory": "Bijzondere uitvoering",
+      "difficulty": "Gemiddeld",
+      "type": "Bijzondere uitvoering",
+      "question": "Welke titel en originele artiest hoor je in deze bijzondere uitvoering?",
+      "answer": "Queen – Bohemian Rhapsody",
+      "alternatives": [],
+      "youtubeId": "pTWf122wHkw",
+      "audioStart": 188,
+      "audioLength": 15,
+      "source": "BennyTheJukebox – melodica",
+      "sourceUrl": "https://www.youtube.com/watch?v=pTWf122wHkw",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-15",
+      "category": "Muziek",
+      "subcategory": "Muziekoutro",
+      "difficulty": "Gemiddeld",
+      "type": "Muziekoutro",
+      "question": "Welke titel en artiest herken je aan de outro?",
+      "answer": "The Beatles – Hey Jude",
+      "alternatives": [],
+      "youtubeId": "uNv_Bu_L6C8",
+      "audioStart": 0,
+      "audioLength": 15,
+      "audioFromEnd": 38,
+      "source": "Universal Music Group (officiële audio)",
+      "sourceUrl": "https://www.youtube.com/watch?v=uNv_Bu_L6C8",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-16",
+      "category": "Televisie & media",
+      "subcategory": "Reclamejingle",
+      "difficulty": "Gemiddeld",
+      "type": "Reclamejingle",
+      "question": "Van welk merk is deze reclame?",
+      "answer": "Carglass",
+      "alternatives": [],
+      "youtubeId": "bJrqxF0GyP4",
+      "audioStart": 0,
+      "audioLength": 12,
+      "audioFromEnd": 12,
+      "source": "Carglass Nederland",
+      "sourceUrl": "https://www.youtube.com/watch?v=bJrqxF0GyP4",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-17",
+      "category": "Televisie & media",
+      "subcategory": "Seriestune",
+      "difficulty": "Moeilijk",
+      "type": "Seriestune",
+      "question": "Uit welke televisieserie komt deze tune?",
+      "answer": "MacGyver",
+      "alternatives": [],
+      "youtubeId": "kP101_xDRj4",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "YouTube – Randy Edelman openingsthema",
+      "sourceUrl": "https://www.youtube.com/watch?v=kP101_xDRj4",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-18",
+      "category": "Televisie & media",
+      "subcategory": "Seriestune",
+      "difficulty": "Moeilijk",
+      "type": "Seriestune",
+      "question": "Uit welke televisieserie komt deze tune?",
+      "answer": "Airwolf",
+      "alternatives": [],
+      "youtubeId": "ULfmowbNlK0",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "YouTube – originele intro",
+      "sourceUrl": "https://www.youtube.com/watch?v=ULfmowbNlK0",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-19",
+      "category": "Televisie & media",
+      "subcategory": "Seriestune",
+      "difficulty": "Moeilijk",
+      "type": "Seriestune",
+      "question": "Uit welke televisieserie komt deze tune?",
+      "answer": "The Office (Amerikaanse versie)",
+      "alternatives": [],
+      "youtubeId": "0T-if-Vj2Xs",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "The Office Band – The Orchard Enterprises",
+      "sourceUrl": "https://www.youtube.com/watch?v=0T-if-Vj2Xs",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-20",
+      "category": "Televisie & media",
+      "subcategory": "Tv-programmatune",
+      "difficulty": "Moeilijk",
+      "type": "Tv-programmatune",
+      "question": "Welk Nederlands televisieprogramma of welke serie herken je?",
+      "answer": "Te land, ter zee en in de lucht",
+      "alternatives": [],
+      "youtubeId": "uRDZn5JY430",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "YouTube – tune 1995–1996",
+      "sourceUrl": "https://www.youtube.com/watch?v=uRDZn5JY430",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-21",
+      "category": "Muziek",
+      "subcategory": "Muziekoutro",
+      "difficulty": "Moeilijk",
+      "type": "Muziekoutro",
+      "question": "Welke titel en artiest herken je aan de outro?",
+      "answer": "Fleetwood Mac – The Chain",
+      "alternatives": [],
+      "youtubeId": "xwTPvcPYaOo",
+      "audioStart": 0,
+      "audioLength": 18,
+      "audioFromEnd": 50,
+      "source": "Officieel Fleetwood Mac-kanaal",
+      "sourceUrl": "https://www.youtube.com/watch?v=xwTPvcPYaOo",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-22",
+      "category": "Muziek",
+      "subcategory": "Muziekoutro",
+      "difficulty": "Moeilijk",
+      "type": "Muziekoutro",
+      "question": "Welke titel en artiest herken je aan de outro?",
+      "answer": "Dire Straits – Sultans of Swing",
+      "alternatives": [],
+      "youtubeId": "cF3OWCYLLVQ",
+      "audioStart": 0,
+      "audioLength": 18,
+      "audioFromEnd": 35,
+      "source": "Universal Music Group (officiële audio)",
+      "sourceUrl": "https://www.youtube.com/watch?v=cF3OWCYLLVQ",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-23",
+      "category": "Muziek",
+      "subcategory": "8-bit muziek",
+      "difficulty": "Moeilijk",
+      "type": "8-bit muziek",
+      "question": "Welke titel en originele artiest hoor je in deze 8-bitversie?",
+      "answer": "Billie Eilish – Bad Guy",
+      "alternatives": [],
+      "youtubeId": "jRDFkE9epHQ",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "8 Bit Universe",
+      "sourceUrl": "https://www.youtube.com/watch?v=jRDFkE9epHQ",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-24",
+      "category": "Film & series",
+      "subcategory": "Filmmuziek",
+      "difficulty": "Moeilijk",
+      "type": "Filmmuziek",
+      "question": "Uit welke film of filmstudio komt deze muziek?",
+      "answer": "20th Century Fox",
+      "alternatives": [],
+      "youtubeId": "Vz5iu_rI6M0",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "Universal Music Group – fanfare",
+      "sourceUrl": "https://www.youtube.com/watch?v=Vz5iu_rI6M0",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ]
+    },
+    {
+      "id": "audio-pilot-25",
+      "category": "Algemene kennis",
+      "subcategory": "Herken het geluid",
+      "difficulty": "Makkelijk",
+      "type": "Herken het geluid",
+      "question": "Welk geluid wordt hier nagebootst?",
+      "answer": "Een klok die tikt",
+      "alternatives": [],
+      "audioStart": 0,
+      "audioLength": 7,
+      "source": "QuizMind – zelfgemaakte geluidsnabootsing",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde",
+        "synthese"
+      ],
+      "audioSynth": "clock"
+    },
+    {
+      "id": "audio-pilot-26",
+      "category": "Algemene kennis",
+      "subcategory": "Herken het geluid",
+      "difficulty": "Makkelijk",
+      "type": "Herken het geluid",
+      "question": "Welk geluid wordt hier nagebootst?",
+      "answer": "Een hartslag",
+      "alternatives": [],
+      "audioStart": 0,
+      "audioLength": 7,
+      "source": "QuizMind – zelfgemaakte geluidsnabootsing",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde",
+        "synthese"
+      ],
+      "audioSynth": "heartbeat"
+    },
+    {
+      "id": "audio-pilot-27",
+      "category": "Algemene kennis",
+      "subcategory": "Herken het geluid",
+      "difficulty": "Gemiddeld",
+      "type": "Herken het geluid",
+      "question": "Welk geluid wordt hier nagebootst?",
+      "answer": "Een telefoonnummer intoetsen (DTMF)",
+      "alternatives": [],
+      "audioStart": 0,
+      "audioLength": 7,
+      "source": "QuizMind – zelfgemaakte geluidsnabootsing",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde",
+        "synthese"
+      ],
+      "audioSynth": "keypad"
+    },
+    {
+      "id": "audio-pilot-28",
+      "category": "Algemene kennis",
+      "subcategory": "Herken het geluid",
+      "difficulty": "Gemiddeld",
+      "type": "Herken het geluid",
+      "question": "Welk geluid wordt hier nagebootst?",
+      "answer": "Een bezettoon van een telefoon",
+      "alternatives": [],
+      "audioStart": 0,
+      "audioLength": 7,
+      "source": "QuizMind – zelfgemaakte geluidsnabootsing",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde",
+        "synthese"
+      ],
+      "audioSynth": "busy"
+    },
+    {
+      "id": "audio-pilot-29",
+      "category": "Algemene kennis",
+      "subcategory": "Herken het geluid",
+      "difficulty": "Moeilijk",
+      "type": "Herken het geluid",
+      "question": "Welk geluid wordt hier nagebootst?",
+      "answer": "SOS in morsecode",
+      "alternatives": [],
+      "audioStart": 0,
+      "audioLength": 7,
+      "source": "QuizMind – zelfgemaakte geluidsnabootsing",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde",
+        "synthese"
+      ],
+      "audioSynth": "morse"
+    },
+    {
+      "id": "audio-pilot-30",
+      "category": "Algemene kennis",
+      "subcategory": "Herken het geluid",
+      "difficulty": "Moeilijk",
+      "type": "Herken het geluid",
+      "question": "Welk geluid wordt hier nagebootst?",
+      "answer": "Een inbelmodem (dial-up)",
+      "alternatives": [],
+      "audioStart": 0,
+      "audioLength": 7,
+      "source": "QuizMind – zelfgemaakte geluidsnabootsing",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde",
+        "synthese"
+      ],
+      "audioSynth": "modem"
+    }
+  ]
+}
