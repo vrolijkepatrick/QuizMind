@@ -4991,6 +4991,3519 @@
       "verified": true,
       "explanation": "Dit is het logo van Maserati.",
       "imageUrl": "images/qm-logo-30.svg"
+    },
+    {
+      "id": "qm-next-001",
+      "category": "Geschiedenis",
+      "subcategory": "Wat was er eerder?",
+      "type": "Wat was er eerder?",
+      "question": "Welke kwam eerder: Coca-Cola of de Eiffeltoren?",
+      "answer": "Coca-Cola",
+      "difficulty": "Gemiddeld",
+      "source": "www.coca-colacompany.com",
+      "sourceUrl": "https://www.coca-colacompany.com/about-us/history/the-birth-of-a-refreshing-idea?trk=article-ssr-frontend-pulse_little-text-block",
+      "explanation": "Coca-Cola: 1886. Eiffeltoren: 1889.",
+      "alternatives": [
+        "Coca Cola"
+      ],
+      "tags": [
+        "Wat was er eerder?",
+        "Geschiedenis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-002",
+      "category": "Geschiedenis",
+      "subcategory": "Wat was er eerder?",
+      "type": "Wat was er eerder?",
+      "question": "Wat gebeurde eerder: de opening van het Panamakanaal of de opening van de Eiffeltoren?",
+      "answer": "De Eiffeltoren",
+      "difficulty": "Moeilijk",
+      "source": "www.toureiffel.paris",
+      "sourceUrl": "https://www.toureiffel.paris/en/the-monument/key-figures",
+      "explanation": "Eiffeltoren: 1889. Panamakanaal: 1914.",
+      "alternatives": [
+        "Eiffeltoren"
+      ],
+      "tags": [
+        "Wat was er eerder?",
+        "Geschiedenis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-003",
+      "category": "Geschiedenis",
+      "subcategory": "Wat was er eerder?",
+      "type": "Wat was er eerder?",
+      "question": "Wat gebeurde eerder: de eerste maanlanding of het Woodstockfestival?",
+      "answer": "De eerste maanlanding",
+      "difficulty": "Gemiddeld",
+      "source": "www.nasa.gov",
+      "sourceUrl": "https://www.nasa.gov/missions/apollo/apollo-11/apollo-11-mission-overview/",
+      "explanation": "Maanlanding: juli 1969. Woodstock: augustus 1969.",
+      "alternatives": [
+        "Maanlanding",
+        "Apollo 11"
+      ],
+      "tags": [
+        "Wat was er eerder?",
+        "Geschiedenis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-004",
+      "category": "Geschiedenis",
+      "subcategory": "Wat was er eerder?",
+      "type": "Wat was er eerder?",
+      "question": "Wat gebeurde eerder: de Game Boy verscheen in Japan of de Berlijnse Muur viel?",
+      "answer": "De Game Boy",
+      "difficulty": "Moeilijk",
+      "source": "www.si.edu",
+      "sourceUrl": "https://www.si.edu/object/nmah_1253117",
+      "explanation": "De Game Boy verscheen in Japan in april 1989; de Muur viel in november.",
+      "alternatives": [
+        "Game Boy"
+      ],
+      "tags": [
+        "Wat was er eerder?",
+        "Geschiedenis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-005",
+      "category": "Geschiedenis",
+      "subcategory": "Wat was er eerder?",
+      "type": "Wat was er eerder?",
+      "question": "Wat was er eerder: de invoering van eurobiljetten of de oprichting van YouTube?",
+      "answer": "Eurobiljetten",
+      "difficulty": "Gemiddeld",
+      "source": "www.ecb.europa.eu",
+      "sourceUrl": "https://www.ecb.europa.eu/euro/changeover/2002/html/index.en.html",
+      "explanation": "Eurobiljetten: 2002. YouTube: 2005.",
+      "alternatives": [
+        "De euro"
+      ],
+      "tags": [
+        "Wat was er eerder?",
+        "Geschiedenis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-006",
+      "category": "Geschiedenis",
+      "subcategory": "Wat was er eerder?",
+      "type": "Wat was er eerder?",
+      "question": "Welke film verscheen eerder: Titanic of The Matrix?",
+      "answer": "Titanic",
+      "difficulty": "Moeilijk",
+      "source": "www.paramountpictures.com",
+      "sourceUrl": "https://www.paramountpictures.com/movies/titanic",
+      "explanation": "Titanic: 1997. The Matrix: 1999.",
+      "alternatives": [],
+      "tags": [
+        "Wat was er eerder?",
+        "Geschiedenis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-007",
+      "category": "Nostalgie",
+      "subcategory": "Wat kostte dat toen?",
+      "type": "Wat kostte dat toen?",
+      "question": "Wat was de Amerikaanse adviesprijs van de eerste iPod bij introductie in 2001: $199, $399 of $599?",
+      "answer": "399 dollar",
+      "difficulty": "Moeilijk",
+      "source": "www.apple.com",
+      "sourceUrl": "https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/",
+      "explanation": "De eerste iPod had een adviesprijs van US$399.",
+      "alternatives": [
+        "$399",
+        "399"
+      ],
+      "tags": [
+        "Wat kostte dat toen?",
+        "Nostalgie"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-008",
+      "category": "Nostalgie",
+      "subcategory": "Wat kostte dat toen?",
+      "type": "Wat kostte dat toen?",
+      "question": "Wat was de Amerikaanse introductieprijs van de Nintendo Wii in 2006: $150, $250 of $450? Rond af op hele dollars.",
+      "answer": "250 dollar",
+      "difficulty": "Gemiddeld",
+      "source": "www.nintendoworldreport.com",
+      "sourceUrl": "https://www.nintendoworldreport.com/pr/12050/official-wii-launch-details",
+      "explanation": "De adviesprijs was US$249,99.",
+      "alternatives": [
+        "249,99 dollar",
+        "$249.99",
+        "$250",
+        "250"
+      ],
+      "tags": [
+        "Wat kostte dat toen?",
+        "Nostalgie"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-009",
+      "category": "Nostalgie",
+      "subcategory": "Wat kostte dat toen?",
+      "type": "Wat kostte dat toen?",
+      "question": "Wat was de Amerikaanse adviesprijs van de PlayStation 2 in 2000: $199, $299 of $499?",
+      "answer": "299 dollar",
+      "difficulty": "Moeilijk",
+      "source": "sony.mediaroom.com",
+      "sourceUrl": "https://sony.mediaroom.com/2000-10-26-The-Biggest-Consumer-Electronics-Product-Launch-in-History-Is-Here-PlayStation-2-Computer-Entertainment-System-Officially-Available-Across-North-America",
+      "explanation": "US$299.",
+      "alternatives": [
+        "$299",
+        "299"
+      ],
+      "tags": [
+        "Wat kostte dat toen?",
+        "Nostalgie"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-010",
+      "category": "Nostalgie",
+      "subcategory": "Wat kostte dat toen?",
+      "type": "Wat kostte dat toen?",
+      "question": "Wat was in 2001 de aangekondigde Amerikaanse verkoopprijs van de oorspronkelijke Xbox: $199, $299 of $399?",
+      "answer": "299 dollar",
+      "difficulty": "Moeilijk",
+      "source": "news.microsoft.com",
+      "sourceUrl": "https://news.microsoft.com/source/2001/05/16/microsoft-announces-launch-details-for-xbox-in-north-america/",
+      "explanation": "Microsoft kondigde US$299 aan.",
+      "alternatives": [
+        "$299",
+        "299"
+      ],
+      "tags": [
+        "Wat kostte dat toen?",
+        "Nostalgie"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-011",
+      "category": "Nostalgie",
+      "subcategory": "Wat kostte dat toen?",
+      "type": "Wat kostte dat toen?",
+      "question": "Wat was in 2004 de Amerikaanse adviesprijs van de Nintendo DS, afgerond: $100, $150 of $250?",
+      "answer": "150 dollar",
+      "difficulty": "Moeilijk",
+      "source": "akadot.com",
+      "sourceUrl": "https://akadot.com/article.html?a=227",
+      "explanation": "US$149,99.",
+      "alternatives": [
+        "149,99 dollar",
+        "$149.99",
+        "$150",
+        "150"
+      ],
+      "tags": [
+        "Wat kostte dat toen?",
+        "Nostalgie"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-012",
+      "category": "Sport",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke basketballer stond bekend als Black Mamba?",
+      "answer": "Kobe Bryant",
+      "difficulty": "Gemiddeld",
+      "source": "jr.nba.com",
+      "sourceUrl": "https://jr.nba.com/player-profile-kobe-bryant/",
+      "explanation": "Antwoord: Kobe Bryant.",
+      "alternatives": [
+        "Bryant"
+      ],
+      "tags": [
+        "Beroemde bijnamen",
+        "Sport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-013",
+      "category": "Sport",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke snookerspeler draagt de bijnaam The Rocket?",
+      "answer": "Ronnie O'Sullivan",
+      "difficulty": "Moeilijk",
+      "source": "www.wpbsa.com",
+      "sourceUrl": "https://www.wpbsa.com/player/ronnie-osullivan/",
+      "explanation": "Antwoord: Ronnie O'Sullivan.",
+      "alternatives": [
+        "O'Sullivan"
+      ],
+      "tags": [
+        "Beroemde bijnamen",
+        "Sport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-014",
+      "category": "Sport",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke tennisser staat bekend als King of Clay?",
+      "answer": "Rafael Nadal",
+      "difficulty": "Gemiddeld",
+      "source": "www.atptour.com",
+      "sourceUrl": "https://www.atptour.com/en/news/rafael-nadal-retirement-grand-slam-greatness",
+      "explanation": "Antwoord: Rafael Nadal.",
+      "alternatives": [
+        "Nadal"
+      ],
+      "tags": [
+        "Beroemde bijnamen",
+        "Sport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-015",
+      "category": "Sport",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke bokser werd bekend als The Greatest?",
+      "answer": "Muhammad Ali",
+      "difficulty": "Gemiddeld",
+      "source": "boxinghalloffame.com",
+      "sourceUrl": "https://boxinghalloffame.com/history/boxing-champions/",
+      "explanation": "Antwoord: Muhammad Ali.",
+      "alternatives": [
+        "Cassius Clay",
+        "Ali"
+      ],
+      "tags": [
+        "Beroemde bijnamen",
+        "Sport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-016",
+      "category": "Sport",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke Braziliaanse voetballer werd O Rei genoemd, oftewel De Koning?",
+      "answer": "Pelé",
+      "difficulty": "Moeilijk",
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+      "explanation": "Antwoord: Pelé.",
+      "alternatives": [
+        "Pele"
+      ],
+      "tags": [
+        "Beroemde bijnamen",
+        "Sport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-017",
+      "category": "Sport",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke Formule 1-coureur is bekend onder de bijnaam The Iceman?",
+      "answer": "Kimi Räikkönen",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Kimi Räikkönen.",
+      "alternatives": [
+        "Kimi Raikkonen",
+        "Räikkönen"
+      ],
+      "tags": [
+        "Beroemde bijnamen",
+        "Sport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-018",
+      "category": "Muziek",
+      "subcategory": "Echte namen",
+      "type": "Echte namen",
+      "question": "Welke zanger werd geboren als Reginald Kenneth Dwight?",
+      "answer": "Elton John",
+      "difficulty": "Gemiddeld",
+      "source": "www.pronounceitright.com",
+      "sourceUrl": "https://www.pronounceitright.com/news/real-names-stage-names-282",
+      "explanation": "Antwoord: Elton John.",
+      "alternatives": [],
+      "tags": [
+        "Echte namen",
+        "Muziek"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-019",
+      "category": "Muziek",
+      "subcategory": "Echte namen",
+      "type": "Echte namen",
+      "question": "Welke zanger werd geboren als Gordon Matthew Sumner?",
+      "answer": "Sting",
+      "difficulty": "Moeilijk",
+      "source": "www.pronounceitright.com",
+      "sourceUrl": "https://www.pronounceitright.com/news/real-names-stage-names-282",
+      "explanation": "Antwoord: Sting.",
+      "alternatives": [],
+      "tags": [
+        "Echte namen",
+        "Muziek"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-020",
+      "category": "Muziek",
+      "subcategory": "Echte namen",
+      "type": "Echte namen",
+      "question": "Welke zangeres is geboren als Stefani Joanne Angelina Germanotta?",
+      "answer": "Lady Gaga",
+      "difficulty": "Gemiddeld",
+      "source": "www.pronounceitright.com",
+      "sourceUrl": "https://www.pronounceitright.com/news/real-names-stage-names-282",
+      "explanation": "Antwoord: Lady Gaga.",
+      "alternatives": [],
+      "tags": [
+        "Echte namen",
+        "Muziek"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-021",
+      "category": "Muziek",
+      "subcategory": "Echte namen",
+      "type": "Echte namen",
+      "question": "Welke rockzanger werd geboren als Farrokh Bulsara?",
+      "answer": "Freddie Mercury",
+      "difficulty": "Moeilijk",
+      "source": "www.queenonline.com",
+      "sourceUrl": "https://www.queenonline.com/freddie_mercury",
+      "explanation": "Antwoord: Freddie Mercury.",
+      "alternatives": [],
+      "tags": [
+        "Echte namen",
+        "Muziek"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-022",
+      "category": "Sport",
+      "subcategory": "Echte namen",
+      "type": "Echte namen",
+      "question": "Welke wereldberoemde voetballer werd geboren als Edson Arantes do Nascimento?",
+      "answer": "Pelé",
+      "difficulty": "Moeilijk",
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+      "explanation": "Antwoord: Pelé.",
+      "alternatives": [
+        "Pele"
+      ],
+      "tags": [
+        "Echte namen",
+        "Sport"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-023",
+      "category": "Muziek",
+      "subcategory": "Echte namen",
+      "type": "Echte namen",
+      "question": "Welke artiest werd geboren als Robert Allen Zimmerman?",
+      "answer": "Bob Dylan",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Bob Dylan.",
+      "alternatives": [
+        "Dylan"
+      ],
+      "tags": [
+        "Echte namen",
+        "Muziek"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-024",
+      "category": "Muziek",
+      "subcategory": "Echte namen",
+      "type": "Echte namen",
+      "question": "Welke artiest werd geboren als David Robert Jones?",
+      "answer": "David Bowie",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: David Bowie.",
+      "alternatives": [
+        "Bowie"
+      ],
+      "tags": [
+        "Echte namen",
+        "Muziek"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-025",
+      "category": "Muziek",
+      "subcategory": "Echte namen",
+      "type": "Echte namen",
+      "question": "Welke rapper is geboren als Marshall Bruce Mathers III?",
+      "answer": "Eminem",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Eminem.",
+      "alternatives": [],
+      "tags": [
+        "Echte namen",
+        "Muziek"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-026",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat NASA voor?",
+      "answer": "National Aeronautics and Space Administration",
+      "difficulty": "Gemiddeld",
+      "source": "www.nasa.gov",
+      "sourceUrl": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-nasa/",
+      "explanation": "Antwoord: National Aeronautics and Space Administration.",
+      "alternatives": [],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-027",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat UNESCO voor?",
+      "answer": "United Nations Educational, Scientific and Cultural Organization",
+      "difficulty": "Moeilijk",
+      "source": "www.unesco.org",
+      "sourceUrl": "https://www.unesco.org/en/about-us",
+      "explanation": "Antwoord: United Nations Educational, Scientific and Cultural Organization.",
+      "alternatives": [],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-028",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat de oorspronkelijke naam UNICEF voor?",
+      "answer": "United Nations International Children's Emergency Fund",
+      "difficulty": "Moeilijk",
+      "source": "www.unicef.org",
+      "sourceUrl": "https://www.unicef.org/about-unicef/unicef-logo-history",
+      "explanation": "Antwoord: United Nations International Children's Emergency Fund.",
+      "alternatives": [],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-029",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat de afkorting ICPO in ICPO-INTERPOL voor?",
+      "answer": "International Criminal Police Organization",
+      "difficulty": "Moeilijk",
+      "source": "www.interpol.int",
+      "sourceUrl": "https://www.interpol.int/Who-we-are/Legal-framework/Name-and-logo",
+      "explanation": "Antwoord: International Criminal Police Organization.",
+      "alternatives": [],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-030",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat BBC voor?",
+      "answer": "British Broadcasting Corporation",
+      "difficulty": "Gemiddeld",
+      "source": "downloads.bbc.co.uk",
+      "sourceUrl": "https://downloads.bbc.co.uk/usingthebbc/bbc_privacy_and_cookies_policy_v2_0_may2017_english.pdf#page=5",
+      "explanation": "Antwoord: British Broadcasting Corporation.",
+      "alternatives": [],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-031",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat FIFA voor in het Frans?",
+      "answer": "Fédération Internationale de Football Association",
+      "difficulty": "Moeilijk",
+      "source": "legal.fifa.com",
+      "sourceUrl": "https://legal.fifa.com/organisation",
+      "explanation": "Antwoord: Fédération Internationale de Football Association.",
+      "alternatives": [],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-032",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Welke vier voornamen vormen de letters van ABBA?",
+      "answer": "Agnetha, Björn, Benny en Anni-Frid",
+      "difficulty": "Moeilijk",
+      "source": "www.abbaofficial.com",
+      "sourceUrl": "https://www.abbaofficial.com/abba_the_story.html",
+      "explanation": "De twee A's verwijzen naar de twee zangeressen.",
+      "alternatives": [
+        "Agnetha Bjorn Benny Anni-Frid",
+        "Agnetha Björn Benny Frida"
+      ],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-033",
+      "category": "Taal & literatuur",
+      "subcategory": "Beroemde eerste zinnen",
+      "type": "Beroemde eerste zinnen",
+      "question": "Welk boek begint met “Call me Ishmael”?",
+      "answer": "Moby-Dick",
+      "difficulty": "Gemiddeld",
+      "source": "www.gutenberg.org",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2489/pg2489-images.html",
+      "explanation": "Antwoord: Moby-Dick.",
+      "alternatives": [
+        "Moby Dick"
+      ],
+      "tags": [
+        "Beroemde eerste zinnen",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-034",
+      "category": "Taal & literatuur",
+      "subcategory": "Beroemde eerste zinnen",
+      "type": "Beroemde eerste zinnen",
+      "question": "Welk boek begint met “It is a truth universally acknowledged…”?",
+      "answer": "Pride and Prejudice",
+      "difficulty": "Moeilijk",
+      "source": "www.gutenberg.org",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1342/pg1342.html.utf8.gzip",
+      "explanation": "Antwoord: Pride and Prejudice.",
+      "alternatives": [
+        "Trots en vooroordeel"
+      ],
+      "tags": [
+        "Beroemde eerste zinnen",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-035",
+      "category": "Taal & literatuur",
+      "subcategory": "Beroemde eerste zinnen",
+      "type": "Beroemde eerste zinnen",
+      "question": "Welk boek begint met “It was the best of times, it was the worst of times…”?",
+      "answer": "A Tale of Two Cities",
+      "difficulty": "Moeilijk",
+      "source": "www.gutenberg.org",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/98/pg98-images.html?trk=article-ssr-frontend-pulse_little-text-block",
+      "explanation": "Antwoord: A Tale of Two Cities.",
+      "alternatives": [
+        "Een verhaal van twee steden"
+      ],
+      "tags": [
+        "Beroemde eerste zinnen",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-036",
+      "category": "Taal & literatuur",
+      "subcategory": "Beroemde eerste zinnen",
+      "type": "Beroemde eerste zinnen",
+      "question": "Welk boek begint met “Alice was beginning to get very tired of sitting by her sister…”?",
+      "answer": "Alice's Adventures in Wonderland",
+      "difficulty": "Gemiddeld",
+      "source": "Project Gutenberg – oorspronkelijk manuscript",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/19002/pg19002-images.html",
+      "explanation": "Antwoord: Alice's Adventures in Wonderland.",
+      "alternatives": [
+        "Alice in Wonderland"
+      ],
+      "tags": [
+        "Beroemde eerste zinnen",
+        "Taal & literatuur"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-037",
+      "category": "Taal & literatuur",
+      "subcategory": "Beroemde eerste zinnen",
+      "type": "Beroemde eerste zinnen",
+      "question": "Welk boek begint met “3 May. Bistritz.—Left Munich at 8:35 P.M.”?",
+      "answer": "Dracula",
+      "difficulty": "Moeilijk",
+      "source": "dev.gutenberg.org",
+      "sourceUrl": "https://dev.gutenberg.org/files/345/345-h/345-h.htm",
+      "explanation": "Antwoord: Dracula.",
+      "alternatives": [],
+      "tags": [
+        "Beroemde eerste zinnen",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-038",
+      "category": "Taal & literatuur",
+      "subcategory": "Beroemde eerste zinnen",
+      "type": "Beroemde eerste zinnen",
+      "question": "Welk verhaal begint met “In the year 1878 I took my degree of Doctor of Medicine…”?",
+      "answer": "A Study in Scarlet",
+      "difficulty": "Moeilijk",
+      "source": "www.gutenberg.org",
+      "sourceUrl": "https://www.gutenberg.org/files/244/244-h/244-h.htm",
+      "explanation": "Antwoord: A Study in Scarlet.",
+      "alternatives": [
+        "Een studie in rood"
+      ],
+      "tags": [
+        "Beroemde eerste zinnen",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-039",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter AUTO als vóór GAT?",
+      "answer": "Sleutel",
+      "difficulty": "Gemiddeld",
+      "source": "Eigen quizpuzzel",
+      "sourceUrl": "",
+      "explanation": "Autosleutel en sleutelgat.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-040",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter NACHT als vóór SLAG?",
+      "answer": "Vlinder",
+      "difficulty": "Moeilijk",
+      "source": "Eigen quizpuzzel",
+      "sourceUrl": "",
+      "explanation": "Nachtvlinder en vlinderslag.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-041",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter MAAN als vóór TIJDPERK?",
+      "answer": "Steen",
+      "difficulty": "Moeilijk",
+      "source": "Eigen quizpuzzel",
+      "sourceUrl": "",
+      "explanation": "Maansteen en steentijdperk.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-042",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter SPOOR als vóór WIJZER?",
+      "answer": "Weg",
+      "difficulty": "Gemiddeld",
+      "source": "Eigen quizpuzzel",
+      "sourceUrl": "",
+      "explanation": "Spoorweg en wegwijzer.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-043",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter KUNST als vóór ZUIGER?",
+      "answer": "Stof",
+      "difficulty": "Moeilijk",
+      "source": "Eigen quizpuzzel",
+      "sourceUrl": "",
+      "explanation": "Kunststof en stofzuiger.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-044",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter BRAND als vóór BERICHT?",
+      "answer": "Weer",
+      "difficulty": "Moeilijk",
+      "source": "Eigen quizpuzzel",
+      "sourceUrl": "",
+      "explanation": "Brandweer en weerbericht.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-045",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter BOEKEN als vóór DEUR?",
+      "answer": "Kast",
+      "difficulty": "Gemiddeld",
+      "source": "Eigen quizpuzzel",
+      "sourceUrl": "",
+      "explanation": "Boekenkast en kastdeur.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-046",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter ZOMER als vóór MACHINE?",
+      "answer": "Tijd",
+      "difficulty": "Moeilijk",
+      "source": "Eigen quizpuzzel",
+      "sourceUrl": "",
+      "explanation": "Zomertijd en tijdmachine.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-047",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een jongen mist zijn vlucht en blijkt verrassend bedreven in het beveiligen van ouderlijk vastgoed. Welke film?",
+      "answer": "Home Alone",
+      "difficulty": "Gemiddeld",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Home Alone.",
+      "alternatives": [],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-048",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een man ontdekt dat zijn baan bij een kantoor eigenlijk de minst vreemde leugen in zijn leven is. Een rode pil maakt overwerken onmogelijk.",
+      "answer": "The Matrix",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: The Matrix.",
+      "alternatives": [],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-049",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een verzekeringsverkoper ontdekt dat zelfs zijn buren, zijn vrouw en het weer bij een televisieproductie horen.",
+      "answer": "The Truman Show",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: The Truman Show.",
+      "alternatives": [],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-050",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een pretpark met een nogal ambitieus fokprogramma kampt met forse problemen zodra de stroom uitvalt.",
+      "answer": "Jurassic Park",
+      "difficulty": "Gemiddeld",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Jurassic Park.",
+      "alternatives": [],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-051",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een gezelschap vertrekt met een ring, verliest onderweg zijn gids in een mijn en valt uiteindelijk uiteen. Welke film?",
+      "answer": "The Lord of the Rings: The Fellowship of the Ring",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: The Lord of the Rings: The Fellowship of the Ring.",
+      "alternatives": [
+        "In de ban van de ring: De reisgenoten",
+        "The Fellowship of the Ring"
+      ],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-052",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een restauranthouder in Marokko heeft maar twee uitreispapieren en veel meer romantische problemen.",
+      "answer": "Casablanca",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Casablanca.",
+      "alternatives": [],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-053",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een professioneel dief verdient zijn brood met inbreken in dromen, maar heeft een hardnekkig probleem met zijn eigen herinneringen.",
+      "answer": "Inception",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Inception.",
+      "alternatives": [],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-054",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een time-traveler probeert zijn ouders verliefd te laten worden zodat hij zelf blijft bestaan.",
+      "answer": "Back to the Future",
+      "difficulty": "Gemiddeld",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Back to the Future.",
+      "alternatives": [],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-055",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer het enige onjuiste woord: De hoofdstad van Canada is Toronto.",
+      "answer": "Ottawa",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Ottawa.",
+      "alternatives": [],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-056",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer de onjuiste achternaam: Het schilderij De Nachtwacht is gemaakt door Vermeer.",
+      "answer": "Rembrandt",
+      "difficulty": "Gemiddeld",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Rembrandt.",
+      "alternatives": [
+        "Vermeer moet Rembrandt zijn."
+      ],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-057",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer de onjuiste auteursnaam: De roman Nineteen Eighty-Four werd geschreven door Aldous Huxley.",
+      "answer": "George Orwell",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: George Orwell.",
+      "alternatives": [
+        "Orwell"
+      ],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-058",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer het enige onjuiste woord: Een walvis behoort tot de vissen.",
+      "answer": "Zoogdieren",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Zoogdieren.",
+      "alternatives": [
+        "Zoogdier"
+      ],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-059",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer het enige onjuiste woord: Een octopus gebruikt zijn kieuwen om zuurstof uit de lucht op te nemen.",
+      "answer": "Water",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Water.",
+      "alternatives": [
+        "Water in plaats van lucht"
+      ],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-060",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer het enige onjuiste woord: Venus is de grootste planeet van ons zonnestelsel.",
+      "answer": "Jupiter",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Jupiter.",
+      "alternatives": [],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-061",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Welke Nederlandse stad heet in het Frans Bois-le-Duc?",
+      "answer": "'s-Hertogenbosch",
+      "difficulty": "Moeilijk",
+      "source": "www.collinsdictionary.com",
+      "sourceUrl": "https://www.collinsdictionary.com/dictionary/english/bois-le-duc",
+      "explanation": "Antwoord: 's-Hertogenbosch.",
+      "alternatives": [
+        "Den Bosch"
+      ],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-062",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Welke Duitse stad heet in het Frans Aix-la-Chapelle?",
+      "answer": "Aken",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Aken.",
+      "alternatives": [
+        "Aachen"
+      ],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-063",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Hoe noemen de Fransen Den Haag?",
+      "answer": "La Haye",
+      "difficulty": "Gemiddeld",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: La Haye.",
+      "alternatives": [
+        "La Haye"
+      ],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-064",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Welke Italiaanse stad heet lokaal Firenze?",
+      "answer": "Florence",
+      "difficulty": "Gemiddeld",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Florence.",
+      "alternatives": [
+        "Firenze"
+      ],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-065",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Hoe heet de Italiaanse stad Bolzano in het Duits?",
+      "answer": "Bozen",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Bozen.",
+      "alternatives": [],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-066",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Hoe heet de stad Liège in het Nederlands?",
+      "answer": "Luik",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Luik.",
+      "alternatives": [],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-067",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Onder welke historische Duitse naam staat de Poolse havenstad Gdańsk bekend?",
+      "answer": "Danzig",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Danzig.",
+      "alternatives": [],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-068",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Welke Deense stad heet in het Deens København?",
+      "answer": "Kopenhagen",
+      "difficulty": "Moeilijk",
+      "source": "www.svenskaengelska.se",
+      "sourceUrl": "https://www.svenskaengelska.se/stader.html",
+      "explanation": "Antwoord: Kopenhagen.",
+      "alternatives": [
+        "Copenhagen"
+      ],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-069",
+      "category": "Merken & logo's",
+      "subcategory": "Reclameslogans",
+      "type": "Reclameslogans",
+      "question": "Van welk merk is “Just Do It”?",
+      "answer": "Nike",
+      "difficulty": "Gemiddeld",
+      "source": "about.nike.com",
+      "sourceUrl": "https://about.nike.com/en/newsroom/releases/nike-why-do-it-campaign",
+      "explanation": "Antwoord: Nike.",
+      "alternatives": [],
+      "tags": [
+        "Reclameslogans",
+        "Merken & logo's"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-070",
+      "category": "Merken & logo's",
+      "subcategory": "Reclameslogans",
+      "type": "Reclameslogans",
+      "question": "Van welk merk is “I'm lovin' it”?",
+      "answer": "McDonald's",
+      "difficulty": "Gemiddeld",
+      "source": "corporate.mcdonalds.com",
+      "sourceUrl": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/new_brand_vision.html",
+      "explanation": "Antwoord: McDonald's.",
+      "alternatives": [
+        "McDonalds"
+      ],
+      "tags": [
+        "Reclameslogans",
+        "Merken & logo's"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-071",
+      "category": "Merken & logo's",
+      "subcategory": "Reclameslogans",
+      "type": "Reclameslogans",
+      "question": "Van welk cosmeticamerk is “Because you're worth it”?",
+      "answer": "L'Oréal Paris",
+      "difficulty": "Gemiddeld",
+      "source": "www.loreal.com",
+      "sourceUrl": "https://www.loreal.com/-/media/project/loreal/brand-sites/corp/master/lcorp/4-brands/consumer-products-division/loreal-paris/prlorealparis-2023.pdf?hash=E3711B2DBEB646EAC939C7087A42E87F&rev=-1#page=3",
+      "explanation": "Antwoord: L'Oréal Paris.",
+      "alternatives": [
+        "L'Oréal",
+        "Loreal"
+      ],
+      "tags": [
+        "Reclameslogans",
+        "Merken & logo's"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-072",
+      "category": "Merken & logo's",
+      "subcategory": "Reclameslogans",
+      "type": "Reclameslogans",
+      "question": "Welk automerk associeer je met “The Ultimate Driving Machine”?",
+      "answer": "BMW",
+      "difficulty": "Moeilijk",
+      "source": "static.bmw.com",
+      "sourceUrl": "https://static.bmw.com/content/dam/bmw/staticContent/static_bmw_com/bluetooth/updates/bmw/pdf/Readme_UPD07052_en.pdf#page=1",
+      "explanation": "Antwoord: BMW.",
+      "alternatives": [],
+      "tags": [
+        "Reclameslogans",
+        "Merken & logo's"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-073",
+      "category": "Merken & logo's",
+      "subcategory": "Reclameslogans",
+      "type": "Reclameslogans",
+      "question": "Welk merk gebruikte de campagne “Priceless” bij betaalkaarten?",
+      "answer": "Mastercard",
+      "difficulty": "Moeilijk",
+      "source": "www.mastercard.com",
+      "sourceUrl": "https://www.mastercard.com/news/eemea/en/perspectives/en/2023/priceless-a-celebration-of-25-years/?trk=article-ssr-frontend-pulse_little-text-block",
+      "explanation": "Antwoord: Mastercard.",
+      "alternatives": [
+        "Master Card"
+      ],
+      "tags": [
+        "Reclameslogans",
+        "Merken & logo's"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-074",
+      "category": "Merken & logo's",
+      "subcategory": "Reclameslogans",
+      "type": "Reclameslogans",
+      "question": "Maak de reclameslogan af: “Have a break, have a …”",
+      "answer": "KitKat",
+      "difficulty": "Moeilijk",
+      "source": "www.kitkat.com",
+      "sourceUrl": "https://www.kitkat.com/",
+      "explanation": "Antwoord: KitKat.",
+      "alternatives": [
+        "Kit Kat"
+      ],
+      "tags": [
+        "Reclameslogans",
+        "Merken & logo's"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-075",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "Bij welke animatieserie hoort de fictieve stad Springfield?",
+      "answer": "The Simpsons",
+      "difficulty": "Gemiddeld",
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Springfield_%28The_Simpsons%29",
+      "explanation": "Antwoord: The Simpsons.",
+      "alternatives": [
+        "Simpsons"
+      ],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-076",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "Bij welke serie hoort het dorp Stars Hollow?",
+      "answer": "Gilmore Girls",
+      "difficulty": "Moeilijk",
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Stars_Hollow",
+      "explanation": "Antwoord: Gilmore Girls.",
+      "alternatives": [],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-077",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "In welke televisieserie speelt het plaatsje Sunnydale een belangrijke rol?",
+      "answer": "Buffy the Vampire Slayer",
+      "difficulty": "Moeilijk",
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Buffy_the_Vampire_Slayer",
+      "explanation": "Antwoord: Buffy the Vampire Slayer.",
+      "alternatives": [
+        "Buffy"
+      ],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-078",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "Welke horrorfilmserie speelt zich voor een belangrijk deel af in het fictieve Haddonfield?",
+      "answer": "Halloween",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Halloween.",
+      "alternatives": [],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-079",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "Welke detective-superheld waakt over Gotham City?",
+      "answer": "Batman",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Batman.",
+      "alternatives": [],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-080",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "In welke fantasyromanreeks van Andrzej Sapkowski is Novigrad een stad?",
+      "answer": "The Witcher",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: The Witcher.",
+      "alternatives": [
+        "De Hekser"
+      ],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-081",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "Welke soap speelt zich af in het fictieve Meerdijk?",
+      "answer": "Goede Tijden, Slechte Tijden",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Goede Tijden, Slechte Tijden.",
+      "alternatives": [
+        "GTST"
+      ],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-082",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welke persoon verbindt deze drie aanwijzingen? Zanzibar – Queen – Wembley.",
+      "answer": "Freddie Mercury",
+      "difficulty": "Moeilijk",
+      "source": "www.queenonline.com",
+      "sourceUrl": "https://www.queenonline.com/freddie_mercury",
+      "explanation": "Antwoord: Freddie Mercury.",
+      "alternatives": [],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-083",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welk gebouw verbindt Expo 58 – André Waterkeyn – België?",
+      "answer": "Atomium",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Atomium.",
+      "alternatives": [],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-084",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welk merk verbindt een reisgids – banden – sterrenrestaurants?",
+      "answer": "Michelin",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Michelin.",
+      "alternatives": [],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-085",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welke stad verbindt de Markthal – kubuswoningen – Euromast?",
+      "answer": "Rotterdam",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Rotterdam.",
+      "alternatives": [],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-086",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welke Griekse mythologische figuur verbindt een draad – een labyrint – Theseus?",
+      "answer": "Ariadne",
+      "difficulty": "Moeilijk",
+      "source": "en.wikisource.org",
+      "sourceUrl": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Ariadne",
+      "explanation": "Antwoord: Ariadne.",
+      "alternatives": [],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-087",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welke componist verbindt Bonn – doofheid – de Negende symfonie?",
+      "answer": "Ludwig van Beethoven",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Ludwig van Beethoven.",
+      "alternatives": [
+        "Beethoven"
+      ],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-088",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welke uitvinding verbindt Tim Berners-Lee – CERN – hypertekst?",
+      "answer": "World Wide Web",
+      "difficulty": "Moeilijk",
+      "source": "www.computerhistory.org",
+      "sourceUrl": "https://www.computerhistory.org/revolution/the-web/20/385",
+      "explanation": "Antwoord: World Wide Web.",
+      "alternatives": [
+        "WWW"
+      ],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-next-089",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welke film verbindt een typemachine – een afgelegen hotel – een doolhof?",
+      "answer": "The Shining",
+      "difficulty": "Moeilijk",
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "explanation": "Antwoord: The Shining.",
+      "alternatives": [],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-next-090",
+      "category": "Eten & drinken",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Thaise pittig-zure soeptraditie, met garnalen, is door UNESCO als immaterieel erfgoed erkend?",
+      "answer": "Tomyum Kung",
+      "alternatives": [
+        "Tom yum goong",
+        "Tom yum kung"
+      ],
+      "source": "www.unesco.org",
+      "sourceUrl": "https://www.unesco.org/en/articles/food-and-intangible-heritage-flavourful-relationship",
+      "tags": [
+        "Open vraag",
+        "Eten & drinken"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Tomyum Kung."
+    },
+    {
+      "id": "qm-next-091",
+      "category": "Eten & drinken",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welk gefermenteerd Koreaans gerecht wordt vaak van Chinese kool gemaakt?",
+      "answer": "Kimchi",
+      "alternatives": [],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Eten & drinken"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Kimchi."
+    },
+    {
+      "id": "qm-next-092",
+      "category": "Eten & drinken",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Franse saus bestaat traditioneel uit een reductie met eidooier, boter en dragon?",
+      "answer": "Béarnaisesaus",
+      "alternatives": [
+        "Bearnaise",
+        "Béarnaise"
+      ],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Eten & drinken"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Béarnaisesaus."
+    },
+    {
+      "id": "qm-next-093",
+      "category": "Eten & drinken",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke Italiaanse rijstsoort wordt traditioneel veel gebruikt voor risotto naast Arborio?",
+      "answer": "Carnaroli",
+      "alternatives": [],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Eten & drinken"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Carnaroli."
+    },
+    {
+      "id": "qm-next-094",
+      "category": "Wetenschap",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk deel van de hersenen coördineert onder meer beweging, evenwicht en motorische precisie?",
+      "answer": "Cerebellum",
+      "alternatives": [
+        "Kleine hersenen"
+      ],
+      "source": "ncbi.nlm.nih.gov",
+      "sourceUrl": "https://ncbi.nlm.nih.gov/books/NBK538167/",
+      "tags": [
+        "Open vraag",
+        "Wetenschap"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Cerebellum."
+    },
+    {
+      "id": "qm-next-095",
+      "category": "Wetenschap",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet het hersengebied dat belangrijk is voor de vorming van nieuwe expliciete herinneringen?",
+      "answer": "Hippocampus",
+      "alternatives": [],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Wetenschap"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Hippocampus."
+    },
+    {
+      "id": "qm-next-096",
+      "category": "Wetenschap",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk beentje in het middenoor ligt tegen het ovale venster?",
+      "answer": "Stijgbeugel",
+      "alternatives": [
+        "Stapes"
+      ],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Wetenschap"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Stijgbeugel."
+    },
+    {
+      "id": "qm-next-097",
+      "category": "Wetenschap",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet het verschijnsel dat het benoemen van een inktkleur moeilijker wordt wanneer het woord zelf een conflicterende kleur benoemt?",
+      "answer": "Stroop-effect",
+      "alternatives": [
+        "Stroopeffect"
+      ],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Wetenschap"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Stroop-effect."
+    },
+    {
+      "id": "qm-next-098",
+      "category": "Auto’s",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Onder welk modelnummer werd de Porsche 911 oorspronkelijk gepresenteerd?",
+      "answer": "901",
+      "alternatives": [
+        "Porsche 901"
+      ],
+      "source": "newsroom.porsche.com",
+      "sourceUrl": "https://newsroom.porsche.com/en/press-kits/60-Years-Porsche-911/1.-Generation-Porsche-911-%28Ur-Elfer%29%2C-1963-1973.html",
+      "tags": [
+        "Open vraag",
+        "Auto’s"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: 901."
+    },
+    {
+      "id": "qm-next-099",
+      "category": "Auto’s",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke Franse constructeur introduceerde de DS?",
+      "answer": "Citroën",
+      "alternatives": [
+        "Citroen"
+      ],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Auto’s"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Citroën."
+    },
+    {
+      "id": "qm-next-100",
+      "category": "Auto’s",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk Duits merk bracht de Karmann Ghia op de markt?",
+      "answer": "Volkswagen",
+      "alternatives": [
+        "VW"
+      ],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Auto’s"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Volkswagen."
+    },
+    {
+      "id": "qm-next-101",
+      "category": "Auto’s",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke Britse sportwagenfabrikant maakte de Esprit?",
+      "answer": "Lotus",
+      "alternatives": [],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Auto’s"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Lotus."
+    },
+    {
+      "id": "qm-next-102",
+      "category": "Televisie & media",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke omroep zond Ja zuster, nee zuster oorspronkelijk uit?",
+      "answer": "VARA",
+      "alternatives": [],
+      "source": "wiki.beeldengeluid.nl",
+      "sourceUrl": "https://wiki.beeldengeluid.nl/index.php/Ja_zuster%2C_nee_zuster",
+      "tags": [
+        "Open vraag",
+        "Televisie & media"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: VARA."
+    },
+    {
+      "id": "qm-next-103",
+      "category": "Televisie & media",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heette het programma waarin Mies Bouwman een bekende gast verraste en in het zonnetje zette?",
+      "answer": "In de hoofdrol",
+      "alternatives": [],
+      "source": "wiki.beeldengeluid.nl",
+      "sourceUrl": "https://wiki.beeldengeluid.nl/index.php/In_de_hoofdrol",
+      "tags": [
+        "Open vraag",
+        "Televisie & media"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: In de hoofdrol."
+    },
+    {
+      "id": "qm-next-104",
+      "category": "Televisie & media",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke actrice speelde Zuster Klivia in Ja zuster, nee zuster?",
+      "answer": "Hetty Blok",
+      "alternatives": [],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Televisie & media"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Hetty Blok."
+    },
+    {
+      "id": "qm-next-105",
+      "category": "Televisie & media",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke Nederlandse quiz werd jarenlang gepresenteerd door Fred Oster en kende caviabeelden?",
+      "answer": "De Wie-kent-quiz?",
+      "alternatives": [
+        "Wie-kent-quiz",
+        "Wie kent quiz",
+        "Wiekentkwis"
+      ],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Televisie & media"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: De Wie-kent-quiz?."
+    },
+    {
+      "id": "qm-next-106",
+      "category": "Sport",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "In welke Franse stad vonden de eerste Olympische Winterspelen plaats?",
+      "answer": "Chamonix",
+      "alternatives": [],
+      "source": "www.olympics.com",
+      "sourceUrl": "https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/when-were-the-first-olympic-winter-games-held",
+      "tags": [
+        "Open vraag",
+        "Sport"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Chamonix."
+    },
+    {
+      "id": "qm-next-107",
+      "category": "Sport",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "In welke Griekse stad werden de eerste moderne Olympische Zomerspelen gehouden?",
+      "answer": "Athene",
+      "alternatives": [],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Sport"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Athene."
+    },
+    {
+      "id": "qm-next-108",
+      "category": "Sport",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke sport heeft de onderdelen degen, floret en sabel?",
+      "answer": "Schermen",
+      "alternatives": [],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Sport"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Schermen."
+    },
+    {
+      "id": "qm-next-109",
+      "category": "Sport",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke atletiekloop omvat naast hindernissen ook een waterbak?",
+      "answer": "Steeplechase",
+      "alternatives": [
+        "3000 meter steeplechase"
+      ],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Sport"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Steeplechase."
+    },
+    {
+      "id": "qm-next-110",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welk Fries woord betekent boter?",
+      "answer": "Bûter",
+      "alternatives": [
+        "Buter"
+      ],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Bûter."
+    },
+    {
+      "id": "qm-next-111",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Wat betekent het Brabantse afscheidsgroetwoord houdoe?",
+      "answer": "Tot ziens",
+      "alternatives": [
+        "Doei"
+      ],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Tot ziens."
+    },
+    {
+      "id": "qm-next-112",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Wat betekent het Engelse woord 'serendipity' ongeveer?",
+      "answer": "Een gelukkige toevallige ontdekking",
+      "alternatives": [
+        "Gelukkige toevallige vondst"
+      ],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Een gelukkige toevallige ontdekking."
+    },
+    {
+      "id": "qm-next-113",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welk Nederlands woord is een palindroom en betekent een systeem om signalen van een afstand te detecteren?",
+      "answer": "Radar",
+      "alternatives": [],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Radar."
+    },
+    {
+      "id": "qm-next-114",
+      "category": "Dieren & natuur",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Tot welke soort behoort het beroemde fossiel Lucy?",
+      "answer": "Australopithecus afarensis",
+      "alternatives": [],
+      "source": "humanorigins.si.edu",
+      "sourceUrl": "https://humanorigins.si.edu/evidence/human-fossils/fossils/al-288-1",
+      "tags": [
+        "Open vraag",
+        "Dieren & natuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Australopithecus afarensis."
+    },
+    {
+      "id": "qm-next-115",
+      "category": "Dieren & natuur",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke uitgestorven mensensoort wordt ook de neanderthaler genoemd?",
+      "answer": "Homo neanderthalensis",
+      "alternatives": [],
+      "source": "humanorigins.si.edu",
+      "sourceUrl": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-neanderthalensis",
+      "tags": [
+        "Open vraag",
+        "Dieren & natuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Homo neanderthalensis."
+    },
+    {
+      "id": "qm-next-116",
+      "category": "Dieren & natuur",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke periode kwam tussen het Trias en het Krijt?",
+      "answer": "Jura",
+      "alternatives": [],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Dieren & natuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Jura."
+    },
+    {
+      "id": "qm-next-117",
+      "category": "Dieren & natuur",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet de grote zeereptielengroep waarin onder meer de langnekvorm Plesiosaurus thuishoort?",
+      "answer": "Plesiosauriërs",
+      "alternatives": [
+        "Plesiosauria",
+        "Plesiosauriers"
+      ],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Dieren & natuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Plesiosauriërs."
+    },
+    {
+      "id": "qm-next-118",
+      "category": "Technologie & gaming",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Britse computerwetenschapper wordt beschouwd als uitvinder van het World Wide Web?",
+      "answer": "Tim Berners-Lee",
+      "alternatives": [],
+      "source": "www.computerhistory.org",
+      "sourceUrl": "https://www.computerhistory.org/revolution/the-web/20/385",
+      "tags": [
+        "Open vraag",
+        "Technologie & gaming"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Tim Berners-Lee."
+    },
+    {
+      "id": "qm-next-119",
+      "category": "Technologie & gaming",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Wat betekent de afkorting HTML?",
+      "answer": "HyperText Markup Language",
+      "alternatives": [],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Technologie & gaming"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: HyperText Markup Language."
+    },
+    {
+      "id": "qm-next-120",
+      "category": "Technologie & gaming",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet het oudere internetprotocol voor het overdragen van bestanden dat wordt afgekort tot FTP?",
+      "answer": "File Transfer Protocol",
+      "alternatives": [],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Technologie & gaming"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: File Transfer Protocol."
+    },
+    {
+      "id": "qm-next-121",
+      "category": "Technologie & gaming",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke spelcomputerfabrikant ontwikkelde de Dreamcast?",
+      "answer": "Sega",
+      "alternatives": [],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Technologie & gaming"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Sega."
+    },
+    {
+      "id": "qm-next-122",
+      "category": "Geschiedenis",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Wie gaf Theseus volgens de Griekse mythologie de draad waarmee hij uit het labyrint kon komen?",
+      "answer": "Ariadne",
+      "alternatives": [],
+      "source": "en.wikisource.org",
+      "sourceUrl": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Ariadne",
+      "tags": [
+        "Open vraag",
+        "Geschiedenis"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Ariadne."
+    },
+    {
+      "id": "qm-next-123",
+      "category": "Geschiedenis",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke Griekse mythologische figuur moest voor straf voortdurend een rotsblok een berg op rollen?",
+      "answer": "Sisyphus",
+      "alternatives": [],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Geschiedenis"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Sisyphus."
+    },
+    {
+      "id": "qm-next-124",
+      "category": "Geschiedenis",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Welke godin werd volgens de Griekse mythe ontvoerd door Hades?",
+      "answer": "Persephone",
+      "alternatives": [],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Geschiedenis"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Persephone."
+    },
+    {
+      "id": "qm-next-125",
+      "category": "Geschiedenis",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke figuur uit de Griekse mythologie vloog te dicht bij de zon?",
+      "answer": "Icarus",
+      "alternatives": [],
+      "source": "Nog te controleren",
+      "sourceUrl": "",
+      "tags": [
+        "Open vraag",
+        "Geschiedenis"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Icarus."
+    },
+    {
+      "id": "qm-next-126",
+      "category": "Kunst & literatuur",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Gemiddeld",
+      "question": "Samen met welke cabaretier vormde Freek de Jonge het duo Neerlands Hoop in Bange Dagen?",
+      "answer": "Bram Vermeulen",
+      "alternatives": [],
+      "source": "wiki.beeldengeluid.nl",
+      "sourceUrl": "https://wiki.beeldengeluid.nl/index.php/Freek_de_Jonge",
+      "tags": [
+        "Open vraag",
+        "Kunst & literatuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Bram Vermeulen."
+    },
+    {
+      "id": "qm-next-127",
+      "category": "Kunst & literatuur",
+      "subcategory": "Algemeen",
+      "type": "Open vraag",
+      "difficulty": "Moeilijk",
+      "question": "Welke cabaretier hoorde met Wim Kan en Wim Sonneveld tot de Grote Drie van het Nederlandse cabaret?",
+      "answer": "Toon Hermans",
+      "alternatives": [],
+      "source": "wiki.beeldengeluid.nl",
+      "sourceUrl": "https://wiki.beeldengeluid.nl/index.php/Toon_Hermans",
+      "tags": [
+        "Open vraag",
+        "Kunst & literatuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Toon Hermans."
+    },
+    {
+      "id": "qm-rank-1",
+      "category": "Algemene kennis",
+      "subcategory": "Wereldwijde exportproducten",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk van de 70 wereldwijd meest geëxporteerde productgroepen (2025, op exportwaarde in dollars). Rangorde niet nodig.",
+      "answer": "70 geldige antwoorden (volledige ranglijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "World’s Top Exports",
+      "sourceUrl": "https://www.worldstopexports.com/worlds-top-exports-products-countries/",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Ranglijst",
+        "Algemene kennis"
+      ],
+      "explanation": "Productgroepen volgens HS/HTS-indeling op vier cijfers. Alleen goederen, geen diensten; synoniemen zijn toegestaan.",
+      "acceptedExamples": [
+        "Geïntegreerde schakelingen / microchips",
+        "Personenauto’s",
+        "Ruwe aardolie",
+        "Onbewerkt goud",
+        "Geraffineerde aardolieproducten",
+        "Computers en optische lezers",
+        "Telefoontoestellen, waaronder smartphones",
+        "Gedoseerde geneesmiddelen",
+        "Auto-onderdelen en accessoires",
+        "Aardolie- en andere petroleumgassen",
+        "Bloedfracties en antisera",
+        "Computeronderdelen en accessoires",
+        "Turbojets en andere gasturbines",
+        "Geïsoleerde elektrische draad en kabel",
+        "Elektromedische apparatuur",
+        "Vrachtwagens",
+        "Transformatoren en elektrische omvormers",
+        "Elektrische accu’s",
+        "Machines voor de productie van halfgeleiders",
+        "IJzererts en concentraten",
+        "Sieraden",
+        "Zonnecellen, diodes en halfgeleiders",
+        "Laagspanningsschakelaars en zekeringen",
+        "Steenkool en daarvan gemaakte vaste brandstoffen",
+        "Kranen, kleppen en afsluiters",
+        "Kopererts en concentraten",
+        "Platte beeldschermen",
+        "Cruise- en vrachtschepen en binnenvaartschepen",
+        "Overige meubels",
+        "Geraffineerd koper en onbewerkte koperlegeringen",
+        "Elektrische schakelpanelen en verdeelborden",
+        "Overige machines",
+        "Vliegtuigen en ruimtevaartuigen",
+        "Overige kunststofartikelen",
+        "Nieuwe rubberen banden",
+        "Lucht- en vacuümpompen",
+        "Centrifuges, filters en zuiveringsapparaten",
+        "Zitmeubelen (uitgezonderd tandarts- en kappersstoelen)",
+        "Onderdelen van vliegtuigen en ruimtevaartuigen",
+        "Heterocyclische verbindingen en nucleïnezuren",
+        "Televisies, monitors en projectoren",
+        "Hormonen en andere steroïden",
+        "Orthopedische hulpmiddelen",
+        "Koffers, handtassen en portemonnees",
+        "Onbespeelde gegevens- en geluidsdragers",
+        "Etheenpolymeren",
+        "Vloeistofpompen en -heftoestellen",
+        "Drukmachines en printers",
+        "Dameskleding (niet gebreid of gehaakt)",
+        "Onbewerkt aluminium",
+        "Overige constructies van ijzer en staal",
+        "Cosmetica, make-up en huidverzorging",
+        "Onderdelen van zuigermotoren",
+        "Elektromotoren en generatoren",
+        "Sojabonen",
+        "Aandrijfassen, tandwielen en koppelingen",
+        "Kunststofverpakkingen, deksels en doppen",
+        "Koffie",
+        "Overige artikelen van ijzer of staal",
+        "Truien en pullovers",
+        "Elektrische waterverwarmers en haardrogers",
+        "Overige voedselbereidingen",
+        "Airconditioningapparaten",
+        "Machineonderdelen",
+        "Tractoren",
+        "Kunststofplaten, vellen, folie en stroken",
+        "Overige meet- en testapparatuur",
+        "Overige elektrische machines",
+        "Elektrische energie",
+        "Losse diamanten (niet gezet of gemonteerd)"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Geïntegreerde schakelingen / microchips",
+          "detail": "1270,4 miljard USD"
+        },
+        {
+          "rank": 2,
+          "answer": "Personenauto’s",
+          "detail": "972,4 miljard USD"
+        },
+        {
+          "rank": 3,
+          "answer": "Ruwe aardolie",
+          "detail": "957,6 miljard USD"
+        },
+        {
+          "rank": 4,
+          "answer": "Onbewerkt goud",
+          "detail": "949,6 miljard USD"
+        },
+        {
+          "rank": 5,
+          "answer": "Geraffineerde aardolieproducten",
+          "detail": "808,7 miljard USD"
+        },
+        {
+          "rank": 6,
+          "answer": "Computers en optische lezers",
+          "detail": "774,8 miljard USD"
+        },
+        {
+          "rank": 7,
+          "answer": "Telefoontoestellen, waaronder smartphones",
+          "detail": "714,3 miljard USD"
+        },
+        {
+          "rank": 8,
+          "answer": "Gedoseerde geneesmiddelen",
+          "detail": "532,3 miljard USD"
+        },
+        {
+          "rank": 9,
+          "answer": "Auto-onderdelen en accessoires",
+          "detail": "450,5 miljard USD"
+        },
+        {
+          "rank": 10,
+          "answer": "Aardolie- en andere petroleumgassen",
+          "detail": "433,5 miljard USD"
+        },
+        {
+          "rank": 11,
+          "answer": "Bloedfracties en antisera",
+          "detail": "379,6 miljard USD"
+        },
+        {
+          "rank": 12,
+          "answer": "Computeronderdelen en accessoires",
+          "detail": "273,7 miljard USD"
+        },
+        {
+          "rank": 13,
+          "answer": "Turbojets en andere gasturbines",
+          "detail": "227,9 miljard USD"
+        },
+        {
+          "rank": 14,
+          "answer": "Geïsoleerde elektrische draad en kabel",
+          "detail": "200,5 miljard USD"
+        },
+        {
+          "rank": 15,
+          "answer": "Elektromedische apparatuur",
+          "detail": "192,1 miljard USD"
+        },
+        {
+          "rank": 16,
+          "answer": "Vrachtwagens",
+          "detail": "188,9 miljard USD"
+        },
+        {
+          "rank": 17,
+          "answer": "Transformatoren en elektrische omvormers",
+          "detail": "176,2 miljard USD"
+        },
+        {
+          "rank": 18,
+          "answer": "Elektrische accu’s",
+          "detail": "158,0 miljard USD"
+        },
+        {
+          "rank": 19,
+          "answer": "Machines voor de productie van halfgeleiders",
+          "detail": "151,0 miljard USD"
+        },
+        {
+          "rank": 20,
+          "answer": "IJzererts en concentraten",
+          "detail": "144,4 miljard USD"
+        },
+        {
+          "rank": 21,
+          "answer": "Sieraden",
+          "detail": "143,4 miljard USD"
+        },
+        {
+          "rank": 22,
+          "answer": "Zonnecellen, diodes en halfgeleiders",
+          "detail": "142,0 miljard USD"
+        },
+        {
+          "rank": 23,
+          "answer": "Laagspanningsschakelaars en zekeringen",
+          "detail": "138,2 miljard USD"
+        },
+        {
+          "rank": 24,
+          "answer": "Steenkool en daarvan gemaakte vaste brandstoffen",
+          "detail": "125,3 miljard USD"
+        },
+        {
+          "rank": 25,
+          "answer": "Kranen, kleppen en afsluiters",
+          "detail": "121,0 miljard USD"
+        },
+        {
+          "rank": 26,
+          "answer": "Kopererts en concentraten",
+          "detail": "120,1 miljard USD"
+        },
+        {
+          "rank": 27,
+          "answer": "Platte beeldschermen",
+          "detail": "119,5 miljard USD"
+        },
+        {
+          "rank": 28,
+          "answer": "Cruise- en vrachtschepen en binnenvaartschepen",
+          "detail": "113,8 miljard USD"
+        },
+        {
+          "rank": 29,
+          "answer": "Overige meubels",
+          "detail": "112,3 miljard USD"
+        },
+        {
+          "rank": 30,
+          "answer": "Geraffineerd koper en onbewerkte koperlegeringen",
+          "detail": "111,5 miljard USD"
+        },
+        {
+          "rank": 31,
+          "answer": "Elektrische schakelpanelen en verdeelborden",
+          "detail": "109,0 miljard USD"
+        },
+        {
+          "rank": 32,
+          "answer": "Overige machines",
+          "detail": "108,4 miljard USD"
+        },
+        {
+          "rank": 33,
+          "answer": "Vliegtuigen en ruimtevaartuigen",
+          "detail": "107,0 miljard USD"
+        },
+        {
+          "rank": 34,
+          "answer": "Overige kunststofartikelen",
+          "detail": "106,2 miljard USD"
+        },
+        {
+          "rank": 35,
+          "answer": "Nieuwe rubberen banden",
+          "detail": "102,7 miljard USD"
+        },
+        {
+          "rank": 36,
+          "answer": "Lucht- en vacuümpompen",
+          "detail": "102,7 miljard USD"
+        },
+        {
+          "rank": 37,
+          "answer": "Centrifuges, filters en zuiveringsapparaten",
+          "detail": "98,3 miljard USD"
+        },
+        {
+          "rank": 38,
+          "answer": "Zitmeubelen (uitgezonderd tandarts- en kappersstoelen)",
+          "detail": "94,3 miljard USD"
+        },
+        {
+          "rank": 39,
+          "answer": "Onderdelen van vliegtuigen en ruimtevaartuigen",
+          "detail": "92,9 miljard USD"
+        },
+        {
+          "rank": 40,
+          "answer": "Heterocyclische verbindingen en nucleïnezuren",
+          "detail": "92,2 miljard USD"
+        },
+        {
+          "rank": 41,
+          "answer": "Televisies, monitors en projectoren",
+          "detail": "90,5 miljard USD"
+        },
+        {
+          "rank": 42,
+          "answer": "Hormonen en andere steroïden",
+          "detail": "89,9 miljard USD"
+        },
+        {
+          "rank": 43,
+          "answer": "Orthopedische hulpmiddelen",
+          "detail": "87,3 miljard USD"
+        },
+        {
+          "rank": 44,
+          "answer": "Koffers, handtassen en portemonnees",
+          "detail": "85,7 miljard USD"
+        },
+        {
+          "rank": 45,
+          "answer": "Onbespeelde gegevens- en geluidsdragers",
+          "detail": "85,2 miljard USD"
+        },
+        {
+          "rank": 46,
+          "answer": "Etheenpolymeren",
+          "detail": "82,7 miljard USD"
+        },
+        {
+          "rank": 47,
+          "answer": "Vloeistofpompen en -heftoestellen",
+          "detail": "82,0 miljard USD"
+        },
+        {
+          "rank": 48,
+          "answer": "Drukmachines en printers",
+          "detail": "79,1 miljard USD"
+        },
+        {
+          "rank": 49,
+          "answer": "Dameskleding (niet gebreid of gehaakt)",
+          "detail": "78,4 miljard USD"
+        },
+        {
+          "rank": 50,
+          "answer": "Onbewerkt aluminium",
+          "detail": "78,4 miljard USD"
+        },
+        {
+          "rank": 51,
+          "answer": "Overige constructies van ijzer en staal",
+          "detail": "77,6 miljard USD"
+        },
+        {
+          "rank": 52,
+          "answer": "Cosmetica, make-up en huidverzorging",
+          "detail": "77,1 miljard USD"
+        },
+        {
+          "rank": 53,
+          "answer": "Onderdelen van zuigermotoren",
+          "detail": "77,1 miljard USD"
+        },
+        {
+          "rank": 54,
+          "answer": "Elektromotoren en generatoren",
+          "detail": "76,9 miljard USD"
+        },
+        {
+          "rank": 55,
+          "answer": "Sojabonen",
+          "detail": "74,5 miljard USD"
+        },
+        {
+          "rank": 56,
+          "answer": "Aandrijfassen, tandwielen en koppelingen",
+          "detail": "74,1 miljard USD"
+        },
+        {
+          "rank": 57,
+          "answer": "Kunststofverpakkingen, deksels en doppen",
+          "detail": "72,6 miljard USD"
+        },
+        {
+          "rank": 58,
+          "answer": "Koffie",
+          "detail": "71,9 miljard USD"
+        },
+        {
+          "rank": 59,
+          "answer": "Overige artikelen van ijzer of staal",
+          "detail": "71,8 miljard USD"
+        },
+        {
+          "rank": 60,
+          "answer": "Truien en pullovers",
+          "detail": "71,3 miljard USD"
+        },
+        {
+          "rank": 61,
+          "answer": "Elektrische waterverwarmers en haardrogers",
+          "detail": "70,9 miljard USD"
+        },
+        {
+          "rank": 62,
+          "answer": "Overige voedselbereidingen",
+          "detail": "70,5 miljard USD"
+        },
+        {
+          "rank": 63,
+          "answer": "Airconditioningapparaten",
+          "detail": "70,3 miljard USD"
+        },
+        {
+          "rank": 64,
+          "answer": "Machineonderdelen",
+          "detail": "70,2 miljard USD"
+        },
+        {
+          "rank": 65,
+          "answer": "Tractoren",
+          "detail": "69,9 miljard USD"
+        },
+        {
+          "rank": 66,
+          "answer": "Kunststofplaten, vellen, folie en stroken",
+          "detail": "69,5 miljard USD"
+        },
+        {
+          "rank": 67,
+          "answer": "Overige meet- en testapparatuur",
+          "detail": "69,1 miljard USD"
+        },
+        {
+          "rank": 68,
+          "answer": "Overige elektrische machines",
+          "detail": "68,3 miljard USD"
+        },
+        {
+          "rank": 69,
+          "answer": "Elektrische energie",
+          "detail": "68,1 miljard USD"
+        },
+        {
+          "rank": 70,
+          "detail": "66,3 miljard USD",
+          "answer": "Losse diamanten (niet gezet of gemonteerd)"
+        }
+      ]
+    },
+    {
+      "id": "qm-rank-2",
+      "category": "Film & series",
+      "subcategory": "Wereldwijde box office",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk films uit de top 50 wereldwijd best verdienende bioscoopfilms (peildatum 17 december 2026). Rangorde niet nodig.",
+      "answer": "50 geldige antwoorden (volledige ranglijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "Box Office Mojo",
+      "sourceUrl": "https://www.boxofficemojo.com/chart/top_lifetime_gross/?area=XWW",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Ranglijst",
+        "Film & series"
+      ],
+      "explanation": "Wereldwijde bruto bioscoopopbrengst, inclusief heruitgaven, niet gecorrigeerd voor inflatie. De specifieke film en niet alleen de franchise moet kloppen.",
+      "acceptedExamples": [
+        "Avengers: Endgame",
+        "Avatar",
+        "Spider-Man: Brand New Day",
+        "Avatar: The Way of Water",
+        "Ne Zha 2",
+        "Titanic",
+        "Star Wars: Episode VII - The Force Awakens",
+        "Avengers: Infinity War",
+        "Spider-Man: No Way Home",
+        "Zootopia 2",
+        "The Odyssey",
+        "Inside Out 2",
+        "Jurassic World",
+        "The Lion King",
+        "The Avengers",
+        "Furious 7",
+        "Top Gun: Maverick",
+        "Avatar: Fire and Ash",
+        "Frozen II",
+        "Barbie",
+        "Avengers: Age of Ultron",
+        "The Super Mario Bros. Movie",
+        "Black Panther",
+        "Harry Potter and the Deathly Hallows: Part 2",
+        "Deadpool & Wolverine",
+        "Star Wars: Episode VIII - The Last Jedi",
+        "Frozen",
+        "Jurassic World: Fallen Kingdom",
+        "Beauty and the Beast",
+        "Incredibles 2",
+        "The Fate of the Furious",
+        "Iron Man 3",
+        "Minions",
+        "Captain America: Civil War",
+        "Aquaman",
+        "Toy Story 5",
+        "The Lord of the Rings: The Return of the King",
+        "Spider-Man: Far from Home",
+        "Captain Marvel",
+        "Transformers: Dark of the Moon",
+        "Skyfall",
+        "Transformers: Age of Extinction",
+        "Jurassic Park",
+        "The Dark Knight Rises",
+        "Joker",
+        "Star Wars: Episode IX - The Rise of Skywalker",
+        "Toy Story 4",
+        "Toy Story 3",
+        "Pirates of the Caribbean: Dead Man's Chest",
+        "Moana 2"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Avengers: Endgame",
+          "detail": "2019 · 2,9 miljard USD"
+        },
+        {
+          "rank": 2,
+          "answer": "Avatar",
+          "detail": "2009 · 2,9 miljard USD"
+        },
+        {
+          "rank": 3,
+          "answer": "Spider-Man: Brand New Day",
+          "detail": "2026 · 2,5 miljard USD"
+        },
+        {
+          "rank": 4,
+          "answer": "Avatar: The Way of Water",
+          "detail": "2022 · 2,3 miljard USD"
+        },
+        {
+          "rank": 5,
+          "answer": "Ne Zha 2",
+          "detail": "2025 · 2,3 miljard USD"
+        },
+        {
+          "rank": 6,
+          "answer": "Titanic",
+          "detail": "1997 · 2,3 miljard USD"
+        },
+        {
+          "rank": 7,
+          "answer": "Star Wars: Episode VII - The Force Awakens",
+          "detail": "2015 · 2,1 miljard USD"
+        },
+        {
+          "rank": 8,
+          "answer": "Avengers: Infinity War",
+          "detail": "2018 · 2,1 miljard USD"
+        },
+        {
+          "rank": 9,
+          "answer": "Spider-Man: No Way Home",
+          "detail": "2021 · 1,9 miljard USD"
+        },
+        {
+          "rank": 10,
+          "answer": "Zootopia 2",
+          "detail": "2025 · 1,9 miljard USD"
+        },
+        {
+          "rank": 11,
+          "answer": "The Odyssey",
+          "detail": "2026 · 1,8 miljard USD"
+        },
+        {
+          "rank": 12,
+          "answer": "Inside Out 2",
+          "detail": "2024 · 1,7 miljard USD"
+        },
+        {
+          "rank": 13,
+          "answer": "Jurassic World",
+          "detail": "2015 · 1,7 miljard USD"
+        },
+        {
+          "rank": 14,
+          "answer": "The Lion King",
+          "detail": "2019 · 1,7 miljard USD"
+        },
+        {
+          "rank": 15,
+          "answer": "The Avengers",
+          "detail": "2012 · 1,5 miljard USD"
+        },
+        {
+          "rank": 16,
+          "answer": "Furious 7",
+          "detail": "2015 · 1,5 miljard USD"
+        },
+        {
+          "rank": 17,
+          "answer": "Top Gun: Maverick",
+          "detail": "2022 · 1,5 miljard USD"
+        },
+        {
+          "rank": 18,
+          "answer": "Avatar: Fire and Ash",
+          "detail": "2025 · 1,5 miljard USD"
+        },
+        {
+          "rank": 19,
+          "answer": "Frozen II",
+          "detail": "2019 · 1,5 miljard USD"
+        },
+        {
+          "rank": 20,
+          "answer": "Barbie",
+          "detail": "2023 · 1,4 miljard USD"
+        },
+        {
+          "rank": 21,
+          "answer": "Avengers: Age of Ultron",
+          "detail": "2015 · 1,4 miljard USD"
+        },
+        {
+          "rank": 22,
+          "answer": "The Super Mario Bros. Movie",
+          "detail": "2023 · 1,4 miljard USD"
+        },
+        {
+          "rank": 23,
+          "answer": "Black Panther",
+          "detail": "2018 · 1,3 miljard USD"
+        },
+        {
+          "rank": 24,
+          "answer": "Harry Potter and the Deathly Hallows: Part 2",
+          "detail": "2011 · 1,3 miljard USD"
+        },
+        {
+          "rank": 25,
+          "answer": "Deadpool & Wolverine",
+          "detail": "2024 · 1,3 miljard USD"
+        },
+        {
+          "rank": 26,
+          "answer": "Star Wars: Episode VIII - The Last Jedi",
+          "detail": "2017 · 1,3 miljard USD"
+        },
+        {
+          "rank": 27,
+          "answer": "Frozen",
+          "detail": "2013 · 1,3 miljard USD"
+        },
+        {
+          "rank": 28,
+          "answer": "Jurassic World: Fallen Kingdom",
+          "detail": "2018 · 1,3 miljard USD"
+        },
+        {
+          "rank": 29,
+          "answer": "Beauty and the Beast",
+          "detail": "2017 · 1,3 miljard USD"
+        },
+        {
+          "rank": 30,
+          "answer": "Incredibles 2",
+          "detail": "2018 · 1,2 miljard USD"
+        },
+        {
+          "rank": 31,
+          "answer": "The Fate of the Furious",
+          "detail": "2017 · 1,2 miljard USD"
+        },
+        {
+          "rank": 32,
+          "answer": "Iron Man 3",
+          "detail": "2013 · 1,2 miljard USD"
+        },
+        {
+          "rank": 33,
+          "answer": "Minions",
+          "detail": "2015 · 1,2 miljard USD"
+        },
+        {
+          "rank": 34,
+          "answer": "Captain America: Civil War",
+          "detail": "2016 · 1,2 miljard USD"
+        },
+        {
+          "rank": 35,
+          "answer": "Aquaman",
+          "detail": "2018 · 1,2 miljard USD"
+        },
+        {
+          "rank": 36,
+          "answer": "Toy Story 5",
+          "detail": "2026 · 1,1 miljard USD"
+        },
+        {
+          "rank": 37,
+          "answer": "The Lord of the Rings: The Return of the King",
+          "detail": "2003 · 1,1 miljard USD"
+        },
+        {
+          "rank": 38,
+          "answer": "Spider-Man: Far from Home",
+          "detail": "2019 · 1,1 miljard USD"
+        },
+        {
+          "rank": 39,
+          "answer": "Captain Marvel",
+          "detail": "2019 · 1,1 miljard USD"
+        },
+        {
+          "rank": 40,
+          "answer": "Transformers: Dark of the Moon",
+          "detail": "2011 · 1,1 miljard USD"
+        },
+        {
+          "rank": 41,
+          "answer": "Skyfall",
+          "detail": "2012 · 1,1 miljard USD"
+        },
+        {
+          "rank": 42,
+          "answer": "Transformers: Age of Extinction",
+          "detail": "2014 · 1,1 miljard USD"
+        },
+        {
+          "rank": 43,
+          "answer": "Jurassic Park",
+          "detail": "1993 · 1,1 miljard USD"
+        },
+        {
+          "rank": 44,
+          "answer": "The Dark Knight Rises",
+          "detail": "2012 · 1,1 miljard USD"
+        },
+        {
+          "rank": 45,
+          "answer": "Joker",
+          "detail": "2019 · 1,1 miljard USD"
+        },
+        {
+          "rank": 46,
+          "answer": "Star Wars: Episode IX - The Rise of Skywalker",
+          "detail": "2019 · 1,1 miljard USD"
+        },
+        {
+          "rank": 47,
+          "answer": "Toy Story 4",
+          "detail": "2019 · 1,1 miljard USD"
+        },
+        {
+          "rank": 48,
+          "answer": "Toy Story 3",
+          "detail": "2010 · 1,1 miljard USD"
+        },
+        {
+          "rank": 49,
+          "answer": "Pirates of the Caribbean: Dead Man's Chest",
+          "detail": "2006 · 1,1 miljard USD"
+        },
+        {
+          "rank": 50,
+          "answer": "Moana 2",
+          "detail": "2024 · 1,1 miljard USD"
+        }
+      ]
+    },
+    {
+      "id": "qm-rank-3",
+      "category": "Muziek",
+      "subcategory": "Bestverkochte albums",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk albums uit de wereldwijde top 50 van de BSA Ranking (versie 28 mei 2025). Rangorde niet nodig.",
+      "answer": "50 geldige antwoorden (volledige ranglijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "BestSellingAlbums.org – BSA Ranking",
+      "sourceUrl": "https://www.bestsellingalbums.org/overall/",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Ranglijst",
+        "Muziek"
+      ],
+      "explanation": "Dit is een brongebonden schatting op basis van albumverkoop én omgerekende downloads/streams; geen officiële wereldwijde telling van verkochte fysieke exemplaren. Compilaties en soundtracks tellen mee. Artiest noemen bij dubbelzinnige titels.",
+      "acceptedExamples": [
+        "THRILLER — MICHAEL JACKSON",
+        "THEIR GREATEST HITS 1971-1975 — EAGLES",
+        "BACK IN BLACK — AC/DC",
+        "DARK SIDE OF THE MOON — PINK FLOYD",
+        "HOTEL CALIFORNIA — EAGLES",
+        "RUMOURS — FLEETWOOD MAC",
+        "COME ON OVER — SHANIA TWAIN",
+        "THE BODYGUARD (SOUNDTRACK) — WHITNEY HOUSTON",
+        "LED ZEPPELIN IV — LED ZEPPELIN",
+        "JAGGED LITTLE PILL — ALANIS MORISSETTE",
+        "21 — ADELE",
+        "LEGEND — BOB MARLEY & THE WAILERS",
+        "METALLICA — METALLICA",
+        "LET'S TALK ABOUT LOVE — CELINE DION",
+        "GOLD - GREATEST HITS — ABBA",
+        "1 — THE BEATLES",
+        "GREASE — SOUNDTRACK",
+        "DIRTY DANCING — SOUNDTRACK",
+        "APPETITE FOR DESTRUCTION — GUNS N' ROSES",
+        "DOOKIE — GREEN DAY",
+        "FALLING INTO YOU — CELINE DION",
+        "SUPERNATURAL — SANTANA",
+        "CRACKED REAR VIEW — HOOTIE & THE BLOWFISH",
+        "SATURDAY NIGHT FEVER (SOUNDTRACK) — BEE GEES",
+        "BORN IN THE U.S.A. — BRUCE SPRINGSTEEN",
+        "BAT OUT OF HELL — MEAT LOAF",
+        "GREATEST HITS I — QUEEN",
+        "NEVERMIND — NIRVANA",
+        "BAD — MICHAEL JACKSON",
+        "COME AWAY WITH ME — NORAH JONES",
+        "BABY ONE MORE TIME — BRITNEY SPEARS",
+        "THE IMMACULATE COLLECTION — MADONNA",
+        "TITANIC — SOUNDTRACK",
+        "THE EMINEM SHOW — EMINEM",
+        "25 — ADELE",
+        "MILLENNIUM — BACKSTREET BOYS",
+        "BROTHERS IN ARMS — DIRE STRAITS",
+        "SGT. PEPPER'S LONELY HEARTS CLUB BAND — THE BEATLES",
+        "DANGEROUS — MICHAEL JACKSON",
+        "MUSIC BOX — MARIAH CAREY",
+        "THE MARSHALL MATHERS LP — EMINEM",
+        "THE WALL — PINK FLOYD",
+        "NO FENCES — GARTH BROOKS",
+        "GREATEST HITS — ELTON JOHN",
+        "GREATEST HITS — JOURNEY",
+        "SLIPPERY WHEN WET — BON JOVI",
+        "SPICE — SPICE GIRLS",
+        "WHITNEY HOUSTON — WHITNEY HOUSTON",
+        "CROSS ROAD — BON JOVI",
+        "Simon and Garfunkel's Greatest Hits — SIMON & GARFUNKEL"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "THRILLER — MICHAEL JACKSON",
+          "detail": "1982 · 56,6 miljoen album-equivalenten"
+        },
+        {
+          "rank": 2,
+          "answer": "THEIR GREATEST HITS 1971-1975 — EAGLES",
+          "detail": "1976 · 41,2 miljoen album-equivalenten"
+        },
+        {
+          "rank": 3,
+          "answer": "BACK IN BLACK — AC/DC",
+          "detail": "1980 · 32,5 miljoen album-equivalenten"
+        },
+        {
+          "rank": 4,
+          "answer": "DARK SIDE OF THE MOON — PINK FLOYD",
+          "detail": "1973 · 32,5 miljoen album-equivalenten"
+        },
+        {
+          "rank": 5,
+          "answer": "HOTEL CALIFORNIA — EAGLES",
+          "detail": "1976 · 32,4 miljoen album-equivalenten"
+        },
+        {
+          "rank": 6,
+          "answer": "RUMOURS — FLEETWOOD MAC",
+          "detail": "1977 · 31,7 miljoen album-equivalenten"
+        },
+        {
+          "rank": 7,
+          "answer": "COME ON OVER — SHANIA TWAIN",
+          "detail": "1997 · 31,3 miljoen album-equivalenten"
+        },
+        {
+          "rank": 8,
+          "answer": "THE BODYGUARD (SOUNDTRACK) — WHITNEY HOUSTON",
+          "detail": "1992 · 31,2 miljoen album-equivalenten"
+        },
+        {
+          "rank": 9,
+          "answer": "LED ZEPPELIN IV — LED ZEPPELIN",
+          "detail": "1971 · 30,8 miljoen album-equivalenten"
+        },
+        {
+          "rank": 10,
+          "answer": "JAGGED LITTLE PILL — ALANIS MORISSETTE",
+          "detail": "1995 · 28,7 miljoen album-equivalenten"
+        },
+        {
+          "rank": 11,
+          "answer": "21 — ADELE",
+          "detail": "2011 · 28,2 miljoen album-equivalenten"
+        },
+        {
+          "rank": 12,
+          "answer": "LEGEND — BOB MARLEY & THE WAILERS",
+          "detail": "1984 · 26,5 miljoen album-equivalenten"
+        },
+        {
+          "rank": 13,
+          "answer": "METALLICA — METALLICA",
+          "detail": "1991 · 26,1 miljoen album-equivalenten"
+        },
+        {
+          "rank": 14,
+          "answer": "LET'S TALK ABOUT LOVE — CELINE DION",
+          "detail": "1997 · 25,5 miljoen album-equivalenten"
+        },
+        {
+          "rank": 15,
+          "answer": "GOLD - GREATEST HITS — ABBA",
+          "detail": "1992 · 25,4 miljoen album-equivalenten"
+        },
+        {
+          "rank": 16,
+          "answer": "1 — THE BEATLES",
+          "detail": "2000 · 25,2 miljoen album-equivalenten"
+        },
+        {
+          "rank": 17,
+          "answer": "GREASE — SOUNDTRACK",
+          "detail": "1978 · 24,6 miljoen album-equivalenten"
+        },
+        {
+          "rank": 18,
+          "answer": "DIRTY DANCING — SOUNDTRACK",
+          "detail": "1987 · 24,5 miljoen album-equivalenten"
+        },
+        {
+          "rank": 19,
+          "answer": "APPETITE FOR DESTRUCTION — GUNS N' ROSES",
+          "detail": "1987 · 24,4 miljoen album-equivalenten"
+        },
+        {
+          "rank": 20,
+          "answer": "DOOKIE — GREEN DAY",
+          "detail": "1994 · 24,3 miljoen album-equivalenten"
+        },
+        {
+          "rank": 21,
+          "answer": "FALLING INTO YOU — CELINE DION",
+          "detail": "1996 · 23,4 miljoen album-equivalenten"
+        },
+        {
+          "rank": 22,
+          "answer": "SUPERNATURAL — SANTANA",
+          "detail": "1999 · 23,4 miljoen album-equivalenten"
+        },
+        {
+          "rank": 23,
+          "answer": "CRACKED REAR VIEW — HOOTIE & THE BLOWFISH",
+          "detail": "1994 · 23,3 miljoen album-equivalenten"
+        },
+        {
+          "rank": 24,
+          "answer": "SATURDAY NIGHT FEVER (SOUNDTRACK) — BEE GEES",
+          "detail": "1977 · 22,9 miljoen album-equivalenten"
+        },
+        {
+          "rank": 25,
+          "answer": "BORN IN THE U.S.A. — BRUCE SPRINGSTEEN",
+          "detail": "1984 · 22,7 miljoen album-equivalenten"
+        },
+        {
+          "rank": 26,
+          "answer": "BAT OUT OF HELL — MEAT LOAF",
+          "detail": "1977 · 22,5 miljoen album-equivalenten"
+        },
+        {
+          "rank": 27,
+          "answer": "GREATEST HITS I — QUEEN",
+          "detail": "1981 · 22,5 miljoen album-equivalenten"
+        },
+        {
+          "rank": 28,
+          "answer": "NEVERMIND — NIRVANA",
+          "detail": "1991 · 22,0 miljoen album-equivalenten"
+        },
+        {
+          "rank": 29,
+          "answer": "BAD — MICHAEL JACKSON",
+          "detail": "1987 · 21,9 miljoen album-equivalenten"
+        },
+        {
+          "rank": 30,
+          "answer": "COME AWAY WITH ME — NORAH JONES",
+          "detail": "2002 · 21,9 miljoen album-equivalenten"
+        },
+        {
+          "rank": 31,
+          "answer": "BABY ONE MORE TIME — BRITNEY SPEARS",
+          "detail": "1999 · 21,2 miljoen album-equivalenten"
+        },
+        {
+          "rank": 32,
+          "answer": "THE IMMACULATE COLLECTION — MADONNA",
+          "detail": "1990 · 20,7 miljoen album-equivalenten"
+        },
+        {
+          "rank": 33,
+          "answer": "TITANIC — SOUNDTRACK",
+          "detail": "1997 · 20,4 miljoen album-equivalenten"
+        },
+        {
+          "rank": 34,
+          "answer": "THE EMINEM SHOW — EMINEM",
+          "detail": "2002 · 20,2 miljoen album-equivalenten"
+        },
+        {
+          "rank": 35,
+          "answer": "25 — ADELE",
+          "detail": "2015 · 20,0 miljoen album-equivalenten"
+        },
+        {
+          "rank": 36,
+          "answer": "MILLENNIUM — BACKSTREET BOYS",
+          "detail": "1999 · 19,7 miljoen album-equivalenten"
+        },
+        {
+          "rank": 37,
+          "answer": "BROTHERS IN ARMS — DIRE STRAITS",
+          "detail": "1985 · 19,6 miljoen album-equivalenten"
+        },
+        {
+          "rank": 38,
+          "answer": "SGT. PEPPER'S LONELY HEARTS CLUB BAND — THE BEATLES",
+          "detail": "1967 · 19,1 miljoen album-equivalenten"
+        },
+        {
+          "rank": 39,
+          "answer": "DANGEROUS — MICHAEL JACKSON",
+          "detail": "1991 · 19,1 miljoen album-equivalenten"
+        },
+        {
+          "rank": 40,
+          "answer": "MUSIC BOX — MARIAH CAREY",
+          "detail": "1993 · 19,0 miljoen album-equivalenten"
+        },
+        {
+          "rank": 41,
+          "answer": "THE MARSHALL MATHERS LP — EMINEM",
+          "detail": "2000 · 18,9 miljoen album-equivalenten"
+        },
+        {
+          "rank": 42,
+          "answer": "THE WALL — PINK FLOYD",
+          "detail": "1979 · 18,8 miljoen album-equivalenten"
+        },
+        {
+          "rank": 43,
+          "answer": "NO FENCES — GARTH BROOKS",
+          "detail": "1990 · 18,8 miljoen album-equivalenten"
+        },
+        {
+          "rank": 44,
+          "answer": "GREATEST HITS — ELTON JOHN",
+          "detail": "1974 · 18,6 miljoen album-equivalenten"
+        },
+        {
+          "rank": 45,
+          "answer": "GREATEST HITS — JOURNEY",
+          "detail": "1988 · 18,6 miljoen album-equivalenten"
+        },
+        {
+          "rank": 46,
+          "answer": "SLIPPERY WHEN WET — BON JOVI",
+          "detail": "1986 · 18,6 miljoen album-equivalenten"
+        },
+        {
+          "rank": 47,
+          "answer": "SPICE — SPICE GIRLS",
+          "detail": "1996 · 18,6 miljoen album-equivalenten"
+        },
+        {
+          "rank": 48,
+          "answer": "WHITNEY HOUSTON — WHITNEY HOUSTON",
+          "detail": "1985 · 18,4 miljoen album-equivalenten"
+        },
+        {
+          "rank": 49,
+          "answer": "CROSS ROAD — BON JOVI",
+          "detail": "1994 · 18,3 miljoen album-equivalenten"
+        },
+        {
+          "rank": 50,
+          "answer": "Simon and Garfunkel's Greatest Hits — SIMON & GARFUNKEL",
+          "detail": "1972 · 18,2 miljoen album-equivalenten"
+        }
+      ]
     }
   ]
 }

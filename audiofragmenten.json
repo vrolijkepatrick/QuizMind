@@ -634,6 +634,90 @@
         "geluid",
         "nostalgie"
       ]
+    },
+    {
+      "id": "audio-one-second-1",
+      "category": "Muziek",
+      "subcategory": "Eén seconde muziek",
+      "difficulty": "Moeilijk",
+      "type": "Eén seconde muziek",
+      "question": "Welke titel en artiest herken je aan één seconde muziek?",
+      "answer": "Queen – Another One Bites the Dust",
+      "alternatives": [],
+      "youtubeId": "b72gdhV_rXM",
+      "audioStart": 0,
+      "audioLength": 1,
+      "source": "YouTube – audiotrack (fragment nog beluisteren)",
+      "sourceUrl": "https://www.youtube.com/watch?v=b72gdhV_rXM",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ],
+      "explanation": "Dit is een proeffragment; controleer vóór de quiz of de eerste seconde goed hoorbaar is."
+    },
+    {
+      "id": "audio-one-second-2",
+      "category": "Muziek",
+      "subcategory": "Eén seconde muziek",
+      "difficulty": "Moeilijk",
+      "type": "Eén seconde muziek",
+      "question": "Welke titel en artiest herken je aan één seconde muziek?",
+      "answer": "ABBA – Gimme! Gimme! Gimme! (A Man After Midnight)",
+      "alternatives": [],
+      "youtubeId": "txS8jis3hr4",
+      "audioStart": 0,
+      "audioLength": 1,
+      "source": "YouTube – audiotrack (fragment nog beluisteren)",
+      "sourceUrl": "https://www.youtube.com/watch?v=txS8jis3hr4",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ],
+      "explanation": "Dit is een proeffragment; controleer vóór de quiz of de eerste seconde goed hoorbaar is."
+    },
+    {
+      "id": "audio-one-second-3",
+      "category": "Muziek",
+      "subcategory": "Eén seconde muziek",
+      "difficulty": "Moeilijk",
+      "type": "Eén seconde muziek",
+      "question": "Welke titel en artiest herken je aan één seconde muziek?",
+      "answer": "a-ha – Take On Me",
+      "alternatives": [],
+      "youtubeId": "HzdD8kbDzZA",
+      "audioStart": 0,
+      "audioLength": 1,
+      "source": "YouTube – audiotrack (fragment nog beluisteren)",
+      "sourceUrl": "https://www.youtube.com/watch?v=HzdD8kbDzZA",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ],
+      "explanation": "Dit is een proeffragment; controleer vóór de quiz of de eerste seconde goed hoorbaar is."
+    },
+    {
+      "id": "audio-one-second-4",
+      "category": "Muziek",
+      "subcategory": "Eén seconde muziek",
+      "difficulty": "Moeilijk",
+      "type": "Eén seconde muziek",
+      "question": "Welke titel en artiest herken je aan één seconde muziek?",
+      "answer": "Queen – We Will Rock You",
+      "alternatives": [],
+      "youtubeId": "6eCIQSHY8UI",
+      "audioStart": 0,
+      "audioLength": 1,
+      "source": "YouTube – audiotrack (fragment nog beluisteren)",
+      "sourceUrl": "https://www.youtube.com/watch?v=6eCIQSHY8UI",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proefronde"
+      ],
+      "explanation": "Dit is een proeffragment; controleer vóór de quiz of de eerste seconde goed hoorbaar is."
     }
   ]
 }
