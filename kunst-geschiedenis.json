@@ -7,10 +7,10 @@
       "subcategory": "Schilderkunst",
       "difficulty": "Makkelijk",
       "type": "Open vraag",
-      "question": "Wie schilderde De Nachtwacht?",
-      "answer": "Rembrandt van Rijn",
+      "question": "Welke kunstenaar schilderde Het melkmeisje?",
+      "answer": "Johannes Vermeer",
       "alternatives": [
-        "Rembrandt"
+        "Vermeer"
       ],
       "source": "Rijksmuseum",
       "sourceUrl": "https://www.rijksmuseum.nl/en/whats-on/guided-tours/the-best-of-the-rijksmuseum",
@@ -19,7 +19,7 @@
         "cultuur"
       ],
       "verified": true,
-      "explanation": "Antwoord: Rembrandt van Rijn."
+      "explanation": "Antwoord: Johannes Vermeer."
     },
     {
       "id": "kunst-cultuur-2",
@@ -27,19 +27,19 @@
       "subcategory": "Schilderkunst",
       "difficulty": "Makkelijk",
       "type": "Open vraag",
-      "question": "Welke Nederlandse schilder maakte Meisje met de parel?",
-      "answer": "Johannes Vermeer",
+      "question": "Wie schilderde De anatomische les van dr. Nicolaes Tulp?",
+      "answer": "Rembrandt van Rijn",
       "alternatives": [
-        "Vermeer"
+        "Rembrandt"
       ],
       "source": "Mauritshuis",
-      "sourceUrl": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring/",
+      "sourceUrl": "https://www.mauritshuis.nl/en/our-collection",
       "tags": [
         "kunst",
         "cultuur"
       ],
       "verified": true,
-      "explanation": "Antwoord: Johannes Vermeer."
+      "explanation": "Antwoord: Rembrandt van Rijn."
     },
     {
       "id": "kunst-cultuur-3",
