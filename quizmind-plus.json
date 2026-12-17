@@ -2431,6 +2431,1659 @@
       "verified": true,
       "explanation": "De lange toets om een spatie te typen ontbreekt.",
       "imageUrl": "images/qm-plus-detail3.png"
+    },
+    {
+      "id": "qm-plus-122",
+      "category": "Merken & logo's",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Duitse stad staat op het wapenschild van Porsche?",
+      "answer": "Stuttgart",
+      "alternatives": [],
+      "source": "www.porsche.com",
+      "sourceUrl": "https://www.porsche.com/stories/design/the-history-behind-the-porsche-logo/",
+      "tags": [
+        "Open vraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Stuttgart."
+    },
+    {
+      "id": "qm-plus-123",
+      "category": "Merken & logo's",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welk Amerikaans bedrijf ontwierp de bekende contourfles van Coca-Cola?",
+      "answer": "Root Glass Company",
+      "alternatives": [
+        "Root Glass"
+      ],
+      "source": "www.coca-colacompany.com",
+      "sourceUrl": "https://www.coca-colacompany.com/about-us/history/11-facts-about-the-coca-cola-contour-bottle",
+      "tags": [
+        "Open vraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Root Glass Company."
+    },
+    {
+      "id": "qm-plus-124",
+      "category": "Merken & logo's",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke broer van Gerard Philips maakte het bedrijf internationaal groot?",
+      "answer": "Anton Philips",
+      "alternatives": [],
+      "source": "www.philips.com",
+      "sourceUrl": "https://www.philips.com/c-dam/corporate/newscenter/nl/standard/resources/2018/klm-holland-herald/frits-philips-holland-herald.pdf#page=2",
+      "tags": [
+        "Open vraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Anton Philips."
+    },
+    {
+      "id": "qm-plus-125",
+      "category": "Merken & logo's",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Wat was de oorspronkelijke hoofdactiviteit van Philips?",
+      "answer": "Gloeilampen maken",
+      "alternatives": [
+        "Gloeilampen"
+      ],
+      "source": "www.philips.com",
+      "sourceUrl": "https://www.philips.com/c-dam/corporate/newscenter/nl/standard/resources/2018/klm-holland-herald/frits-philips-holland-herald.pdf#page=2",
+      "tags": [
+        "Open vraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Gloeilampen maken."
+    },
+    {
+      "id": "qm-plus-126",
+      "category": "Merken & logo's",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "In welke Amerikaanse staat ligt Terre Haute, waar de contourfles van Coca-Cola werd ontworpen?",
+      "answer": "Indiana",
+      "alternatives": [],
+      "source": "www.coca-colacompany.com",
+      "sourceUrl": "https://www.coca-colacompany.com/about-us/history/11-facts-about-the-coca-cola-contour-bottle",
+      "tags": [
+        "Open vraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Indiana."
+    },
+    {
+      "id": "qm-plus-127",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Wie ontwierp de Beurs van Berlage in Amsterdam?",
+      "answer": "Hendrik Petrus Berlage",
+      "alternatives": [
+        "Berlage",
+        "H.P. Berlage"
+      ],
+      "source": "beursvanberlage.com",
+      "sourceUrl": "https://beursvanberlage.com/events/open-day-2026/",
+      "tags": [
+        "Open vraag",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Hendrik Petrus Berlage."
+    },
+    {
+      "id": "qm-plus-128",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke architect ontwierp de glazen piramide van het Louvre?",
+      "answer": "I.M. Pei",
+      "alternatives": [
+        "Pei",
+        "Ieoh Ming Pei"
+      ],
+      "source": "www.louvre.fr",
+      "sourceUrl": "https://www.louvre.fr/en/explore/the-palace/a-pyramid-for-a-symbol",
+      "tags": [
+        "Open vraag",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: I.M. Pei."
+    },
+    {
+      "id": "qm-plus-129",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Belgische ingenieur ontwierp met André en Jean Polak het Atomium?",
+      "answer": "André Waterkeyn",
+      "alternatives": [
+        "Waterkeyn"
+      ],
+      "source": "monument.heritage.brussels",
+      "sourceUrl": "https://monument.heritage.brussels/nl/Brussel_Laken/Atomiumsquare/A001/38328",
+      "tags": [
+        "Open vraag",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: André Waterkeyn."
+    },
+    {
+      "id": "qm-plus-130",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke ontwerper werkte met Truus Schröder aan haar beroemde woonhuis?",
+      "answer": "Gerrit Rietveld",
+      "alternatives": [
+        "Rietveld"
+      ],
+      "source": "www.rietveldschroderhuis.nl",
+      "sourceUrl": "https://www.rietveldschroderhuis.nl/en/about",
+      "tags": [
+        "Open vraag",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Gerrit Rietveld."
+    },
+    {
+      "id": "qm-plus-131",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Franse president gaf opdracht voor het project Grand Louvre?",
+      "answer": "François Mitterrand",
+      "alternatives": [
+        "Mitterrand"
+      ],
+      "source": "www.louvre.fr",
+      "sourceUrl": "https://www.louvre.fr/en/explore/the-palace/a-pyramid-for-a-symbol",
+      "tags": [
+        "Open vraag",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: François Mitterrand."
+    },
+    {
+      "id": "qm-plus-132",
+      "category": "Koningshuizen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Engelse koningin was de laatste regerende vorst van het huis Stuart?",
+      "answer": "Anne",
+      "alternatives": [
+        "Koningin Anne",
+        "Queen Anne"
+      ],
+      "source": "www.royal.uk",
+      "sourceUrl": "https://www.royal.uk/anne-r1702-1714",
+      "tags": [
+        "Open vraag",
+        "Koningshuizen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Anne."
+    },
+    {
+      "id": "qm-plus-133",
+      "category": "Koningshuizen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Uit welk vorstenhuis kwam de Britse koning George I?",
+      "answer": "Hannover",
+      "alternatives": [
+        "Hanover",
+        "Huis Hannover"
+      ],
+      "source": "www.royal.uk",
+      "sourceUrl": "https://www.royal.uk/royal-family-name?page=3",
+      "tags": [
+        "Open vraag",
+        "Koningshuizen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Hannover."
+    },
+    {
+      "id": "qm-plus-134",
+      "category": "Koningshuizen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Nederlandse vorstin volgde Willem III op?",
+      "answer": "Wilhelmina",
+      "alternatives": [],
+      "source": "www.koninklijkhuis.nl",
+      "sourceUrl": "https://www.koninklijkhuis.nl/onderwerpen/koninklijk-huis/geschiedenis/koningen-en-koninginnen",
+      "tags": [
+        "Open vraag",
+        "Koningshuizen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Wilhelmina."
+    },
+    {
+      "id": "qm-plus-135",
+      "category": "Koningshuizen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Engelse dynastie begon met Henry VII?",
+      "answer": "Tudor",
+      "alternatives": [
+        "Tudors",
+        "Huis Tudor"
+      ],
+      "source": "www.royal.uk",
+      "sourceUrl": "https://www.royal.uk/royal-family-name?page=3",
+      "tags": [
+        "Open vraag",
+        "Koningshuizen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Tudor."
+    },
+    {
+      "id": "qm-plus-136",
+      "category": "Koningshuizen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Wie was de eerste koning der Nederlanden?",
+      "answer": "Willem I",
+      "alternatives": [],
+      "source": "www.koninklijkhuis.nl",
+      "sourceUrl": "https://www.koninklijkhuis.nl/onderwerpen/koninklijk-huis/geschiedenis/koningen-en-koninginnen",
+      "tags": [
+        "Open vraag",
+        "Koningshuizen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Willem I."
+    },
+    {
+      "id": "qm-plus-137",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Hoe heette de oorspronkelijke voorloper van Monopoly die Elizabeth Magie bedacht?",
+      "answer": "The Landlord's Game",
+      "alternatives": [
+        "Landlord's Game"
+      ],
+      "source": "www.museumofplay.org",
+      "sourceUrl": "https://www.museumofplay.org/toys/monopoly/",
+      "tags": [
+        "Open vraag",
+        "Speelgoed & spellen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: The Landlord's Game."
+    },
+    {
+      "id": "qm-plus-138",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke pianist bedacht met zijn vrouw Elva het spel dat later Cluedo werd?",
+      "answer": "Anthony Pratt",
+      "alternatives": [
+        "Anthony E. Pratt",
+        "Pratt"
+      ],
+      "source": "www.museumofplay.org",
+      "sourceUrl": "https://www.museumofplay.org/toys/clue/",
+      "tags": [
+        "Open vraag",
+        "Speelgoed & spellen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Anthony Pratt."
+    },
+    {
+      "id": "qm-plus-139",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welk woordspel is bedacht door Alfred Mosher Butts?",
+      "answer": "Scrabble",
+      "alternatives": [],
+      "source": "www.museumofplay.org",
+      "sourceUrl": "https://www.museumofplay.org/toys/scrabble/",
+      "tags": [
+        "Open vraag",
+        "Speelgoed & spellen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Scrabble."
+    },
+    {
+      "id": "qm-plus-140",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welk strategisch bordspel werd bedacht door filmmaker Albert Lamorisse?",
+      "answer": "Risk",
+      "alternatives": [],
+      "source": "www.museumofplay.org",
+      "sourceUrl": "https://www.museumofplay.org/toys/risk/",
+      "tags": [
+        "Open vraag",
+        "Speelgoed & spellen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Risk."
+    },
+    {
+      "id": "qm-plus-141",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Amerikaan bracht een vroege commerciële versie van Monopoly uit?",
+      "answer": "Charles Darrow",
+      "alternatives": [
+        "Darrow"
+      ],
+      "source": "www.museumofplay.org",
+      "sourceUrl": "https://www.museumofplay.org/toys/monopoly/",
+      "tags": [
+        "Open vraag",
+        "Speelgoed & spellen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Charles Darrow."
+    },
+    {
+      "id": "qm-plus-142",
+      "category": "Mode & lifestyle",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke parfumeur ontwikkelde Chanel N°5?",
+      "answer": "Ernest Beaux",
+      "alternatives": [
+        "Beaux"
+      ],
+      "source": "www.chanel.com",
+      "sourceUrl": "https://www.chanel.com/gb/faq/fragrance-beauty/",
+      "tags": [
+        "Open vraag",
+        "Mode & lifestyle"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Ernest Beaux."
+    },
+    {
+      "id": "qm-plus-143",
+      "category": "Mode & lifestyle",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke kleermaker patenteerde samen met Levi Strauss de versteviging van werkbroeken met klinknagels?",
+      "answer": "Jacob Davis",
+      "alternatives": [
+        "Davis"
+      ],
+      "source": "www.levi.com",
+      "sourceUrl": "https://www.levi.com/US/en_US/features/denim-dictionary%3Fsrsltid%3DAfmBOopP_1L6LVlsC0qjnJveQYU74gplGZt0Pby0LWgz0v5mNvKOlLWs",
+      "tags": [
+        "Open vraag",
+        "Mode & lifestyle"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Jacob Davis."
+    },
+    {
+      "id": "qm-plus-144",
+      "category": "Mode & lifestyle",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Van welke Franse stad is het woord denim afgeleid?",
+      "answer": "Nîmes",
+      "alternatives": [
+        "Nimes"
+      ],
+      "source": "www.levi.com",
+      "sourceUrl": "https://www.levi.com/US/en_US/features/denim-dictionary%3Fsrsltid%3DAfmBOopP_1L6LVlsC0qjnJveQYU74gplGZt0Pby0LWgz0v5mNvKOlLWs",
+      "tags": [
+        "Open vraag",
+        "Mode & lifestyle"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Nîmes."
+    },
+    {
+      "id": "qm-plus-145",
+      "category": "Mode & lifestyle",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Hoe heet het opvallende roze dat Elsa Schiaparelli met haar parfum Shocking introduceerde?",
+      "answer": "Shocking Pink",
+      "alternatives": [],
+      "source": "www.vam.ac.uk",
+      "sourceUrl": "https://www.vam.ac.uk/articles/elsa-schiaparelli-a-timeline",
+      "tags": [
+        "Open vraag",
+        "Mode & lifestyle"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Shocking Pink."
+    },
+    {
+      "id": "qm-plus-146",
+      "category": "Mode & lifestyle",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke kunstenares ontwierp het parfumflesje voor Schiaparelli's Shocking?",
+      "answer": "Leonor Fini",
+      "alternatives": [
+        "Fini"
+      ],
+      "source": "www.vam.ac.uk",
+      "sourceUrl": "https://www.vam.ac.uk/articles/elsa-schiaparelli-a-timeline",
+      "tags": [
+        "Open vraag",
+        "Mode & lifestyle"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Leonor Fini."
+    },
+    {
+      "id": "qm-plus-147",
+      "category": "Nostalgie",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Hoe heette het videobandformaat van Sony dat concurreerde met VHS?",
+      "answer": "Betamax",
+      "alternatives": [],
+      "source": "www.sony.com",
+      "sourceUrl": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-06.html",
+      "tags": [
+        "Open vraag",
+        "Nostalgie"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Betamax."
+    },
+    {
+      "id": "qm-plus-148",
+      "category": "Nostalgie",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Sony-standaard ging vooraf aan Betamax en was ook op videocassettes gebaseerd?",
+      "answer": "U-matic",
+      "alternatives": [
+        "Umatic"
+      ],
+      "source": "www.sony.com",
+      "sourceUrl": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-06.html",
+      "tags": [
+        "Open vraag",
+        "Nostalgie"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: U-matic."
+    },
+    {
+      "id": "qm-plus-149",
+      "category": "Nostalgie",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Nederlandse publieke televisiezender ging op 4 april 1988 van start?",
+      "answer": "Nederland 3",
+      "alternatives": [
+        "NPO 3"
+      ],
+      "source": "wiki.beeldengeluid.nl",
+      "sourceUrl": "https://wiki.beeldengeluid.nl/index.php/Historie_televisie_1980_-_1989",
+      "tags": [
+        "Open vraag",
+        "Nostalgie"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Nederland 3."
+    },
+    {
+      "id": "qm-plus-150",
+      "category": "Nostalgie",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Nederlandse omroep begon officieel met Teletekst?",
+      "answer": "NOS",
+      "alternatives": [
+        "Nederlandse Omroep Stichting"
+      ],
+      "source": "wiki.beeldengeluid.nl",
+      "sourceUrl": "https://wiki.beeldengeluid.nl/index.php/Historie_televisie_1980_-_1989",
+      "tags": [
+        "Open vraag",
+        "Nostalgie"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: NOS."
+    },
+    {
+      "id": "qm-plus-151",
+      "category": "Nostalgie",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Waarvoor diende de ondertitelingsdienst via Teletekst bij introductie?",
+      "answer": "Voor doven en slechthorenden",
+      "alternatives": [
+        "Doven en slechthorenden",
+        "Ondertiteling voor slechthorenden"
+      ],
+      "source": "wiki.beeldengeluid.nl",
+      "sourceUrl": "https://wiki.beeldengeluid.nl/index.php/Historie_televisie_1980_-_1989",
+      "tags": [
+        "Open vraag",
+        "Nostalgie"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Voor doven en slechthorenden."
+    },
+    {
+      "id": "qm-plus-152",
+      "category": "Misdaad & mysteries",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welk verlaten schip werd bij de Azoren aangetroffen en behoort tot de bekendste zeevaartmysteries?",
+      "answer": "Mary Celeste",
+      "alternatives": [
+        "De Mary Celeste"
+      ],
+      "source": "www.history.com",
+      "sourceUrl": "https://www.history.com/articles/what-happened-to-the-mary-celeste",
+      "tags": [
+        "Open vraag",
+        "Misdaad & mysteries"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Mary Celeste."
+    },
+    {
+      "id": "qm-plus-153",
+      "category": "Misdaad & mysteries",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Wie was de kapitein van de Mary Celeste?",
+      "answer": "Benjamin Briggs",
+      "alternatives": [
+        "Benjamin Spooner Briggs",
+        "Briggs"
+      ],
+      "source": "www.history.com",
+      "sourceUrl": "https://www.history.com/articles/what-happened-to-the-mary-celeste",
+      "tags": [
+        "Open vraag",
+        "Misdaad & mysteries"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Benjamin Briggs."
+    },
+    {
+      "id": "qm-plus-154",
+      "category": "Misdaad & mysteries",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Britse ontdekkingsreiziger leidde de verdwenen expeditie naar de Noordwestelijke Doorvaart?",
+      "answer": "John Franklin",
+      "alternatives": [
+        "Sir John Franklin",
+        "Franklin"
+      ],
+      "source": "parks.canada.ca",
+      "sourceUrl": "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/histoire-history?trk=article-ssr-frontend-pulse_little-text-block",
+      "tags": [
+        "Open vraag",
+        "Misdaad & mysteries"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: John Franklin."
+    },
+    {
+      "id": "qm-plus-155",
+      "category": "Misdaad & mysteries",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Hoe heetten de twee schepen van de verdwenen expeditie van Franklin?",
+      "answer": "HMS Erebus en HMS Terror",
+      "alternatives": [
+        "Erebus en Terror",
+        "Terror en Erebus"
+      ],
+      "source": "parks.canada.ca",
+      "sourceUrl": "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/histoire-history?trk=article-ssr-frontend-pulse_little-text-block",
+      "tags": [
+        "Open vraag",
+        "Misdaad & mysteries"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: HMS Erebus en HMS Terror."
+    },
+    {
+      "id": "qm-plus-156",
+      "category": "Misdaad & mysteries",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke oorspronkelijke bewoners van Noord-Canada hielpen met hun kennis bij het lokaliseren van Franklins wrakken?",
+      "answer": "Inuit",
+      "alternatives": [
+        "De Inuit"
+      ],
+      "source": "parks.canada.ca",
+      "sourceUrl": "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/histoire-history?trk=article-ssr-frontend-pulse_little-text-block",
+      "tags": [
+        "Open vraag",
+        "Misdaad & mysteries"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Inuit."
+    },
+    {
+      "id": "qm-plus-157",
+      "category": "Wereldculturen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Uit welk land komt de traditionele muziekstijl rebetiko?",
+      "answer": "Griekenland",
+      "alternatives": [],
+      "source": "ich.unesco.org",
+      "sourceUrl": "https://ich.unesco.org/en/RL/rebetiko-",
+      "tags": [
+        "Open vraag",
+        "Wereldculturen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Griekenland."
+    },
+    {
+      "id": "qm-plus-158",
+      "category": "Wereldculturen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Uit welk land komt het gemaskerde dansdrama Khon?",
+      "answer": "Thailand",
+      "alternatives": [],
+      "source": "ich.unesco.org",
+      "sourceUrl": "https://ich.unesco.org/en/RL/rebetiko-",
+      "tags": [
+        "Open vraag",
+        "Wereldculturen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Thailand."
+    },
+    {
+      "id": "qm-plus-159",
+      "category": "Wereldculturen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Spaanse kunstvorm combineert cante, baile en toque?",
+      "answer": "Flamenco",
+      "alternatives": [],
+      "source": "ich.unesco.org",
+      "sourceUrl": "https://ich.unesco.org/en/lists?RL=00363",
+      "tags": [
+        "Open vraag",
+        "Wereldculturen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Flamenco."
+    },
+    {
+      "id": "qm-plus-160",
+      "category": "Wereldculturen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Bij flamenco noemt men dans baile. Welk Spaans woord gebruikt men voor de zang?",
+      "answer": "Cante",
+      "alternatives": [],
+      "source": "ich.unesco.org",
+      "sourceUrl": "https://ich.unesco.org/en/lists?RL=00363",
+      "tags": [
+        "Open vraag",
+        "Wereldculturen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Cante."
+    },
+    {
+      "id": "qm-plus-161",
+      "category": "Wereldculturen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welk land staat bij UNESCO bekend om het immateriële erfgoed van polyfone zang: Georgië of Portugal?",
+      "answer": "Georgië",
+      "alternatives": [
+        "Georgia"
+      ],
+      "source": "ich.unesco.org",
+      "sourceUrl": "https://ich.unesco.org/en/RL/rebetiko-",
+      "tags": [
+        "Open vraag",
+        "Wereldculturen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Georgië."
+    },
+    {
+      "id": "qm-plus-162",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke uitdrukking met 'wassen' betekent dat iets veel minder voorstelt dan het lijkt?",
+      "answer": "Een wassen neus",
+      "alternatives": [
+        "Wassen neus"
+      ],
+      "source": "onzetaal.nl",
+      "sourceUrl": "https://onzetaal.nl/schatkamer/lezen/uitdrukkingen/een-wassen-neus",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Een wassen neus."
+    },
+    {
+      "id": "qm-plus-163",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke nationaliteit ontbreekt in de uitdrukking voor slordig werken: met de … slag?",
+      "answer": "Franse",
+      "alternatives": [
+        "Frans"
+      ],
+      "source": "onzetaal.nl",
+      "sourceUrl": "https://onzetaal.nl/schatkamer/lezen/uitdrukkingen",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Franse."
+    },
+    {
+      "id": "qm-plus-164",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welk kledingstuk zit in een uitdrukking voor iets negeren: iets aan je … lappen?",
+      "answer": "Laars",
+      "alternatives": [],
+      "source": "onzetaal.nl",
+      "sourceUrl": "https://onzetaal.nl/schatkamer/lezen/uitdrukkingen",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Laars."
+    },
+    {
+      "id": "qm-plus-165",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Vul aan: ergens een … voor breken, als je iets nadrukkelijk verdedigt.",
+      "answer": "Lans",
+      "alternatives": [],
+      "source": "onzetaal.nl",
+      "sourceUrl": "https://onzetaal.nl/schatkamer/lezen/uitdrukkingen",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Lans."
+    },
+    {
+      "id": "qm-plus-166",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Hoe heet de proef die figuurlijk laat zien of iets werkelijk deugt, verwijzend naar een chemische indicator?",
+      "answer": "Lakmoesproef",
+      "alternatives": [],
+      "source": "onzetaal.nl",
+      "sourceUrl": "https://onzetaal.nl/schatkamer/lezen/uitdrukkingen",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Lakmoesproef."
+    },
+    {
+      "id": "qm-plus-167",
+      "category": "Uitvindingen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke uitvinding deed Mary Anderson naar aanleiding van een rit met een tram in de sneeuw?",
+      "answer": "Ruitenwisser",
+      "alternatives": [
+        "Ruitenwissers"
+      ],
+      "source": "www.invent.org",
+      "sourceUrl": "https://www.invent.org/inductees/mary-anderson",
+      "tags": [
+        "Open vraag",
+        "Uitvindingen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Ruitenwisser."
+    },
+    {
+      "id": "qm-plus-168",
+      "category": "Uitvindingen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Wie ontwierp de veiligheidsspeld in de vorm die we nu kennen?",
+      "answer": "Walter Hunt",
+      "alternatives": [
+        "Hunt"
+      ],
+      "source": "www.invent.org",
+      "sourceUrl": "https://www.invent.org/inductees/walter-hunt",
+      "tags": [
+        "Open vraag",
+        "Uitvindingen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Walter Hunt."
+    },
+    {
+      "id": "qm-plus-169",
+      "category": "Uitvindingen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke componist werkte met Hedy Lamarr aan een systeem voor frequentieverspringing?",
+      "answer": "George Antheil",
+      "alternatives": [
+        "Antheil"
+      ],
+      "source": "www.invent.org",
+      "sourceUrl": "https://www.invent.org/inductees/hedy-lamarr?trk=article-ssr-frontend-pulse_little-text-block",
+      "tags": [
+        "Open vraag",
+        "Uitvindingen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: George Antheil."
+    },
+    {
+      "id": "qm-plus-170",
+      "category": "Uitvindingen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Duitse wiskundige ontwierp een vroege mechanische rekenmachine, naast Blaise Pascal?",
+      "answer": "Wilhelm Schickard",
+      "alternatives": [
+        "Schickard"
+      ],
+      "source": "www.computerhistory.org",
+      "sourceUrl": "https://www.computerhistory.org/brochures/calculators/",
+      "tags": [
+        "Open vraag",
+        "Uitvindingen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Wilhelm Schickard."
+    },
+    {
+      "id": "qm-plus-171",
+      "category": "Uitvindingen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Duitse filosoof en wiskundige verbeterde de mechanische rekenmachine na Pascal?",
+      "answer": "Gottfried Wilhelm Leibniz",
+      "alternatives": [
+        "Leibniz"
+      ],
+      "source": "www.computerhistory.org",
+      "sourceUrl": "https://www.computerhistory.org/brochures/calculators/",
+      "tags": [
+        "Open vraag",
+        "Uitvindingen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Gottfried Wilhelm Leibniz."
+    },
+    {
+      "id": "qm-plus-172",
+      "type": "Wie ben ik?",
+      "category": "Uitvindingen",
+      "subcategory": "Wie ben ik?",
+      "difficulty": "Moeilijk",
+      "question": "Wie ben ik?\n1. Ik werd geboren in Oostenrijk.\n2. Ik maakte carrière in Hollywood.\n3. Ik speelde in Samson and Delilah.\n4. Ik werkte samen met componist George Antheil.\n5. Mijn uitvinding hielp de ontwikkeling van draadloze communicatie.",
+      "answer": "Hedy Lamarr",
+      "source": "www.invent.org",
+      "sourceUrl": "https://www.invent.org/inductees/hedy-lamarr?trk=article-ssr-frontend-pulse_little-text-block",
+      "explanation": "Antwoord: Hedy Lamarr.",
+      "alternatives": [],
+      "tags": [
+        "Wie ben ik?",
+        "Uitvindingen"
+      ],
+      "verified": false,
+      "clues": [
+        "Ik werd geboren in Oostenrijk.",
+        "Ik maakte carrière in Hollywood.",
+        "Ik speelde in Samson and Delilah.",
+        "Ik werkte samen met componist George Antheil.",
+        "Mijn uitvinding hielp de ontwikkeling van draadloze communicatie."
+      ]
+    },
+    {
+      "id": "qm-plus-173",
+      "type": "Wie ben ik?",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Wie ben ik?",
+      "difficulty": "Moeilijk",
+      "question": "Wie ben ik?\n1. Ik wilde sociale ongelijkheid aan de kaak stellen.\n2. Mijn idee circuleerde aanvankelijk informeel.\n3. Een latere commerciële versie maakte de ontwikkelaar beroemd.\n4. Mijn spel heette The Landlord's Game.\n5. Mijn ontwerp vormde de voorloper van Monopoly.",
+      "answer": "Elizabeth Magie",
+      "source": "www.museumofplay.org",
+      "sourceUrl": "https://www.museumofplay.org/toys/monopoly/",
+      "explanation": "Antwoord: Elizabeth Magie.",
+      "alternatives": [
+        "Lizzie Magie"
+      ],
+      "tags": [
+        "Wie ben ik?",
+        "Speelgoed & spellen"
+      ],
+      "verified": false,
+      "clues": [
+        "Ik wilde sociale ongelijkheid aan de kaak stellen.",
+        "Mijn idee circuleerde aanvankelijk informeel.",
+        "Een latere commerciële versie maakte de ontwikkelaar beroemd.",
+        "Mijn spel heette The Landlord's Game.",
+        "Mijn ontwerp vormde de voorloper van Monopoly."
+      ]
+    },
+    {
+      "id": "qm-plus-174",
+      "type": "Wie ben ik?",
+      "category": "Uitvindingen",
+      "subcategory": "Wie ben ik?",
+      "difficulty": "Moeilijk",
+      "question": "Wie ben ik?\n1. Ik woonde in de Verenigde Staten.\n2. Ik bedacht mijn uitvinding tijdens een rit in New York.\n3. Het sneeuwde toen ik op mijn idee kwam.\n4. Mijn uitvinding kon van binnenuit worden bediend.\n5. Ik patenteerde een voorloper van de ruitenwisser.",
+      "answer": "Mary Anderson",
+      "source": "www.invent.org",
+      "sourceUrl": "https://www.invent.org/inductees/mary-anderson",
+      "explanation": "Antwoord: Mary Anderson.",
+      "alternatives": [],
+      "tags": [
+        "Wie ben ik?",
+        "Uitvindingen"
+      ],
+      "verified": false,
+      "clues": [
+        "Ik woonde in de Verenigde Staten.",
+        "Ik bedacht mijn uitvinding tijdens een rit in New York.",
+        "Het sneeuwde toen ik op mijn idee kwam.",
+        "Mijn uitvinding kon van binnenuit worden bediend.",
+        "Ik patenteerde een voorloper van de ruitenwisser."
+      ]
+    },
+    {
+      "id": "qm-plus-175",
+      "type": "Wie ben ik?",
+      "category": "Merken & logo's",
+      "subcategory": "Wie ben ik?",
+      "difficulty": "Gemiddeld",
+      "question": "Wie ben ik?\n1. Mijn vader heette Frederik.\n2. Met hem begon ik een fabriek.\n3. Mijn jongere broer Anton trad later toe.\n4. We produceerden oorspronkelijk gloeilampen.\n5. Het Nederlandse elektronicaconcern draagt mijn achternaam.",
+      "answer": "Gerard Philips",
+      "source": "www.philips.com",
+      "sourceUrl": "https://www.philips.com/c-dam/corporate/newscenter/nl/standard/resources/2018/klm-holland-herald/frits-philips-holland-herald.pdf#page=2",
+      "explanation": "Antwoord: Gerard Philips.",
+      "alternatives": [],
+      "tags": [
+        "Wie ben ik?",
+        "Merken & logo's"
+      ],
+      "verified": false,
+      "clues": [
+        "Mijn vader heette Frederik.",
+        "Met hem begon ik een fabriek.",
+        "Mijn jongere broer Anton trad later toe.",
+        "We produceerden oorspronkelijk gloeilampen.",
+        "Het Nederlandse elektronicaconcern draagt mijn achternaam."
+      ]
+    },
+    {
+      "id": "qm-plus-176",
+      "type": "Wie ben ik?",
+      "category": "Koningshuizen",
+      "subcategory": "Wie ben ik?",
+      "difficulty": "Moeilijk",
+      "question": "Wie ben ik?\n1. Mijn vader was James II van Engeland.\n2. Mijn man kwam uit Denemarken.\n3. Mijn zus was Mary II.\n4. Tijdens mijn bewind werden Engeland en Schotland verenigd.\n5. Ik was de laatste Stuart op de Britse troon.",
+      "answer": "Koningin Anne",
+      "source": "www.royal.uk",
+      "sourceUrl": "https://www.royal.uk/anne-r1702-1714",
+      "explanation": "Antwoord: Koningin Anne.",
+      "alternatives": [
+        "Anne",
+        "Queen Anne"
+      ],
+      "tags": [
+        "Wie ben ik?",
+        "Koningshuizen"
+      ],
+      "verified": false,
+      "clues": [
+        "Mijn vader was James II van Engeland.",
+        "Mijn man kwam uit Denemarken.",
+        "Mijn zus was Mary II.",
+        "Tijdens mijn bewind werden Engeland en Schotland verenigd.",
+        "Ik was de laatste Stuart op de Britse troon."
+      ]
+    },
+    {
+      "id": "qm-plus-177",
+      "type": "Wie ben ik?",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Wie ben ik?",
+      "difficulty": "Moeilijk",
+      "question": "Wie ben ik?\n1. Mijn naam is verbonden aan een museumwoning.\n2. Ik speelde een grote rol in het ontwerp van mijn eigen huis.\n3. Ik bleef er wonen tot mijn dood.\n4. Het huis staat in Utrecht.\n5. Mijn woning heet het Rietveld Schröderhuis.",
+      "answer": "Truus Schröder",
+      "source": "www.rietveldschroderhuis.nl",
+      "sourceUrl": "https://www.rietveldschroderhuis.nl/en/about",
+      "explanation": "Antwoord: Truus Schröder.",
+      "alternatives": [
+        "Truus Schröder-Schräder"
+      ],
+      "tags": [
+        "Wie ben ik?",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": false,
+      "clues": [
+        "Mijn naam is verbonden aan een museumwoning.",
+        "Ik speelde een grote rol in het ontwerp van mijn eigen huis.",
+        "Ik bleef er wonen tot mijn dood.",
+        "Het huis staat in Utrecht.",
+        "Mijn woning heet het Rietveld Schröderhuis."
+      ]
+    },
+    {
+      "id": "qm-plus-178",
+      "type": "Gemeenschappelijke naam",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Gemiddeld",
+      "question": "Welke achternaam hebben deze drie gemeen? • Will (acteur) • Sam (zanger) • Patti (rockzangeres)",
+      "answer": "Smith",
+      "source": "Eigen puzzel",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Smith.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-179",
+      "type": "Gemeenschappelijke naam",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Gemiddeld",
+      "question": "Welke achternaam hebben deze drie gemeen? • Boris (Brits premier) • Dwayne (acteur) • Magic (basketballer)",
+      "answer": "Johnson",
+      "source": "Eigen puzzel",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Johnson.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-180",
+      "type": "Gemeenschappelijke naam",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Gemiddeld",
+      "question": "Welke achternaam hebben deze drie gemeen? • Bryan (zanger) • Amy (actrice) • John (Amerikaans president)",
+      "answer": "Adams",
+      "source": "Eigen puzzel",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Adams.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-181",
+      "type": "Gemeenschappelijke naam",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Gemiddeld",
+      "question": "Welke achternaam hebben deze drie gemeen? • Tom (zanger) • Grace (zangeres) • Quincy (muziekproducent)",
+      "answer": "Jones",
+      "source": "Eigen puzzel",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Jones.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-182",
+      "type": "Gemeenschappelijke naam",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Gemiddeld",
+      "question": "Welke achternaam hebben deze drie gemeen? • Rod (zanger) • Patrick (acteur) • Kristen (actrice)",
+      "answer": "Stewart",
+      "source": "Eigen puzzel",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Stewart.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-183",
+      "type": "Gemeenschappelijke naam",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Moeilijk",
+      "question": "Welke achternaam hebben deze drie gemeen? • Bruce (acteur) • Christopher (acteur) • Spike (regisseur)",
+      "answer": "Lee",
+      "source": "Eigen puzzel",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Lee.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-184",
+      "type": "Gemeenschappelijke naam",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Moeilijk",
+      "question": "Welke achternaam hebben deze drie gemeen? • Demi (actrice) • Roger (acteur) • Michael (documentairemaker)",
+      "answer": "Moore",
+      "source": "Eigen puzzel",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Moore.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-185",
+      "type": "Gemeenschappelijke naam",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Moeilijk",
+      "question": "Welke achternaam hebben deze drie gemeen? • Tina (zangeres) • Ted (mediamagnaat) • J.M.W. (kunstschilder)",
+      "answer": "Turner",
+      "source": "Eigen puzzel",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Turner.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-186",
+      "type": "Gemeenschappelijke naam",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Moeilijk",
+      "question": "Welke achternaam hebben deze drie gemeen? • Neil (singer-songwriter) • Angus (gitarist) • Brigham (religieus leider)",
+      "answer": "Young",
+      "source": "Eigen puzzel",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Young.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-187",
+      "type": "Gemeenschappelijke naam",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Moeilijk",
+      "question": "Welke achternaam hebben deze drie gemeen? • B.B. (bluesgitarist) • Stephen (schrijver) • Billie Jean (tennisster)",
+      "answer": "King",
+      "source": "Eigen puzzel",
+      "sourceUrl": "",
+      "explanation": "Antwoord: King.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-188",
+      "type": "Hoger of lager",
+      "category": "Geschiedenis",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Gemiddeld",
+      "question": "Ligt het jaar waarin het Verdrag van Lissabon werd ondertekend hoger of lager dan 2005?",
+      "answer": "Hoger",
+      "source": "european-union.europa.eu",
+      "sourceUrl": "https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_en",
+      "explanation": "2007.",
+      "alternatives": [
+        "Na",
+        "Later"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Geschiedenis"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-plus-189",
+      "type": "Hoger of lager",
+      "category": "Geschiedenis",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Gemiddeld",
+      "question": "Was het jaartal van het overlijden van koningin Anne hoger of lager dan 1720?",
+      "answer": "Lager",
+      "source": "www.royal.uk",
+      "sourceUrl": "https://www.royal.uk/anne-r1702-1714",
+      "explanation": "1714.",
+      "alternatives": [
+        "Eerder",
+        "Vóór"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Geschiedenis"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-plus-190",
+      "type": "Hoger of lager",
+      "category": "Uitvindingen",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Gemiddeld",
+      "question": "Was het jaartal van het patent op de ruitenwisser van Mary Anderson hoger of lager dan 1910?",
+      "answer": "Lager",
+      "source": "www.invent.org",
+      "sourceUrl": "https://www.invent.org/inductees/mary-anderson",
+      "explanation": "1903.",
+      "alternatives": [
+        "Eerder"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Uitvindingen"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-plus-191",
+      "type": "Hoger of lager",
+      "category": "Merken & logo's",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Gemiddeld",
+      "question": "Ligt het oprichtingsjaar van Philips hoger of lager dan 1900?",
+      "answer": "Lager",
+      "source": "www.philips.com",
+      "sourceUrl": "https://www.philips.com/c-dam/corporate/newscenter/nl/standard/resources/2018/klm-holland-herald/frits-philips-holland-herald.pdf#page=2",
+      "explanation": "1891.",
+      "alternatives": [
+        "Eerder"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Merken & logo's"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-plus-192",
+      "type": "Hoger of lager",
+      "category": "Mode & lifestyle",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Gemiddeld",
+      "question": "Ligt het introductiejaar van Chanel N°5 hoger of lager dan 1920?",
+      "answer": "Hoger",
+      "source": "www.chanel.com",
+      "sourceUrl": "https://www.chanel.com/gb/faq/fragrance-beauty/",
+      "explanation": "1921.",
+      "alternatives": [
+        "Later"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Mode & lifestyle"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-plus-193",
+      "type": "Hoger of lager",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Gemiddeld",
+      "question": "Ligt het eerste officiële publicatiejaar van Cluedo hoger of lager dan 1950?",
+      "answer": "Lager",
+      "source": "www.museumofplay.org",
+      "sourceUrl": "https://www.museumofplay.org/toys/clue/",
+      "explanation": "1949.",
+      "alternatives": [
+        "Eerder"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Speelgoed & spellen"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-plus-194",
+      "type": "Hoger of lager",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Gemiddeld",
+      "question": "Ligt het openingsjaar van het Atomium hoger of lager dan 1960?",
+      "answer": "Lager",
+      "source": "monument.heritage.brussels",
+      "sourceUrl": "https://monument.heritage.brussels/nl/Brussel_Laken/Atomiumsquare/A001/38328",
+      "explanation": "1958.",
+      "alternatives": [
+        "Eerder"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-plus-195",
+      "type": "Hoger of lager",
+      "category": "Nostalgie",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Gemiddeld",
+      "question": "Ligt het introductiejaar van de Betamax-recorder hoger of lager dan 1970?",
+      "answer": "Hoger",
+      "source": "www.sony.com",
+      "sourceUrl": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-06.html",
+      "explanation": "1975.",
+      "alternatives": [
+        "Later"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Nostalgie"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-plus-196",
+      "type": "Raad het decennium",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Moeilijk",
+      "question": "Welk decennium zoeken we? • De contourfles van Coca-Cola wordt gepatenteerd • De Titanic zinkt • De Eerste Wereldoorlog eindigt",
+      "answer": "jaren 10",
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "explanation": "1915, 1912, 1918.",
+      "alternatives": [
+        "1910–1919",
+        "1910-1919",
+        "jaren 1910"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-197",
+      "type": "Raad het decennium",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Moeilijk",
+      "question": "Welk decennium zoeken we? • Cluedo komt op de markt • De Verenigde Naties worden opgericht • India wordt onafhankelijk",
+      "answer": "jaren 40",
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "explanation": "1949, 1945, 1947.",
+      "alternatives": [
+        "1940–1949",
+        "1940-1949",
+        "jaren 1940"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-198",
+      "type": "Raad het decennium",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Moeilijk",
+      "question": "Welk decennium zoeken we? • Betamax verschijnt • ABBA wint het Eurovisiesongfestival • De eerste Star Wars-film verschijnt",
+      "answer": "jaren 70",
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "explanation": "1975, 1974, 1977.",
+      "alternatives": [
+        "1970–1979",
+        "1970-1979",
+        "jaren 1970"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-199",
+      "type": "Raad het decennium",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Moeilijk",
+      "question": "Welk decennium zoeken we? • Nederland 3 begint • De eerste Macintosh verschijnt • De ramp met de space shuttle Challenger vindt plaats",
+      "answer": "jaren 80",
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "explanation": "1988, 1984, 1986.",
+      "alternatives": [
+        "1980–1989",
+        "1980-1989",
+        "jaren 1980"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-200",
+      "type": "Raad het decennium",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Moeilijk",
+      "question": "Welk decennium zoeken we? • De eerste James Bond-film verschijnt • Woodstock vindt plaats • De eerste harttransplantatie bij een mens wordt uitgevoerd",
+      "answer": "jaren 60",
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "explanation": "1962, 1969, 1967.",
+      "alternatives": [
+        "1960–1969",
+        "1960-1969",
+        "jaren 1960"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-201",
+      "type": "Raad het decennium",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Moeilijk",
+      "question": "Welk decennium zoeken we? • Het Atomium opent • De Spoetnik 1 wordt gelanceerd • Het eerste Eurovisiesongfestival vindt plaats",
+      "answer": "jaren 50",
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "explanation": "1958, 1957, 1956.",
+      "alternatives": [
+        "1950–1959",
+        "1950-1959",
+        "jaren 1950"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-202",
+      "type": "Raad het decennium",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Moeilijk",
+      "question": "Welk decennium zoeken we? • Instagram wordt opgericht • Het Verenigd Koninkrijk stemt voor Brexit • De Notre-Dame staat in brand",
+      "answer": "jaren 2010",
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_21st_century",
+      "explanation": "2010, 2016, 2019.",
+      "alternatives": [
+        "2010–2019",
+        "2010-2019",
+        "jaren 2010"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-plus-203",
+      "type": "Raad het decennium",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Moeilijk",
+      "question": "Welk decennium zoeken we? • Het bordspel Monopoly wordt commercieel populair • De Hindenburg-ramp • Snow White and the Seven Dwarfs verschijnt",
+      "answer": "jaren 30",
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "explanation": "1934, 1937, 1937.",
+      "alternatives": [
+        "1930–1939",
+        "1930-1939",
+        "jaren 1930"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
     }
   ]
 }
