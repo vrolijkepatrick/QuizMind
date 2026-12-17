@@ -486,124 +486,154 @@
       ]
     },
     {
-      "id": "audio-pilot-25",
+      "id": "audio-real-1",
       "category": "Algemene kennis",
       "subcategory": "Herken het geluid",
+      "type": "Herken het geluid",
       "difficulty": "Makkelijk",
-      "type": "Herken het geluid",
-      "question": "Welk geluid wordt hier nagebootst?",
-      "answer": "Een klok die tikt",
-      "alternatives": [],
+      "question": "Welk apparaat of voorwerp hoor je?",
+      "answer": "Analoge fotocamera (sluiter en filmtransport)",
+      "alternatives": [
+        "Fototoestel",
+        "Camera",
+        "Spiegelreflexcamera"
+      ],
       "audioStart": 0,
-      "audioLength": 7,
-      "source": "QuizMind – zelfgemaakte geluidsnabootsing",
+      "audioLength": 3.8,
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Canon_T50_shutter_noise.ogg",
+      "source": "Wikimedia Commons – Francois C – CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); origineel, fragmentweergave",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canon_T50_shutter_noise.ogg",
       "verified": false,
       "tags": [
         "audio",
-        "proefronde",
-        "synthese"
-      ],
-      "audioSynth": "clock"
+        "geluid",
+        "nostalgie"
+      ]
     },
     {
-      "id": "audio-pilot-26",
+      "id": "audio-real-2",
       "category": "Algemene kennis",
       "subcategory": "Herken het geluid",
+      "type": "Herken het geluid",
       "difficulty": "Makkelijk",
-      "type": "Herken het geluid",
-      "question": "Welk geluid wordt hier nagebootst?",
-      "answer": "Een hartslag",
-      "alternatives": [],
-      "audioStart": 0,
-      "audioLength": 7,
-      "source": "QuizMind – zelfgemaakte geluidsnabootsing",
+      "question": "Welk apparaat of voorwerp hoor je?",
+      "answer": "Een elektrische typemachine",
+      "alternatives": [
+        "Typemachine",
+        "Schrijfmachine"
+      ],
+      "audioStart": 4,
+      "audioLength": 14,
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Smith-Corona_Prestige_Auto_12_typing.ogg",
+      "source": "Wikimedia Commons – lonemonk – CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/); origineel, fragmentweergave",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smith-Corona_Prestige_Auto_12_typing.ogg",
       "verified": false,
       "tags": [
         "audio",
-        "proefronde",
-        "synthese"
-      ],
-      "audioSynth": "heartbeat"
+        "geluid",
+        "nostalgie"
+      ]
     },
     {
-      "id": "audio-pilot-27",
+      "id": "audio-real-3",
       "category": "Algemene kennis",
       "subcategory": "Herken het geluid",
+      "type": "Herken het geluid",
       "difficulty": "Gemiddeld",
-      "type": "Herken het geluid",
-      "question": "Welk geluid wordt hier nagebootst?",
-      "answer": "Een telefoonnummer intoetsen (DTMF)",
-      "alternatives": [],
-      "audioStart": 0,
-      "audioLength": 7,
-      "source": "QuizMind – zelfgemaakte geluidsnabootsing",
+      "question": "Welk apparaat of voorwerp hoor je?",
+      "answer": "Een inbelmodem dat verbinding maakt met internet",
+      "alternatives": [
+        "Modem",
+        "Dial-up modem",
+        "Inbelinternet"
+      ],
+      "audioStart": 10,
+      "audioLength": 20,
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Dial_up_connection.ogg",
+      "source": "Wikimedia Commons – ezwa – publiek domein; origineel, fragmentweergave",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dial_up_connection.ogg",
       "verified": false,
       "tags": [
         "audio",
-        "proefronde",
-        "synthese"
-      ],
-      "audioSynth": "keypad"
+        "geluid",
+        "nostalgie"
+      ]
     },
     {
-      "id": "audio-pilot-28",
+      "id": "audio-real-4",
       "category": "Algemene kennis",
       "subcategory": "Herken het geluid",
+      "type": "Herken het geluid",
       "difficulty": "Gemiddeld",
-      "type": "Herken het geluid",
-      "question": "Welk geluid wordt hier nagebootst?",
-      "answer": "Een bezettoon van een telefoon",
-      "alternatives": [],
-      "audioStart": 0,
-      "audioLength": 7,
-      "source": "QuizMind – zelfgemaakte geluidsnabootsing",
+      "question": "Welk apparaat of voorwerp hoor je?",
+      "answer": "Een matrixprinter / naaldprinter",
+      "alternatives": [
+        "Matrixprinter",
+        "Naaldprinter",
+        "Dotmatrixprinter"
+      ],
+      "audioStart": 3,
+      "audioLength": 14,
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Star-LC-10-printer-01.ogg",
+      "source": "Wikimedia Commons – Priwo – publiek domein; origineel, fragmentweergave",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Star-LC-10-printer-01.ogg",
       "verified": false,
       "tags": [
         "audio",
-        "proefronde",
-        "synthese"
-      ],
-      "audioSynth": "busy"
+        "geluid",
+        "nostalgie"
+      ]
     },
     {
-      "id": "audio-pilot-29",
+      "id": "audio-real-5",
       "category": "Algemene kennis",
       "subcategory": "Herken het geluid",
-      "difficulty": "Moeilijk",
       "type": "Herken het geluid",
-      "question": "Welk geluid wordt hier nagebootst?",
-      "answer": "SOS in morsecode",
-      "alternatives": [],
+      "difficulty": "Moeilijk",
+      "question": "Welk apparaat of voorwerp hoor je?",
+      "answer": "Een geigerteller",
+      "alternatives": [
+        "Geiger-Müllerteller",
+        "Geiger teller",
+        "Stralingsmeter"
+      ],
       "audioStart": 0,
-      "audioLength": 7,
-      "source": "QuizMind – zelfgemaakte geluidsnabootsing",
+      "audioLength": 7.8,
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Geiger_counter.ogg",
+      "source": "Wikimedia Commons – jo0ls – CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/); origineel, fragmentweergave",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geiger_counter.ogg",
       "verified": false,
       "tags": [
         "audio",
-        "proefronde",
-        "synthese"
-      ],
-      "audioSynth": "morse"
+        "geluid",
+        "nostalgie"
+      ]
     },
     {
-      "id": "audio-pilot-30",
+      "id": "audio-real-6",
       "category": "Algemene kennis",
       "subcategory": "Herken het geluid",
-      "difficulty": "Moeilijk",
       "type": "Herken het geluid",
-      "question": "Welk geluid wordt hier nagebootst?",
-      "answer": "Een inbelmodem (dial-up)",
-      "alternatives": [],
-      "audioStart": 0,
-      "audioLength": 7,
-      "source": "QuizMind – zelfgemaakte geluidsnabootsing",
+      "difficulty": "Moeilijk",
+      "question": "Welk apparaat of voorwerp hoor je?",
+      "answer": "Een bioscoopprojector die film terugspoelt",
+      "alternatives": [
+        "Filmprojector",
+        "Filmspoel",
+        "Bioscoopprojector",
+        "Film terugspoelen"
+      ],
+      "audioStart": 8,
+      "audioLength": 16,
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/WWS_Therewindingofthefilm8211Cinemaprojector.ogg",
+      "source": "Wikimedia Commons – Work With Sounds / La Fonderie – CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); origineel, fragmentweergave",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WWS_Therewindingofthefilm8211Cinemaprojector.ogg",
       "verified": false,
       "tags": [
         "audio",
-        "proefronde",
-        "synthese"
-      ],
-      "audioSynth": "modem"
+        "geluid",
+        "nostalgie"
+      ]
     }
   ]
 }
