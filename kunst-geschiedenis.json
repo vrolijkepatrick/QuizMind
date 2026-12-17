@@ -1,0 +1,2271 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "kunst-cultuur-1",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Wie schilderde De Nachtwacht?",
+      "answer": "Rembrandt van Rijn",
+      "alternatives": [
+        "Rembrandt"
+      ],
+      "source": "Rijksmuseum",
+      "sourceUrl": "https://www.rijksmuseum.nl/en/whats-on/guided-tours/the-best-of-the-rijksmuseum",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Rembrandt van Rijn."
+    },
+    {
+      "id": "kunst-cultuur-2",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Welke Nederlandse schilder maakte Meisje met de parel?",
+      "answer": "Johannes Vermeer",
+      "alternatives": [
+        "Vermeer"
+      ],
+      "source": "Mauritshuis",
+      "sourceUrl": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring/",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Johannes Vermeer."
+    },
+    {
+      "id": "kunst-cultuur-3",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Wie schilderde de Mona Lisa?",
+      "answer": "Leonardo da Vinci",
+      "alternatives": [
+        "Da Vinci"
+      ],
+      "source": "superprof.co.nz",
+      "sourceUrl": "https://www.superprof.co.nz/blog/best-ever-paintings/",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Leonardo da Vinci."
+    },
+    {
+      "id": "kunst-cultuur-4",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Wie schilderde De aardappeleters?",
+      "answer": "Vincent van Gogh",
+      "alternatives": [
+        "Van Gogh"
+      ],
+      "source": "Van Gogh Museum",
+      "sourceUrl": "https://www.vangoghmuseum.nl/en/collection",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Vincent van Gogh."
+    },
+    {
+      "id": "kunst-cultuur-5",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "In welk Haags museum hangt Meisje met de parel?",
+      "answer": "Mauritshuis",
+      "alternatives": [],
+      "source": "Mauritshuis",
+      "sourceUrl": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring/",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Mauritshuis."
+    },
+    {
+      "id": "kunst-cultuur-6",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Welke kunstenaar schilderde De volharding der herinnering, bekend om de slappe horloges?",
+      "answer": "Salvador Dalí",
+      "alternatives": [
+        "Dali"
+      ],
+      "source": "superprof.co.nz",
+      "sourceUrl": "https://www.superprof.co.nz/blog/best-ever-paintings/",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Salvador Dalí."
+    },
+    {
+      "id": "kunst-cultuur-7",
+      "category": "Kunst & literatuur",
+      "subcategory": "Beeldhouwkunst",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Wie maakte het beroemde marmeren beeld David dat in Florence staat?",
+      "answer": "Michelangelo",
+      "alternatives": [],
+      "source": "atillakadak.com",
+      "sourceUrl": "https://www.atillakadak.com/_sources/_derskitaplari/grade_11_silverlining_sb.pdf#page=55",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Michelangelo."
+    },
+    {
+      "id": "kunst-cultuur-8",
+      "category": "Kunst & literatuur",
+      "subcategory": "Architectuur",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Welke architect is vooral bekend om de Sagrada Família in Barcelona?",
+      "answer": "Antoni Gaudí",
+      "alternatives": [
+        "Gaudí",
+        "Gaudi"
+      ],
+      "source": "sagradafamilia.org",
+      "sourceUrl": "https://sagradafamilia.org/en/history-of-the-temple",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Antoni Gaudí."
+    },
+    {
+      "id": "kunst-cultuur-9",
+      "category": "Kunst & literatuur",
+      "subcategory": "Nederlandse literatuur",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Wie schreef Max Havelaar onder een pseudoniem?",
+      "answer": "Multatuli",
+      "alternatives": [
+        "Eduard Douwes Dekker"
+      ],
+      "source": "Canon van Nederland",
+      "sourceUrl": "https://www.canonvannederland.nl/nl/maxhavelaar",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Multatuli."
+    },
+    {
+      "id": "kunst-cultuur-10",
+      "category": "Kunst & literatuur",
+      "subcategory": "Jeugdliteratuur",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Wie schreef Jip en Janneke?",
+      "answer": "Annie M.G. Schmidt",
+      "alternatives": [
+        "Annie MG Schmidt"
+      ],
+      "source": "dbnl.org",
+      "sourceUrl": "https://www.dbnl.org/auteurs/auteur.php?id=schm001",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Annie M.G. Schmidt."
+    },
+    {
+      "id": "kunst-cultuur-11",
+      "category": "Kunst & literatuur",
+      "subcategory": "Jeugdliteratuur",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Wie bedacht de boekenreeks over Harry Potter?",
+      "answer": "J.K. Rowling",
+      "alternatives": [
+        "JK Rowling"
+      ],
+      "source": "jkrowling.com",
+      "sourceUrl": "https://www.jkrowling.com/about/",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: J.K. Rowling."
+    },
+    {
+      "id": "kunst-cultuur-12",
+      "category": "Kunst & literatuur",
+      "subcategory": "Jeugdliteratuur",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Wie schreef Matilda, over een meisje dat bijzondere gaven ontdekt?",
+      "answer": "Roald Dahl",
+      "alternatives": [],
+      "source": "penguinrandomhousehighereducation.com",
+      "sourceUrl": "https://penguinrandomhousehighereducation.com/book/?isbn=9780670824397",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Roald Dahl."
+    },
+    {
+      "id": "kunst-cultuur-13",
+      "category": "Kunst & literatuur",
+      "subcategory": "Literatuur",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Welke schrijver bedacht de wereld van De Hobbit?",
+      "answer": "J.R.R. Tolkien",
+      "alternatives": [
+        "Tolkien"
+      ],
+      "source": "theguardian.com",
+      "sourceUrl": "https://www.theguardian.com/books/2000/sep/16/classics.johnezard1",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: J.R.R. Tolkien."
+    },
+    {
+      "id": "kunst-cultuur-14",
+      "category": "Kunst & literatuur",
+      "subcategory": "Literatuur",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Wie schreef de dystopische roman 1984?",
+      "answer": "George Orwell",
+      "alternatives": [
+        "Orwell"
+      ],
+      "source": "theguardian.com",
+      "sourceUrl": "https://www.theguardian.com/books/2000/sep/16/classics.johnezard1",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: George Orwell."
+    },
+    {
+      "id": "kunst-cultuur-15",
+      "category": "Kunst & literatuur",
+      "subcategory": "Strips",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Wie tekende de klassieke Asterix-albums die René Goscinny schreef?",
+      "answer": "Albert Uderzo",
+      "alternatives": [
+        "Uderzo"
+      ],
+      "source": "dpma.eu",
+      "sourceUrl": "https://www.dpma.eu/english/our_office/publications/milestones/comicip/asterix_1/index.html",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Albert Uderzo."
+    },
+    {
+      "id": "kunst-cultuur-16",
+      "category": "Kunst & literatuur",
+      "subcategory": "Strips",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Welke stripreeks van Charles Schulz draait om Charlie Brown?",
+      "answer": "Peanuts",
+      "alternatives": [],
+      "source": "c.wgr.de",
+      "sourceUrl": "https://c.wgr.de/d/6cfff644159f0bc1e60511beb92befe78ab6af6ca10007aca2a7d6c091846a75.pdf/08124_BPW.pdf#page=75",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Peanuts."
+    },
+    {
+      "id": "kunst-cultuur-17",
+      "category": "Kunst & literatuur",
+      "subcategory": "Theater",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "In welke Engelse plaats werd William Shakespeare geboren?",
+      "answer": "Stratford-upon-Avon",
+      "alternatives": [
+        "Stratford upon Avon"
+      ],
+      "source": "shakespeare.org.uk",
+      "sourceUrl": "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/william-shakespeare/william-shakespeare-biography/",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Stratford-upon-Avon."
+    },
+    {
+      "id": "kunst-cultuur-18",
+      "category": "Kunst & literatuur",
+      "subcategory": "Opera",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Wie componeerde Die Zauberflöte (De toverfluit)?",
+      "answer": "Wolfgang Amadeus Mozart",
+      "alternatives": [
+        "Mozart"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_operas_by_composer",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Wolfgang Amadeus Mozart."
+    },
+    {
+      "id": "kunst-cultuur-19",
+      "category": "Kunst & literatuur",
+      "subcategory": "Nederlandse literatuur",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Wie schreef Turks fruit?",
+      "answer": "Jan Wolkers",
+      "alternatives": [
+        "Wolkers"
+      ],
+      "source": "Zeeuwse Bibliotheek",
+      "sourceUrl": "https://www.dezb.nl/dam/bestanden/service/leeskringen/keuzelijst-2022-2024-leeskringen.pdf#page=29",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Jan Wolkers."
+    },
+    {
+      "id": "kunst-cultuur-20",
+      "category": "Kunst & literatuur",
+      "subcategory": "Beeldhouwkunst",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "In welk Parijs museum staat de Venus van Milo?",
+      "answer": "Het Louvre",
+      "alternatives": [
+        "Louvre"
+      ],
+      "source": "louvre.fr",
+      "sourceUrl": "https://www.louvre.fr/en/explore/the-palace/ideal-greek-beauty",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Het Louvre."
+    },
+    {
+      "id": "kunst-cultuur-21",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke schilder maakte Het puttertje, een klein schilderij van een vastgeketende vogel?",
+      "answer": "Carel Fabritius",
+      "alternatives": [
+        "Fabritius"
+      ],
+      "source": "Mauritshuis",
+      "sourceUrl": "https://www.mauritshuis.nl/en/our-collection/artworks/605-the-goldfinch",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Carel Fabritius."
+    },
+    {
+      "id": "kunst-cultuur-22",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Wie schilderde De stier, te zien in het Mauritshuis?",
+      "answer": "Paulus Potter",
+      "alternatives": [
+        "Potter"
+      ],
+      "source": "Mauritshuis",
+      "sourceUrl": "https://www.mauritshuis.nl/en/our-collection",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Paulus Potter."
+    },
+    {
+      "id": "kunst-cultuur-23",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Wie schilderde Het vrolijke huisgezin?",
+      "answer": "Jan Steen",
+      "alternatives": [
+        "Steen"
+      ],
+      "source": "Rijksmuseum",
+      "sourceUrl": "https://www.rijksmuseum.nl/en/whats-on/guided-tours/the-best-of-the-rijksmuseum",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Jan Steen."
+    },
+    {
+      "id": "kunst-cultuur-24",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Vlaamse schilder maakte het Arnolfini-portret?",
+      "answer": "Jan van Eyck",
+      "alternatives": [
+        "Van Eyck"
+      ],
+      "source": "National Gallery",
+      "sourceUrl": "https://www.nationalgallery.org.uk/stories/top-20-paintings",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Jan van Eyck."
+    },
+    {
+      "id": "kunst-cultuur-25",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Wie schilderde Les Demoiselles d’Avignon?",
+      "answer": "Pablo Picasso",
+      "alternatives": [
+        "Picasso"
+      ],
+      "source": "MoMA",
+      "sourceUrl": "https://www.moma.org/calendar/exhibitions/163",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Pablo Picasso."
+    },
+    {
+      "id": "kunst-cultuur-26",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "In welke Franse stad schilderde Van Gogh zijn slaapkamer in het Gele Huis?",
+      "answer": "Arles",
+      "alternatives": [],
+      "source": "Van Gogh Museum",
+      "sourceUrl": "https://www.vangoghmuseum.nl/en/collection/s0047V1962",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Arles."
+    },
+    {
+      "id": "kunst-cultuur-27",
+      "category": "Kunst & literatuur",
+      "subcategory": "Beeldhouwkunst",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Wie is de maker van De denker (Le Penseur)?",
+      "answer": "Auguste Rodin",
+      "alternatives": [
+        "Rodin"
+      ],
+      "source": "atillakadak.com",
+      "sourceUrl": "https://www.atillakadak.com/_sources/_derskitaplari/grade_11_silverlining_sb.pdf#page=55",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Auguste Rodin."
+    },
+    {
+      "id": "kunst-cultuur-28",
+      "category": "Kunst & literatuur",
+      "subcategory": "Architectuur",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Deense architect ontwierp het Sydney Opera House?",
+      "answer": "Jørn Utzon",
+      "alternatives": [
+        "Jorn Utzon",
+        "Utzon"
+      ],
+      "source": "sydneyoperahouse.com",
+      "sourceUrl": "https://www.sydneyoperahouse.com/our-story",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Jørn Utzon."
+    },
+    {
+      "id": "kunst-cultuur-29",
+      "category": "Kunst & literatuur",
+      "subcategory": "Nederlandse literatuur",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Wat was de echte naam van Multatuli?",
+      "answer": "Eduard Douwes Dekker",
+      "alternatives": [
+        "Douwes Dekker"
+      ],
+      "source": "Canon van Nederland",
+      "sourceUrl": "https://www.canonvannederland.nl/nl/maxhavelaar",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Eduard Douwes Dekker."
+    },
+    {
+      "id": "kunst-cultuur-30",
+      "category": "Kunst & literatuur",
+      "subcategory": "Nederlandse literatuur",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Wie schreef De aanslag?",
+      "answer": "Harry Mulisch",
+      "alternatives": [
+        "Mulisch"
+      ],
+      "source": "Zeeuwse Bibliotheek",
+      "sourceUrl": "https://www.dezb.nl/dam/bestanden/service/leeskringen/keuzelijst-2022-2024-leeskringen.pdf#page=29",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Harry Mulisch."
+    },
+    {
+      "id": "kunst-cultuur-31",
+      "category": "Kunst & literatuur",
+      "subcategory": "Nederlandse literatuur",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke auteur schreef De avonden?",
+      "answer": "Gerard Reve",
+      "alternatives": [
+        "Reve"
+      ],
+      "source": "Zeeuwse Bibliotheek",
+      "sourceUrl": "https://www.dezb.nl/dam/bestanden/service/leeskringen/keuzelijst-2022-2024-leeskringen.pdf#page=29",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Gerard Reve."
+    },
+    {
+      "id": "kunst-cultuur-32",
+      "category": "Kunst & literatuur",
+      "subcategory": "Nederlandse literatuur",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Wie schreef De tweeling?",
+      "answer": "Tessa de Loo",
+      "alternatives": [],
+      "source": "Zeeuwse Bibliotheek",
+      "sourceUrl": "https://www.dezb.nl/dam/bestanden/service/leeskringen/keuzelijst-2022-2024-leeskringen.pdf#page=29",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Tessa de Loo."
+    },
+    {
+      "id": "kunst-cultuur-33",
+      "category": "Kunst & literatuur",
+      "subcategory": "Nederlandse literatuur",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Wie schreef Een vlucht regenwulpen?",
+      "answer": "Maarten ’t Hart",
+      "alternatives": [
+        "Maarten 't Hart"
+      ],
+      "source": "Zeeuwse Bibliotheek",
+      "sourceUrl": "https://www.dezb.nl/dam/bestanden/service/leeskringen/keuzelijst-2022-2024-leeskringen.pdf#page=29",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Maarten ’t Hart."
+    },
+    {
+      "id": "kunst-cultuur-34",
+      "category": "Kunst & literatuur",
+      "subcategory": "Literatuur",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Wie schreef The Great Gatsby?",
+      "answer": "F. Scott Fitzgerald",
+      "alternatives": [
+        "Scott Fitzgerald",
+        "Fitzgerald"
+      ],
+      "source": "theguardian.com",
+      "sourceUrl": "https://www.theguardian.com/books/2000/sep/16/classics.johnezard1",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: F. Scott Fitzgerald."
+    },
+    {
+      "id": "kunst-cultuur-35",
+      "category": "Kunst & literatuur",
+      "subcategory": "Literatuur",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Wie schreef Brave New World?",
+      "answer": "Aldous Huxley",
+      "alternatives": [
+        "Huxley"
+      ],
+      "source": "theguardian.com",
+      "sourceUrl": "https://www.theguardian.com/books/2000/sep/16/classics.johnezard1",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Aldous Huxley."
+    },
+    {
+      "id": "kunst-cultuur-36",
+      "category": "Kunst & literatuur",
+      "subcategory": "Opera",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Wie componeerde de opera Carmen?",
+      "answer": "Georges Bizet",
+      "alternatives": [
+        "Bizet"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_operas_by_composer",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Georges Bizet."
+    },
+    {
+      "id": "kunst-cultuur-37",
+      "category": "Kunst & literatuur",
+      "subcategory": "Literatuur",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke schrijver schreef Lord of the Flies?",
+      "answer": "William Golding",
+      "alternatives": [
+        "Golding"
+      ],
+      "source": "theguardian.com",
+      "sourceUrl": "https://www.theguardian.com/books/2000/sep/16/classics.johnezard1",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: William Golding."
+    },
+    {
+      "id": "kunst-cultuur-38",
+      "category": "Kunst & literatuur",
+      "subcategory": "Strips",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke scenarist werkte met Uderzo aan Asterix en met Morris aan Lucky Luke?",
+      "answer": "René Goscinny",
+      "alternatives": [
+        "Goscinny"
+      ],
+      "source": "dpma.eu",
+      "sourceUrl": "https://www.dpma.eu/english/our_office/publications/milestones/comicip/asterix_1/index.html",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: René Goscinny."
+    },
+    {
+      "id": "kunst-cultuur-39",
+      "category": "Kunst & literatuur",
+      "subcategory": "Jeugdliteratuur",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Wie schreef het sprookje De kleine zeemeermin?",
+      "answer": "Hans Christian Andersen",
+      "alternatives": [
+        "Andersen"
+      ],
+      "source": "exhibits-prod.library.cornell.edu",
+      "sourceUrl": "https://exhibits-prod.library.cornell.edu/rabbithole/feature/once-upon-a-time-nursery-rhymes-and-fairy-tales",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Hans Christian Andersen."
+    },
+    {
+      "id": "kunst-cultuur-40",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke kunsthistorische term gebruikt het Mauritshuis voor Meisje met de parel, een studie van een denkbeeldige kop?",
+      "answer": "Tronie",
+      "alternatives": [],
+      "source": "Mauritshuis",
+      "sourceUrl": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring/",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Tronie."
+    },
+    {
+      "id": "kunst-cultuur-41",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Wie schilderde Vaas met bloemen uit de collectie van het Mauritshuis, een vrouwelijke stillevenschilder?",
+      "answer": "Rachel Ruysch",
+      "alternatives": [
+        "Ruysch"
+      ],
+      "source": "Mauritshuis",
+      "sourceUrl": "https://www.mauritshuis.nl/en/our-collection",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Rachel Ruysch."
+    },
+    {
+      "id": "kunst-cultuur-42",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welk kunstenaarspaar maakte samen De tuin van Eden met de zondeval in het Mauritshuis?",
+      "answer": "Jan Brueghel de Oude en Peter Paul Rubens",
+      "alternatives": [
+        "Brueghel en Rubens",
+        "Rubens en Brueghel"
+      ],
+      "source": "Mauritshuis",
+      "sourceUrl": "https://www.mauritshuis.nl/en/our-collection",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Jan Brueghel de Oude en Peter Paul Rubens."
+    },
+    {
+      "id": "kunst-cultuur-43",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke schilder maakte Gezicht op Haarlem met bleekvelden?",
+      "answer": "Jacob van Ruisdael",
+      "alternatives": [
+        "Ruisdael"
+      ],
+      "source": "Mauritshuis",
+      "sourceUrl": "https://www.mauritshuis.nl/en/our-collection",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Jacob van Ruisdael."
+    },
+    {
+      "id": "kunst-cultuur-44",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Wie schilderde het beroemde dubbelportret De ambassadeurs?",
+      "answer": "Hans Holbein de Jonge",
+      "alternatives": [
+        "Hans Holbein",
+        "Holbein"
+      ],
+      "source": "National Gallery",
+      "sourceUrl": "https://www.nationalgallery.org.uk/stories/top-20-paintings",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Hans Holbein de Jonge."
+    },
+    {
+      "id": "kunst-cultuur-45",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Van welke kunstenaar is Broadway Boogie Woogie?",
+      "answer": "Piet Mondriaan",
+      "alternatives": [
+        "Piet Mondrian",
+        "Mondriaan"
+      ],
+      "source": "MoMA",
+      "sourceUrl": "https://www.moma.org/calendar/exhibitions/144",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Piet Mondriaan."
+    },
+    {
+      "id": "kunst-cultuur-46",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Wie schilderde Vincent van Gogh terwijl hij zonnebloemen schildert?",
+      "answer": "Paul Gauguin",
+      "alternatives": [
+        "Gauguin"
+      ],
+      "source": "Van Gogh Museum",
+      "sourceUrl": "https://www.vangoghmuseum.nl/en/collection",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Paul Gauguin."
+    },
+    {
+      "id": "kunst-cultuur-47",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Franse impressionist schilderde Tulpenvelden bij Den Haag?",
+      "answer": "Claude Monet",
+      "alternatives": [
+        "Monet"
+      ],
+      "source": "Van Gogh Museum",
+      "sourceUrl": "https://www.vangoghmuseum.nl/en/collection",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Claude Monet."
+    },
+    {
+      "id": "kunst-cultuur-48",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Wie schilderde De blauwe japon, uit de collectie van het Van Gogh Museum?",
+      "answer": "Kees van Dongen",
+      "alternatives": [],
+      "source": "Van Gogh Museum",
+      "sourceUrl": "https://www.vangoghmuseum.nl/en/collection",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Kees van Dongen."
+    },
+    {
+      "id": "kunst-cultuur-49",
+      "category": "Kunst & literatuur",
+      "subcategory": "Schilderkunst",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Amerikaanse popartkunstenaar maakte Interior with Mobile?",
+      "answer": "Roy Lichtenstein",
+      "alternatives": [
+        "Lichtenstein"
+      ],
+      "source": "MoMA",
+      "sourceUrl": "https://www.moma.org/calendar/exhibitions/144",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Roy Lichtenstein."
+    },
+    {
+      "id": "kunst-cultuur-50",
+      "category": "Kunst & literatuur",
+      "subcategory": "Architectuur",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke architect begon aan de Sagrada Família voordat Gaudí het project overnam?",
+      "answer": "Francisco de Paula del Villar",
+      "alternatives": [
+        "Francisco del Villar",
+        "Del Villar"
+      ],
+      "source": "sagradafamilia.org",
+      "sourceUrl": "https://sagradafamilia.org/en/history-of-the-temple",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Francisco de Paula del Villar."
+    },
+    {
+      "id": "kunst-cultuur-51",
+      "category": "Kunst & literatuur",
+      "subcategory": "Nederlandse literatuur",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Wie schreef De uitvreter?",
+      "answer": "Nescio",
+      "alternatives": [
+        "J.H.F. Grönloh"
+      ],
+      "source": "Zeeuwse Bibliotheek",
+      "sourceUrl": "https://www.dezb.nl/dam/bestanden/service/leeskringen/keuzelijst-2022-2024-leeskringen.pdf#page=29",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Nescio."
+    },
+    {
+      "id": "kunst-cultuur-52",
+      "category": "Kunst & literatuur",
+      "subcategory": "Nederlandse literatuur",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Wie schreef Terug tot Ina Damman?",
+      "answer": "Simon Vestdijk",
+      "alternatives": [
+        "Vestdijk"
+      ],
+      "source": "Zeeuwse Bibliotheek",
+      "sourceUrl": "https://www.dezb.nl/dam/bestanden/service/leeskringen/keuzelijst-2022-2024-leeskringen.pdf#page=29",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Simon Vestdijk."
+    },
+    {
+      "id": "kunst-cultuur-53",
+      "category": "Kunst & literatuur",
+      "subcategory": "Nederlandse literatuur",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Wie schreef Van de koele meren des doods?",
+      "answer": "Frederik van Eeden",
+      "alternatives": [
+        "Van Eeden"
+      ],
+      "source": "Zeeuwse Bibliotheek",
+      "sourceUrl": "https://www.dezb.nl/dam/bestanden/service/leeskringen/keuzelijst-2022-2024-leeskringen.pdf#page=29",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Frederik van Eeden."
+    },
+    {
+      "id": "kunst-cultuur-54",
+      "category": "Kunst & literatuur",
+      "subcategory": "Nederlandse literatuur",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke auteur schreef Dubbelspel?",
+      "answer": "Frank Martinus Arion",
+      "alternatives": [],
+      "source": "Zeeuwse Bibliotheek",
+      "sourceUrl": "https://www.dezb.nl/dam/bestanden/service/leeskringen/keuzelijst-2022-2024-leeskringen.pdf#page=29",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Frank Martinus Arion."
+    },
+    {
+      "id": "kunst-cultuur-55",
+      "category": "Kunst & literatuur",
+      "subcategory": "Nederlandse literatuur",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Wie schreef De Kapellekensbaan?",
+      "answer": "Louis Paul Boon",
+      "alternatives": [],
+      "source": "Zeeuwse Bibliotheek",
+      "sourceUrl": "https://www.dezb.nl/dam/bestanden/service/leeskringen/keuzelijst-2022-2024-leeskringen.pdf#page=29",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Louis Paul Boon."
+    },
+    {
+      "id": "kunst-cultuur-56",
+      "category": "Kunst & literatuur",
+      "subcategory": "Nederlandse literatuur",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Wie schreef Kees de jongen?",
+      "answer": "Theo Thijssen",
+      "alternatives": [],
+      "source": "Zeeuwse Bibliotheek",
+      "sourceUrl": "https://www.dezb.nl/dam/bestanden/service/leeskringen/keuzelijst-2022-2024-leeskringen.pdf#page=29",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Theo Thijssen."
+    },
+    {
+      "id": "kunst-cultuur-57",
+      "category": "Kunst & literatuur",
+      "subcategory": "Opera",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Italiaanse componist schreef Tosca?",
+      "answer": "Giacomo Puccini",
+      "alternatives": [
+        "Puccini"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_operas_by_composer",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Giacomo Puccini."
+    },
+    {
+      "id": "kunst-cultuur-58",
+      "category": "Kunst & literatuur",
+      "subcategory": "Literatuur",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Wie schreef On the Road?",
+      "answer": "Jack Kerouac",
+      "alternatives": [
+        "Kerouac"
+      ],
+      "source": "theguardian.com",
+      "sourceUrl": "https://www.theguardian.com/books/2000/sep/16/classics.johnezard1",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Jack Kerouac."
+    },
+    {
+      "id": "kunst-cultuur-59",
+      "category": "Kunst & literatuur",
+      "subcategory": "Literatuur",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Wie schreef Ulysses?",
+      "answer": "James Joyce",
+      "alternatives": [
+        "Joyce"
+      ],
+      "source": "cbsnews.com",
+      "sourceUrl": "https://www.cbsnews.com/news/list-of-top-100-novels/",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: James Joyce."
+    },
+    {
+      "id": "kunst-cultuur-60",
+      "category": "Kunst & literatuur",
+      "subcategory": "Opera",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Tsjechische componist schreef de opera De verkochte bruid?",
+      "answer": "Bedřich Smetana",
+      "alternatives": [
+        "Bedrich Smetana",
+        "Smetana"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_operas_by_composer",
+      "tags": [
+        "kunst",
+        "cultuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Bedřich Smetana."
+    },
+    {
+      "id": "geschiedenis-jaar-1",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Makkelijk",
+      "type": "In welk jaar?",
+      "question": "In welk jaar viel de Berlijnse Muur?",
+      "answer": "1989",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1989."
+    },
+    {
+      "id": "geschiedenis-jaar-2",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Makkelijk",
+      "type": "In welk jaar?",
+      "question": "In welk jaar eindigde de Tweede Wereldoorlog in Europa?",
+      "answer": "1945",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1945."
+    },
+    {
+      "id": "geschiedenis-jaar-3",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Makkelijk",
+      "type": "In welk jaar?",
+      "question": "In welk jaar zette de mens voor het eerst voet op de maan?",
+      "answer": "1969",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1969."
+    },
+    {
+      "id": "geschiedenis-jaar-4",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Makkelijk",
+      "type": "In welk jaar?",
+      "question": "In welk jaar werd Zuidwest-Nederland getroffen door de Watersnoodramp?",
+      "answer": "1953",
+      "alternatives": [],
+      "source": "Canon van Nederland",
+      "sourceUrl": "https://www.canonvannederland.nl/",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1953."
+    },
+    {
+      "id": "geschiedenis-jaar-5",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Makkelijk",
+      "type": "In welk jaar?",
+      "question": "In welk jaar werden euromunten en eurobiljetten ingevoerd in Nederland?",
+      "answer": "2002",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_21st_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "2002."
+    },
+    {
+      "id": "geschiedenis-jaar-6",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Makkelijk",
+      "type": "In welk jaar?",
+      "question": "In welk jaar volgde Willem-Alexander zijn moeder op als koning?",
+      "answer": "2013",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_21st_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "2013."
+    },
+    {
+      "id": "geschiedenis-jaar-7",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Makkelijk",
+      "type": "In welk jaar?",
+      "question": "In welk jaar begon de Eerste Wereldoorlog?",
+      "answer": "1914",
+      "alternatives": [],
+      "source": "theworldwar.org",
+      "sourceUrl": "https://www.theworldwar.org/learn/about-wwi/key-dates",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1914."
+    },
+    {
+      "id": "geschiedenis-jaar-8",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Gemiddeld",
+      "type": "In welk jaar?",
+      "question": "In welk jaar werd de Verenigde Oost-Indische Compagnie opgericht?",
+      "answer": "1602",
+      "alternatives": [],
+      "source": "Canon van Nederland",
+      "sourceUrl": "https://www.canonvannederland.nl/",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1602."
+    },
+    {
+      "id": "geschiedenis-jaar-9",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Gemiddeld",
+      "type": "In welk jaar?",
+      "question": "In welk jaar werd de Nederlandse Grondwet ingrijpend herzien onder leiding van Thorbecke?",
+      "answer": "1848",
+      "alternatives": [],
+      "source": "Rijksoverheid",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/grondwet-en-statuut/175-jaar-grondwet",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1848."
+    },
+    {
+      "id": "geschiedenis-jaar-10",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Gemiddeld",
+      "type": "In welk jaar?",
+      "question": "In welk jaar kregen Nederlandse vrouwen actief kiesrecht?",
+      "answer": "1919",
+      "alternatives": [],
+      "source": "Rijksoverheid",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/grondwet-en-statuut/175-jaar-grondwet",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1919."
+    },
+    {
+      "id": "geschiedenis-jaar-11",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Gemiddeld",
+      "type": "In welk jaar?",
+      "question": "In welk jaar werd Nelson Mandela president van Zuid-Afrika?",
+      "answer": "1994",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1994."
+    },
+    {
+      "id": "geschiedenis-jaar-12",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Gemiddeld",
+      "type": "In welk jaar?",
+      "question": "In welk jaar werd Joeri Gagarin de eerste mens in de ruimte?",
+      "answer": "1961",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1961."
+    },
+    {
+      "id": "geschiedenis-jaar-13",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Gemiddeld",
+      "type": "In welk jaar?",
+      "question": "In welk jaar vond de kernramp in Tsjernobyl plaats?",
+      "answer": "1986",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1986."
+    },
+    {
+      "id": "geschiedenis-jaar-14",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Gemiddeld",
+      "type": "In welk jaar?",
+      "question": "In welk jaar reed de eerste trein van Nederland tussen Amsterdam en Haarlem?",
+      "answer": "1839",
+      "alternatives": [],
+      "source": "Canon van Nederland",
+      "sourceUrl": "https://www.canonvannederland.nl/",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1839."
+    },
+    {
+      "id": "geschiedenis-jaar-15",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Moeilijk",
+      "type": "In welk jaar?",
+      "question": "In welk jaar werd het Plakkaat van Verlatinghe aangenomen?",
+      "answer": "1581",
+      "alternatives": [],
+      "source": "Canon van Nederland",
+      "sourceUrl": "https://www.canonvannederland.nl/nl/opstand",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1581."
+    },
+    {
+      "id": "geschiedenis-jaar-16",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Moeilijk",
+      "type": "In welk jaar?",
+      "question": "In welk jaar werd de Vrede van Münster gesloten?",
+      "answer": "1648",
+      "alternatives": [],
+      "source": "thenetherlands.nl",
+      "sourceUrl": "https://thenetherlands.nl/culture/brief-history/",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1648."
+    },
+    {
+      "id": "geschiedenis-jaar-17",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Moeilijk",
+      "type": "In welk jaar?",
+      "question": "In welk jaar schafte Nederland de slavernij wettelijk af in Suriname en de Caribische koloniën?",
+      "answer": "1863",
+      "alternatives": [],
+      "source": "thenetherlands.nl",
+      "sourceUrl": "https://thenetherlands.nl/culture/brief-history/",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1863."
+    },
+    {
+      "id": "geschiedenis-jaar-18",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Moeilijk",
+      "type": "In welk jaar?",
+      "question": "In welk jaar verscheen de Statenvertaling?",
+      "answer": "1637",
+      "alternatives": [],
+      "source": "Canon van Nederland",
+      "sourceUrl": "https://www.canonvannederland.nl/",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1637."
+    },
+    {
+      "id": "geschiedenis-jaar-19",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Moeilijk",
+      "type": "In welk jaar?",
+      "question": "In welk jaar werd de Nederlandse Grondwet ingrijpend gemoderniseerd, inclusief het vastleggen van sociale grondrechten?",
+      "answer": "1983",
+      "alternatives": [],
+      "source": "Rijksoverheid",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/grondwet-en-statuut/175-jaar-grondwet",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1983."
+    },
+    {
+      "id": "geschiedenis-jaar-20",
+      "category": "Geschiedenis",
+      "subcategory": "Exact jaartal",
+      "difficulty": "Moeilijk",
+      "type": "In welk jaar?",
+      "question": "In welk jaar kreeg Nederland zijn eerste Grondwet na de Franse tijd?",
+      "answer": "1814",
+      "alternatives": [],
+      "source": "Rijksoverheid",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/grondwet-en-statuut/175-jaar-grondwet",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1814."
+    },
+    {
+      "id": "geschiedenis-drie-1",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Makkelijk",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • Apollo 11 landt op de maan • Woodstock vindt plaats • De Beatles brengen Abbey Road uit",
+      "answer": "1969",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "Alle drie vonden plaats in 1969."
+    },
+    {
+      "id": "geschiedenis-drie-2",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Makkelijk",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • De Berlijnse Muur gaat open • Tim Berners-Lee stelt het World Wide Web voor • In China demonstreren studenten op het Tiananmenplein",
+      "answer": "1989",
+      "alternatives": [],
+      "source": "dpsc.nt.gov.au",
+      "sourceUrl": "https://dpsc.nt.gov.au/arts-culture-libraries/library-and-archives-nt/cabinet-records/records-1989/introduction?SQ_ASSET_CONTENTS=&SQ_PAINT_LAYOUT=664820&curr=764298&print=yes",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "Alle drie vonden plaats in 1989."
+    },
+    {
+      "id": "geschiedenis-drie-3",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Makkelijk",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • Lehman Brothers gaat failliet • Barack Obama wint de presidentsverkiezingen • Peking organiseert de Olympische Zomerspelen",
+      "answer": "2008",
+      "alternatives": [],
+      "source": "worldrewind.com",
+      "sourceUrl": "https://worldrewind.com/year/2008",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "Alle drie vonden plaats in 2008."
+    },
+    {
+      "id": "geschiedenis-drie-4",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Makkelijk",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • Het Britse Brexit-referendum wordt gehouden • Donald Trump wint de presidentsverkiezingen • De Panama Papers worden openbaar",
+      "answer": "2016",
+      "alternatives": [],
+      "source": "giz.de",
+      "sourceUrl": "https://www.giz.de/de/downloads/giz2018_en_germany-in-the-eyes-of-the-world-2018.pdf#page=4",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "Alle drie vonden plaats in 2016."
+    },
+    {
+      "id": "geschiedenis-drie-5",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Makkelijk",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • Hongkong wordt overgedragen aan China • Prinses Diana overlijdt • Het eerste Harry Potter-boek verschijnt",
+      "answer": "1997",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "Alle drie vonden plaats in 1997."
+    },
+    {
+      "id": "geschiedenis-drie-6",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Makkelijk",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • De Verenigde Naties worden opgericht • Duitsland capituleert • Japan capituleert",
+      "answer": "1945",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1945",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "Alle drie vonden plaats in 1945."
+    },
+    {
+      "id": "geschiedenis-drie-7",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Makkelijk",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • Nederland wordt getroffen door de Watersnoodramp • Edmund Hillary en Tenzing Norgay bereiken de top van de Everest • Elizabeth II wordt gekroond",
+      "answer": "1953",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1953",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "Alle drie vonden plaats in 1953."
+    },
+    {
+      "id": "geschiedenis-drie-8",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Gemiddeld",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • Joeri Gagarin reist naar de ruimte • John F. Kennedy wordt president • De Berlijnse Muur wordt gebouwd",
+      "answer": "1961",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1961",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "Alle drie vonden plaats in 1961."
+    },
+    {
+      "id": "geschiedenis-drie-9",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Gemiddeld",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • Spoetnik 1 wordt gelanceerd • De Verdragen van Rome worden ondertekend • De plastic frisbee van Wham-O komt op de markt",
+      "answer": "1957",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1957",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "Alle drie vonden plaats in 1957."
+    },
+    {
+      "id": "geschiedenis-drie-10",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Gemiddeld",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • Facebook wordt opgericht • De Marsrovers Spirit en Opportunity landen • Griekenland organiseert de Olympische Zomerspelen",
+      "answer": "2004",
+      "alternatives": [],
+      "source": "history.com",
+      "sourceUrl": "https://www.history.com/a-year-in-history/2004",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "Alle drie vonden plaats in 2004."
+    },
+    {
+      "id": "geschiedenis-drie-11",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Gemiddeld",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • De euro komt als contant geld in gebruik • De Olympische Winterspelen zijn in Salt Lake City • Brazilië wint het WK voetbal",
+      "answer": "2002",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_21st_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "Alle drie vonden plaats in 2002."
+    },
+    {
+      "id": "geschiedenis-drie-12",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Gemiddeld",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • De kernramp in Tsjernobyl vindt plaats • De spaceshuttle Challenger verongelukt • Portugal en Spanje treden toe tot de Europese Gemeenschappen",
+      "answer": "1986",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "Alle drie vonden plaats in 1986."
+    },
+    {
+      "id": "geschiedenis-drie-13",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Gemiddeld",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • De Sovjet-Unie valt uiteen • De eerste Golfoorlog vindt plaats • De eerste website wordt voor het publiek beschikbaar",
+      "answer": "1991",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "Alle drie vonden plaats in 1991."
+    },
+    {
+      "id": "geschiedenis-drie-14",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Moeilijk",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • Het Verenigd Koninkrijk treedt toe tot de EEG • Het Sydney Opera House wordt geopend • De oliecrisis breekt uit",
+      "answer": "1973",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "Alle drie vonden plaats in 1973."
+    },
+    {
+      "id": "geschiedenis-drie-15",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Moeilijk",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • Charles Lindbergh vliegt solo over de Atlantische Oceaan • De film The Jazz Singer verschijnt • Heisenberg formuleert het onzekerheidsprincipe",
+      "answer": "1927",
+      "alternatives": [],
+      "source": "si.edu",
+      "sourceUrl": "https://www.si.edu/spotlight/1927",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "Alle drie vonden plaats in 1927."
+    },
+    {
+      "id": "geschiedenis-drie-16",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Moeilijk",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • De beurskrach op Wall Street vindt plaats • De eerste Oscars worden uitgereikt • Het Verdrag van Lateranen maakt Vaticaanstad onafhankelijk",
+      "answer": "1929",
+      "alternatives": [],
+      "source": "history.com",
+      "sourceUrl": "https://www.history.com/a-year-in-history/1929",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "Alle drie vonden plaats in 1929."
+    },
+    {
+      "id": "geschiedenis-drie-17",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Moeilijk",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • De Titanic vergaat • De Olympische Zomerspelen worden in Stockholm gehouden • De eerste Balkanoorlog begint",
+      "answer": "1912",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1912",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "Alle drie vonden plaats in 1912."
+    },
+    {
+      "id": "geschiedenis-drie-18",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Moeilijk",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • De Eerste Wereldoorlog begint • Het Panamakanaal wordt geopend • Charlie Chaplin verschijnt voor het eerst als zijn zwerverpersonage",
+      "answer": "1914",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1914",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "Alle drie vonden plaats in 1914."
+    },
+    {
+      "id": "geschiedenis-drie-19",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Moeilijk",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • De Eerste Wereldoorlog eindigt • De Spaanse griep verspreidt zich wereldwijd • Woodrow Wilson presenteert zijn Veertien Punten",
+      "answer": "1918",
+      "alternatives": [],
+      "source": "theworldwar.org",
+      "sourceUrl": "https://www.theworldwar.org/learn/about-wwi/key-dates",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "Alle drie vonden plaats in 1918."
+    },
+    {
+      "id": "geschiedenis-drie-20",
+      "category": "Geschiedenis",
+      "subcategory": "Drie gebeurtenissen",
+      "difficulty": "Moeilijk",
+      "type": "Welk jaar zoeken we?",
+      "question": "Welk jaar zoeken we? • Duitsland valt Polen binnen • The Wizard of Oz verschijnt in de bioscoop • Gone with the Wind gaat in première",
+      "answer": "1939",
+      "alternatives": [],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1939",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "Alle drie vonden plaats in 1939."
+    },
+    {
+      "id": "geschiedenis-volgorde-1",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Makkelijk",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Oprichting Verenigde Naties • B) Ondergang van de Titanic • C) Eerste maanlanding • D) Beurskrach Wall Street",
+      "answer": "B – D – A – C",
+      "alternatives": [
+        "B, D, A, C",
+        "B D A C"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1912: Ondergang van de Titanic • 1929: Beurskrach Wall Street • 1945: Oprichting Verenigde Naties • 1969: Eerste maanlanding"
+    },
+    {
+      "id": "geschiedenis-volgorde-2",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Makkelijk",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Val Berlijnse Muur • B) Overdracht Hongkong aan China • C) Kernramp Tsjernobyl • D) Uiteenvallen Sovjet-Unie",
+      "answer": "C – A – D – B",
+      "alternatives": [
+        "C, A, D, B",
+        "C A D B"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1986: Kernramp Tsjernobyl • 1989: Val Berlijnse Muur • 1991: Uiteenvallen Sovjet-Unie • 1997: Overdracht Hongkong aan China"
+    },
+    {
+      "id": "geschiedenis-volgorde-3",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Makkelijk",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Val Berlijnse Muur • B) Bouw Berlijnse Muur • C) Eerste oliecrisis • D) Watersnoodramp Nederland",
+      "answer": "D – B – C – A",
+      "alternatives": [
+        "D, B, C, A",
+        "D B C A"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1953: Watersnoodramp Nederland • 1961: Bouw Berlijnse Muur • 1973: Eerste oliecrisis • 1989: Val Berlijnse Muur"
+    },
+    {
+      "id": "geschiedenis-volgorde-4",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Makkelijk",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Oprichting Facebook • B) Euromunten en -biljetten ingevoerd • C) Brexit-referendum • D) Faillissement Lehman Brothers",
+      "answer": "B – A – D – C",
+      "alternatives": [
+        "B, A, D, C",
+        "B A D C"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_21st_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "2002: Euromunten en -biljetten ingevoerd • 2004: Oprichting Facebook • 2008: Faillissement Lehman Brothers • 2016: Brexit-referendum"
+    },
+    {
+      "id": "geschiedenis-volgorde-5",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Makkelijk",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Begin Tweede Wereldoorlog • B) Einde Tweede Wereldoorlog • C) Einde Eerste Wereldoorlog • D) Begin Eerste Wereldoorlog",
+      "answer": "D – C – A – B",
+      "alternatives": [
+        "D, C, A, B",
+        "D C A B"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1914: Begin Eerste Wereldoorlog • 1918: Einde Eerste Wereldoorlog • 1939: Begin Tweede Wereldoorlog • 1945: Einde Tweede Wereldoorlog"
+    },
+    {
+      "id": "geschiedenis-volgorde-6",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Makkelijk",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Oprichting VOC • B) Grondwetsherziening Thorbecke • C) Actief vrouwenkiesrecht in Nederland • D) Vrede van Münster",
+      "answer": "A – D – B – C",
+      "alternatives": [
+        "A, D, B, C",
+        "A D B C"
+      ],
+      "source": "Canon van Nederland",
+      "sourceUrl": "https://www.canonvannederland.nl/",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1602: Oprichting VOC • 1648: Vrede van Münster • 1848: Grondwetsherziening Thorbecke • 1919: Actief vrouwenkiesrecht in Nederland"
+    },
+    {
+      "id": "geschiedenis-volgorde-7",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Gemiddeld",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Eerste maanlanding • B) Spoetnik 1 • C) Marsrovers Spirit en Opportunity • D) Eerste mens in de ruimte",
+      "answer": "B – D – A – C",
+      "alternatives": [
+        "B, D, A, C",
+        "B D A C"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1957: Spoetnik 1 • 1961: Eerste mens in de ruimte • 1969: Eerste maanlanding • 2004: Marsrovers Spirit en Opportunity"
+    },
+    {
+      "id": "geschiedenis-volgorde-8",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Gemiddeld",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Inname Den Briel door de watergeuzen • B) Plakkaat van Verlatinghe • C) Beeldenstorm • D) Ontzet van Leiden",
+      "answer": "C – A – D – B",
+      "alternatives": [
+        "C, A, D, B",
+        "C A D B"
+      ],
+      "source": "Canon van Nederland",
+      "sourceUrl": "https://www.canonvannederland.nl/nl/opstand",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1566: Beeldenstorm • 1572: Inname Den Briel door de watergeuzen • 1574: Ontzet van Leiden • 1581: Plakkaat van Verlatinghe"
+    },
+    {
+      "id": "geschiedenis-volgorde-9",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Gemiddeld",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Eerste Nederlandse spoorlijn • B) Verschijnen Statenvertaling • C) Vrede van Münster • D) Oprichting VOC",
+      "answer": "D – B – C – A",
+      "alternatives": [
+        "D, B, C, A",
+        "D B C A"
+      ],
+      "source": "Canon van Nederland",
+      "sourceUrl": "https://www.canonvannederland.nl/",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1602: Oprichting VOC • 1637: Verschijnen Statenvertaling • 1648: Vrede van Münster • 1839: Eerste Nederlandse spoorlijn"
+    },
+    {
+      "id": "geschiedenis-volgorde-10",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Gemiddeld",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Eerste Nederlandse spoorlijn • B) Eerste Grondwet na de Franse tijd • C) Wettelijke afschaffing slavernij in de Nederlandse koloniën • D) Grondwetsherziening Thorbecke",
+      "answer": "B – A – D – C",
+      "alternatives": [
+        "B, A, D, C",
+        "B A D C"
+      ],
+      "source": "Canon van Nederland",
+      "sourceUrl": "https://www.canonvannederland.nl/",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1814: Eerste Grondwet na de Franse tijd • 1839: Eerste Nederlandse spoorlijn • 1848: Grondwetsherziening Thorbecke • 1863: Wettelijke afschaffing slavernij in de Nederlandse koloniën"
+    },
+    {
+      "id": "geschiedenis-volgorde-11",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Gemiddeld",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Eerste beklimming Everest • B) Kennedy wordt president • C) Eerste Oscars • D) Solovlucht Lindbergh over Atlantische Oceaan",
+      "answer": "D – C – A – B",
+      "alternatives": [
+        "D, C, A, B",
+        "D C A B"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1927: Solovlucht Lindbergh over Atlantische Oceaan • 1929: Eerste Oscars • 1953: Eerste beklimming Everest • 1961: Kennedy wordt president"
+    },
+    {
+      "id": "geschiedenis-volgorde-12",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Gemiddeld",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Kroning Elizabeth II • B) Woodstock • C) Opening Sydney Opera House • D) Verdragen van Rome",
+      "answer": "A – D – B – C",
+      "alternatives": [
+        "A, D, B, C",
+        "A D B C"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1953: Kroning Elizabeth II • 1957: Verdragen van Rome • 1969: Woodstock • 1973: Opening Sydney Opera House"
+    },
+    {
+      "id": "geschiedenis-volgorde-13",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Gemiddeld",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Oprichting EEG • B) Wilson presenteert Veertien Punten • C) Toetreding Verenigd Koninkrijk tot EEG • D) Oprichting VN",
+      "answer": "B – D – A – C",
+      "alternatives": [
+        "B, D, A, C",
+        "B D A C"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1918: Wilson presenteert Veertien Punten • 1945: Oprichting VN • 1957: Oprichting EEG • 1973: Toetreding Verenigd Koninkrijk tot EEG"
+    },
+    {
+      "id": "geschiedenis-volgorde-14",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Moeilijk",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Spanje en Portugal treden toe tot EEG • B) Invoering euro als contant geld • C) Opening Sydney Opera House • D) Mandela wordt president",
+      "answer": "C – A – D – B",
+      "alternatives": [
+        "C, A, D, B",
+        "C A D B"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1973: Opening Sydney Opera House • 1986: Spanje en Portugal treden toe tot EEG • 1994: Mandela wordt president • 2002: Invoering euro als contant geld"
+    },
+    {
+      "id": "geschiedenis-volgorde-15",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Moeilijk",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Spirit landt op Mars • B) Spoetnik 1 • C) Challenger verongelukt • D) Olympische Spelen Stockholm",
+      "answer": "D – B – C – A",
+      "alternatives": [
+        "D, B, C, A",
+        "D B C A"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1912: Olympische Spelen Stockholm • 1957: Spoetnik 1 • 1986: Challenger verongelukt • 2004: Spirit landt op Mars"
+    },
+    {
+      "id": "geschiedenis-volgorde-16",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Moeilijk",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Beeldenstorm • B) Filips II volgt Karel V op in de Nederlanden • C) Ontstaan Republiek der Zeven Verenigde Nederlanden • D) Slag bij Heiligerlee",
+      "answer": "B – A – D – C",
+      "alternatives": [
+        "B, A, D, C",
+        "B A D C"
+      ],
+      "source": "Canon van Nederland",
+      "sourceUrl": "https://www.canonvannederland.nl/nl/opstand",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1555: Filips II volgt Karel V op in de Nederlanden • 1566: Beeldenstorm • 1568: Slag bij Heiligerlee • 1588: Ontstaan Republiek der Zeven Verenigde Nederlanden"
+    },
+    {
+      "id": "geschiedenis-volgorde-17",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Moeilijk",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Ontzet van Leiden • B) Plakkaat van Verlatinghe • C) Ontzet van Alkmaar • D) Inname Den Briel",
+      "answer": "D – C – A – B",
+      "alternatives": [
+        "D, C, A, B",
+        "D C A B"
+      ],
+      "source": "Canon van Nederland",
+      "sourceUrl": "https://www.canonvannederland.nl/nl/opstand",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1572: Inname Den Briel • 1573: Ontzet van Alkmaar • 1574: Ontzet van Leiden • 1581: Plakkaat van Verlatinghe"
+    },
+    {
+      "id": "geschiedenis-volgorde-18",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Moeilijk",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Eerste Grondwet na de Franse tijd • B) Actief vrouwenkiesrecht • C) Modernisering Grondwet • D) Grondwetsherziening Thorbecke",
+      "answer": "A – D – B – C",
+      "alternatives": [
+        "A, D, B, C",
+        "A D B C"
+      ],
+      "source": "Rijksoverheid",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/grondwet-en-statuut/175-jaar-grondwet",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": true,
+      "explanation": "1814: Eerste Grondwet na de Franse tijd • 1848: Grondwetsherziening Thorbecke • 1919: Actief vrouwenkiesrecht • 1983: Modernisering Grondwet"
+    },
+    {
+      "id": "geschiedenis-volgorde-19",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Moeilijk",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) Vlucht Lindbergh • B) Opening Zomerspelen Stockholm • C) Verdrag van Lateranen • D) Opening Panamakanaal",
+      "answer": "B – D – A – C",
+      "alternatives": [
+        "B, D, A, C",
+        "B D A C"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1912: Opening Zomerspelen Stockholm • 1914: Opening Panamakanaal • 1927: Vlucht Lindbergh • 1929: Verdrag van Lateranen"
+    },
+    {
+      "id": "geschiedenis-volgorde-20",
+      "category": "Geschiedenis",
+      "subcategory": "Tijdlijn",
+      "difficulty": "Moeilijk",
+      "type": "Chronologische volgorde",
+      "question": "Zet van oud naar nieuw: A) The Wizard of Oz verschijnt • B) Abbey Road verschijnt • C) The Jazz Singer verschijnt • D) Wham-O introduceert frisbee",
+      "answer": "C – A – D – B",
+      "alternatives": [
+        "C, A, D, B",
+        "C A D B"
+      ],
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "jaartallen"
+      ],
+      "verified": false,
+      "explanation": "1927: The Jazz Singer verschijnt • 1939: The Wizard of Oz verschijnt • 1957: Wham-O introduceert frisbee • 1969: Abbey Road verschijnt"
+    }
+  ]
+}
