@@ -4399,6 +4399,598 @@
       "verified": true,
       "explanation": "De dwarslat tussen de horizontale zijregels onder de stoel ontbreekt.",
       "imageUrl": "images/qm-plus-detail-chair.png"
+    },
+    {
+      "id": "qm-plus-219",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Nike",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/nike.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Nike.",
+      "imageUrl": "images/qm-logo-01.svg"
+    },
+    {
+      "id": "qm-plus-220",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Apple",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/apple.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Apple.",
+      "imageUrl": "images/qm-logo-02.svg"
+    },
+    {
+      "id": "qm-plus-221",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Adidas",
+      "alternatives": [
+        "Adidas"
+      ],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/adidas.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Adidas.",
+      "imageUrl": "images/qm-logo-03.svg"
+    },
+    {
+      "id": "qm-plus-222",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "McDonald's",
+      "alternatives": [
+        "McDonalds",
+        "Mc Donalds"
+      ],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/mcdonalds.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van McDonald's.",
+      "imageUrl": "images/qm-logo-04.svg"
+    },
+    {
+      "id": "qm-plus-223",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Shell",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/shell.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Shell.",
+      "imageUrl": "images/qm-logo-05.svg"
+    },
+    {
+      "id": "qm-plus-224",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Starbucks",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/starbucks.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Starbucks.",
+      "imageUrl": "images/qm-logo-06.svg"
+    },
+    {
+      "id": "qm-plus-225",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "MasterCard",
+      "alternatives": [
+        "Master Card"
+      ],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/mastercard.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van MasterCard.",
+      "imageUrl": "images/qm-logo-07.svg"
+    },
+    {
+      "id": "qm-plus-226",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Toyota",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/toyota.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Toyota.",
+      "imageUrl": "images/qm-logo-08.svg"
+    },
+    {
+      "id": "qm-plus-227",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Volkswagen",
+      "alternatives": [
+        "VW"
+      ],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/volkswagen.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Volkswagen.",
+      "imageUrl": "images/qm-logo-09.svg"
+    },
+    {
+      "id": "qm-plus-228",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "PlayStation",
+      "alternatives": [
+        "PlayStation",
+        "Sony PlayStation",
+        "PS"
+      ],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/playstation.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van PlayStation.",
+      "imageUrl": "images/qm-logo-10.svg"
+    },
+    {
+      "id": "qm-plus-229",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Puma",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/puma.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Puma.",
+      "imageUrl": "images/qm-logo-11.svg"
+    },
+    {
+      "id": "qm-plus-230",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Spotify",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/spotify.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Spotify.",
+      "imageUrl": "images/qm-logo-12.svg"
+    },
+    {
+      "id": "qm-plus-231",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Snapchat",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/snapchat.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Snapchat.",
+      "imageUrl": "images/qm-logo-13.svg"
+    },
+    {
+      "id": "qm-plus-232",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Airbnb",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/airbnb.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Airbnb.",
+      "imageUrl": "images/qm-logo-14.svg"
+    },
+    {
+      "id": "qm-plus-233",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Carrefour",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/carrefour.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Carrefour.",
+      "imageUrl": "images/qm-logo-15.svg"
+    },
+    {
+      "id": "qm-plus-234",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Renault",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/renault.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Renault.",
+      "imageUrl": "images/qm-logo-16.svg"
+    },
+    {
+      "id": "qm-plus-235",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Citroën",
+      "alternatives": [
+        "Citroen"
+      ],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/citroen.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Citroën.",
+      "imageUrl": "images/qm-logo-17.svg"
+    },
+    {
+      "id": "qm-plus-236",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Mitsubishi",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/mitsubishi.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Mitsubishi.",
+      "imageUrl": "images/qm-logo-18.svg"
+    },
+    {
+      "id": "qm-plus-237",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Under Armour",
+      "alternatives": [
+        "UnderArmour"
+      ],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/underarmour.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Under Armour.",
+      "imageUrl": "images/qm-logo-19.svg"
+    },
+    {
+      "id": "qm-plus-238",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Pinterest",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/pinterest.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Pinterest.",
+      "imageUrl": "images/qm-logo-20.svg"
+    },
+    {
+      "id": "qm-plus-239",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Lufthansa",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/lufthansa.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Lufthansa.",
+      "imageUrl": "images/qm-logo-21.svg"
+    },
+    {
+      "id": "qm-plus-240",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Barclays",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/barclays.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Barclays.",
+      "imageUrl": "images/qm-logo-22.svg"
+    },
+    {
+      "id": "qm-plus-241",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Sennheiser",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/sennheiser.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Sennheiser.",
+      "imageUrl": "images/qm-logo-23.svg"
+    },
+    {
+      "id": "qm-plus-242",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Shazam",
+      "alternatives": [
+        "Shazam"
+      ],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/shazam.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Shazam.",
+      "imageUrl": "images/qm-logo-24.svg"
+    },
+    {
+      "id": "qm-plus-243",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Strava",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/strava.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Strava.",
+      "imageUrl": "images/qm-logo-25.svg"
+    },
+    {
+      "id": "qm-plus-244",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Polestar",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/polestar.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Polestar.",
+      "imageUrl": "images/qm-logo-26.svg"
+    },
+    {
+      "id": "qm-plus-245",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Dacia",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/dacia.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Dacia.",
+      "imageUrl": "images/qm-logo-27.svg"
+    },
+    {
+      "id": "qm-plus-246",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "DS Automobiles",
+      "alternatives": [
+        "DS",
+        "DS Automobiles"
+      ],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/dsautomobiles.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van DS Automobiles.",
+      "imageUrl": "images/qm-logo-28.svg"
+    },
+    {
+      "id": "qm-plus-247",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Evernote",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/evernote.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Evernote.",
+      "imageUrl": "images/qm-logo-29.svg"
+    },
+    {
+      "id": "qm-plus-248",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Maserati",
+      "alternatives": [],
+      "source": "Simple Icons · merkbeeldmerk",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/maserati.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Maserati.",
+      "imageUrl": "images/qm-logo-30.svg"
     }
   ]
 }
