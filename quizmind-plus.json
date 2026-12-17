@@ -4084,6 +4084,321 @@
         "Nostalgie"
       ],
       "verified": false
+    },
+    {
+      "id": "qm-plus-204",
+      "type": "Stadspaspoort",
+      "category": "Aardrijkskunde",
+      "subcategory": "Stadspaspoort",
+      "difficulty": "Makkelijk",
+      "question": "Welke stad hoort bij deze zes voorwerpen?",
+      "answer": "Amsterdam",
+      "alternatives": [],
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · www.iamsterdam.com",
+      "sourceUrl": "https://www.iamsterdam.com/en/whats-on/calendar/attractions-and-sights/canal-cruises/stromma-leidseplein",
+      "tags": [
+        "Stadspaspoort",
+        "Aardrijkskunde"
+      ],
+      "verified": true,
+      "explanation": "Grachten, Rijksmuseum, fiets, rood-witte voetbalsjaal, tulp en tram.",
+      "imageUrl": "images/qm-plus-city-amsterdam.png"
+    },
+    {
+      "id": "qm-plus-205",
+      "type": "Stadspaspoort",
+      "category": "Aardrijkskunde",
+      "subcategory": "Stadspaspoort",
+      "difficulty": "Makkelijk",
+      "question": "Welke stad hoort bij deze zes voorwerpen?",
+      "answer": "New York",
+      "alternatives": [
+        "New York City",
+        "NYC"
+      ],
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · business.nyctourism.com",
+      "sourceUrl": "https://business.nyctourism.com/press-media/press-releases/nyc-company-invites-visitors-to-see-manhattan-like-a-new-yorker?guid=e99c6cda-ddc4-4fa3-9c83-768896c4d248&preview=true",
+      "tags": [
+        "Stadspaspoort",
+        "Aardrijkskunde"
+      ],
+      "verified": true,
+      "explanation": "Vrijheidsbeeld, gele taxi, Chrysler Building, hotdog, Brooklyn Bridge en theaterkaartje.",
+      "imageUrl": "images/qm-plus-city-newyork.png"
+    },
+    {
+      "id": "qm-plus-206",
+      "type": "Stadspaspoort",
+      "category": "Aardrijkskunde",
+      "subcategory": "Stadspaspoort",
+      "difficulty": "Gemiddeld",
+      "question": "Welke stad hoort bij deze zes voorwerpen?",
+      "answer": "Rotterdam",
+      "alternatives": [],
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · www.rotterdam.info",
+      "sourceUrl": "https://www.rotterdam.info/en/visit/finder-locations/koninklijke-spido",
+      "tags": [
+        "Stadspaspoort",
+        "Aardrijkskunde"
+      ],
+      "verified": true,
+      "explanation": "Erasmusbrug, kubuswoningen, Euromast, containerhaven, Markthal en rood-witte voetbalsjaal.",
+      "imageUrl": "images/qm-plus-city-rotterdam.png"
+    },
+    {
+      "id": "qm-plus-207",
+      "type": "Stadspaspoort",
+      "category": "Aardrijkskunde",
+      "subcategory": "Stadspaspoort",
+      "difficulty": "Gemiddeld",
+      "question": "Welke stad hoort bij deze zes voorwerpen?",
+      "answer": "Barcelona",
+      "alternatives": [],
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · bid.barcelonaturisme.com",
+      "sourceUrl": "https://bid.barcelonaturisme.com/wv3/es/page/76/ruta-gaudi.html",
+      "tags": [
+        "Stadspaspoort",
+        "Aardrijkskunde"
+      ],
+      "verified": true,
+      "explanation": "Sagrada Família, mozaïekfiguur uit Park Güell, kabelbaan, Catalaanse vlag, Casa Batlló en voetbalclubkleuren.",
+      "imageUrl": "images/qm-plus-city-barcelona.png"
+    },
+    {
+      "id": "qm-plus-208",
+      "type": "Stadspaspoort",
+      "category": "Aardrijkskunde",
+      "subcategory": "Stadspaspoort",
+      "difficulty": "Moeilijk",
+      "question": "Welke stad hoort bij deze zes voorwerpen?",
+      "answer": "Gent",
+      "alternatives": [
+        "Ghent",
+        "Gand"
+      ],
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · visit.gent.be",
+      "sourceUrl": "https://visit.gent.be/nl/zien-doen/candy-corner",
+      "tags": [
+        "Stadspaspoort",
+        "Aardrijkskunde"
+      ],
+      "verified": true,
+      "explanation": "Gravensteen, drie torens, cuberdons, Graslei, het Lam Gods en een fiets met Belgische kleuren.",
+      "imageUrl": "images/qm-plus-city-ghent.png"
+    },
+    {
+      "id": "qm-plus-209",
+      "type": "Stadspaspoort",
+      "category": "Aardrijkskunde",
+      "subcategory": "Stadspaspoort",
+      "difficulty": "Moeilijk",
+      "question": "Welke stad hoort bij deze zes voorwerpen?",
+      "answer": "Lyon",
+      "alternatives": [],
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · www.visiterlyon.com",
+      "sourceUrl": "https://www.visiterlyon.com/decouvrir/les-incontournables-de-lyon/lyon-patrimoine-mondial-de-l-unesco",
+      "tags": [
+        "Stadspaspoort",
+        "Aardrijkskunde"
+      ],
+      "verified": true,
+      "explanation": "Fourvière, zijdeweefgetouw, quenelle, bouchon, traboule en roze-pralinetaart.",
+      "imageUrl": "images/qm-plus-city-lyon.png"
+    },
+    {
+      "id": "qm-plus-210",
+      "type": "Merkpaspoort",
+      "category": "Merken & logo's",
+      "subcategory": "Merkpaspoort",
+      "difficulty": "Makkelijk",
+      "question": "Welk merk herken je aan deze zes voorwerpen?",
+      "answer": "LEGO",
+      "alternatives": [],
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · www.lego.com",
+      "sourceUrl": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6438589.pdf#page=5",
+      "tags": [
+        "Merkpaspoort",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Bouwsteentjes, eend, trein, bouwinstructie, Deense vlag en houten eend.",
+      "imageUrl": "images/qm-plus-brand-lego.png"
+    },
+    {
+      "id": "qm-plus-211",
+      "type": "Merkpaspoort",
+      "category": "Merken & logo's",
+      "subcategory": "Merkpaspoort",
+      "difficulty": "Makkelijk",
+      "question": "Welk merk herken je aan deze zes voorwerpen?",
+      "answer": "Coca-Cola",
+      "alternatives": [
+        "Coca Cola",
+        "Coke"
+      ],
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · www.coca-colacompany.com",
+      "sourceUrl": "https://www.coca-colacompany.com/media-center/coca-cola-invites-digital-artists-to-create-real-magic-using-new-ai-platform",
+      "tags": [
+        "Merkpaspoort",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Contourfles, cola, rode bestelwagen, automaat, kerstmanmuts en ijsbeer.",
+      "imageUrl": "images/qm-plus-brand-coke.png"
+    },
+    {
+      "id": "qm-plus-212",
+      "type": "Merkpaspoort",
+      "category": "Merken & logo's",
+      "subcategory": "Merkpaspoort",
+      "difficulty": "Gemiddeld",
+      "question": "Welk merk herken je aan deze zes voorwerpen?",
+      "answer": "Philips",
+      "alternatives": [],
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · www.philips.com",
+      "sourceUrl": "https://www.philips.com/c-dam/corporate/newscenter/nl/standard/resources/2018/klm-holland-herald/frits-philips-holland-herald.pdf#page=2",
+      "tags": [
+        "Merkpaspoort",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Gloeilamp, scheerapparaat, compactcassette, cd, radio en fabriek.",
+      "imageUrl": "images/qm-plus-brand-philips.png"
+    },
+    {
+      "id": "qm-plus-213",
+      "type": "Merkpaspoort",
+      "category": "Merken & logo's",
+      "subcategory": "Merkpaspoort",
+      "difficulty": "Gemiddeld",
+      "question": "Welk merk herken je aan deze zes voorwerpen?",
+      "answer": "Michelin",
+      "alternatives": [],
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · www.michelin.com",
+      "sourceUrl": "https://www.michelin.com/en/group/heritage",
+      "tags": [
+        "Merkpaspoort",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Autobanden, restaurantgids met ster, wegenkaart, raceband, bandenspanningsmeter en verwijzing naar het bandenmannetje.",
+      "imageUrl": "images/qm-plus-brand-michelin.png"
+    },
+    {
+      "id": "qm-plus-214",
+      "type": "Merkpaspoort",
+      "category": "Merken & logo's",
+      "subcategory": "Merkpaspoort",
+      "difficulty": "Moeilijk",
+      "question": "Welk merk herken je aan deze zes voorwerpen?",
+      "answer": "BIC",
+      "alternatives": [],
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · corporate.bic.com",
+      "sourceUrl": "https://corporate.bic.com/en-us/our-story",
+      "tags": [
+        "Merkpaspoort",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Balpen, aansteker, wegwerpscheermes, losse pen, gekleurde pennen en dop.",
+      "imageUrl": "images/qm-plus-brand-bic.png"
+    },
+    {
+      "id": "qm-plus-215",
+      "type": "Het ontbrekende detail",
+      "category": "Algemene kennis",
+      "subcategory": "Het ontbrekende detail",
+      "difficulty": "Gemiddeld",
+      "question": "Welk onderdeel van de aandrijving ontbreekt aan deze fiets?",
+      "answer": "Fietsketting",
+      "alternatives": [
+        "Ketting",
+        "Aandrijfketting"
+      ],
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind",
+      "sourceUrl": "",
+      "tags": [
+        "Het ontbrekende detail",
+        "Algemene kennis"
+      ],
+      "verified": true,
+      "explanation": "De ketting die de twee tandwielen met elkaar verbindt ontbreekt.",
+      "imageUrl": "images/qm-plus-detail-bike.png"
+    },
+    {
+      "id": "qm-plus-216",
+      "type": "Het ontbrekende detail",
+      "category": "Muziek",
+      "subcategory": "Het ontbrekende detail",
+      "difficulty": "Moeilijk",
+      "question": "Welk onderdeel ontbreekt bovenop het middelste ventiel van deze trompet?",
+      "answer": "Ventielknop",
+      "alternatives": [
+        "Ventiel",
+        "Ventieldop",
+        "Middelste ventielknop",
+        "Drukknop"
+      ],
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind",
+      "sourceUrl": "",
+      "tags": [
+        "Het ontbrekende detail",
+        "Muziek"
+      ],
+      "verified": true,
+      "explanation": "De drukknop van het middelste ventiel ontbreekt.",
+      "imageUrl": "images/qm-plus-detail-trumpet.png"
+    },
+    {
+      "id": "qm-plus-217",
+      "type": "Het ontbrekende detail",
+      "category": "Nostalgie",
+      "subcategory": "Het ontbrekende detail",
+      "difficulty": "Moeilijk",
+      "question": "Welk onderdeel ontbreekt vlak naast de naald van deze naaimachine?",
+      "answer": "Persvoet",
+      "alternatives": [
+        "Naaivoet",
+        "Naaimachinevoetje",
+        "Persvoetje",
+        "Naaivoetje",
+        "Voetje"
+      ],
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind",
+      "sourceUrl": "",
+      "tags": [
+        "Het ontbrekende detail",
+        "Nostalgie"
+      ],
+      "verified": true,
+      "explanation": "De persvoet die de stof tegen de transporteur drukt ontbreekt.",
+      "imageUrl": "images/qm-plus-detail-sewing.png"
+    },
+    {
+      "id": "qm-plus-218",
+      "type": "Het ontbrekende detail",
+      "category": "Algemene kennis",
+      "subcategory": "Het ontbrekende detail",
+      "difficulty": "Moeilijk",
+      "question": "Welk verbindend onderdeel ontbreekt onder de zitting van deze stoel?",
+      "answer": "Dwarsverbinding",
+      "alternatives": [
+        "Dwarslat",
+        "Dwarsbalk",
+        "Verbindingslat",
+        "Verbindingsstang",
+        "Dwarsstang",
+        "Sport"
+      ],
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind",
+      "sourceUrl": "",
+      "tags": [
+        "Het ontbrekende detail",
+        "Algemene kennis"
+      ],
+      "verified": true,
+      "explanation": "De dwarslat tussen de horizontale zijregels onder de stoel ontbreekt.",
+      "imageUrl": "images/qm-plus-detail-chair.png"
     }
   ]
 }
