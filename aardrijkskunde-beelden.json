@@ -595,15 +595,15 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Nederland",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-1.svg",
       "tags": [
         "Nederland",
         "Landsilhouetten"
       ],
       "verified": true,
-      "explanation": "Dit is Nederland. De kaart is vereenvoudigd."
+      "explanation": "Dit is Nederland (het Europese deel). De kaart is vereenvoudigd."
     },
     {
       "id": "geo-silhouet-extra-2",
@@ -618,8 +618,8 @@
         "VK",
         "UK"
       ],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-2.svg",
       "tags": [
         "Verenigd Koninkrijk",
@@ -637,15 +637,15 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Spanje",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-3.svg",
       "tags": [
         "Spanje",
         "Landsilhouetten"
       ],
       "verified": true,
-      "explanation": "Dit is Spanje. De kaart is vereenvoudigd."
+      "explanation": "Dit is Spanje (het Europese deel). De kaart is vereenvoudigd."
     },
     {
       "id": "geo-silhouet-extra-4",
@@ -656,8 +656,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Duitsland",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-4.svg",
       "tags": [
         "Duitsland",
@@ -675,8 +675,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Japan",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-5.svg",
       "tags": [
         "Japan",
@@ -694,8 +694,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Brazilië",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-6.svg",
       "tags": [
         "Brazilië",
@@ -713,8 +713,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Mexico",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-7.svg",
       "tags": [
         "Mexico",
@@ -732,8 +732,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Argentinië",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-8.svg",
       "tags": [
         "Argentinië",
@@ -751,8 +751,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Egypte",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-9.svg",
       "tags": [
         "Egypte",
@@ -770,8 +770,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Zuid-Afrika",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-10.svg",
       "tags": [
         "Zuid-Afrika",
@@ -789,8 +789,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Frankrijk",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-11.svg",
       "tags": [
         "Frankrijk",
@@ -808,8 +808,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "België",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-12.svg",
       "tags": [
         "België",
@@ -827,8 +827,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Polen",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-13.svg",
       "tags": [
         "Polen",
@@ -848,8 +848,8 @@
       "alternatives": [
         "Saudi-Arabië"
       ],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-14.svg",
       "tags": [
         "Saoedi-Arabië",
@@ -867,8 +867,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Turkije",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-15.svg",
       "tags": [
         "Turkije",
@@ -886,8 +886,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Tunesië",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-16.svg",
       "tags": [
         "Tunesië",
@@ -905,8 +905,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Zuid-Korea",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-17.svg",
       "tags": [
         "Zuid-Korea",
@@ -924,8 +924,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Ierland",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-18.svg",
       "tags": [
         "Ierland",
@@ -943,8 +943,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Indonesië",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-19.svg",
       "tags": [
         "Indonesië",
@@ -962,8 +962,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Mongolië",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-20.svg",
       "tags": [
         "Mongolië",
@@ -981,8 +981,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Roemenië",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-21.svg",
       "tags": [
         "Roemenië",
@@ -1000,8 +1000,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Ghana",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-22.svg",
       "tags": [
         "Ghana",
@@ -1019,8 +1019,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Bolivia",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-23.svg",
       "tags": [
         "Bolivia",
@@ -1040,8 +1040,8 @@
       "alternatives": [
         "Birma"
       ],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-24.svg",
       "tags": [
         "Myanmar",
@@ -1059,8 +1059,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Cambodja",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-25.svg",
       "tags": [
         "Cambodja",
@@ -1078,8 +1078,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Senegal",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-26.svg",
       "tags": [
         "Senegal",
@@ -1097,8 +1097,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Oeganda",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-27.svg",
       "tags": [
         "Oeganda",
@@ -1116,8 +1116,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Laos",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-28.svg",
       "tags": [
         "Laos",
@@ -1135,8 +1135,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Oman",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-29.svg",
       "tags": [
         "Oman",
@@ -1154,8 +1154,8 @@
       "question": "Welk land herken je aan deze landsomtrek?",
       "answer": "Tanzania",
       "alternatives": [],
-      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
-      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "source": "Natural Earth – landsgrenzen 1:50 miljoen",
+      "sourceUrl": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
       "imageUrl": "images/geo-silhouet-extra-30.svg",
       "tags": [
         "Tanzania",
