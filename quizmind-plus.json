@@ -1,0 +1,2436 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "qm-plus-001",
+      "category": "Merken & logo's",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Welk sportmerk gebruikt de Swoosh als herkenningsteken?",
+      "answer": "Nike",
+      "alternatives": [],
+      "source": "nike.com",
+      "sourceUrl": "https://www.nike.com/a/never-done-leaving-a-mark-swoosh?sig=AYtWPePI1EQFirBObP4vp6mpCBtn",
+      "tags": [
+        "Open vraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Nike."
+    },
+    {
+      "id": "qm-plus-002",
+      "category": "Merken & logo's",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Van welk koffiemerk is de tweestaartige sirene het beeldmerk?",
+      "answer": "Starbucks",
+      "alternatives": [],
+      "source": "about.starbucks.com",
+      "sourceUrl": "https://about.starbucks.com/history/the-evolution-of-our-logo/",
+      "tags": [
+        "Open vraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Starbucks."
+    },
+    {
+      "id": "qm-plus-003",
+      "category": "Merken & logo's",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welk Frans kledingmerk is herkenbaar aan een krokodil op de borst?",
+      "answer": "Lacoste",
+      "alternatives": [],
+      "source": "lacoste.com",
+      "sourceUrl": "https://www.lacoste.com/gb/lacoste-heritage.html",
+      "tags": [
+        "Open vraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Lacoste."
+    },
+    {
+      "id": "qm-plus-004",
+      "category": "Merken & logo's",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke officiële naam draagt het uit banden opgebouwde Michelinmannetje?",
+      "answer": "Bibendum",
+      "alternatives": [],
+      "source": "michelin.co.uk",
+      "sourceUrl": "https://www.michelin.co.uk/unveiling-the-michelin-man-origins-the-iconic-mascot-story",
+      "tags": [
+        "Open vraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Bibendum."
+    },
+    {
+      "id": "qm-plus-005",
+      "category": "Merken & logo's",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welk merk is vernoemd naar de Deense woorden leg godt?",
+      "answer": "LEGO",
+      "alternatives": [],
+      "source": "lego.com",
+      "sourceUrl": "https://www.lego.com/en-us/aboutus/lego-group/the-lego-group-history?CMP=AFC-AffiliateUS-msYS1Nvjv4c-3624890-",
+      "tags": [
+        "Open vraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: LEGO."
+    },
+    {
+      "id": "qm-plus-006",
+      "category": "Merken & logo's",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke grafisch ontwerpster bedacht de Nike-Swoosh?",
+      "answer": "Carolyn Davidson",
+      "alternatives": [],
+      "source": "nike.com",
+      "sourceUrl": "https://www.nike.com/a/never-done-leaving-a-mark-swoosh?sig=AYtWPePI1EQFirBObP4vp6mpCBtn",
+      "tags": [
+        "Open vraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Carolyn Davidson."
+    },
+    {
+      "id": "qm-plus-007",
+      "category": "Merken & logo's",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welk dier stond in de allereerste versie van het Shell-logo afgebeeld: een sint-jakobsschelp of een mossel?",
+      "answer": "Een mossel",
+      "alternatives": [
+        "Mossel",
+        "Mosselschelp"
+      ],
+      "source": "shell.com",
+      "sourceUrl": "https://www.shell.com/who-we-are/our-history.html",
+      "tags": [
+        "Open vraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Een mossel."
+    },
+    {
+      "id": "qm-plus-008",
+      "category": "Merken & logo's",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Waarvoor staan de E en A in IKEA?",
+      "answer": "Elmtaryd en Agunnaryd",
+      "alternatives": [
+        "Elmtaryd, Agunnaryd"
+      ],
+      "source": "ikea.com",
+      "sourceUrl": "https://www.ikea.com/in/en/this-is-ikea/the-ikea-concept-pubf3f3eee1/",
+      "tags": [
+        "Open vraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Elmtaryd en Agunnaryd."
+    },
+    {
+      "id": "qm-plus-009",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "In welke stad staat de Hagia Sophia?",
+      "answer": "Istanbul",
+      "alternatives": [
+        "Istanboel"
+      ],
+      "source": "rethinkerarchitects.com",
+      "sourceUrl": "https://rethinkerarchitects.com/buildings/famous-buildings/",
+      "tags": [
+        "Open vraag",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Istanbul."
+    },
+    {
+      "id": "qm-plus-010",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "In welke Indiase stad staat de Taj Mahal?",
+      "answer": "Agra",
+      "alternatives": [],
+      "source": "rethinkerarchitects.com",
+      "sourceUrl": "https://rethinkerarchitects.com/buildings/famous-buildings/",
+      "tags": [
+        "Open vraag",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Agra."
+    },
+    {
+      "id": "qm-plus-011",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "In welke Spaanse stad staat het beroemde door Frank Gehry ontworpen Guggenheimmuseum?",
+      "answer": "Bilbao",
+      "alternatives": [],
+      "source": "guggenheim-bilbao.eus",
+      "sourceUrl": "https://www.guggenheim-bilbao.eus/en/about-the-museum/the-museum",
+      "tags": [
+        "Open vraag",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Bilbao."
+    },
+    {
+      "id": "qm-plus-012",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Hoe heet het landhuis van Frank Lloyd Wright dat boven een waterval is gebouwd?",
+      "answer": "Fallingwater",
+      "alternatives": [],
+      "source": "fallingwater.org",
+      "sourceUrl": "https://fallingwater.org/what-is-fallingwater/",
+      "tags": [
+        "Open vraag",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Fallingwater."
+    },
+    {
+      "id": "qm-plus-013",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke twee architecten ontwierpen het Centre Pompidou in Parijs?",
+      "answer": "Renzo Piano en Richard Rogers",
+      "alternatives": [
+        "Richard Rogers en Renzo Piano"
+      ],
+      "source": "centrepompidou.fr",
+      "sourceUrl": "https://www.centrepompidou.fr/en/centre-pompidou-is-transforming-itself/an-iconic-architecture",
+      "tags": [
+        "Open vraag",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Renzo Piano en Richard Rogers."
+    },
+    {
+      "id": "qm-plus-014",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Voor welke Amerikaanse familie ontwierp Frank Lloyd Wright Fallingwater?",
+      "answer": "Kaufmann",
+      "alternatives": [
+        "De familie Kaufmann"
+      ],
+      "source": "fallingwater.org",
+      "sourceUrl": "https://fallingwater.org/what-is-fallingwater/",
+      "tags": [
+        "Open vraag",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Kaufmann."
+    },
+    {
+      "id": "qm-plus-015",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke drie materialen noemt het Guggenheim Bilbao als kenmerkend voor de gevel van zijn museumgebouw?",
+      "answer": "Titanium, kalksteen en glas",
+      "alternatives": [],
+      "source": "guggenheim-bilbao.eus",
+      "sourceUrl": "https://www.guggenheim-bilbao.eus/en/about-the-museum/the-museum",
+      "tags": [
+        "Open vraag",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Titanium, kalksteen en glas."
+    },
+    {
+      "id": "qm-plus-016",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Hoe heet de Parijse wijk of het plateau waar het Centre Pompidou werd gebouwd?",
+      "answer": "Beaubourg",
+      "alternatives": [],
+      "source": "centrepompidou.fr",
+      "sourceUrl": "https://www.centrepompidou.fr/en/centre-pompidou-is-transforming-itself/an-iconic-architecture",
+      "tags": [
+        "Open vraag",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Beaubourg."
+    },
+    {
+      "id": "qm-plus-017",
+      "category": "Koningshuizen",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Tot welk vorstenhuis behoort de Nederlandse koninklijke familie?",
+      "answer": "Oranje-Nassau",
+      "alternatives": [
+        "Huis Oranje-Nassau"
+      ],
+      "source": "koninklijkhuis.nl",
+      "sourceUrl": "https://www.koninklijkhuis.nl/onderwerpen/koninklijk-huis/geschiedenis/koningen-en-koninginnen",
+      "tags": [
+        "Open vraag",
+        "Koningshuizen"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Oranje-Nassau."
+    },
+    {
+      "id": "qm-plus-018",
+      "category": "Koningshuizen",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Welk Brits vorstenhuis heeft zijn naam ontleend aan een kasteel?",
+      "answer": "Windsor",
+      "alternatives": [],
+      "source": "royal.uk",
+      "sourceUrl": "https://www.royal.uk/house-windsor",
+      "tags": [
+        "Open vraag",
+        "Koningshuizen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Windsor."
+    },
+    {
+      "id": "qm-plus-019",
+      "category": "Koningshuizen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Europese vorstenfamilie is verbonden met Monaco?",
+      "answer": "Grimaldi",
+      "alternatives": [],
+      "source": "royalnis.com",
+      "sourceUrl": "https://royalnis.com/royal-families/royal-houses-europe/",
+      "tags": [
+        "Open vraag",
+        "Koningshuizen"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Grimaldi."
+    },
+    {
+      "id": "qm-plus-020",
+      "category": "Koningshuizen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welk vorstenhuis regeert in Zweden?",
+      "answer": "Bernadotte",
+      "alternatives": [],
+      "source": "royalnis.com",
+      "sourceUrl": "https://royalnis.com/royal-families/royal-houses-europe/",
+      "tags": [
+        "Open vraag",
+        "Koningshuizen"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Bernadotte."
+    },
+    {
+      "id": "qm-plus-021",
+      "category": "Koningshuizen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Britse koning voerde de naam Windsor in?",
+      "answer": "George V",
+      "alternatives": [
+        "George de Vijfde"
+      ],
+      "source": "royal.uk",
+      "sourceUrl": "https://www.royal.uk/house-windsor",
+      "tags": [
+        "Open vraag",
+        "Koningshuizen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: George V."
+    },
+    {
+      "id": "qm-plus-022",
+      "category": "Koningshuizen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Hoe heette het Britse vorstenhuis direct vóór het huis Windsor?",
+      "answer": "Saksen-Coburg en Gotha",
+      "alternatives": [
+        "Saxe-Coburg-Gotha",
+        "Saksen-Coburg-Gotha"
+      ],
+      "source": "royal.uk",
+      "sourceUrl": "https://www.royal.uk/saxe-coburg-gotha",
+      "tags": [
+        "Open vraag",
+        "Koningshuizen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Saksen-Coburg en Gotha."
+    },
+    {
+      "id": "qm-plus-023",
+      "category": "Koningshuizen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Nederlandse vorst was de vader van koningin Wilhelmina?",
+      "answer": "Willem III",
+      "alternatives": [
+        "Willem de Derde"
+      ],
+      "source": "koninklijkhuis.nl",
+      "sourceUrl": "https://www.koninklijkhuis.nl/onderwerpen/koninklijk-huis/geschiedenis/koningen-en-koninginnen",
+      "tags": [
+        "Open vraag",
+        "Koningshuizen"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Willem III."
+    },
+    {
+      "id": "qm-plus-024",
+      "category": "Koningshuizen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welk vorstenhuis wordt traditioneel verbonden met de Deense en Noorse monarchieën?",
+      "answer": "Glücksburg",
+      "alternatives": [
+        "Glucksburg"
+      ],
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Monarchies_in_Europe",
+      "tags": [
+        "Open vraag",
+        "Koningshuizen"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Glücksburg."
+    },
+    {
+      "id": "qm-plus-025",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Hoe heet het tekenspeelgoed met twee draaiknoppen waarmee je lijnen trekt en dat je omdraait om te wissen?",
+      "answer": "Etch A Sketch",
+      "alternatives": [],
+      "source": "theinventors.org",
+      "sourceUrl": "https://theinventors.org/library/inventors/bltoy.htm",
+      "tags": [
+        "Open vraag",
+        "Speelgoed & spellen"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Etch A Sketch."
+    },
+    {
+      "id": "qm-plus-026",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Welke speelgoedveer loopt met een slingerende beweging de trap af?",
+      "answer": "Slinky",
+      "alternatives": [],
+      "source": "museumofplay.org",
+      "sourceUrl": "https://www.museumofplay.org/toys/slinky/",
+      "tags": [
+        "Open vraag",
+        "Speelgoed & spellen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Slinky."
+    },
+    {
+      "id": "qm-plus-027",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Hongaarse ontwerper bedacht de beroemde gekleurde puzzelkubus?",
+      "answer": "Ernő Rubik",
+      "alternatives": [
+        "Erno Rubik",
+        "Rubik"
+      ],
+      "source": "museumofplay.org",
+      "sourceUrl": "https://www.museumofplay.org/toys/rubiks-cube/",
+      "tags": [
+        "Open vraag",
+        "Speelgoed & spellen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Ernő Rubik."
+    },
+    {
+      "id": "qm-plus-028",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke vrouw ontwikkelde samen met haar man Richard het speelgoed Slinky tot een commercieel product?",
+      "answer": "Betty James",
+      "alternatives": [],
+      "source": "museumofplay.org",
+      "sourceUrl": "https://www.museumofplay.org/toys/slinky/",
+      "tags": [
+        "Open vraag",
+        "Speelgoed & spellen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Betty James."
+    },
+    {
+      "id": "qm-plus-029",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welk Deens speelgoedbedrijf werd opgericht door Ole Kirk Kristiansen?",
+      "answer": "LEGO",
+      "alternatives": [],
+      "source": "lego.com",
+      "sourceUrl": "https://www.lego.com/en-us/aboutus/lego-group/the-lego-group-history?CMP=AFC-AffiliateUS-msYS1Nvjv4c-3624890-",
+      "tags": [
+        "Open vraag",
+        "Speelgoed & spellen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: LEGO."
+    },
+    {
+      "id": "qm-plus-030",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Onder welke oorspronkelijke naam stond de puzzel van Ernő Rubik bekend?",
+      "answer": "Magic Cube",
+      "alternatives": [
+        "Magische kubus"
+      ],
+      "source": "museumofplay.org",
+      "sourceUrl": "https://www.museumofplay.org/toys/rubiks-cube/",
+      "tags": [
+        "Open vraag",
+        "Speelgoed & spellen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Magic Cube."
+    },
+    {
+      "id": "qm-plus-031",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Japanse speelgoedrage uit de jaren negentig liet je een digitaal huisdier verzorgen?",
+      "answer": "Tamagotchi",
+      "alternatives": [],
+      "source": "tamagotchi-official.com",
+      "sourceUrl": "https://tamagotchi-official.com/us/history/",
+      "tags": [
+        "Open vraag",
+        "Speelgoed & spellen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Tamagotchi."
+    },
+    {
+      "id": "qm-plus-032",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welk type speelkaarten maakte Nintendo aan het begin van zijn geschiedenis in Japan?",
+      "answer": "Hanafuda",
+      "alternatives": [],
+      "source": "nintendo.co.jp",
+      "sourceUrl": "https://www.nintendo.co.jp/corporate/en/history/index.html",
+      "tags": [
+        "Open vraag",
+        "Speelgoed & spellen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Hanafuda."
+    },
+    {
+      "id": "qm-plus-033",
+      "category": "Mode & lifestyle",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Welke modeontwerpster maakte de little black dress tot een blijvend icoon?",
+      "answer": "Coco Chanel",
+      "alternatives": [
+        "Gabrielle Chanel",
+        "Chanel"
+      ],
+      "source": "vam.ac.uk",
+      "sourceUrl": "https://www.vam.ac.uk/articles/what-makes-chanel-so-iconic",
+      "tags": [
+        "Open vraag",
+        "Mode & lifestyle"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Coco Chanel."
+    },
+    {
+      "id": "qm-plus-034",
+      "category": "Mode & lifestyle",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Met welke Britse modeontwerpster wordt de minirok van de jaren zestig vooral geassocieerd?",
+      "answer": "Mary Quant",
+      "alternatives": [],
+      "source": "vam.ac.uk",
+      "sourceUrl": "https://www.vam.ac.uk/exhibitions/mary-quant",
+      "tags": [
+        "Open vraag",
+        "Mode & lifestyle"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Mary Quant."
+    },
+    {
+      "id": "qm-plus-035",
+      "category": "Mode & lifestyle",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke ontwerper introduceerde de New Look in 1947?",
+      "answer": "Christian Dior",
+      "alternatives": [
+        "Dior"
+      ],
+      "source": "vam.ac.uk",
+      "sourceUrl": "https://www.vam.ac.uk/articles/the-golden-age-of-couture?trk=public_post_comment-text",
+      "tags": [
+        "Open vraag",
+        "Mode & lifestyle"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Christian Dior."
+    },
+    {
+      "id": "qm-plus-036",
+      "category": "Mode & lifestyle",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Franse modeontwerper maakte jurken geïnspireerd op de abstracte schilderijen van Piet Mondriaan?",
+      "answer": "Yves Saint Laurent",
+      "alternatives": [
+        "YSL"
+      ],
+      "source": "kunstmuseum.nl",
+      "sourceUrl": "https://www.kunstmuseum.nl/en/collections/non-dutch-fashion-designers",
+      "tags": [
+        "Open vraag",
+        "Mode & lifestyle"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Yves Saint Laurent."
+    },
+    {
+      "id": "qm-plus-037",
+      "category": "Mode & lifestyle",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Italiaanse couturière stond bekend om haar surrealistische modecreaties?",
+      "answer": "Elsa Schiaparelli",
+      "alternatives": [
+        "Schiaparelli"
+      ],
+      "source": "vam.ac.uk",
+      "sourceUrl": "https://www.vam.ac.uk/articles/introducing-elsa-schiaparelli/",
+      "tags": [
+        "Open vraag",
+        "Mode & lifestyle"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Elsa Schiaparelli."
+    },
+    {
+      "id": "qm-plus-038",
+      "category": "Mode & lifestyle",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Spaanse couturier wordt naast Dior en Chanel gerekend tot de grote namen van de naoorlogse Parijse couture?",
+      "answer": "Cristóbal Balenciaga",
+      "alternatives": [
+        "Cristobal Balenciaga",
+        "Balenciaga"
+      ],
+      "source": "kunstmuseum.nl",
+      "sourceUrl": "https://www.kunstmuseum.nl/en/collections/non-dutch-fashion-designers",
+      "tags": [
+        "Open vraag",
+        "Mode & lifestyle"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Cristóbal Balenciaga."
+    },
+    {
+      "id": "qm-plus-039",
+      "category": "Mode & lifestyle",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Britse couturière hielp de punkstijl in de modewereld introduceren?",
+      "answer": "Vivienne Westwood",
+      "alternatives": [
+        "Westwood"
+      ],
+      "source": "vam.ac.uk",
+      "sourceUrl": "https://www.vam.ac.uk/collections/vivienne-westwood",
+      "tags": [
+        "Open vraag",
+        "Mode & lifestyle"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Vivienne Westwood."
+    },
+    {
+      "id": "qm-plus-040",
+      "category": "Mode & lifestyle",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Franse couturier ontwierp de elegante kleding die nauw verbonden werd met Audrey Hepburn?",
+      "answer": "Hubert de Givenchy",
+      "alternatives": [
+        "Givenchy"
+      ],
+      "source": "kunstmuseum.nl",
+      "sourceUrl": "https://www.kunstmuseum.nl/en/exhibitions/hubert-de-givenchy-to-audrey-with-love",
+      "tags": [
+        "Open vraag",
+        "Mode & lifestyle"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Hubert de Givenchy."
+    },
+    {
+      "id": "qm-plus-041",
+      "category": "Nostalgie",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Waar stonden de letters V&D voor?",
+      "answer": "Vroom en Dreesmann",
+      "alternatives": [],
+      "source": "amsterdam.nl",
+      "sourceUrl": "https://www.amsterdam.nl/stadsarchief/vroom-en-dreesmann",
+      "tags": [
+        "Open vraag",
+        "Nostalgie"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Vroom en Dreesmann."
+    },
+    {
+      "id": "qm-plus-042",
+      "category": "Nostalgie",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Met welk draagbaar Sony-apparaat luisterde je vroeger naar muziek op een cassettebandje?",
+      "answer": "Walkman",
+      "alternatives": [],
+      "source": "sony.com",
+      "sourceUrl": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/sonyhistory-e.html",
+      "tags": [
+        "Open vraag",
+        "Nostalgie"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Walkman."
+    },
+    {
+      "id": "qm-plus-043",
+      "category": "Nostalgie",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Hoe heette de beeldplaat die in een speler dia-achtige stereoscopische afbeeldingen toonde?",
+      "answer": "View-Master",
+      "alternatives": [
+        "Viewmaster"
+      ],
+      "source": "museumofplay.org",
+      "sourceUrl": "https://www.museumofplay.org/press-release/national-toy-hall-of-fame-reveals-12-finalists-3/",
+      "tags": [
+        "Open vraag",
+        "Nostalgie"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: View-Master."
+    },
+    {
+      "id": "qm-plus-044",
+      "category": "Nostalgie",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke technologie werd verdrongen door cd-rom en USB: een plat magnetisch opslagmedium in een vierkant beschermhoesje?",
+      "answer": "Diskette",
+      "alternatives": [
+        "Floppy disk",
+        "Floppy"
+      ],
+      "source": "computerhistory.org",
+      "sourceUrl": "https://www.computerhistory.org/storageengine/timeline/",
+      "tags": [
+        "Open vraag",
+        "Nostalgie"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Diskette."
+    },
+    {
+      "id": "qm-plus-045",
+      "category": "Nostalgie",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Hoe heette het concern achter V&D dat in 1999 fuseerde met KBB?",
+      "answer": "Vendex",
+      "alternatives": [
+        "Vendex (V&D)"
+      ],
+      "source": "amsterdam.nl",
+      "sourceUrl": "https://www.amsterdam.nl/stadsarchief/vroom-en-dreesmann",
+      "tags": [
+        "Open vraag",
+        "Nostalgie"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Vendex."
+    },
+    {
+      "id": "qm-plus-046",
+      "category": "Nostalgie",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welk type geluidsdrager introduceerde Philips in 1963 voor een draagbare recorder?",
+      "answer": "Compact cassette",
+      "alternatives": [
+        "Compactcassette",
+        "Cassettebandje"
+      ],
+      "source": "artsandculture.google.com",
+      "sourceUrl": "https://artsandculture.google.com/asset/portable-cassette-recorder-philips/HQEyfNmAhU4gNQ?hl=en",
+      "tags": [
+        "Open vraag",
+        "Nostalgie"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Compact cassette."
+    },
+    {
+      "id": "qm-plus-047",
+      "category": "Nostalgie",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke naam kreeg de Nederlandse omroepstichting die in de jaren vijftig de landelijke televisie-uitzendingen verzorgde?",
+      "answer": "Nederlandse Televisie Stichting",
+      "alternatives": [
+        "NTS"
+      ],
+      "source": "beeldengeluid.nl",
+      "sourceUrl": "https://www.beeldengeluid.nl/75-jaar-tv",
+      "tags": [
+        "Open vraag",
+        "Nostalgie"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Nederlandse Televisie Stichting."
+    },
+    {
+      "id": "qm-plus-048",
+      "category": "Nostalgie",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke oorspronkelijke functie had de floppy disk bij zijn introductie in 1971 volgens het Computer History Museum?",
+      "answer": "Software laden op een mainframecomputer",
+      "alternatives": [
+        "Mainframe laden",
+        "Een mainframecomputer laden"
+      ],
+      "source": "computerhistory.org",
+      "sourceUrl": "https://www.computerhistory.org/storageengine/timeline/",
+      "tags": [
+        "Open vraag",
+        "Nostalgie"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Software laden op een mainframecomputer."
+    },
+    {
+      "id": "qm-plus-049",
+      "category": "Misdaad & mysteries",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Welk beroemde schilderij werd in 1911 gestolen uit het Louvre?",
+      "answer": "Mona Lisa",
+      "alternatives": [],
+      "source": "abcnews.com",
+      "sourceUrl": "https://abcnews.com/GMA/News/louvre-robbery-latest-chapter-high-profile-museum-heist/story?id=126681696",
+      "tags": [
+        "Open vraag",
+        "Misdaad & mysteries"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Mona Lisa."
+    },
+    {
+      "id": "qm-plus-050",
+      "category": "Misdaad & mysteries",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "In welke stad staat het Isabella Stewart Gardner Museum, waar een bekende kunstroof plaatsvond?",
+      "answer": "Boston",
+      "alternatives": [],
+      "source": "fbi.gov",
+      "sourceUrl": "https://www.fbi.gov/history/cases-and-criminals/isabella-stewart-gardner-museum-heist",
+      "tags": [
+        "Open vraag",
+        "Misdaad & mysteries"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Boston."
+    },
+    {
+      "id": "qm-plus-051",
+      "category": "Misdaad & mysteries",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Nederlandse schilder maakte het gestolen Concert uit het Gardner Museum?",
+      "answer": "Johannes Vermeer",
+      "alternatives": [
+        "Vermeer"
+      ],
+      "source": "gardnermuseum.org",
+      "sourceUrl": "https://www.gardnermuseum.org/about/theft",
+      "tags": [
+        "Open vraag",
+        "Misdaad & mysteries"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Johannes Vermeer."
+    },
+    {
+      "id": "qm-plus-052",
+      "category": "Misdaad & mysteries",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Italiaanse oud-medewerker van het Louvre stal in 1911 de Mona Lisa?",
+      "answer": "Vincenzo Peruggia",
+      "alternatives": [
+        "Peruggia"
+      ],
+      "source": "abcnews.com",
+      "sourceUrl": "https://abcnews.com/GMA/News/louvre-robbery-latest-chapter-high-profile-museum-heist/story?id=126681696",
+      "tags": [
+        "Open vraag",
+        "Misdaad & mysteries"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Vincenzo Peruggia."
+    },
+    {
+      "id": "qm-plus-053",
+      "category": "Misdaad & mysteries",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Naar welke historische oplichter is het Ponzi-schema genoemd?",
+      "answer": "Charles Ponzi",
+      "alternatives": [
+        "Ponzi"
+      ],
+      "source": "si.edu",
+      "sourceUrl": "https://www.si.edu/sidedoor/ep-16-ponzis-scheme",
+      "tags": [
+        "Open vraag",
+        "Misdaad & mysteries"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Charles Ponzi."
+    },
+    {
+      "id": "qm-plus-054",
+      "category": "Misdaad & mysteries",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Hoe heet het geheimzinnige manuscript dat ook bekendstaat als Beinecke MS 408?",
+      "answer": "Voynichmanuscript",
+      "alternatives": [
+        "Voynich manuscript",
+        "Voynich"
+      ],
+      "source": "beinecke.library.yale.edu",
+      "sourceUrl": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript?trk=article-ssr-frontend-pulse_little-text-block",
+      "tags": [
+        "Open vraag",
+        "Misdaad & mysteries"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Voynichmanuscript."
+    },
+    {
+      "id": "qm-plus-055",
+      "category": "Misdaad & mysteries",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welk gestolen werk van Rembrandt uit het Gardner Museum toont een scène op het Meer van Galilea?",
+      "answer": "Christus in de storm op het Meer van Galilea",
+      "alternatives": [
+        "De storm op het Meer van Galilea",
+        "Christ in the Storm on the Sea of Galilee"
+      ],
+      "source": "gardnermuseum.org",
+      "sourceUrl": "https://www.gardnermuseum.org/about/theft",
+      "tags": [
+        "Open vraag",
+        "Misdaad & mysteries"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Christus in de storm op het Meer van Galilea."
+    },
+    {
+      "id": "qm-plus-056",
+      "category": "Misdaad & mysteries",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Nederlandse schilder maakte het uit hetzelfde museum gestolen Landschap met obelisk?",
+      "answer": "Govert Flinck",
+      "alternatives": [
+        "Govaert Flinck",
+        "Flinck"
+      ],
+      "source": "gardnermuseum.org",
+      "sourceUrl": "https://www.gardnermuseum.org/about/theft",
+      "tags": [
+        "Open vraag",
+        "Misdaad & mysteries"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Govert Flinck."
+    },
+    {
+      "id": "qm-plus-057",
+      "category": "Wereldculturen",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Welke Portugese muziekstijl is verbonden met Lissabon en het bezingen van saudade?",
+      "answer": "Fado",
+      "alternatives": [],
+      "source": "unesco.org",
+      "sourceUrl": "https://www.unesco.org/en/intangible-cultural-heritage/list?sort=sort_title_desc",
+      "tags": [
+        "Open vraag",
+        "Wereldculturen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Fado."
+    },
+    {
+      "id": "qm-plus-058",
+      "category": "Wereldculturen",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Welke Braziliaanse traditie combineert dans, acrobatiek en een vechtkunst?",
+      "answer": "Capoeira",
+      "alternatives": [],
+      "source": "unesco.org",
+      "sourceUrl": "https://www.unesco.org/en/intangible-cultural-heritage/list?sort=sort_title_desc",
+      "tags": [
+        "Open vraag",
+        "Wereldculturen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Capoeira."
+    },
+    {
+      "id": "qm-plus-059",
+      "category": "Wereldculturen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke dans ontstond in de steden Buenos Aires en Montevideo?",
+      "answer": "Tango",
+      "alternatives": [],
+      "source": "unesco.org",
+      "sourceUrl": "https://www.unesco.org/en/intangible-cultural-heritage/list?sort=sort_title_desc",
+      "tags": [
+        "Open vraag",
+        "Wereldculturen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Tango."
+    },
+    {
+      "id": "qm-plus-060",
+      "category": "Wereldculturen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Hoe heet de Koreaanse traditie van het gezamenlijk maken en delen van kimchi?",
+      "answer": "Kimjang",
+      "alternatives": [],
+      "source": "ich.unesco.org",
+      "sourceUrl": "https://ich.unesco.org/en/lists",
+      "tags": [
+        "Open vraag",
+        "Wereldculturen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Kimjang."
+    },
+    {
+      "id": "qm-plus-061",
+      "category": "Wereldculturen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Hoe heet de traditionele Japanse eetcultuur die bij UNESCO staat ingeschreven?",
+      "answer": "Washoku",
+      "alternatives": [],
+      "source": "ich.unesco.org",
+      "sourceUrl": "https://ich.unesco.org/en/lists",
+      "tags": [
+        "Open vraag",
+        "Wereldculturen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Washoku."
+    },
+    {
+      "id": "qm-plus-062",
+      "category": "Wereldculturen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Met welke naam wordt het Perzische nieuwjaarsfeest rond het begin van de lente aangeduid?",
+      "answer": "Nowruz",
+      "alternatives": [
+        "Nawrouz",
+        "Noroez",
+        "Novruz"
+      ],
+      "source": "ich.unesco.org",
+      "sourceUrl": "https://ich.unesco.org/en/lists?display1=countryIDs&display2=inscriptionID&multinational=3",
+      "tags": [
+        "Open vraag",
+        "Wereldculturen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Nowruz."
+    },
+    {
+      "id": "qm-plus-063",
+      "category": "Wereldculturen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke UNESCO-traditie uit Vietnam heet Đờn ca tài tử?",
+      "answer": "Traditionele Zuid-Vietnamese muziek en zang",
+      "alternatives": [
+        "Muziek en zang uit Zuid-Vietnam"
+      ],
+      "source": "ich.unesco.org",
+      "sourceUrl": "https://ich.unesco.org/en/lists",
+      "tags": [
+        "Open vraag",
+        "Wereldculturen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Traditionele Zuid-Vietnamese muziek en zang."
+    },
+    {
+      "id": "qm-plus-064",
+      "category": "Wereldculturen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Hoe heet de Peruaanse dans uit de Colcavallei die op de UNESCO-lijst staat?",
+      "answer": "Wititi",
+      "alternatives": [
+        "Wititi-dans"
+      ],
+      "source": "ich.unesco.org",
+      "sourceUrl": "https://ich.unesco.org/en/lists?display1=countryIDs&display2=inscriptionID&multinational=3",
+      "tags": [
+        "Open vraag",
+        "Wereldculturen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Wititi."
+    },
+    {
+      "id": "qm-plus-065",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Maak de uitdrukking af: De kogel is door de …",
+      "answer": "Kerk",
+      "alternatives": [],
+      "source": "onzetaal.nl",
+      "sourceUrl": "https://onzetaal.nl/schatkamer/lezen/uitdrukkingen/de-kogel-is-door-de-kerk",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Kerk."
+    },
+    {
+      "id": "qm-plus-066",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Welk kledingstuk veeg je iemand figuurlijk uit wanneer je diegene stevig terechtwijst?",
+      "answer": "De mantel",
+      "alternatives": [
+        "Mantel"
+      ],
+      "source": "onzetaal.nl",
+      "sourceUrl": "https://onzetaal.nl/schatkamer/lezen/uitdrukkingen/iemand-de-mantel-uitvegen",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: De mantel."
+    },
+    {
+      "id": "qm-plus-067",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke uitdrukking betekent dat je als eerste aan een moeilijke taak begint?",
+      "answer": "De spits afbijten",
+      "alternatives": [
+        "Het spits afbijten"
+      ],
+      "source": "onzetaal.nl",
+      "sourceUrl": "https://onzetaal.nl/taalloket/de-het-spits-afbijten",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: De spits afbijten."
+    },
+    {
+      "id": "qm-plus-068",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke term voor een verzonnen verhaal dat als waar wordt doorverteld bevat de naam van een dier?",
+      "answer": "Broodjeaapverhaal",
+      "alternatives": [
+        "Broodje aap"
+      ],
+      "source": "onzetaal.nl",
+      "sourceUrl": "https://onzetaal.nl/schatkamer/lezen/uitdrukkingen",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Broodjeaapverhaal."
+    },
+    {
+      "id": "qm-plus-069",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Vul aan: Het zijn niet allen koks die lange … dragen.",
+      "answer": "Messen",
+      "alternatives": [],
+      "source": "onzetaal.nl",
+      "sourceUrl": "https://onzetaal.nl/schatkamer/lezen/uitdrukkingen",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Messen."
+    },
+    {
+      "id": "qm-plus-070",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke uitdrukking betekent dat twee partijen niet verder komen doordat geen van beide kan winnen?",
+      "answer": "Een patstelling",
+      "alternatives": [
+        "Patstelling"
+      ],
+      "source": "onzetaal.nl",
+      "sourceUrl": "https://onzetaal.nl/schatkamer/lezen/uitdrukkingen",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Een patstelling."
+    },
+    {
+      "id": "qm-plus-071",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Vul de oude uitdrukking aan: ‘Om der wille van de smeer likt de kat de …’",
+      "answer": "Kandeleer",
+      "alternatives": [
+        "Kandelaar"
+      ],
+      "source": "onzetaal.nl",
+      "sourceUrl": "https://onzetaal.nl/schatkamer/lezen/uitdrukkingen",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Kandeleer."
+    },
+    {
+      "id": "qm-plus-072",
+      "category": "Taal & literatuur",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke uitdrukking gebruikt een woord uit de theaterwereld voor een kunstmatige of geforceerde prestatie: ‘Met kunst- en …’?",
+      "answer": "Vliegwerk",
+      "alternatives": [],
+      "source": "onzetaal.nl",
+      "sourceUrl": "https://onzetaal.nl/schatkamer/lezen/uitdrukkingen",
+      "tags": [
+        "Open vraag",
+        "Taal & literatuur"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Vliegwerk."
+    },
+    {
+      "id": "qm-plus-073",
+      "category": "Uitvindingen",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Wie wordt doorgaans geassocieerd met de uitvinding van de gepatenteerde telefoon?",
+      "answer": "Alexander Graham Bell",
+      "alternatives": [
+        "Bell"
+      ],
+      "source": "loc.gov",
+      "sourceUrl": "https://www.loc.gov/everyday-mysteries/categories/technology/item/who-is-credited-with-inventing-the-telephone",
+      "tags": [
+        "Open vraag",
+        "Uitvindingen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Alexander Graham Bell."
+    },
+    {
+      "id": "qm-plus-074",
+      "category": "Uitvindingen",
+      "subcategory": "Algemeen",
+      "difficulty": "Makkelijk",
+      "type": "Open vraag",
+      "question": "Welke Duitse drukker ontwikkelde in Europa een revolutionaire drukmethode met losse metalen letters?",
+      "answer": "Johannes Gutenberg",
+      "alternatives": [
+        "Gutenberg"
+      ],
+      "source": "dev.tinyview.com",
+      "sourceUrl": "https://dev.tinyview.com/story/vOllyxtpW6SUD6qPiDQt",
+      "tags": [
+        "Open vraag",
+        "Uitvindingen"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Johannes Gutenberg."
+    },
+    {
+      "id": "qm-plus-075",
+      "category": "Uitvindingen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Schotse wetenschapper ontdekte penicilline?",
+      "answer": "Alexander Fleming",
+      "alternatives": [
+        "Fleming"
+      ],
+      "source": "jobexpressonline.com",
+      "sourceUrl": "https://jobexpressonline.com/important-inventions-and-inventors/",
+      "tags": [
+        "Open vraag",
+        "Uitvindingen"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Alexander Fleming."
+    },
+    {
+      "id": "qm-plus-076",
+      "category": "Uitvindingen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke uitvinder bedacht het klittenband dat bekendstaat onder de merknaam Velcro?",
+      "answer": "George de Mestral",
+      "alternatives": [
+        "De Mestral"
+      ],
+      "source": "invention.si.edu",
+      "sourceUrl": "https://invention.si.edu/invention-stories/george-de-mestral-velcror-inventor?trk=article-ssr-frontend-pulse_little-text-block",
+      "tags": [
+        "Open vraag",
+        "Uitvindingen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: George de Mestral."
+    },
+    {
+      "id": "qm-plus-077",
+      "category": "Uitvindingen",
+      "subcategory": "Algemeen",
+      "difficulty": "Gemiddeld",
+      "type": "Open vraag",
+      "question": "Welke Zweedse uitvinder en zakenman gaf zijn naam aan de prijs die jaarlijks onder meer voor natuurkunde wordt uitgereikt?",
+      "answer": "Alfred Nobel",
+      "alternatives": [
+        "Nobel"
+      ],
+      "source": "nobelprize.org",
+      "sourceUrl": "https://www.nobelprize.org/uploads/2025/12/nobel-week-2025-detailed-information-1.pdf#page=33",
+      "tags": [
+        "Open vraag",
+        "Uitvindingen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Alfred Nobel."
+    },
+    {
+      "id": "qm-plus-078",
+      "category": "Uitvindingen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Hongaarse uitvinder wordt verbonden met de moderne balpen?",
+      "answer": "László Bíró",
+      "alternatives": [
+        "Laszlo Biro",
+        "Ladislao Biro",
+        "Biro"
+      ],
+      "source": "jobexpressonline.com",
+      "sourceUrl": "https://jobexpressonline.com/important-inventions-and-inventors/",
+      "tags": [
+        "Open vraag",
+        "Uitvindingen"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: László Bíró."
+    },
+    {
+      "id": "qm-plus-079",
+      "category": "Uitvindingen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Fransman gebruikte geperforeerde kaarten om patronen op een weefgetouw aan te sturen?",
+      "answer": "Joseph Marie Jacquard",
+      "alternatives": [
+        "Joseph Jacquard",
+        "Jacquard"
+      ],
+      "source": "computerhistory.org",
+      "sourceUrl": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/?trk=article-ssr-frontend-pulse_little-text-block",
+      "tags": [
+        "Open vraag",
+        "Uitvindingen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Joseph Marie Jacquard."
+    },
+    {
+      "id": "qm-plus-080",
+      "category": "Uitvindingen",
+      "subcategory": "Algemeen",
+      "difficulty": "Moeilijk",
+      "type": "Open vraag",
+      "question": "Welke Zwitserse messenmaker creëerde het originele Zwitserse officiersmes dat later Victorinox werd genoemd?",
+      "answer": "Karl Elsener",
+      "alternatives": [
+        "Elsener"
+      ],
+      "source": "victorinox.com",
+      "sourceUrl": "https://www.victorinox.com/en-US/All-about-Victorinox/History/cms/history/",
+      "tags": [
+        "Open vraag",
+        "Uitvindingen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Karl Elsener."
+    },
+    {
+      "id": "qm-plus-081",
+      "category": "Merken & logo's",
+      "subcategory": "Wie ben ik?",
+      "difficulty": "Makkelijk",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Ik groeide op in Agunnaryd.\n2. Mijn familieboerderij heette Elmtaryd.\n3. Mijn initialen vormen het begin van de naam van mijn bedrijf.\n4. Mijn onderneming verkocht later meubels voor zelfmontage.\n5. Ik richtte IKEA op.",
+      "answer": "Ingvar Kamprad",
+      "alternatives": [],
+      "source": "ikea.com",
+      "sourceUrl": "https://www.ikea.com/in/en/this-is-ikea/the-ikea-concept-pubf3f3eee1/",
+      "tags": [
+        "Wie ben ik?",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Ingvar Kamprad.",
+      "clues": [
+        "Ik groeide op in Agunnaryd.",
+        "Mijn familieboerderij heette Elmtaryd.",
+        "Mijn initialen vormen het begin van de naam van mijn bedrijf.",
+        "Mijn onderneming verkocht later meubels voor zelfmontage.",
+        "Ik richtte IKEA op."
+      ]
+    },
+    {
+      "id": "qm-plus-082",
+      "category": "Speelgoed & spellen",
+      "subcategory": "Wie ben ik?",
+      "difficulty": "Makkelijk",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Mijn eerste ontwerp heette de Magic Cube.\n2. Ik gaf les in design.\n3. Ik kom uit Hongarije.\n4. Mijn puzzel verscheen in 1980 in de winkels.\n5. Mijn naam staat op een kubus met gekleurde vlakken.",
+      "answer": "Ernő Rubik",
+      "alternatives": [],
+      "source": "museumofplay.org",
+      "sourceUrl": "https://www.museumofplay.org/toys/rubiks-cube/",
+      "tags": [
+        "Wie ben ik?",
+        "Speelgoed & spellen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Ernő Rubik.",
+      "clues": [
+        "Mijn eerste ontwerp heette de Magic Cube.",
+        "Ik gaf les in design.",
+        "Ik kom uit Hongarije.",
+        "Mijn puzzel verscheen in 1980 in de winkels.",
+        "Mijn naam staat op een kubus met gekleurde vlakken."
+      ]
+    },
+    {
+      "id": "qm-plus-083",
+      "category": "Kunst & literatuur",
+      "subcategory": "Wie ben ik?",
+      "difficulty": "Gemiddeld",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Ik werkte voor het koloniale bestuur.\n2. Ik was assistent-resident in Lebak.\n3. Mijn roman bekritiseerde het Nederlandse koloniale bewind.\n4. Mijn echte naam is Eduard Douwes Dekker.\n5. Ik schreef Max Havelaar.",
+      "answer": "Multatuli",
+      "alternatives": [],
+      "source": "canonvannederland.nl",
+      "sourceUrl": "https://www.canonvannederland.nl/nl/maxhavelaar",
+      "tags": [
+        "Wie ben ik?",
+        "Kunst & literatuur"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Multatuli.",
+      "clues": [
+        "Ik werkte voor het koloniale bestuur.",
+        "Ik was assistent-resident in Lebak.",
+        "Mijn roman bekritiseerde het Nederlandse koloniale bewind.",
+        "Mijn echte naam is Eduard Douwes Dekker.",
+        "Ik schreef Max Havelaar."
+      ]
+    },
+    {
+      "id": "qm-plus-084",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Wie ben ik?",
+      "difficulty": "Gemiddeld",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Ik ontwierp een huis voor de familie Kaufmann.\n2. Ik werkte met materialen uit de omgeving.\n3. Ik was een Amerikaanse architect.\n4. Mijn werk wordt geassocieerd met organische architectuur.\n5. Ik ontwierp Fallingwater.",
+      "answer": "Frank Lloyd Wright",
+      "alternatives": [],
+      "source": "fallingwater.org",
+      "sourceUrl": "https://fallingwater.org/what-is-fallingwater/",
+      "tags": [
+        "Wie ben ik?",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Frank Lloyd Wright.",
+      "clues": [
+        "Ik ontwierp een huis voor de familie Kaufmann.",
+        "Ik werkte met materialen uit de omgeving.",
+        "Ik was een Amerikaanse architect.",
+        "Mijn werk wordt geassocieerd met organische architectuur.",
+        "Ik ontwierp Fallingwater."
+      ]
+    },
+    {
+      "id": "qm-plus-085",
+      "category": "Mode & lifestyle",
+      "subcategory": "Wie ben ik?",
+      "difficulty": "Gemiddeld",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Mijn naam werd verbonden met een revolutionaire make-uplijn.\n2. Ik was belangrijk voor de Londense mode.\n3. Mijn ontwerpen waren jeugdig en speels.\n4. Ik werd een symbool van de Swinging Sixties.\n5. Mijn naam wordt sterk geassocieerd met de minirok.",
+      "answer": "Mary Quant",
+      "alternatives": [],
+      "source": "vam.ac.uk",
+      "sourceUrl": "https://www.vam.ac.uk/exhibitions/mary-quant",
+      "tags": [
+        "Wie ben ik?",
+        "Mode & lifestyle"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Mary Quant.",
+      "clues": [
+        "Mijn naam werd verbonden met een revolutionaire make-uplijn.",
+        "Ik was belangrijk voor de Londense mode.",
+        "Mijn ontwerpen waren jeugdig en speels.",
+        "Ik werd een symbool van de Swinging Sixties.",
+        "Mijn naam wordt sterk geassocieerd met de minirok."
+      ]
+    },
+    {
+      "id": "qm-plus-086",
+      "category": "Uitvindingen",
+      "subcategory": "Wie ben ik?",
+      "difficulty": "Moeilijk",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Ik was een Zwitserse ingenieur.\n2. Mijn inspiratie kwam uit de natuur.\n3. Ik onderzocht hoe zaadbolletjes zich aan materiaal hechten.\n4. Mijn uitvinding werkt met haakjes en lusjes.\n5. Ik bedacht klittenband.",
+      "answer": "George de Mestral",
+      "alternatives": [],
+      "source": "invention.si.edu",
+      "sourceUrl": "https://invention.si.edu/invention-stories/george-de-mestral-velcror-inventor?trk=article-ssr-frontend-pulse_little-text-block",
+      "tags": [
+        "Wie ben ik?",
+        "Uitvindingen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: George de Mestral.",
+      "clues": [
+        "Ik was een Zwitserse ingenieur.",
+        "Mijn inspiratie kwam uit de natuur.",
+        "Ik onderzocht hoe zaadbolletjes zich aan materiaal hechten.",
+        "Mijn uitvinding werkt met haakjes en lusjes.",
+        "Ik bedacht klittenband."
+      ]
+    },
+    {
+      "id": "qm-plus-087",
+      "category": "Merken & logo's",
+      "subcategory": "Wie ben ik?",
+      "difficulty": "Moeilijk",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Ik begon met een messenmakerswerkplaats in Ibach.\n2. Als merknaam koos ik de voornaam van mijn moeder, Victoria.\n3. Mijn merk kreeg een kruis en schild als embleem.\n4. Ik patenteerde een officiers- en sportmes.\n5. Mijn bedrijf werd Victorinox.",
+      "answer": "Karl Elsener",
+      "alternatives": [],
+      "source": "victorinox.com",
+      "sourceUrl": "https://www.victorinox.com/en-US/All-about-Victorinox/History/cms/history/",
+      "tags": [
+        "Wie ben ik?",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: Karl Elsener.",
+      "clues": [
+        "Ik begon met een messenmakerswerkplaats in Ibach.",
+        "Als merknaam koos ik de voornaam van mijn moeder, Victoria.",
+        "Mijn merk kreeg een kruis en schild als embleem.",
+        "Ik patenteerde een officiers- en sportmes.",
+        "Mijn bedrijf werd Victorinox."
+      ]
+    },
+    {
+      "id": "qm-plus-088",
+      "category": "Koningshuizen",
+      "subcategory": "Wie ben ik?",
+      "difficulty": "Moeilijk",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Mijn vader was Edward VII.\n2. Mijn dynastie droeg oorspronkelijk een Duits klinkende naam.\n3. Ik regeerde tijdens de Eerste Wereldoorlog.\n4. Ik veranderde in 1917 de officiële familienaam.\n5. Ik stichtte het huis Windsor.",
+      "answer": "George V",
+      "alternatives": [],
+      "source": "royal.uk",
+      "sourceUrl": "https://www.royal.uk/house-windsor",
+      "tags": [
+        "Wie ben ik?",
+        "Koningshuizen"
+      ],
+      "verified": true,
+      "explanation": "Antwoord: George V.",
+      "clues": [
+        "Mijn vader was Edward VII.",
+        "Mijn dynastie droeg oorspronkelijk een Duits klinkende naam.",
+        "Ik regeerde tijdens de Eerste Wereldoorlog.",
+        "Ik veranderde in 1917 de officiële familienaam.",
+        "Ik stichtte het huis Windsor."
+      ]
+    },
+    {
+      "id": "qm-plus-089",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Makkelijk",
+      "type": "Gemeenschappelijke naam",
+      "question": "Welke achternaam hebben deze drie gemeen? • Michael (popzanger) • Janet (zangeres) • Samuel L. (acteur)",
+      "answer": "Jackson",
+      "alternatives": [],
+      "source": "surnames.behindthename.com",
+      "sourceUrl": "https://surnames.behindthename.com/name/jackson",
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Jackson."
+    },
+    {
+      "id": "qm-plus-090",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Makkelijk",
+      "type": "Gemeenschappelijke naam",
+      "question": "Welke achternaam hebben deze drie gemeen? • Henry (autopionier) • Gerald (Amerikaanse president) • Harrison (acteur)",
+      "answer": "Ford",
+      "alternatives": [],
+      "source": "ahdictionary.com",
+      "sourceUrl": "https://ahdictionary.com/word/search.html?q=+FORD",
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Ford."
+    },
+    {
+      "id": "qm-plus-091",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Gemiddeld",
+      "type": "Gemeenschappelijke naam",
+      "question": "Welke achternaam hebben deze drie gemeen? • Serena (tennisster) • Robbie (zanger) • Robin (acteur)",
+      "answer": "Williams",
+      "alternatives": [],
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_people_with_surname_Williams",
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Williams."
+    },
+    {
+      "id": "qm-plus-092",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Gemiddeld",
+      "type": "Gemeenschappelijke naam",
+      "question": "Welke achternaam hebben deze drie gemeen? • Eddie (komiek) • Cillian (acteur) • Brittany (actrice)",
+      "answer": "Murphy",
+      "alternatives": [],
+      "source": "familynames.org",
+      "sourceUrl": "https://familynames.org/surname/murphy",
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Murphy."
+    },
+    {
+      "id": "qm-plus-093",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Gemiddeld",
+      "type": "Gemeenschappelijke naam",
+      "question": "Welke achternaam hebben deze drie gemeen? • James (soulzanger) • Dan (schrijver) • Gordon (voormalig Brits premier)",
+      "answer": "Brown",
+      "alternatives": [],
+      "source": "playback.fm",
+      "sourceUrl": "https://playback.fm/people/last-name/brown",
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Brown."
+    },
+    {
+      "id": "qm-plus-094",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Moeilijk",
+      "type": "Gemeenschappelijke naam",
+      "question": "Welke achternaam hebben deze drie gemeen? • Elizabeth (actrice) • James (singer-songwriter) • Roger (drummer van Queen)",
+      "answer": "Taylor",
+      "alternatives": [],
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Taylor_(surname)",
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Taylor."
+    },
+    {
+      "id": "qm-plus-095",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Moeilijk",
+      "type": "Gemeenschappelijke naam",
+      "question": "Welke achternaam hebben deze drie gemeen? • Woodrow (Amerikaanse president) • Brian (The Beach Boys) • Owen (acteur)",
+      "answer": "Wilson",
+      "alternatives": [],
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_people_with_surname_Wilson",
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Wilson."
+    },
+    {
+      "id": "qm-plus-096",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "difficulty": "Moeilijk",
+      "type": "Gemeenschappelijke naam",
+      "question": "Welke achternaam hebben deze drie gemeen? • Naomi (model) • Glen (countryzanger) • Neve (actrice)",
+      "answer": "Campbell",
+      "alternatives": [],
+      "source": "surnames.behindthename.com",
+      "sourceUrl": "https://surnames.behindthename.com/namesakes/browse.php?page=13&sort=alpha",
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false,
+      "explanation": "Antwoord: Campbell."
+    },
+    {
+      "id": "qm-plus-097",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Makkelijk",
+      "type": "Hoger of lager",
+      "question": "Is de Eiffeltoren inclusief antenne hoger of lager dan 300 meter?",
+      "answer": "Hoger",
+      "alternatives": [
+        "Meer",
+        "Langer",
+        "Dieper"
+      ],
+      "source": "toureiffel.paris",
+      "sourceUrl": "https://www.toureiffel.paris/en/news/history-and-culture/15-essential-things-know-about-eiffel-tower",
+      "tags": [
+        "Hoger of lager",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "330 meter."
+    },
+    {
+      "id": "qm-plus-098",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Makkelijk",
+      "type": "Hoger of lager",
+      "question": "Is de Burj Khalifa hoger of lager dan 850 meter?",
+      "answer": "Lager",
+      "alternatives": [
+        "Minder",
+        "Korter",
+        "Minder diep"
+      ],
+      "source": "burjkhalifa.ae",
+      "sourceUrl": "https://www.burjkhalifa.ae/en/assets/FACT-SHEET.pdf#page=3",
+      "tags": [
+        "Hoger of lager",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "828 meter."
+    },
+    {
+      "id": "qm-plus-099",
+      "category": "Aardrijkskunde",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Gemiddeld",
+      "type": "Hoger of lager",
+      "question": "Is de Kanaaltunnel tussen Engeland en Frankrijk langer of korter dan 55 kilometer?",
+      "answer": "Lager",
+      "alternatives": [
+        "Minder",
+        "Korter",
+        "Minder diep"
+      ],
+      "source": "eurostar.com",
+      "sourceUrl": "https://www.eurostar.com/uk-en/travel-info/eurostar-experience/the-channel-tunnel",
+      "tags": [
+        "Hoger of lager",
+        "Aardrijkskunde"
+      ],
+      "verified": true,
+      "explanation": "50,45 kilometer."
+    },
+    {
+      "id": "qm-plus-100",
+      "category": "Aardrijkskunde",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Gemiddeld",
+      "type": "Hoger of lager",
+      "question": "Heeft Nederland op 1 januari 2025 meer of minder dan 17,5 miljoen inwoners?",
+      "answer": "Hoger",
+      "alternatives": [
+        "Meer",
+        "Langer",
+        "Dieper"
+      ],
+      "source": "cbs.nl",
+      "sourceUrl": "https://www.cbs.nl/en-gb/dossier/asylum-migration-and-integration/how-many-residents-of-the-netherlands-have-a-non-dutch-background-",
+      "tags": [
+        "Hoger of lager",
+        "Aardrijkskunde"
+      ],
+      "verified": true,
+      "explanation": "Ongeveer 18 miljoen volgens CBS."
+    },
+    {
+      "id": "qm-plus-101",
+      "category": "Aardrijkskunde",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Gemiddeld",
+      "type": "Hoger of lager",
+      "question": "Is de Kilimanjaro hoger of lager dan 5.800 meter?",
+      "answer": "Hoger",
+      "alternatives": [
+        "Meer",
+        "Langer",
+        "Dieper"
+      ],
+      "source": "whc.unesco.org",
+      "sourceUrl": "https://whc.unesco.org/en/list/403/",
+      "tags": [
+        "Hoger of lager",
+        "Aardrijkskunde"
+      ],
+      "verified": true,
+      "explanation": "5.895 meter."
+    },
+    {
+      "id": "qm-plus-102",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Moeilijk",
+      "type": "Hoger of lager",
+      "question": "Is het Vrijheidsbeeld in New York inclusief sokkel hoger of lager dan 100 meter?",
+      "answer": "Lager",
+      "alternatives": [
+        "Minder",
+        "Korter",
+        "Minder diep"
+      ],
+      "source": "nps.gov",
+      "sourceUrl": "https://www.nps.gov/stli/learn/statue-of-liberty-facts.htm?st_source=ai_overview",
+      "tags": [
+        "Hoger of lager",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "Ongeveer 93 meter."
+    },
+    {
+      "id": "qm-plus-103",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Moeilijk",
+      "type": "Hoger of lager",
+      "question": "Is de Golden Gate Bridge inclusief de aanloopgedeelten langer of korter dan 2,5 kilometer?",
+      "answer": "Hoger",
+      "alternatives": [
+        "Meer",
+        "Langer",
+        "Dieper"
+      ],
+      "source": "goldengate.org",
+      "sourceUrl": "https://www.goldengate.org/exhibits/facts-and-figures-about-the-bridge/",
+      "tags": [
+        "Hoger of lager",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "2.737 meter."
+    },
+    {
+      "id": "qm-plus-104",
+      "category": "Aardrijkskunde",
+      "subcategory": "Hoger of lager",
+      "difficulty": "Moeilijk",
+      "type": "Hoger of lager",
+      "question": "Is het diepste punt van het Baikalmeer dieper of minder diep dan 1.500 meter?",
+      "answer": "Hoger",
+      "alternatives": [
+        "Meer",
+        "Langer",
+        "Dieper"
+      ],
+      "source": "whc.unesco.org",
+      "sourceUrl": "https://whc.unesco.org/en/list/0754/",
+      "tags": [
+        "Hoger of lager",
+        "Aardrijkskunde"
+      ],
+      "verified": true,
+      "explanation": "UNESCO omschrijft de diepte als circa 1.700 meter."
+    },
+    {
+      "id": "qm-plus-105",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Makkelijk",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • De eerste Tamagotchi verschijnt • Nintendo 64 komt op de markt • De eerste Harry Potter-roman verschijnt",
+      "answer": "jaren 90",
+      "alternatives": [
+        "1990–1999",
+        "1990-1999",
+        "jaren 1990"
+      ],
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false,
+      "explanation": "Tamagotchi en Nintendo 64: 1996. Harry Potter: 1997."
+    },
+    {
+      "id": "qm-plus-106",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Makkelijk",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • Nintendo lanceert Game Boy • De Berlijnse Muur valt • MTV begint met uitzenden",
+      "answer": "jaren 80",
+      "alternatives": [
+        "1980–1989",
+        "1980-1989",
+        "jaren 1980"
+      ],
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false,
+      "explanation": "Game Boy en Berlijnse Muur: 1989. MTV: 1981."
+    },
+    {
+      "id": "qm-plus-107",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Gemiddeld",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • Philips introduceert de compactcassette • De eerste mens reist naar de ruimte • Beatlemania breekt door",
+      "answer": "jaren 60",
+      "alternatives": [
+        "1960–1969",
+        "1960-1969",
+        "jaren 1960"
+      ],
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false,
+      "explanation": "Compactcassette: 1963. Gagarin: 1961. Beatlemania: jaren zestig."
+    },
+    {
+      "id": "qm-plus-108",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Gemiddeld",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • De Sony Walkman verschijnt • Het Sydney Opera House opent • Ernő Rubik bedenkt zijn kubus",
+      "answer": "jaren 70",
+      "alternatives": [
+        "1970–1979",
+        "1970-1979",
+        "jaren 1970"
+      ],
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false,
+      "explanation": "Walkman: 1979. Sydney: 1973. Kubus: 1974."
+    },
+    {
+      "id": "qm-plus-109",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Gemiddeld",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • Elizabeth II wordt gekroond • Spoetnik 1 wordt gelanceerd • De Watersnoodramp treft Nederland",
+      "answer": "jaren 50",
+      "alternatives": [
+        "1950–1959",
+        "1950-1959",
+        "jaren 1950"
+      ],
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false,
+      "explanation": "Kroning en Watersnoodramp: 1953. Spoetnik: 1957."
+    },
+    {
+      "id": "qm-plus-110",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Moeilijk",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • De eurobiljetten worden ingevoerd • YouTube wordt opgericht • De iPhone verschijnt",
+      "answer": "jaren 2000",
+      "alternatives": [
+        "2000–2009",
+        "2000-2009",
+        "jaren 2000"
+      ],
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_21st_century",
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false,
+      "explanation": "Euro: 2002. YouTube: 2005. iPhone: 2007."
+    },
+    {
+      "id": "qm-plus-111",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Moeilijk",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • Fallingwater wordt ontworpen • De Golden Gate Bridge wordt geopend • The Wizard of Oz verschijnt",
+      "answer": "jaren 30",
+      "alternatives": [
+        "1930–1939",
+        "1930-1939",
+        "jaren 1930"
+      ],
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false,
+      "explanation": "Fallingwater: 1935. Golden Gate: 1937. Film: 1939."
+    },
+    {
+      "id": "qm-plus-112",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "difficulty": "Moeilijk",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • Charles Lindbergh vliegt solo over de Atlantische Oceaan • De eerste Academy Awards worden uitgereikt • Vaticaanstad wordt een onafhankelijke staat",
+      "answer": "jaren 20",
+      "alternatives": [
+        "1920–1929",
+        "1920-1929",
+        "jaren 1920"
+      ],
+      "source": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century",
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false,
+      "explanation": "Lindbergh: 1927. Oscars en Vaticaanstad: 1929."
+    },
+    {
+      "id": "qm-plus-113",
+      "type": "Stadspaspoort",
+      "category": "Aardrijkskunde",
+      "subcategory": "Stadspaspoort",
+      "difficulty": "Makkelijk",
+      "question": "Welke stad hoort bij deze zes voorwerpen?",
+      "answer": "Parijs",
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · parisjetaime.com",
+      "sourceUrl": "https://parisjetaime.com/eng/culture/la-tour-eiffel-p3486",
+      "alternatives": [
+        "Paris"
+      ],
+      "tags": [
+        "Stadspaspoort",
+        "Aardrijkskunde"
+      ],
+      "verified": true,
+      "explanation": "Eiffeltoren, Arc de Triomphe, baguette, impressionistische kunst, metro en Notre-Dame.",
+      "imageUrl": "images/qm-plus-stad.png"
+    },
+    {
+      "id": "qm-plus-114",
+      "type": "Stadspaspoort",
+      "category": "Aardrijkskunde",
+      "subcategory": "Stadspaspoort",
+      "difficulty": "Gemiddeld",
+      "question": "Welke stad hoort bij deze zes voorwerpen?",
+      "answer": "Lissabon",
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · www.visitlisboa.com",
+      "sourceUrl": "https://www.visitlisboa.com/en/places/torre-de-belem",
+      "alternatives": [
+        "Lisbon",
+        "Lisboa"
+      ],
+      "tags": [
+        "Stadspaspoort",
+        "Aardrijkskunde"
+      ],
+      "verified": true,
+      "explanation": "Tram, Torre de Belém, pastel de nata, azulejo, brug en Portugese bestrating.",
+      "imageUrl": "images/qm-plus-stad2.png"
+    },
+    {
+      "id": "qm-plus-115",
+      "type": "Stadspaspoort",
+      "category": "Aardrijkskunde",
+      "subcategory": "Stadspaspoort",
+      "difficulty": "Moeilijk",
+      "question": "Welke stad hoort bij deze zes voorwerpen?",
+      "answer": "Maastricht",
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · www.visitmaastricht.com",
+      "sourceUrl": "https://www.visitmaastricht.com/nl/locaties/2973474851/sint-janskerk-1?ins_rd=d3d3LmJlem9la21hYXN0cmljaHQubmw%3D",
+      "alternatives": [],
+      "tags": [
+        "Stadspaspoort",
+        "Aardrijkskunde"
+      ],
+      "verified": true,
+      "explanation": "Sint Servaasbrug, Limburgse vlaai, viool (André Rieu), rode kerktoren, Verdrag van Maastricht en carnaval.",
+      "imageUrl": "images/qm-plus-stad3.png"
+    },
+    {
+      "id": "qm-plus-116",
+      "type": "Merkpaspoort",
+      "category": "Merken & logo's",
+      "subcategory": "Merkpaspoort",
+      "difficulty": "Makkelijk",
+      "question": "Welk merk herken je aan deze zes voorwerpen?",
+      "answer": "IKEA",
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · www.ikea.com",
+      "sourceUrl": "https://www.ikea.com/global/en/our-business/how-we-work/our-packaging-journey/",
+      "alternatives": [],
+      "tags": [
+        "Merkpaspoort",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Flatpack, inbussleutel, boodschappentas, kast, Zweedse gehaktballetjes en montagehandleiding.",
+      "imageUrl": "images/qm-plus-merk.png"
+    },
+    {
+      "id": "qm-plus-117",
+      "type": "Merkpaspoort",
+      "category": "Merken & logo's",
+      "subcategory": "Merkpaspoort",
+      "difficulty": "Gemiddeld",
+      "question": "Welk merk herken je aan deze zes voorwerpen?",
+      "answer": "Lacoste",
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · www.lacoste.com",
+      "sourceUrl": "https://www.lacoste.com/gb/lacoste-heritage.html",
+      "alternatives": [],
+      "tags": [
+        "Merkpaspoort",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Tennisracket, polo, krokodil, tennisbal, trofee en parfum.",
+      "imageUrl": "images/qm-plus-merk2.png"
+    },
+    {
+      "id": "qm-plus-118",
+      "type": "Merkpaspoort",
+      "category": "Merken & logo's",
+      "subcategory": "Merkpaspoort",
+      "difficulty": "Moeilijk",
+      "question": "Welk merk herken je aan deze zes voorwerpen?",
+      "answer": "Nintendo",
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind · careers.nintendo.com",
+      "sourceUrl": "https://careers.nintendo.com/our-history/",
+      "alternatives": [],
+      "tags": [
+        "Merkpaspoort",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Hanafuda-kaarten, draagbare spelcomputer, paddenstoel, pet, driehoekig symbool en controller.",
+      "imageUrl": "images/qm-plus-merk3.png"
+    },
+    {
+      "id": "qm-plus-119",
+      "type": "Het ontbrekende detail",
+      "category": "Auto’s",
+      "subcategory": "Het ontbrekende detail",
+      "difficulty": "Makkelijk",
+      "question": "Welk onderdeel ontbreekt aan de voorkant van de bus?",
+      "answer": "Koplamp",
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind",
+      "sourceUrl": "",
+      "alternatives": [
+        "Een koplamp",
+        "Hoofdlamp"
+      ],
+      "tags": [
+        "Het ontbrekende detail",
+        "Auto’s"
+      ],
+      "verified": true,
+      "explanation": "Aan één kant ontbreekt de koplamp.",
+      "imageUrl": "images/qm-plus-detail.png"
+    },
+    {
+      "id": "qm-plus-120",
+      "type": "Het ontbrekende detail",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Het ontbrekende detail",
+      "difficulty": "Gemiddeld",
+      "question": "Welk essentieel onderdeel ontbreekt op deze klok?",
+      "answer": "De wijzers",
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind",
+      "sourceUrl": "",
+      "alternatives": [
+        "Wijzers",
+        "Uurwijzer en minutenwijzer"
+      ],
+      "tags": [
+        "Het ontbrekende detail",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": true,
+      "explanation": "De uur- en minutenwijzer ontbreken.",
+      "imageUrl": "images/qm-plus-detail2.png"
+    },
+    {
+      "id": "qm-plus-121",
+      "type": "Het ontbrekende detail",
+      "category": "Nostalgie",
+      "subcategory": "Het ontbrekende detail",
+      "difficulty": "Moeilijk",
+      "question": "Welk langwerpig onderdeel ontbreekt onder de lettertoetsen van deze typemachine?",
+      "answer": "Spatiebalk",
+      "source": "AI-beeld, speciaal gemaakt voor QuizMind",
+      "sourceUrl": "",
+      "alternatives": [
+        "Spatietoets",
+        "Spacebar"
+      ],
+      "tags": [
+        "Het ontbrekende detail",
+        "Nostalgie"
+      ],
+      "verified": true,
+      "explanation": "De lange toets om een spatie te typen ontbreekt.",
+      "imageUrl": "images/qm-plus-detail3.png"
+    }
+  ]
+}
