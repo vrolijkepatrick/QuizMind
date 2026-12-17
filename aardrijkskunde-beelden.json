@@ -1,0 +1,1168 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "geo-vlag-extra-1",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Makkelijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Nederland",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/nl.png",
+      "tags": [
+        "Nederland",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Nederland."
+    },
+    {
+      "id": "geo-vlag-extra-2",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Makkelijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "België",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/be.png",
+      "tags": [
+        "België",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van België."
+    },
+    {
+      "id": "geo-vlag-extra-3",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Makkelijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Frankrijk",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/fr.png",
+      "tags": [
+        "Frankrijk",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Frankrijk."
+    },
+    {
+      "id": "geo-vlag-extra-4",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Makkelijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Duitsland",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/de.png",
+      "tags": [
+        "Duitsland",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Duitsland."
+    },
+    {
+      "id": "geo-vlag-extra-5",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Makkelijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Verenigd Koninkrijk",
+      "alternatives": [
+        "Groot-Brittannië",
+        "VK",
+        "UK"
+      ],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/gb.png",
+      "tags": [
+        "Verenigd Koninkrijk",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Verenigd Koninkrijk."
+    },
+    {
+      "id": "geo-vlag-extra-6",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Makkelijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Italië",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/it.png",
+      "tags": [
+        "Italië",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Italië."
+    },
+    {
+      "id": "geo-vlag-extra-7",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Makkelijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Spanje",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/es.png",
+      "tags": [
+        "Spanje",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Spanje."
+    },
+    {
+      "id": "geo-vlag-extra-8",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Makkelijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Verenigde Staten",
+      "alternatives": [
+        "VS",
+        "Amerika",
+        "USA"
+      ],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/us.png",
+      "tags": [
+        "Verenigde Staten",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Verenigde Staten."
+    },
+    {
+      "id": "geo-vlag-extra-9",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Makkelijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "China",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/cn.png",
+      "tags": [
+        "China",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van China."
+    },
+    {
+      "id": "geo-vlag-extra-10",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Makkelijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Griekenland",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/gr.png",
+      "tags": [
+        "Griekenland",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Griekenland."
+    },
+    {
+      "id": "geo-vlag-extra-11",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Makkelijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Zweden",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/se.png",
+      "tags": [
+        "Zweden",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Zweden."
+    },
+    {
+      "id": "geo-vlag-extra-12",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Gemiddeld",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Turkije",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/tr.png",
+      "tags": [
+        "Turkije",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Turkije."
+    },
+    {
+      "id": "geo-vlag-extra-13",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Gemiddeld",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Zuid-Korea",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/kr.png",
+      "tags": [
+        "Zuid-Korea",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Zuid-Korea."
+    },
+    {
+      "id": "geo-vlag-extra-14",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Gemiddeld",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Mexico",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/mx.png",
+      "tags": [
+        "Mexico",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Mexico."
+    },
+    {
+      "id": "geo-vlag-extra-15",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Gemiddeld",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Argentinië",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/ar.png",
+      "tags": [
+        "Argentinië",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Argentinië."
+    },
+    {
+      "id": "geo-vlag-extra-16",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Gemiddeld",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Kroatië",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/hr.png",
+      "tags": [
+        "Kroatië",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Kroatië."
+    },
+    {
+      "id": "geo-vlag-extra-17",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Gemiddeld",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Uruguay",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/uy.png",
+      "tags": [
+        "Uruguay",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Uruguay."
+    },
+    {
+      "id": "geo-vlag-extra-18",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Gemiddeld",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Marokko",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/ma.png",
+      "tags": [
+        "Marokko",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Marokko."
+    },
+    {
+      "id": "geo-vlag-extra-19",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Gemiddeld",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Israël",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/il.png",
+      "tags": [
+        "Israël",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Israël."
+    },
+    {
+      "id": "geo-vlag-extra-20",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Moeilijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Namibië",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/na.png",
+      "tags": [
+        "Namibië",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Namibië."
+    },
+    {
+      "id": "geo-vlag-extra-21",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Moeilijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Botswana",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/bw.png",
+      "tags": [
+        "Botswana",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Botswana."
+    },
+    {
+      "id": "geo-vlag-extra-22",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Moeilijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Oeganda",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/ug.png",
+      "tags": [
+        "Oeganda",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Oeganda."
+    },
+    {
+      "id": "geo-vlag-extra-23",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Moeilijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Rwanda",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/rw.png",
+      "tags": [
+        "Rwanda",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Rwanda."
+    },
+    {
+      "id": "geo-vlag-extra-24",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Moeilijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Tanzania",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/tz.png",
+      "tags": [
+        "Tanzania",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Tanzania."
+    },
+    {
+      "id": "geo-vlag-extra-25",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Moeilijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Mozambique",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/mz.png",
+      "tags": [
+        "Mozambique",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Mozambique."
+    },
+    {
+      "id": "geo-vlag-extra-26",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Moeilijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Papoea-Nieuw-Guinea",
+      "alternatives": [
+        "Papua New Guinea"
+      ],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/pg.png",
+      "tags": [
+        "Papoea-Nieuw-Guinea",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Papoea-Nieuw-Guinea."
+    },
+    {
+      "id": "geo-vlag-extra-27",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Moeilijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Oost-Timor",
+      "alternatives": [
+        "Timor-Leste"
+      ],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/tl.png",
+      "tags": [
+        "Oost-Timor",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Oost-Timor."
+    },
+    {
+      "id": "geo-vlag-extra-28",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Moeilijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Brunei",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/bn.png",
+      "tags": [
+        "Brunei",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Brunei."
+    },
+    {
+      "id": "geo-vlag-extra-29",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Moeilijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Tadzjikistan",
+      "alternatives": [],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/tj.png",
+      "tags": [
+        "Tadzjikistan",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Tadzjikistan."
+    },
+    {
+      "id": "geo-vlag-extra-30",
+      "category": "Aardrijkskunde",
+      "subcategory": "Vlaggen",
+      "difficulty": "Moeilijk",
+      "type": "Vlaggenvraag",
+      "question": "Bij welk land hoort deze vlag?",
+      "answer": "Kirgizië",
+      "alternatives": [
+        "Kyrgyzstan",
+        "Kirgistan"
+      ],
+      "source": "Flagpedia / FlagCDN",
+      "sourceUrl": "https://flagpedia.net/index",
+      "imageUrl": "https://flagcdn.com/w640/kg.png",
+      "tags": [
+        "Kirgizië",
+        "Vlaggen"
+      ],
+      "verified": true,
+      "explanation": "Dit is de vlag van Kirgizië."
+    },
+    {
+      "id": "geo-silhouet-extra-1",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Makkelijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Nederland",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-1.svg",
+      "tags": [
+        "Nederland",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Nederland. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-2",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Makkelijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Verenigd Koninkrijk",
+      "alternatives": [
+        "Groot-Brittannië",
+        "VK",
+        "UK"
+      ],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-2.svg",
+      "tags": [
+        "Verenigd Koninkrijk",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Verenigd Koninkrijk. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-3",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Makkelijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Spanje",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-3.svg",
+      "tags": [
+        "Spanje",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Spanje. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-4",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Makkelijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Duitsland",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-4.svg",
+      "tags": [
+        "Duitsland",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Duitsland. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-5",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Makkelijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Japan",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-5.svg",
+      "tags": [
+        "Japan",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Japan. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-6",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Makkelijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Brazilië",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-6.svg",
+      "tags": [
+        "Brazilië",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Brazilië. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-7",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Makkelijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Mexico",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-7.svg",
+      "tags": [
+        "Mexico",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Mexico. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-8",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Makkelijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Argentinië",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-8.svg",
+      "tags": [
+        "Argentinië",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Argentinië. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-9",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Makkelijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Egypte",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-9.svg",
+      "tags": [
+        "Egypte",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Egypte. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-10",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Makkelijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Zuid-Afrika",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-10.svg",
+      "tags": [
+        "Zuid-Afrika",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Zuid-Afrika. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-11",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Makkelijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Frankrijk",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-11.svg",
+      "tags": [
+        "Frankrijk",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Frankrijk (het Europese deel). De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-12",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Gemiddeld",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "België",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-12.svg",
+      "tags": [
+        "België",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is België. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-13",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Gemiddeld",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Polen",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-13.svg",
+      "tags": [
+        "Polen",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Polen. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-14",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Gemiddeld",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Saoedi-Arabië",
+      "alternatives": [
+        "Saudi-Arabië"
+      ],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-14.svg",
+      "tags": [
+        "Saoedi-Arabië",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Saoedi-Arabië. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-15",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Gemiddeld",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Turkije",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-15.svg",
+      "tags": [
+        "Turkije",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Turkije. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-16",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Gemiddeld",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Tunesië",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-16.svg",
+      "tags": [
+        "Tunesië",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Tunesië. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-17",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Gemiddeld",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Zuid-Korea",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-17.svg",
+      "tags": [
+        "Zuid-Korea",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Zuid-Korea. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-18",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Gemiddeld",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Ierland",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-18.svg",
+      "tags": [
+        "Ierland",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Ierland. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-19",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Gemiddeld",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Indonesië",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-19.svg",
+      "tags": [
+        "Indonesië",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Indonesië. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-20",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Moeilijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Mongolië",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-20.svg",
+      "tags": [
+        "Mongolië",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Mongolië. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-21",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Moeilijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Roemenië",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-21.svg",
+      "tags": [
+        "Roemenië",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Roemenië. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-22",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Moeilijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Ghana",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-22.svg",
+      "tags": [
+        "Ghana",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Ghana. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-23",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Moeilijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Bolivia",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-23.svg",
+      "tags": [
+        "Bolivia",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Bolivia. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-24",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Moeilijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Myanmar",
+      "alternatives": [
+        "Birma"
+      ],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-24.svg",
+      "tags": [
+        "Myanmar",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Myanmar. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-25",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Moeilijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Cambodja",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-25.svg",
+      "tags": [
+        "Cambodja",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Cambodja. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-26",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Moeilijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Senegal",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-26.svg",
+      "tags": [
+        "Senegal",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Senegal. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-27",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Moeilijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Oeganda",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-27.svg",
+      "tags": [
+        "Oeganda",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Oeganda. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-28",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Moeilijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Laos",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-28.svg",
+      "tags": [
+        "Laos",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Laos. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-29",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Moeilijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Oman",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-29.svg",
+      "tags": [
+        "Oman",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Oman. De kaart is vereenvoudigd."
+    },
+    {
+      "id": "geo-silhouet-extra-30",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landsilhouetten",
+      "difficulty": "Moeilijk",
+      "type": "Silhouetvraag",
+      "question": "Welk land herken je aan deze landsomtrek?",
+      "answer": "Tanzania",
+      "alternatives": [],
+      "source": "johan/world.geo.json – vereenvoudigde landsgrenzen",
+      "sourceUrl": "https://github.com/johan/world.geo.json/blob/master/countries.geo.json",
+      "imageUrl": "images/geo-silhouet-extra-30.svg",
+      "tags": [
+        "Tanzania",
+        "Landsilhouetten"
+      ],
+      "verified": true,
+      "explanation": "Dit is Tanzania. De kaart is vereenvoudigd."
+    }
+  ]
+}
