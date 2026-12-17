@@ -1,0 +1,594 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "music-vitrine-01",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Makkelijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Michael Jackson",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-01.jpg",
+      "explanation": "Glitterhandschoen, fedora, rode Thriller-jas, chimpansee, zombiemasker en loafers met witte sokken.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-02",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Makkelijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Elvis Presley",
+      "alternatives": [
+        "Elvis"
+      ],
+      "imageUrl": "images/muziekpaspoorten/vitrine-02.jpg",
+      "explanation": "Witte podiumoutfit, akoestische gitaar, roze Cadillac, blauwe suède schoenen, vintage microfoon en gouden riem.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-03",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Makkelijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Queen",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-03.jpg",
+      "explanation": "Kroon, kenmerkende microfoonstandaard, rode gitaar, piano, gele podiumjas en klappende handen/schoenen (We Will Rock You).",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-04",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Makkelijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Elton John",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-04.jpg",
+      "explanation": "Uitbundige bril, piano, raket (Rocket Man), kaars (Candle in the Wind), podiumjas en gele stenen (Goodbye Yellow Brick Road).",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-05",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Makkelijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Madonna",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-05.jpg",
+      "explanation": "Kegel-bh, kruis, bruidssluier (Like a Virgin), discobal, roze outfit (Material Girl) en Venetiaanse verwijzing.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-06",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Makkelijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "André Hazes",
+      "alternatives": [
+        "André Hazes senior",
+        "Andre Hazes"
+      ],
+      "imageUrl": "images/muziekpaspoorten/vitrine-06.jpg",
+      "explanation": "Hoed, bier, microfoon, rood-witte voetbalsjaal, Amsterdam en roos met brief.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-07",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Makkelijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "The Beatles",
+      "alternatives": [
+        "Beatles"
+      ],
+      "imageUrl": "images/muziekpaspoorten/vitrine-07.jpg",
+      "explanation": "Yellow Submarine, Abbey Road, Apple, I Am the Walrus, drumstel en vioolbas.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-08",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Makkelijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Kiss",
+      "alternatives": [
+        "KISS"
+      ],
+      "imageUrl": "images/muziekpaspoorten/vitrine-08.jpg",
+      "explanation": "Vier kenmerkende schminkmaskers, plateauzolen en bijlvormige basgitaar.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-09",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Makkelijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Dolly Parton",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-09.jpg",
+      "explanation": "Blonde pruik, glitterjasje, akoestische gitaar, cowboylaarzen, blokhut en klokken (9 to 5).",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-10",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Makkelijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Tina Turner",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-10.jpg",
+      "explanation": "Wilde pruik, glitterjurk, hoge hakken, rivierboot (Proud Mary), hart met vraagteken (What’s Love Got to Do with It) en microfoon.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-11",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Gemiddeld",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Prince",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-11.jpg",
+      "explanation": "Purple Rain, When Doves Cry, Little Red Corvette, Cloud-gitaar, paarse podiumjas en Raspberry Beret.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-12",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Gemiddeld",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "David Bowie",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-12.jpg",
+      "explanation": "Bliksemschicht, astronautenhelm, rode dansschoenen, kameleon, ruimtevaartuig en gestreept podiumkostuum.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-13",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Gemiddeld",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Bruce Springsteen",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-13.jpg",
+      "explanation": "Amerikaanse vlag met spijkerbroek, elektrische gitaar, mondharmonica, saxofoon, motor op de weg en Amerikaanse pick-up.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-14",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Gemiddeld",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "George Michael",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-14.jpg",
+      "explanation": "Leren jas, zonnebril met kruisoorbel, jukebox, kerstcadeau (Last Christmas), kruis (Faith) en Club Tropicana.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-15",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Gemiddeld",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Édith Piaf",
+      "alternatives": [
+        "Edith Piaf"
+      ],
+      "imageUrl": "images/muziekpaspoorten/vitrine-15.jpg",
+      "explanation": "Musje, roos (La Vie en rose), zwarte jurk, accordeon, Parijs en klassieke microfoon.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-16",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Gemiddeld",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Golden Earring",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-16.jpg",
+      "explanation": "Gouden oorbel, Radar Love, Twilight Zone, motor (Going to the Run), glimlach (When the Lady Smiles) en Back Home.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-17",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Gemiddeld",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "BLØF",
+      "alternatives": [
+        "BLOF",
+        "Blöf"
+      ],
+      "imageUrl": "images/muziekpaspoorten/vitrine-17.jpg",
+      "explanation": "Zeeuwse vlag, kust, Liefs uit Londen, Holiday in Spain, Omarm en Alles is liefde.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-18",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Gemiddeld",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Anouk",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-18.jpg",
+      "explanation": "Rode bh als verwijzing naar het Pinkpop-optreden, Birds, Nobody’s Wife, Lost, leren rockjas en microfoon.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-19",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Gemiddeld",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Billy Joel",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-19.jpg",
+      "explanation": "Piano Man, Vienna, Scenes from an Italian Restaurant, New York State of Mind, We Didn’t Start the Fire en The River of Dreams.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-20",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Gemiddeld",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "The Rolling Stones",
+      "alternatives": [
+        "Rolling Stones"
+      ],
+      "imageUrl": "images/muziekpaspoorten/vitrine-20.jpg",
+      "explanation": "Tong, Tumbling Dice, Paint It Black, Wild Horses, Ruby Tuesday en Start Me Up.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-21",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Moeilijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Kate Bush",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-21.jpg",
+      "explanation": "Wuthering Heights, Running Up That Hill, Babooshka, Cloudbusting, Hounds of Love en dans.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-22",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Moeilijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Charles Aznavour",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-22.jpg",
+      "explanation": "La Bohème, Hier encore, Emmenez-moi, Les Comédiens, For Me Formidable en Montmartre.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-23",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Moeilijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Boudewijn de Groot",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-23.jpg",
+      "explanation": "Testament, Welterusten meneer de president, Het land van Maas en Waal, Jimmy, Avond en De vondeling van Ameland.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-24",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Moeilijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Ramses Shaffy",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-24.jpg",
+      "explanation": "Laat me, Zing, vecht, huil, bid, lach, werk en bewonder, Pastorale, ’t Is stil in Amsterdam, Aan de andere kant van de heuvels en 5 Uur.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-25",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Moeilijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Pink Floyd",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-25.jpg",
+      "explanation": "The Dark Side of the Moon, Animals, The Wall, Time, Money en Wish You Were Here.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-26",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Moeilijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Sting",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-26.jpg",
+      "explanation": "Fields of Gold, Desert Rose, Englishman in New York, Shape of My Heart, Message in a Bottle (The Police) en Fragile.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-27",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Moeilijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Simon & Garfunkel",
+      "alternatives": [
+        "Simon and Garfunkel",
+        "Simon en Garfunkel"
+      ],
+      "imageUrl": "images/muziekpaspoorten/vitrine-27.jpg",
+      "explanation": "Bridge over Troubled Water, The Boxer, Scarborough Fair, Sparrow, Mrs. Robinson en Homeward Bound.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-28",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Moeilijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "France Gall",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-28.jpg",
+      "explanation": "Poupée de cire, poupée de son, Les Sucettes, Il jouait du piano debout, Débranche, Ella, elle l’a en Résiste.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-29",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Moeilijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Joe Cocker",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-29.jpg",
+      "explanation": "You Can Leave Your Hat On, Unchain My Heart, With a Little Help from My Friends, Up Where We Belong, Woodstock en Feelin’ Alright.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    },
+    {
+      "id": "music-vitrine-30",
+      "category": "Muziek",
+      "subcategory": "Muzikale museumvitrine",
+      "difficulty": "Moeilijk",
+      "type": "Muziekpaspoort",
+      "question": "Welke artiest of band zoeken we?",
+      "answer": "Fleetwood Mac",
+      "alternatives": [],
+      "imageUrl": "images/muziekpaspoorten/vitrine-30.jpg",
+      "explanation": "The Chain, Albatross, Gold Dust Woman, Dreams, Little Lies en Go Your Own Way.",
+      "tags": [
+        "muziekpaspoort",
+        "vitrine",
+        "beeldvraag"
+      ],
+      "verified": false,
+      "source": "QuizMind – originele AI-gegenereerde museumvitrine"
+    }
+  ]
+}
