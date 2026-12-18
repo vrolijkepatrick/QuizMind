@@ -14216,6 +14216,2871 @@
           ]
         }
       ]
+    },
+    {
+      "id": "qm-fill-20261218-001",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter THEATER als vóór SPEL?",
+      "answer": "kaart",
+      "difficulty": "Gemiddeld",
+      "source": "Eigen woordpuzzel",
+      "sourceUrl": "",
+      "explanation": "theaterkaart en kaartspel.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-002",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter VOET als vóór PEN?",
+      "answer": "bal",
+      "difficulty": "Makkelijk",
+      "source": "Eigen woordpuzzel",
+      "sourceUrl": "",
+      "explanation": "voetbal en balpen.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-003",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter VUUR als vóór PLAATS?",
+      "answer": "werk",
+      "difficulty": "Gemiddeld",
+      "source": "Eigen woordpuzzel",
+      "sourceUrl": "",
+      "explanation": "vuurwerk en werkplaats.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-004",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter WIJN als vóór DEUR?",
+      "answer": "kelder",
+      "difficulty": "Gemiddeld",
+      "source": "Eigen woordpuzzel",
+      "sourceUrl": "",
+      "explanation": "wijnkelder en kelderdeur.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-005",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter WINTER als vóór ZAK?",
+      "answer": "jas",
+      "difficulty": "Makkelijk",
+      "source": "Eigen woordpuzzel",
+      "sourceUrl": "",
+      "explanation": "winterjas en jaszak.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-006",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter ZONNE als vóór POT?",
+      "answer": "bloem",
+      "difficulty": "Gemiddeld",
+      "source": "Eigen woordpuzzel",
+      "sourceUrl": "",
+      "explanation": "zonnebloem en bloempot.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-007",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter REGEN als vóór SCHUTTER?",
+      "answer": "boog",
+      "difficulty": "Gemiddeld",
+      "source": "Eigen woordpuzzel",
+      "sourceUrl": "",
+      "explanation": "regenboog en boogschutter.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-008",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter ZAND als vóór GROEVE?",
+      "answer": "steen",
+      "difficulty": "Moeilijk",
+      "source": "Eigen woordpuzzel",
+      "sourceUrl": "",
+      "explanation": "zandsteen en steengroeve.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-009",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter TAFEL als vóór BAL?",
+      "answer": "tennis",
+      "difficulty": "Gemiddeld",
+      "source": "Eigen woordpuzzel",
+      "sourceUrl": "",
+      "explanation": "tafeltennis en tennisbal.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-010",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter KOFFIE als vóór STEEN?",
+      "answer": "molen",
+      "difficulty": "Moeilijk",
+      "source": "Eigen woordpuzzel",
+      "sourceUrl": "",
+      "explanation": "koffiemolen en molensteen.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-012",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter WATER als vóór KUIL?",
+      "answer": "val",
+      "difficulty": "Gemiddeld",
+      "source": "Eigen woordpuzzel",
+      "sourceUrl": "",
+      "explanation": "waterval en valkuil.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-013",
+      "category": "Taal & literatuur",
+      "subcategory": "Voor en na",
+      "type": "Voor en na",
+      "question": "Welk woord past zowel achter BOEKEN als vóór GAS?",
+      "answer": "plank",
+      "difficulty": "Moeilijk",
+      "source": "Eigen woordpuzzel",
+      "sourceUrl": "",
+      "explanation": "boekenplank en plankgas.",
+      "alternatives": [],
+      "tags": [
+        "Voor en na",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-014",
+      "category": "Sport",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke bokser werd vaak 'Iron Mike' genoemd?",
+      "answer": "Mike Tyson",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Mike Tyson.",
+      "alternatives": [],
+      "tags": [
+        "Beroemde bijnamen",
+        "Sport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-015",
+      "category": "Sport",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke Britse voetballer kreeg de bijnaam 'Gazza'?",
+      "answer": "Paul Gascoigne",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Paul Gascoigne.",
+      "alternatives": [],
+      "tags": [
+        "Beroemde bijnamen",
+        "Sport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-016",
+      "category": "Sport",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke Jamaicaanse sprinter kreeg de bijnaam 'Lightning Bolt'?",
+      "answer": "Usain Bolt",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Usain Bolt.",
+      "alternatives": [],
+      "tags": [
+        "Beroemde bijnamen",
+        "Sport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-017",
+      "category": "Sport",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke voetballer stond bekend als 'Il Divin Codino', de goddelijke paardenstaart?",
+      "answer": "Roberto Baggio",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Roberto Baggio.",
+      "alternatives": [],
+      "tags": [
+        "Beroemde bijnamen",
+        "Sport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-018",
+      "category": "Sport",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke voetballer werd 'Der Bomber' genoemd?",
+      "answer": "Gerd Müller",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "De Duitse spits.",
+      "alternatives": [
+        "Gerd Muller"
+      ],
+      "tags": [
+        "Beroemde bijnamen",
+        "Sport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-019",
+      "category": "Sport",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke tennisster kreeg de bijnaam 'The Ice Maiden'?",
+      "answer": "Chris Evert",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Chris Evert.",
+      "alternatives": [],
+      "tags": [
+        "Beroemde bijnamen",
+        "Sport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-020",
+      "category": "Muziek",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke zanger stond bekend als 'The Boss'?",
+      "answer": "Bruce Springsteen",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Bruce Springsteen.",
+      "alternatives": [],
+      "tags": [
+        "Beroemde bijnamen",
+        "Muziek"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-021",
+      "category": "Muziek",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke soulzanger werd 'The Godfather of Soul' genoemd?",
+      "answer": "James Brown",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: James Brown.",
+      "alternatives": [],
+      "tags": [
+        "Beroemde bijnamen",
+        "Muziek"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-022",
+      "category": "Muziek",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke bluesgitarist stond bekend als 'Slowhand'?",
+      "answer": "Eric Clapton",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Eric Clapton.",
+      "alternatives": [],
+      "tags": [
+        "Beroemde bijnamen",
+        "Muziek"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-023",
+      "category": "Muziek",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke zangeres wordt vaak 'The Queen of Rock 'n' Roll' genoemd?",
+      "answer": "Tina Turner",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Tina Turner.",
+      "alternatives": [],
+      "tags": [
+        "Beroemde bijnamen",
+        "Muziek"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-024",
+      "category": "Muziek",
+      "subcategory": "Beroemde bijnamen",
+      "type": "Beroemde bijnamen",
+      "question": "Welke Amerikaanse zanger had de bijnaam 'The King of Rock and Roll'?",
+      "answer": "Elvis Presley",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Elvis Presley.",
+      "alternatives": [],
+      "tags": [
+        "Beroemde bijnamen",
+        "Muziek"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-026",
+      "category": "Muziek",
+      "subcategory": "Echte namen",
+      "type": "Echte namen",
+      "question": "Welke zangeres werd geboren als Robyn Rihanna Fenty?",
+      "answer": "Rihanna",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Rihanna.",
+      "alternatives": [],
+      "tags": [
+        "Echte namen",
+        "Muziek"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-027",
+      "category": "Muziek",
+      "subcategory": "Echte namen",
+      "type": "Echte namen",
+      "question": "Welke artiest werd geboren als Abel Makkonen Tesfaye?",
+      "answer": "The Weeknd",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: The Weeknd.",
+      "alternatives": [],
+      "tags": [
+        "Echte namen",
+        "Muziek"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-028",
+      "category": "Muziek",
+      "subcategory": "Echte namen",
+      "type": "Echte namen",
+      "question": "Welke zangeres werd geboren als Alicia Augello Cook?",
+      "answer": "Alicia Keys",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Alicia Keys.",
+      "alternatives": [],
+      "tags": [
+        "Echte namen",
+        "Muziek"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-029",
+      "category": "Muziek",
+      "subcategory": "Echte namen",
+      "type": "Echte namen",
+      "question": "Onder welke artiestennaam is de Nederlandse zangeres Caroline van der Leeuw bekend geworden?",
+      "answer": "Caro Emerald",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Caro Emerald.",
+      "alternatives": [],
+      "tags": [
+        "Echte namen",
+        "Muziek"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-031",
+      "category": "Muziek",
+      "subcategory": "Echte namen",
+      "type": "Echte namen",
+      "question": "Welke zanger werd geboren als Arnold George Dorsey?",
+      "answer": "Engelbert Humperdinck",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Engelbert Humperdinck.",
+      "alternatives": [],
+      "tags": [
+        "Echte namen",
+        "Muziek"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-033",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat de afkorting GPS voor?",
+      "answer": "Global Positioning System",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Global Positioning System.",
+      "alternatives": [],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-034",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat de afkorting PDF voor?",
+      "answer": "Portable Document Format",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Portable Document Format.",
+      "alternatives": [],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-035",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat de afkorting HTML voor?",
+      "answer": "HyperText Markup Language",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: HyperText Markup Language.",
+      "alternatives": [],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-036",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat de afkorting PIN voor, zoals bij een pincode?",
+      "answer": "Personal Identification Number",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Personal Identification Number.",
+      "alternatives": [],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-037",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat de afkorting DNA voor in het Nederlands?",
+      "answer": "Desoxyribonucleïnezuur",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Desoxyribonucleïnezuur.",
+      "alternatives": [
+        "Desoxyribonucleinezuur"
+      ],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-038",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat de afkorting RADAR oorspronkelijk voor?",
+      "answer": "Radio Detection and Ranging",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Radio Detection and Ranging.",
+      "alternatives": [],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-039",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat de afkorting OLED voor?",
+      "answer": "Organic Light-Emitting Diode",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Organic Light-Emitting Diode.",
+      "alternatives": [
+        "Organic Light Emitting Diode"
+      ],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-040",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat de afkorting NPO voor?",
+      "answer": "Nederlandse Publieke Omroep",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Nederlandse Publieke Omroep.",
+      "alternatives": [],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-041",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat de afkorting AOW voor?",
+      "answer": "Algemene Ouderdomswet",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Algemene Ouderdomswet.",
+      "alternatives": [],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-042",
+      "category": "Algemene kennis",
+      "subcategory": "Afkortingen",
+      "type": "Afkortingen",
+      "question": "Waar staat de afkorting Benelux voor?",
+      "answer": "België, Nederland en Luxemburg",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "De naam bestaat uit delen van de drie landnamen.",
+      "alternatives": [
+        "Belgie Nederland Luxemburg"
+      ],
+      "tags": [
+        "Afkortingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-043",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "type": "Gemeenschappelijke naam",
+      "question": "Welke achternaam delen acteur Chris, acteur Liam en acteur Luke?",
+      "answer": "Hemsworth",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Hemsworth.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-044",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "type": "Gemeenschappelijke naam",
+      "question": "Welke achternaam delen acteurs Alec, Stephen en William?",
+      "answer": "Baldwin",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Baldwin.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-048",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "type": "Gemeenschappelijke naam",
+      "question": "Welke achternaam delen acteur Charlie, acteur Martin en acteur Michael (bekend van Frost/Nixon)?",
+      "answer": "Sheen",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Sheen.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-049",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "type": "Gemeenschappelijke naam",
+      "question": "Welke achternaam delen voetballer David, zangeres Victoria en hun zoon Brooklyn?",
+      "answer": "Beckham",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Beckham.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-050",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "type": "Gemeenschappelijke naam",
+      "question": "Welke achternaam delen actrices Emma en Julia en acteur Eric?",
+      "answer": "Roberts",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Roberts.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-051",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "type": "Gemeenschappelijke naam",
+      "question": "Welke achternaam delen acteur Jake en actrice Maggie, een broer en zus?",
+      "answer": "Gyllenhaal",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Gyllenhaal.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-052",
+      "category": "Algemene kennis",
+      "subcategory": "Gemeenschappelijke naam",
+      "type": "Gemeenschappelijke naam",
+      "question": "Welke achternaam delen filmregisseurs Ridley en Tony en acteur Dougray?",
+      "answer": "Scott",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Scott.",
+      "alternatives": [],
+      "tags": [
+        "Gemeenschappelijke naam",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-053",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "In welke film is de fictieve badplaats Amity Island het decor?",
+      "answer": "Jaws",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Jaws.",
+      "alternatives": [],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-054",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "Welke televisieserie draait om de moord op Laura Palmer in een fictief stadje in het noordwesten van de Verenigde Staten?",
+      "answer": "Twin Peaks",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Twin Peaks.",
+      "alternatives": [],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-055",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "In welke animatiefilm wonen de inwoners van het koninkrijk Arendelle?",
+      "answer": "Frozen",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Frozen.",
+      "alternatives": [],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-056",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "Welke superheldenfilm uit 2018 speelt zich voor een groot deel af in het fictieve Afrikaanse land Wakanda?",
+      "answer": "Black Panther",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Black Panther.",
+      "alternatives": [],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-057",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "In welke filmreeks ligt de school Zweinstein?",
+      "answer": "Harry Potter",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Harry Potter.",
+      "alternatives": [
+        "Harry Potter-films"
+      ],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-060",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "In welke filmreeks is het fictieve eiland Isla Nublar de locatie van een dinosauruspark?",
+      "answer": "Jurassic Park",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Jurassic Park.",
+      "alternatives": [],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-061",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "In welke televisieserie komt de fictieve stad Pawnee, Indiana, voor?",
+      "answer": "Parks and Recreation",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Parks and Recreation.",
+      "alternatives": [
+        "Parks & Recreation"
+      ],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-062",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "In welke Britse detectiveserie is het fictieve graafschap Midsomer het decor?",
+      "answer": "Midsomer Murders",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Midsomer Murders.",
+      "alternatives": [
+        "Midsomer moorden"
+      ],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-063",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "In welke animatieserie woont de familie Smith in Langley Falls?",
+      "answer": "American Dad!",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: American Dad!.",
+      "alternatives": [
+        "American Dad"
+      ],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-064",
+      "category": "Film & series",
+      "subcategory": "Fictieve plaatsen",
+      "type": "Fictieve plaatsen",
+      "question": "In welke televisieserie is de fictieve kustplaats Cabot Cove de woonplaats van Jessica Fletcher?",
+      "answer": "Murder, She Wrote",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Murder, She Wrote.",
+      "alternatives": [
+        "Murder She Wrote"
+      ],
+      "tags": [
+        "Fictieve plaatsen",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-066",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een machtige New Yorkse maffiafamilie krijgt een nieuwe leider wanneer de jongste zoon de leiding overneemt. Welke film uit 1972?",
+      "answer": "The Godfather",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: The Godfather.",
+      "alternatives": [],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-068",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een zakenman strandt na een vliegtuigongeluk op een eiland en geeft een volleybal een naam. Welke film?",
+      "answer": "Cast Away",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Cast Away.",
+      "alternatives": [],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-069",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een danseres en een jazzpianist proberen in Los Angeles hun dromen en relatie te combineren. Welke film?",
+      "answer": "La La Land",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: La La Land.",
+      "alternatives": [],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-070",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een oudere man knoopt duizenden ballonnen aan zijn huis om een reis naar Zuid-Amerika te maken. Welke film?",
+      "answer": "Up",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Up.",
+      "alternatives": [],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-071",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een voormalige muzikant leert een jonge zangeres kennen en helpt haar carrière op gang, terwijl zijn eigen leven uit de hand loopt. Welke film met Bradley Cooper?",
+      "answer": "A Star Is Born",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: A Star Is Born.",
+      "alternatives": [],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-072",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een fotograaf met een gebroken been observeert zijn buren en vermoedt dat een misdaad heeft plaatsgevonden. Welke Hitchcockfilm?",
+      "answer": "Rear Window",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Rear Window.",
+      "alternatives": [],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-073",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een man met geheugenverlies legt aanwijzingen vast met foto's en tatoeages. Welke film van Christopher Nolan?",
+      "answer": "Memento",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Memento.",
+      "alternatives": [],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-074",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een groep juryleden bespreekt een zaak in een snikhete kamer; één jurylid stemt aanvankelijk anders dan de rest. Welke klassieker?",
+      "answer": "12 Angry Men",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: 12 Angry Men.",
+      "alternatives": [
+        "Twelve Angry Men"
+      ],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-075",
+      "category": "Film & series",
+      "subcategory": "Film in een notendop",
+      "type": "Film in een notendop",
+      "question": "Een jonge vrouw wordt de assistent van een bijzonder succesvolle, maar veeleisende modehoofdredacteur. Welke film?",
+      "answer": "The Devil Wears Prada",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: The Devil Wears Prada.",
+      "alternatives": [],
+      "tags": [
+        "Film in een notendop",
+        "Film & series"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-076",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welke persoon verbindt deze drie aanwijzingen? Haworth – Jane Eyre – Brontë.",
+      "answer": "Charlotte Brontë",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Charlotte Brontë.",
+      "alternatives": [],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-077",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welk voorwerp verbindt deze drie aanwijzingen? Gutenberg – losse letters – inkt.",
+      "answer": "Boekdrukpers",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Boekdrukpers.",
+      "alternatives": [
+        "Drukpers"
+      ],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-078",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welke stad verbindt deze drie aanwijzingen? Vondelpark – grachten – Rijksmuseum.",
+      "answer": "Amsterdam",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Amsterdam.",
+      "alternatives": [],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-079",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welk dier verbindt deze drie aanwijzingen? Bamboe – zwart-wit – Sichuan.",
+      "answer": "Reuzenpanda",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Reuzenpanda.",
+      "alternatives": [
+        "Panda"
+      ],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-080",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welke componist verbindt deze drie aanwijzingen? Salzburg – Die Zauberflöte – Requiem.",
+      "answer": "Wolfgang Amadeus Mozart",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Wolfgang Amadeus Mozart.",
+      "alternatives": [
+        "Mozart"
+      ],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-081",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welk land verbindt deze drie aanwijzingen? Fado – Algarve – azulejos.",
+      "answer": "Portugal",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Portugal.",
+      "alternatives": [],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-082",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welke schilder verbindt deze drie aanwijzingen? Giverny – waterlelies – impressionisme.",
+      "answer": "Claude Monet",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Claude Monet.",
+      "alternatives": [
+        "Monet"
+      ],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-083",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welk instrument verbindt deze drie aanwijzingen? Balg – knoppen – Ástor Piazzolla.",
+      "answer": "Bandoneon",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Het instrument wordt veel gebruikt in de Argentijnse tango.",
+      "alternatives": [
+        "Bandoneón"
+      ],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-084",
+      "category": "Algemene kennis",
+      "subcategory": "Drie aanwijzingen",
+      "type": "Drie aanwijzingen",
+      "question": "Welke roman verbindt deze drie aanwijzingen? Oceanië – Big Brother – Winston Smith.",
+      "answer": "1984",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: 1984.",
+      "alternatives": [
+        "Nineteen Eighty-Four"
+      ],
+      "tags": [
+        "Drie aanwijzingen",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-085",
+      "category": "Nostalgie",
+      "subcategory": "Wat kostte dat toen?",
+      "type": "Wat kostte dat toen?",
+      "question": "Hoeveel betaalden de Verenigde Staten in 1867 aan Rusland voor Alaska: 720.000, 7,2 miljoen of 72 miljoen dollar?",
+      "answer": "7,2 miljoen dollar",
+      "difficulty": "Moeilijk",
+      "source": "Office of the Historian",
+      "sourceUrl": "https://history.state.gov//milestones/1866-1898/alaska-purchase",
+      "explanation": "Het overeengekomen bedrag was 7,2 miljoen dollar.",
+      "alternatives": [
+        "$7.200.000",
+        "7200000",
+        "7.2 miljoen dollar",
+        "7,2 miljoen",
+        "7.2 miljoen"
+      ],
+      "tags": [
+        "Wat kostte dat toen?",
+        "Nostalgie"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-086",
+      "category": "Nostalgie",
+      "subcategory": "Wat kostte dat toen?",
+      "type": "Wat kostte dat toen?",
+      "question": "Wat was de Amerikaanse prijs van de Commodore 64 bij introductie in 1982: $295, $595 of $995?",
+      "answer": "595 dollar",
+      "difficulty": "Gemiddeld",
+      "source": "Computer History Museum",
+      "sourceUrl": "https://www.computerhistory.org/revolution/personal-computers/17/298/1179",
+      "explanation": "De computer werd voor 595 dollar verkocht.",
+      "alternatives": [
+        "$595",
+        "595"
+      ],
+      "tags": [
+        "Wat kostte dat toen?",
+        "Nostalgie"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-087",
+      "category": "Nostalgie",
+      "subcategory": "Wat kostte dat toen?",
+      "type": "Wat kostte dat toen?",
+      "question": "Wat kostte de oorspronkelijke IBM PC met 16 KB geheugen in 1981: $565, $1.565 of $3.565?",
+      "answer": "1.565 dollar",
+      "difficulty": "Moeilijk",
+      "source": "IBM",
+      "sourceUrl": "https://www.ibm.com/history/personal-computer",
+      "explanation": "De basisversie kostte 1.565 dollar.",
+      "alternatives": [
+        "1565",
+        "$1565",
+        "$1,565"
+      ],
+      "tags": [
+        "Wat kostte dat toen?",
+        "Nostalgie"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-088",
+      "category": "Nostalgie",
+      "subcategory": "Wat kostte dat toen?",
+      "type": "Wat kostte dat toen?",
+      "question": "Wat was de Amerikaanse adviesprijs van de Macintosh bij de introductie in 1984: $995, $2.495 of $4.995?",
+      "answer": "2.495 dollar",
+      "difficulty": "Moeilijk",
+      "source": "Apple Museum — introductiepersbericht",
+      "sourceUrl": "https://applemuseum.nl/archive/press-releases/?tam_doc=p7ae8d8e1cd0afb",
+      "explanation": "De oorspronkelijke adviesprijs was 2.495 dollar.",
+      "alternatives": [
+        "2495",
+        "$2495",
+        "$2,495"
+      ],
+      "tags": [
+        "Wat kostte dat toen?",
+        "Nostalgie"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-089",
+      "category": "Nostalgie",
+      "subcategory": "Wat kostte dat toen?",
+      "type": "Wat kostte dat toen?",
+      "question": "Wat was de Europese adviesprijs van de PlayStation 5 met discdrive bij introductie in 2020: €399,99, €499,99 of €599,99?",
+      "answer": "€499,99",
+      "difficulty": "Gemiddeld",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2020/11/09/ps5-the-ultimate-faq/comment-page-20/",
+      "explanation": "De standaardconsole met discdrive kostte 499,99 euro.",
+      "alternatives": [
+        "499,99",
+        "499.99",
+        "500 euro"
+      ],
+      "tags": [
+        "Wat kostte dat toen?",
+        "Nostalgie"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-090",
+      "category": "Nostalgie",
+      "subcategory": "Wat kostte dat toen?",
+      "type": "Wat kostte dat toen?",
+      "question": "Wat was de Amerikaanse introductieprijs van de Apple II met 4 KB RAM in 1977: $598, $1.298 of $2.598?",
+      "answer": "1.298 dollar",
+      "difficulty": "Moeilijk",
+      "source": "Apple II — historisch overzicht",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Apple_II_(original)",
+      "explanation": "De uitvoering met 4 KB kostte 1.298 dollar.",
+      "alternatives": [
+        "1298",
+        "$1298",
+        "$1,298"
+      ],
+      "tags": [
+        "Wat kostte dat toen?",
+        "Nostalgie"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-091",
+      "category": "Taal & literatuur",
+      "subcategory": "Beroemde eerste zinnen",
+      "type": "Beroemde eerste zinnen",
+      "question": "Welk boek begint in deze Engelse editie met “There was no possibility of taking a walk that day.”?",
+      "answer": "Jane Eyre",
+      "difficulty": "Moeilijk",
+      "source": "Project Gutenberg — boektekst",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html",
+      "explanation": "Charlotte Brontë.",
+      "alternatives": [],
+      "tags": [
+        "Beroemde eerste zinnen",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-092",
+      "category": "Taal & literatuur",
+      "subcategory": "Beroemde eerste zinnen",
+      "type": "Beroemde eerste zinnen",
+      "question": "Welk boek begint in deze Engelse editie met “All children, except one, grow up.”?",
+      "answer": "Peter Pan",
+      "difficulty": "Gemiddeld",
+      "source": "Project Gutenberg — boektekst",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/16/pg16-images.html",
+      "explanation": "J. M. Barrie.",
+      "alternatives": [
+        "Peter and Wendy"
+      ],
+      "tags": [
+        "Beroemde eerste zinnen",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-093",
+      "category": "Taal & literatuur",
+      "subcategory": "Beroemde eerste zinnen",
+      "type": "Beroemde eerste zinnen",
+      "question": "Welk boek begint in deze Engelse editie met “Happy families are all alike; every unhappy family is unhappy in its own way.”?",
+      "answer": "Anna Karenina",
+      "difficulty": "Gemiddeld",
+      "source": "Project Gutenberg — boektekst",
+      "sourceUrl": "https://www.gutenberg.org/files/1399/1399-h/1399-h.htm",
+      "explanation": "Lev Tolstoj, in de Engelse vertaling van Constance Garnett.",
+      "alternatives": [
+        "Anna Karenine"
+      ],
+      "tags": [
+        "Beroemde eerste zinnen",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-094",
+      "category": "Taal & literatuur",
+      "subcategory": "Beroemde eerste zinnen",
+      "type": "Beroemde eerste zinnen",
+      "question": "Welk boek begint in deze Engelse editie met “In my younger and more vulnerable years my father gave me some advice that I’ve been turning over in my mind ever since.”?",
+      "answer": "The Great Gatsby",
+      "difficulty": "Moeilijk",
+      "source": "Project Gutenberg — boektekst",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+      "explanation": "F. Scott Fitzgerald.",
+      "alternatives": [
+        "De grote Gatsby"
+      ],
+      "tags": [
+        "Beroemde eerste zinnen",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-095",
+      "category": "Taal & literatuur",
+      "subcategory": "Beroemde eerste zinnen",
+      "type": "Beroemde eerste zinnen",
+      "question": "Welk boek begint in deze Engelse editie met “Whether I shall turn out to be the hero of my own life, or whether that station will be held by anybody else, these pages must show.”?",
+      "answer": "David Copperfield",
+      "difficulty": "Moeilijk",
+      "source": "Project Gutenberg — boektekst",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/766/pg766-images.html",
+      "explanation": "Charles Dickens.",
+      "alternatives": [],
+      "tags": [
+        "Beroemde eerste zinnen",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-096",
+      "category": "Taal & literatuur",
+      "subcategory": "Beroemde eerste zinnen",
+      "type": "Beroemde eerste zinnen",
+      "question": "Welk boek begint in deze Engelse editie met “The year 1866 was signalised by a remarkable incident, a mysterious and puzzling phenomenon, which doubtless no one has yet forgotten.”?",
+      "answer": "Twenty Thousand Leagues Under the Sea",
+      "difficulty": "Moeilijk",
+      "source": "Project Gutenberg — boektekst",
+      "sourceUrl": "https://www.gutenberg.org/files/164/164-h/164-h.htm",
+      "explanation": "Jules Verne, in Engelse vertaling.",
+      "alternatives": [
+        "Twintigduizend mijlen onder zee",
+        "20.000 mijlen onder zee"
+      ],
+      "tags": [
+        "Beroemde eerste zinnen",
+        "Taal & literatuur"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-097",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer het enige onjuiste woord: De hoofdstad van Nieuw-Zeeland is Auckland.",
+      "answer": "Wellington",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Wellington is de hoofdstad.",
+      "alternatives": [],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-098",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer het enige onjuiste woord: De rivier die door Rome stroomt heet de Arno.",
+      "answer": "Tiber",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Tiber.",
+      "alternatives": [],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-099",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer het enige onjuiste woord: De symfonie 'Uit de Nieuwe Wereld' werd gecomponeerd door Mozart.",
+      "answer": "Dvořák",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antonín Dvořák componeerde deze symfonie.",
+      "alternatives": [
+        "Dvorak",
+        "Antonín Dvořák"
+      ],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-100",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer het enige onjuiste woord: De roman 'De ontdekking van de hemel' werd geschreven door Wolkers.",
+      "answer": "Mulisch",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Harry Mulisch.",
+      "alternatives": [
+        "Harry Mulisch"
+      ],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-101",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer het enige onjuiste woord: De schilder van 'De sterrennacht' is Monet.",
+      "answer": "Van Gogh",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Vincent van Gogh.",
+      "alternatives": [
+        "Vincent van Gogh"
+      ],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-102",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer het enige onjuiste woord: De hoofdstad van Finland is Oslo.",
+      "answer": "Helsinki",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Helsinki.",
+      "alternatives": [],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-103",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer het enige onjuiste woord: In de scheikunde is Ag het symbool voor goud.",
+      "answer": "zilver",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: zilver.",
+      "alternatives": [],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-104",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer het enige onjuiste woord: De opera 'Turandot' is van Verdi.",
+      "answer": "Puccini",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Giacomo Puccini.",
+      "alternatives": [
+        "Giacomo Puccini"
+      ],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-105",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer het enige onjuiste woord: Het toneelstuk 'Wachten op Godot' is geschreven door Ibsen.",
+      "answer": "Beckett",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Samuel Beckett.",
+      "alternatives": [
+        "Samuel Beckett"
+      ],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-106",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer het enige onjuiste woord: De rivier die door Boedapest stroomt heet de Rijn.",
+      "answer": "Donau",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Donau.",
+      "alternatives": [],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-107",
+      "category": "Algemene kennis",
+      "subcategory": "Wat klopt hier niet?",
+      "type": "Wat klopt hier niet?",
+      "question": "Corrigeer het enige onjuiste woord: De hoogste berg van Afrika is de Elbroes.",
+      "answer": "Kilimanjaro",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Kilimanjaro.",
+      "alternatives": [],
+      "tags": [
+        "Wat klopt hier niet?",
+        "Algemene kennis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-108",
+      "category": "Geschiedenis",
+      "subcategory": "Wat was er eerder?",
+      "type": "Wat was er eerder?",
+      "question": "Wat was er eerder: de uitvinding van de drukpers met losse metalen letters door Gutenberg of de eerste reis van Columbus naar Amerika?",
+      "answer": "Gutenbergs drukpers",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Gutenbergs drukpers.",
+      "alternatives": [
+        "Gutenberg",
+        "de drukpers"
+      ],
+      "tags": [
+        "Wat was er eerder?",
+        "Geschiedenis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-109",
+      "category": "Geschiedenis",
+      "subcategory": "Wat was er eerder?",
+      "type": "Wat was er eerder?",
+      "question": "Wat was er eerder: de onafhankelijkheidsverklaring van de Verenigde Staten of de bestorming van de Bastille?",
+      "answer": "De Amerikaanse onafhankelijkheidsverklaring",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: De Amerikaanse onafhankelijkheidsverklaring.",
+      "alternatives": [
+        "Amerikaanse onafhankelijkheidsverklaring",
+        "Verenigde Staten"
+      ],
+      "tags": [
+        "Wat was er eerder?",
+        "Geschiedenis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-110",
+      "category": "Geschiedenis",
+      "subcategory": "Wat was er eerder?",
+      "type": "Wat was er eerder?",
+      "question": "Wat was er eerder: Bells oorspronkelijke telefoonpatent of de eerste Patent-Motorwagen van Karl Benz?",
+      "answer": "De telefoon",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: De telefoon.",
+      "alternatives": [
+        "Telefoon"
+      ],
+      "tags": [
+        "Wat was er eerder?",
+        "Geschiedenis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-111",
+      "category": "Geschiedenis",
+      "subcategory": "Wat was er eerder?",
+      "type": "Wat was er eerder?",
+      "question": "Wat werd eerder geopend voor scheepvaart: het Suezkanaal of het Panamakanaal?",
+      "answer": "Het Suezkanaal",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Het Suezkanaal.",
+      "alternatives": [
+        "Suez"
+      ],
+      "tags": [
+        "Wat was er eerder?",
+        "Geschiedenis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-113",
+      "category": "Geschiedenis",
+      "subcategory": "Wat was er eerder?",
+      "type": "Wat was er eerder?",
+      "question": "Wat was er eerder: de uitgave van het eerste Harry Potter-boek of het verschijnen van de eerste iPhone?",
+      "answer": "Het eerste Harry Potter-boek",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Het eerste Harry Potter-boek.",
+      "alternatives": [
+        "Harry Potter"
+      ],
+      "tags": [
+        "Wat was er eerder?",
+        "Geschiedenis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-114",
+      "category": "Geschiedenis",
+      "subcategory": "Wat was er eerder?",
+      "type": "Wat was er eerder?",
+      "question": "Wat was er eerder: de introductie van de compact disc of de introductie van de dvd?",
+      "answer": "De compact disc",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: De compact disc.",
+      "alternatives": [
+        "CD",
+        "Compact disc",
+        "cd"
+      ],
+      "tags": [
+        "Wat was er eerder?",
+        "Geschiedenis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-115",
+      "category": "Geschiedenis",
+      "subcategory": "Wat was er eerder?",
+      "type": "Wat was er eerder?",
+      "question": "Wat was er eerder voltooid: Brunelleschi's koepel van de Dom van Florence of de huidige Sint-Pietersbasiliek in Rome?",
+      "answer": "De koepel van de Dom van Florence",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: De koepel van de Dom van Florence.",
+      "alternatives": [
+        "Dom van Florence",
+        "Brunelleschi",
+        "Koepel van de Dom van Florence"
+      ],
+      "tags": [
+        "Wat was er eerder?",
+        "Geschiedenis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-116",
+      "category": "Geschiedenis",
+      "subcategory": "Wat was er eerder?",
+      "type": "Wat was er eerder?",
+      "question": "Wat was er eerder: de première van de film Psycho of de première van de film The Birds?",
+      "answer": "Psycho",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Psycho.",
+      "alternatives": [],
+      "tags": [
+        "Wat was er eerder?",
+        "Geschiedenis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-117",
+      "category": "Geschiedenis",
+      "subcategory": "Wat was er eerder?",
+      "type": "Wat was er eerder?",
+      "question": "Wat was er eerder: de eerste commerciële vlucht van de Concorde of de eerste vlucht van de Space Shuttle?",
+      "answer": "De Concorde",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: De Concorde.",
+      "alternatives": [
+        "Concorde"
+      ],
+      "tags": [
+        "Wat was er eerder?",
+        "Geschiedenis"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-118",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Hoe heet Londen in het Frans?",
+      "answer": "Londres",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Londres.",
+      "alternatives": [],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-119",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Hoe heet München in het Italiaans?",
+      "answer": "Monaco di Baviera",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Monaco di Baviera.",
+      "alternatives": [
+        "Monaco"
+      ],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-120",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Hoe heet Keulen in het Duits?",
+      "answer": "Köln",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Köln.",
+      "alternatives": [
+        "Koeln"
+      ],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-121",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Hoe heet Antwerpen in het Frans?",
+      "answer": "Anvers",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Anvers.",
+      "alternatives": [],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-122",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Hoe heet Straatsburg in het Frans?",
+      "answer": "Strasbourg",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Strasbourg.",
+      "alternatives": [],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-123",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Hoe heet Milaan in het Italiaans?",
+      "answer": "Milano",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Milano.",
+      "alternatives": [],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-124",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Hoe heet Brugge in het Frans?",
+      "answer": "Bruges",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Bruges.",
+      "alternatives": [],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-125",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Hoe heet Genève in het Duits?",
+      "answer": "Genf",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Genf.",
+      "alternatives": [],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-126",
+      "category": "Aardrijkskunde",
+      "subcategory": "Buitenlandse benamingen",
+      "type": "Buitenlandse benamingen",
+      "question": "Hoe heet Rijsel in het Frans?",
+      "answer": "Lille",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Lille.",
+      "alternatives": [],
+      "tags": [
+        "Buitenlandse benamingen",
+        "Aardrijkskunde"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-127",
+      "category": "Merken & logo's",
+      "subcategory": "Reclameslogans",
+      "type": "Reclameslogans",
+      "question": "Bij welk merk hoort de reclameslogan “A Diamond Is Forever”?",
+      "answer": "De Beers",
+      "difficulty": "Moeilijk",
+      "source": "Officiële bedrijfsgeschiedenis",
+      "sourceUrl": "https://www.debeersgroup.com/about-us/our-history",
+      "explanation": "Antwoord: De Beers.",
+      "alternatives": [],
+      "tags": [
+        "Reclameslogans",
+        "Merken & logo's"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-128",
+      "category": "Merken & logo's",
+      "subcategory": "Reclameslogans",
+      "type": "Reclameslogans",
+      "question": "Bij welk merk hoort de reclameslogan “Think Different”?",
+      "answer": "Apple",
+      "difficulty": "Gemiddeld",
+      "source": "Officiële bedrijfsgeschiedenis",
+      "sourceUrl": "https://www.apple.com/newsroom/2002/06/10Apple-Launches-Real-People-Ad-Campaign/",
+      "explanation": "Antwoord: Apple.",
+      "alternatives": [],
+      "tags": [
+        "Reclameslogans",
+        "Merken & logo's"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-129",
+      "category": "Merken & logo's",
+      "subcategory": "Reclameslogans",
+      "type": "Reclameslogans",
+      "question": "Bij welk merk hoort de reclameslogan “Das Auto”?",
+      "answer": "Volkswagen",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Volkswagen.",
+      "alternatives": [],
+      "tags": [
+        "Reclameslogans",
+        "Merken & logo's"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-130",
+      "category": "Merken & logo's",
+      "subcategory": "Reclameslogans",
+      "type": "Reclameslogans",
+      "question": "Bij welk merk hoort de reclameslogan “The Happiest Place on Earth”?",
+      "answer": "Disneyland",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Disneyland.",
+      "alternatives": [],
+      "tags": [
+        "Reclameslogans",
+        "Merken & logo's"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-131",
+      "category": "Merken & logo's",
+      "subcategory": "Reclameslogans",
+      "type": "Reclameslogans",
+      "question": "Bij welk merk hoort de reclameslogan “Melts in your mouth, not in your hands”?",
+      "answer": "M&M's",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: M&M's.",
+      "alternatives": [
+        "M&Ms"
+      ],
+      "tags": [
+        "Reclameslogans",
+        "Merken & logo's"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-132",
+      "category": "Merken & logo's",
+      "subcategory": "Reclameslogans",
+      "type": "Reclameslogans",
+      "question": "Bij welk merk hoort de reclameslogan “Every Little Helps”?",
+      "answer": "Tesco",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Tesco.",
+      "alternatives": [],
+      "tags": [
+        "Reclameslogans",
+        "Merken & logo's"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-133",
+      "category": "Merken & logo's",
+      "subcategory": "Reclameslogans",
+      "type": "Reclameslogans",
+      "question": "Bij welk merk hoort de reclameslogan “Let's go places”?",
+      "answer": "Toyota",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Toyota.",
+      "alternatives": [],
+      "tags": [
+        "Reclameslogans",
+        "Merken & logo's"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-134",
+      "category": "Wetenschap",
+      "subcategory": "Wie ben ik?",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Ik werd geboren in Warschau.\n2. Ik verhuisde naar Parijs om te studeren.\n3. Ik deed onderzoek naar het verschijnsel radioactiviteit.\n4. Ik ontdekte met mijn man onder meer polonium.\n5. Ik ontving Nobelprijzen voor natuurkunde en scheikunde.",
+      "answer": "Marie Curie",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Marie Curie.",
+      "alternatives": [],
+      "tags": [
+        "Wie ben ik?",
+        "Wetenschap"
+      ],
+      "verified": false,
+      "clues": [
+        "Ik werd geboren in Warschau.",
+        "Ik verhuisde naar Parijs om te studeren.",
+        "Ik deed onderzoek naar het verschijnsel radioactiviteit.",
+        "Ik ontdekte met mijn man onder meer polonium.",
+        "Ik ontving Nobelprijzen voor natuurkunde en scheikunde."
+      ]
+    },
+    {
+      "id": "qm-fill-20261218-135",
+      "category": "Taal & literatuur",
+      "subcategory": "Wie ben ik?",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Mijn ouders waren Noors.\n2. Ik diende als gevechtspiloot tijdens de Tweede Wereldoorlog.\n3. Ik schreef ook korte verhalen voor volwassenen.\n4. Mijn boeken werden geïllustreerd door Quentin Blake.\n5. Ik bedacht Matilda en Sjakie en de chocoladefabriek.",
+      "answer": "Roald Dahl",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Roald Dahl.",
+      "alternatives": [],
+      "tags": [
+        "Wie ben ik?",
+        "Taal & literatuur"
+      ],
+      "verified": false,
+      "clues": [
+        "Mijn ouders waren Noors.",
+        "Ik diende als gevechtspiloot tijdens de Tweede Wereldoorlog.",
+        "Ik schreef ook korte verhalen voor volwassenen.",
+        "Mijn boeken werden geïllustreerd door Quentin Blake.",
+        "Ik bedacht Matilda en Sjakie en de chocoladefabriek."
+      ]
+    },
+    {
+      "id": "qm-fill-20261218-136",
+      "category": "Algemene kennis",
+      "subcategory": "Wie ben ik?",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Ik was een Franse marineofficier.\n2. Ik hielp een ademautomaat voor duikers ontwikkelen.\n3. Mijn onderzoeksschip heette Calypso.\n4. Ik maakte documentaires over de onderwaterwereld.\n5. Mijn rode muts werd een herkenbaar handelsmerk.",
+      "answer": "Jacques Cousteau",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Jacques Cousteau.",
+      "alternatives": [],
+      "tags": [
+        "Wie ben ik?",
+        "Algemene kennis"
+      ],
+      "verified": false,
+      "clues": [
+        "Ik was een Franse marineofficier.",
+        "Ik hielp een ademautomaat voor duikers ontwikkelen.",
+        "Mijn onderzoeksschip heette Calypso.",
+        "Ik maakte documentaires over de onderwaterwereld.",
+        "Mijn rode muts werd een herkenbaar handelsmerk."
+      ]
+    },
+    {
+      "id": "qm-fill-20261218-137",
+      "category": "Kunst & literatuur",
+      "subcategory": "Wie ben ik?",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Ik was een Fins-Zweedse auteur en kunstenares.\n2. Ik illustreerde mijn eigen verhalen.\n3. Mijn bekendste personages wonen in een vallei.\n4. Een van hen heet Snuisterik.\n5. Ik bedacht de Moemins.",
+      "answer": "Tove Jansson",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Tove Jansson.",
+      "alternatives": [],
+      "tags": [
+        "Wie ben ik?",
+        "Kunst & literatuur"
+      ],
+      "verified": false,
+      "clues": [
+        "Ik was een Fins-Zweedse auteur en kunstenares.",
+        "Ik illustreerde mijn eigen verhalen.",
+        "Mijn bekendste personages wonen in een vallei.",
+        "Een van hen heet Snuisterik.",
+        "Ik bedacht de Moemins."
+      ]
+    },
+    {
+      "id": "qm-fill-20261218-138",
+      "category": "Muziek",
+      "subcategory": "Wie ben ik?",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Ik ben geboren in Liverpool.\n2. Ik speelde basgitaar in een bekende groep.\n3. Ik schreef samen met John Lennon veel liedjes.\n4. Na het uiteengaan van die groep vormde ik Wings.\n5. Ik schreef en zong Yesterday.",
+      "answer": "Paul McCartney",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Paul McCartney.",
+      "alternatives": [],
+      "tags": [
+        "Wie ben ik?",
+        "Muziek"
+      ],
+      "verified": false,
+      "clues": [
+        "Ik ben geboren in Liverpool.",
+        "Ik speelde basgitaar in een bekende groep.",
+        "Ik schreef samen met John Lennon veel liedjes.",
+        "Na het uiteengaan van die groep vormde ik Wings.",
+        "Ik schreef en zong Yesterday."
+      ]
+    },
+    {
+      "id": "qm-fill-20261218-139",
+      "category": "Sport",
+      "subcategory": "Wie ben ik?",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Ik groeide op in Amsterdam.\n2. Ik droeg een rugnummer dat beroemd werd.\n3. Ik speelde bij FC Barcelona.\n4. Als trainer vormde ik daar het Dream Team.\n5. Mijn bijnaam was El Salvador.",
+      "answer": "Johan Cruijff",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Johan Cruijff.",
+      "alternatives": [],
+      "tags": [
+        "Wie ben ik?",
+        "Sport"
+      ],
+      "verified": false,
+      "clues": [
+        "Ik groeide op in Amsterdam.",
+        "Ik droeg een rugnummer dat beroemd werd.",
+        "Ik speelde bij FC Barcelona.",
+        "Als trainer vormde ik daar het Dream Team.",
+        "Mijn bijnaam was El Salvador."
+      ]
+    },
+    {
+      "id": "qm-fill-20261218-140",
+      "category": "Kunst & literatuur",
+      "subcategory": "Wie ben ik?",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Ik werd geboren in Leiden.\n2. Ik maakte veel zelfportretten.\n3. Ik woonde en werkte in Amsterdam.\n4. Mijn werk toont vaak een sterk contrast tussen licht en donker.\n5. Ik schilderde De Nachtwacht.",
+      "answer": "Rembrandt van Rijn",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Rembrandt van Rijn.",
+      "alternatives": [],
+      "tags": [
+        "Wie ben ik?",
+        "Kunst & literatuur"
+      ],
+      "verified": false,
+      "clues": [
+        "Ik werd geboren in Leiden.",
+        "Ik maakte veel zelfportretten.",
+        "Ik woonde en werkte in Amsterdam.",
+        "Mijn werk toont vaak een sterk contrast tussen licht en donker.",
+        "Ik schilderde De Nachtwacht."
+      ]
+    },
+    {
+      "id": "qm-fill-20261218-141",
+      "category": "Film & series",
+      "subcategory": "Wie ben ik?",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Ik werd geboren in Londen.\n2. Ik werkte zowel in Groot-Brittannië als in Hollywood.\n3. Ik verscheen vaak zelf even in mijn eigen films.\n4. Spanning was mijn handelsmerk.\n5. Ik regisseerde Vertigo en Psycho.",
+      "answer": "Alfred Hitchcock",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Alfred Hitchcock.",
+      "alternatives": [],
+      "tags": [
+        "Wie ben ik?",
+        "Film & series"
+      ],
+      "verified": false,
+      "clues": [
+        "Ik werd geboren in Londen.",
+        "Ik werkte zowel in Groot-Brittannië als in Hollywood.",
+        "Ik verscheen vaak zelf even in mijn eigen films.",
+        "Spanning was mijn handelsmerk.",
+        "Ik regisseerde Vertigo en Psycho."
+      ]
+    },
+    {
+      "id": "qm-fill-20261218-142",
+      "category": "Dieren & natuur",
+      "subcategory": "Wie ben ik?",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Ik groeide op in Engeland.\n2. Ik ging werken met de antropoloog Louis Leakey.\n3. Mijn veldonderzoek vond plaats in Gombe.\n4. Ik bestudeerde gereedschapsgebruik bij dieren.\n5. Ik werd wereldberoemd door mijn onderzoek naar chimpansees.",
+      "answer": "Jane Goodall",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Jane Goodall.",
+      "alternatives": [],
+      "tags": [
+        "Wie ben ik?",
+        "Dieren & natuur"
+      ],
+      "verified": false,
+      "clues": [
+        "Ik groeide op in Engeland.",
+        "Ik ging werken met de antropoloog Louis Leakey.",
+        "Mijn veldonderzoek vond plaats in Gombe.",
+        "Ik bestudeerde gereedschapsgebruik bij dieren.",
+        "Ik werd wereldberoemd door mijn onderzoek naar chimpansees."
+      ]
+    },
+    {
+      "id": "qm-fill-20261218-143",
+      "category": "Architectuur & bouwwerken",
+      "subcategory": "Wie ben ik?",
+      "type": "Wie ben ik?",
+      "question": "Wie ben ik?\n1. Ik werkte voornamelijk in Catalonië.\n2. Ik liet mij vaak inspireren door vormen uit de natuur.\n3. Ik ontwierp Casa Batlló.\n4. Ik ontwierp ook Park Güell.\n5. Mijn bekendste project is de Sagrada Família.",
+      "answer": "Antoni Gaudí",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Antwoord: Antoni Gaudí.",
+      "alternatives": [],
+      "tags": [
+        "Wie ben ik?",
+        "Architectuur & bouwwerken"
+      ],
+      "verified": false,
+      "clues": [
+        "Ik werkte voornamelijk in Catalonië.",
+        "Ik liet mij vaak inspireren door vormen uit de natuur.",
+        "Ik ontwierp Casa Batlló.",
+        "Ik ontwierp ook Park Güell.",
+        "Mijn bekendste project is de Sagrada Família."
+      ]
+    },
+    {
+      "id": "qm-fill-20261218-144",
+      "category": "Wetenschap",
+      "subcategory": "Hoger of lager",
+      "type": "Hoger of lager",
+      "question": "Doet Mars langer of korter dan 600 aardse dagen over een baan rond de zon?",
+      "answer": "Hoger",
+      "difficulty": "Gemiddeld",
+      "source": "NASA — Planetary Data",
+      "sourceUrl": "https://mars.nasa.gov/internal_resources/801/",
+      "explanation": "Ongeveer 687 aardse dagen.",
+      "alternatives": [
+        "Langer",
+        "Meer"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Wetenschap"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-145",
+      "category": "Wetenschap",
+      "subcategory": "Hoger of lager",
+      "type": "Hoger of lager",
+      "question": "Doet Venus langer of korter dan 300 aardse dagen over een baan rond de zon?",
+      "answer": "Lager",
+      "difficulty": "Gemiddeld",
+      "source": "NASA — Planetary Data",
+      "sourceUrl": "https://mars.nasa.gov/internal_resources/801/",
+      "explanation": "Ongeveer 225 aardse dagen.",
+      "alternatives": [
+        "Korter",
+        "Minder"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Wetenschap"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-146",
+      "category": "Wetenschap",
+      "subcategory": "Hoger of lager",
+      "type": "Hoger of lager",
+      "question": "Duurt een omloop van Jupiter langer of korter dan 10 aardse jaren?",
+      "answer": "Hoger",
+      "difficulty": "Gemiddeld",
+      "source": "NASA — Planetary Data",
+      "sourceUrl": "https://mars.nasa.gov/internal_resources/801/",
+      "explanation": "Bijna 12 aardse jaren.",
+      "alternatives": [
+        "Langer",
+        "Meer"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Wetenschap"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-147",
+      "category": "Wetenschap",
+      "subcategory": "Hoger of lager",
+      "type": "Hoger of lager",
+      "question": "Duurt een omloop van Saturnus langer of korter dan 40 aardse jaren?",
+      "answer": "Lager",
+      "difficulty": "Gemiddeld",
+      "source": "NASA — Planetary Data",
+      "sourceUrl": "https://mars.nasa.gov/internal_resources/801/",
+      "explanation": "Bijna 29,5 aardse jaren.",
+      "alternatives": [
+        "Korter",
+        "Minder"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Wetenschap"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-148",
+      "category": "Wetenschap",
+      "subcategory": "Hoger of lager",
+      "type": "Hoger of lager",
+      "question": "Is het atoomnummer van zink hoger of lager dan 25?",
+      "answer": "Hoger",
+      "difficulty": "Moeilijk",
+      "source": "Stichting C3 — Periodiek systeem",
+      "sourceUrl": "https://www.c3.nl/wp-content/uploads/2025/08/Exactwatjezoekt-A0-poster-Periodieke-systeem_druk.pdf",
+      "explanation": "Zink heeft atoomnummer 30.",
+      "alternatives": [
+        "Meer"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Wetenschap"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-149",
+      "category": "Wetenschap",
+      "subcategory": "Hoger of lager",
+      "type": "Hoger of lager",
+      "question": "Is het atoomnummer van zilver hoger of lager dan 50?",
+      "answer": "Lager",
+      "difficulty": "Moeilijk",
+      "source": "Stichting C3 — Periodiek systeem",
+      "sourceUrl": "https://www.c3.nl/wp-content/uploads/2025/08/Exactwatjezoekt-A0-poster-Periodieke-systeem_druk.pdf",
+      "explanation": "Zilver heeft atoomnummer 47.",
+      "alternatives": [
+        "Minder"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Wetenschap"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-150",
+      "category": "Wetenschap",
+      "subcategory": "Hoger of lager",
+      "type": "Hoger of lager",
+      "question": "Is het atoomnummer van chloor hoger of lager dan 20?",
+      "answer": "Lager",
+      "difficulty": "Moeilijk",
+      "source": "Stichting C3 — Periodiek systeem",
+      "sourceUrl": "https://www.c3.nl/wp-content/uploads/2025/08/Exactwatjezoekt-A0-poster-Periodieke-systeem_druk.pdf",
+      "explanation": "Chloor heeft atoomnummer 17.",
+      "alternatives": [
+        "Minder"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Wetenschap"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-151",
+      "category": "Wetenschap",
+      "subcategory": "Hoger of lager",
+      "type": "Hoger of lager",
+      "question": "Is het atoomnummer van koper hoger of lager dan 20?",
+      "answer": "Hoger",
+      "difficulty": "Moeilijk",
+      "source": "Stichting C3 — Periodiek systeem",
+      "sourceUrl": "https://www.c3.nl/wp-content/uploads/2025/08/Exactwatjezoekt-A0-poster-Periodieke-systeem_druk.pdf",
+      "explanation": "Koper heeft atoomnummer 29.",
+      "alternatives": [
+        "Meer"
+      ],
+      "tags": [
+        "Hoger of lager",
+        "Wetenschap"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qm-fill-20261218-152",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • De eerste Disneyland opent in Californië • De eerste Spoetnik wordt gelanceerd • De eerste aflevering van het Eurovisiesongfestival vindt plaats",
+      "answer": "jaren 50",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Alle drie gebeurtenissen vallen in dit decennium.",
+      "alternatives": [
+        "1950–1959",
+        "1950-1959"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-153",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • De Beatles brengen hun eerste album uit • De eerste James Bondfilm met Sean Connery komt uit • De eerste mens loopt op de maan",
+      "answer": "jaren 60",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Alle drie gebeurtenissen vallen in dit decennium.",
+      "alternatives": [
+        "1960–1969",
+        "1960-1969"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-154",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • De eerste Star Wars-film verschijnt • De film Jaws komt uit • De punkband Sex Pistols ontstaat",
+      "answer": "jaren 70",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Alle drie gebeurtenissen vallen in dit decennium.",
+      "alternatives": [
+        "1970–1979",
+        "1970-1979"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-155",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • De film Back to the Future verschijnt • De eerste Game Boy wordt uitgebracht • De Berlijnse Muur valt",
+      "answer": "jaren 80",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Alle drie gebeurtenissen vallen in dit decennium.",
+      "alternatives": [
+        "1980–1989",
+        "1980-1989"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-156",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • De eerste PlayStation komt uit • De film Titanic verschijnt • De boyband Backstreet Boys wordt opgericht",
+      "answer": "jaren 90",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Alle drie gebeurtenissen vallen in dit decennium.",
+      "alternatives": [
+        "1990–1999",
+        "1990-1999"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-157",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • De eerste iPhone komt op de markt • De film Finding Nemo verschijnt • YouTube wordt opgericht",
+      "answer": "jaren 2000",
+      "difficulty": "Gemiddeld",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Alle drie gebeurtenissen vallen in dit decennium.",
+      "alternatives": [
+        "2000–2009",
+        "2000-2009"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-158",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • De eerste film Frozen verschijnt • De Nintendo Switch komt op de markt • De serie Game of Thrones begint",
+      "answer": "jaren 2010",
+      "difficulty": "Makkelijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Alle drie gebeurtenissen vallen in dit decennium.",
+      "alternatives": [
+        "2010–2019",
+        "2010-2019"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
+    },
+    {
+      "id": "qm-fill-20261218-159",
+      "category": "Nostalgie",
+      "subcategory": "Raad het decennium",
+      "type": "Raad het decennium",
+      "question": "Welk decennium zoeken we? • De Verenigde Naties worden opgericht • Casablanca verschijnt in de bioscoop • De eerste commerciële naoorlogse Volkswagen Kever-productie komt op gang",
+      "answer": "jaren 40",
+      "difficulty": "Moeilijk",
+      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
+      "sourceUrl": "",
+      "explanation": "Alle drie gebeurtenissen vallen in dit decennium.",
+      "alternatives": [
+        "1940–1949",
+        "1940-1949"
+      ],
+      "tags": [
+        "Raad het decennium",
+        "Nostalgie"
+      ],
+      "verified": false
     }
   ]
 }
