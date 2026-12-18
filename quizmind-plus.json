@@ -8504,6 +8504,2041 @@
           "detail": "1972 · 18,2 miljoen album-equivalenten"
         }
       ]
+    },
+    {
+      "id": "qm-extra-dec18-001",
+      "subcategory": "Voor en na",
+      "tags": [
+        "uitbreiding-december",
+        "Voor en na"
+      ],
+      "type": "Voor en na",
+      "category": "Taal & literatuur",
+      "difficulty": "Gemiddeld",
+      "question": "Welk woord past zowel achter ZWEM als vóór KAMER?",
+      "answer": "Bad",
+      "alternatives": [],
+      "source": "Originele woordpuzzel",
+      "verified": true,
+      "explanation": "Zwembad en badkamer."
+    },
+    {
+      "id": "qm-extra-dec18-002",
+      "subcategory": "Voor en na",
+      "tags": [
+        "uitbreiding-december",
+        "Voor en na"
+      ],
+      "type": "Voor en na",
+      "category": "Taal & literatuur",
+      "difficulty": "Gemiddeld",
+      "question": "Welk woord past zowel achter VADER als vóór KAART?",
+      "answer": "Land",
+      "alternatives": [],
+      "source": "Originele woordpuzzel",
+      "verified": true,
+      "explanation": "Vaderland en landkaart."
+    },
+    {
+      "id": "qm-extra-dec18-003",
+      "subcategory": "Voor en na",
+      "tags": [
+        "uitbreiding-december",
+        "Voor en na"
+      ],
+      "type": "Voor en na",
+      "category": "Taal & literatuur",
+      "difficulty": "Gemiddeld",
+      "question": "Welk woord past zowel achter HAND als vóór ZAAL?",
+      "answer": "Bal",
+      "alternatives": [],
+      "source": "Originele woordpuzzel",
+      "verified": true,
+      "explanation": "Handbal en balzaal."
+    },
+    {
+      "id": "qm-extra-dec18-004",
+      "subcategory": "Voor en na",
+      "tags": [
+        "uitbreiding-december",
+        "Voor en na"
+      ],
+      "type": "Voor en na",
+      "category": "Taal & literatuur",
+      "difficulty": "Moeilijk",
+      "question": "Welk woord past zowel achter SCHOOL als vóór SPEL?",
+      "answer": "Bord",
+      "alternatives": [],
+      "source": "Originele woordpuzzel",
+      "verified": true,
+      "explanation": "Schoolbord en bordspel."
+    },
+    {
+      "id": "qm-extra-dec18-005",
+      "subcategory": "Voor en na",
+      "tags": [
+        "uitbreiding-december",
+        "Voor en na"
+      ],
+      "type": "Voor en na",
+      "category": "Taal & literatuur",
+      "difficulty": "Moeilijk",
+      "question": "Welk woord past zowel achter KERST als vóór GRENS?",
+      "answer": "Boom",
+      "alternatives": [],
+      "source": "Originele woordpuzzel",
+      "verified": true,
+      "explanation": "Kerstboom en boomgrens."
+    },
+    {
+      "id": "qm-extra-dec18-006",
+      "subcategory": "Voor en na",
+      "tags": [
+        "uitbreiding-december",
+        "Voor en na"
+      ],
+      "type": "Voor en na",
+      "category": "Taal & literatuur",
+      "difficulty": "Gemiddeld",
+      "question": "Welk woord past zowel achter ZAK als vóór PAAL?",
+      "answer": "Lamp",
+      "alternatives": [],
+      "source": "Originele woordpuzzel",
+      "verified": true,
+      "explanation": "Zaklamp en lamppaal."
+    },
+    {
+      "id": "qm-extra-dec18-007",
+      "subcategory": "Film in een notendop",
+      "tags": [
+        "uitbreiding-december",
+        "Film in een notendop"
+      ],
+      "type": "Film in een notendop",
+      "category": "Film & series",
+      "difficulty": "Gemiddeld",
+      "question": "Een uitgebluste weerman beleeft steeds opnieuw dezelfde dag in een plaatsje in Pennsylvania. Welke film?",
+      "answer": "Groundhog Day",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-008",
+      "subcategory": "Film in een notendop",
+      "tags": [
+        "uitbreiding-december",
+        "Film in een notendop"
+      ],
+      "type": "Film in een notendop",
+      "category": "Film & series",
+      "difficulty": "Moeilijk",
+      "question": "Een bankier belandt ten onrechte in de gevangenis en maakt van zijn financiële kennis én een muurposter nuttig gebruik. Welke film?",
+      "answer": "The Shawshank Redemption",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-009",
+      "subcategory": "Film in een notendop",
+      "tags": [
+        "uitbreiding-december",
+        "Film in een notendop"
+      ],
+      "type": "Film in een notendop",
+      "category": "Film & series",
+      "difficulty": "Gemiddeld",
+      "question": "Een jonge muzikant belandt in de wereld van de doden en ontdekt dat de familiegeschiedenis niet helemaal klopt.",
+      "answer": "Coco",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-010",
+      "subcategory": "Film in een notendop",
+      "tags": [
+        "uitbreiding-december",
+        "Film in een notendop"
+      ],
+      "type": "Film in een notendop",
+      "category": "Film & series",
+      "difficulty": "Moeilijk",
+      "question": "Een hoffelijke butler kijkt terug op zijn jarenlange dienstverband en de gevoelens die hij nooit heeft uitgesproken.",
+      "answer": "The Remains of the Day",
+      "alternatives": [
+        "The Remains of the Day",
+        "De rest van de dag"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-011",
+      "subcategory": "Film in een notendop",
+      "tags": [
+        "uitbreiding-december",
+        "Film in een notendop"
+      ],
+      "type": "Film in een notendop",
+      "category": "Film & series",
+      "difficulty": "Moeilijk",
+      "question": "Een patiënt met ernstige brandwonden in een verlaten Italiaanse villa vertelt via herinneringen over een verboden liefde in de woestijn.",
+      "answer": "The English Patient",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-012",
+      "subcategory": "Film in een notendop",
+      "tags": [
+        "uitbreiding-december",
+        "Film in een notendop"
+      ],
+      "type": "Film in een notendop",
+      "category": "Film & series",
+      "difficulty": "Gemiddeld",
+      "question": "Een jonge drummer wil de beste worden en krijgt een docent die elk gevoel voor maat verliest zodra het om menselijkheid gaat.",
+      "answer": "Whiplash",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-013",
+      "subcategory": "Film in een notendop",
+      "tags": [
+        "uitbreiding-december",
+        "Film in een notendop"
+      ],
+      "type": "Film in een notendop",
+      "category": "Film & series",
+      "difficulty": "Moeilijk",
+      "question": "Een pianist probeert in het door nazi-Duitsland bezette Warschau te overleven; muziek blijft zijn houvast.",
+      "answer": "The Pianist",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-014",
+      "subcategory": "Film in een notendop",
+      "tags": [
+        "uitbreiding-december",
+        "Film in een notendop"
+      ],
+      "type": "Film in een notendop",
+      "category": "Film & series",
+      "difficulty": "Gemiddeld",
+      "question": "Een gevangenisbewaarder ontmoet een terdoodveroordeelde man die een buitengewone genezende gave blijkt te hebben. Welke film?",
+      "answer": "The Green Mile",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-015",
+      "subcategory": "Fictieve plaatsen",
+      "tags": [
+        "uitbreiding-december",
+        "Fictieve plaatsen"
+      ],
+      "type": "Fictieve plaatsen",
+      "category": "Film & series",
+      "difficulty": "Gemiddeld",
+      "question": "In welke serie is de plaats Hawkins in Indiana het toneel van bovennatuurlijke gebeurtenissen?",
+      "answer": "Stranger Things",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-016",
+      "subcategory": "Fictieve plaatsen",
+      "tags": [
+        "uitbreiding-december",
+        "Fictieve plaatsen"
+      ],
+      "type": "Fictieve plaatsen",
+      "category": "Film & series",
+      "difficulty": "Gemiddeld",
+      "question": "Hoe heet de fictieve stad waar Superman als journalist werkt?",
+      "answer": "Metropolis",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-017",
+      "subcategory": "Fictieve plaatsen",
+      "tags": [
+        "uitbreiding-december",
+        "Fictieve plaatsen"
+      ],
+      "type": "Fictieve plaatsen",
+      "category": "Film & series",
+      "difficulty": "Moeilijk",
+      "question": "Welke serie volgt onder meer de huizen Stark, Lannister en Targaryen op het fictieve continent Westeros?",
+      "answer": "Game of Thrones",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-018",
+      "subcategory": "Fictieve plaatsen",
+      "tags": [
+        "uitbreiding-december",
+        "Fictieve plaatsen"
+      ],
+      "type": "Fictieve plaatsen",
+      "category": "Film & series",
+      "difficulty": "Gemiddeld",
+      "question": "Uit welke komische animatieserie komt het fictieve kustplaatsje Bikini Bottom?",
+      "answer": "SpongeBob SquarePants",
+      "alternatives": [
+        "SpongeBob"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-019",
+      "subcategory": "Fictieve plaatsen",
+      "tags": [
+        "uitbreiding-december",
+        "Fictieve plaatsen"
+      ],
+      "type": "Fictieve plaatsen",
+      "category": "Film & series",
+      "difficulty": "Moeilijk",
+      "question": "In welke film woont de hoofdpersoon in het fictieve stadje Seahaven?",
+      "answer": "The Truman Show",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-020",
+      "subcategory": "Fictieve plaatsen",
+      "tags": [
+        "uitbreiding-december",
+        "Fictieve plaatsen"
+      ],
+      "type": "Fictieve plaatsen",
+      "category": "Film & series",
+      "difficulty": "Gemiddeld",
+      "question": "In welke Amerikaanse animatieserie woont de familie Griffin in de fictieve stad Quahog?",
+      "answer": "Family Guy",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-021",
+      "subcategory": "Fictieve plaatsen",
+      "tags": [
+        "uitbreiding-december",
+        "Fictieve plaatsen"
+      ],
+      "type": "Fictieve plaatsen",
+      "category": "Kunst & literatuur",
+      "difficulty": "Moeilijk",
+      "question": "In welke boekenreeks van C.S. Lewis ligt het fictieve land Narnia?",
+      "answer": "De Kronieken van Narnia",
+      "alternatives": [
+        "The Chronicles of Narnia"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-022",
+      "subcategory": "Fictieve plaatsen",
+      "tags": [
+        "uitbreiding-december",
+        "Fictieve plaatsen"
+      ],
+      "type": "Fictieve plaatsen",
+      "category": "Kunst & literatuur",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet de bekendste temperamentvolle inwoner van het fictieve Duckstad?",
+      "answer": "Donald Duck",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-023",
+      "subcategory": "Drie aanwijzingen",
+      "tags": [
+        "uitbreiding-december",
+        "Drie aanwijzingen"
+      ],
+      "type": "Drie aanwijzingen",
+      "category": "Algemene kennis",
+      "difficulty": "Moeilijk",
+      "question": "Welk voorwerp past bij: kwik – luchtdruk – Torricelli?",
+      "answer": "Barometer",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-024",
+      "subcategory": "Drie aanwijzingen",
+      "tags": [
+        "uitbreiding-december",
+        "Drie aanwijzingen"
+      ],
+      "type": "Drie aanwijzingen",
+      "category": "Algemene kennis",
+      "difficulty": "Moeilijk",
+      "question": "Welke kunstenaar past bij: smeltende klokken – snor – Figueres?",
+      "answer": "Salvador Dalí",
+      "alternatives": [
+        "Dali"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-025",
+      "subcategory": "Drie aanwijzingen",
+      "tags": [
+        "uitbreiding-december",
+        "Drie aanwijzingen"
+      ],
+      "type": "Drie aanwijzingen",
+      "category": "Algemene kennis",
+      "difficulty": "Gemiddeld",
+      "question": "Welke stad past bij: Karel de Grote – Paltskapel – Elisenbrunnen?",
+      "answer": "Aken",
+      "alternatives": [
+        "Aachen"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-026",
+      "subcategory": "Drie aanwijzingen",
+      "tags": [
+        "uitbreiding-december",
+        "Drie aanwijzingen"
+      ],
+      "type": "Drie aanwijzingen",
+      "category": "Algemene kennis",
+      "difficulty": "Moeilijk",
+      "question": "Welk land past bij: Punakha – draak op de vlag – Himalaya?",
+      "answer": "Bhutan",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-027",
+      "subcategory": "Drie aanwijzingen",
+      "tags": [
+        "uitbreiding-december",
+        "Drie aanwijzingen"
+      ],
+      "type": "Drie aanwijzingen",
+      "category": "Algemene kennis",
+      "difficulty": "Gemiddeld",
+      "question": "Welk merk past bij: meccano-achtige constructies – Billund – noppen?",
+      "answer": "LEGO",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-028",
+      "subcategory": "Drie aanwijzingen",
+      "tags": [
+        "uitbreiding-december",
+        "Drie aanwijzingen"
+      ],
+      "type": "Drie aanwijzingen",
+      "category": "Algemene kennis",
+      "difficulty": "Moeilijk",
+      "question": "Welk muziekinstrument past bij: Clara Rockmore – antennes – zonder aanraken?",
+      "answer": "Theremin",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false,
+      "explanation": "Dit elektronische instrument wordt bespeeld door de handen rond de antennes te bewegen."
+    },
+    {
+      "id": "qm-extra-dec18-029",
+      "subcategory": "Drie aanwijzingen",
+      "tags": [
+        "uitbreiding-december",
+        "Drie aanwijzingen"
+      ],
+      "type": "Drie aanwijzingen",
+      "category": "Algemene kennis",
+      "difficulty": "Moeilijk",
+      "question": "Welke schrijver past bij: Macondo – magisch realisme – Honderd jaar eenzaamheid?",
+      "answer": "Gabriel García Márquez",
+      "alternatives": [
+        "Gabriel Garcia Marquez"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-030",
+      "subcategory": "Drie aanwijzingen",
+      "tags": [
+        "uitbreiding-december",
+        "Drie aanwijzingen"
+      ],
+      "type": "Drie aanwijzingen",
+      "category": "Algemene kennis",
+      "difficulty": "Gemiddeld",
+      "question": "Welk gerecht uit Japan past bij: met azijn aangemaakte rijst – nori – wasabi?",
+      "answer": "Sushi",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-031",
+      "subcategory": "Wat klopt hier niet?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat klopt hier niet?"
+      ],
+      "type": "Wat klopt hier niet?",
+      "category": "Aardrijkskunde",
+      "difficulty": "Gemiddeld",
+      "question": "Vervang het onjuiste land: De Kilimanjaro ligt in Kenia.",
+      "answer": "Tanzania",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-032",
+      "subcategory": "Wat klopt hier niet?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat klopt hier niet?"
+      ],
+      "type": "Wat klopt hier niet?",
+      "category": "Aardrijkskunde",
+      "difficulty": "Moeilijk",
+      "question": "Vervang de onjuiste riviernaam: Boedapest ligt aan de Rijn.",
+      "answer": "Donau",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-033",
+      "subcategory": "Wat klopt hier niet?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat klopt hier niet?"
+      ],
+      "type": "Wat klopt hier niet?",
+      "category": "Aardrijkskunde",
+      "difficulty": "Moeilijk",
+      "question": "Vervang de onjuiste stadsnaam: De Australische hoofdstad is Melbourne.",
+      "answer": "Canberra",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-034",
+      "subcategory": "Wat klopt hier niet?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat klopt hier niet?"
+      ],
+      "type": "Wat klopt hier niet?",
+      "category": "Aardrijkskunde",
+      "difficulty": "Moeilijk",
+      "question": "Vervang het onjuiste land: De stad Porto ligt in Spanje.",
+      "answer": "Portugal",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-035",
+      "subcategory": "Wat klopt hier niet?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat klopt hier niet?"
+      ],
+      "type": "Wat klopt hier niet?",
+      "category": "Aardrijkskunde",
+      "difficulty": "Gemiddeld",
+      "question": "Vervang het onjuiste werelddeel: Madagascar ligt voor de kust van Azië.",
+      "answer": "Afrika",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-036",
+      "subcategory": "Wat klopt hier niet?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat klopt hier niet?"
+      ],
+      "type": "Wat klopt hier niet?",
+      "category": "Kunst & literatuur",
+      "difficulty": "Moeilijk",
+      "question": "Vervang de onjuiste componist: De opera Carmen is geschreven door Verdi.",
+      "answer": "Georges Bizet",
+      "alternatives": [
+        "Bizet"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-037",
+      "subcategory": "Wat klopt hier niet?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat klopt hier niet?"
+      ],
+      "type": "Wat klopt hier niet?",
+      "category": "Kunst & literatuur",
+      "difficulty": "Moeilijk",
+      "question": "Vervang de onjuiste schrijver: De ontdekking van de hemel is geschreven door Jan Wolkers.",
+      "answer": "Harry Mulisch",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-038",
+      "subcategory": "Wat klopt hier niet?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat klopt hier niet?"
+      ],
+      "type": "Wat klopt hier niet?",
+      "category": "Kunst & literatuur",
+      "difficulty": "Gemiddeld",
+      "question": "Vervang de onjuiste schilder: Guernica is een werk van Salvador Dalí.",
+      "answer": "Pablo Picasso",
+      "alternatives": [
+        "Picasso"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-039",
+      "subcategory": "Buitenlandse benamingen",
+      "tags": [
+        "uitbreiding-december",
+        "Buitenlandse benamingen"
+      ],
+      "type": "Buitenlandse benamingen",
+      "category": "Aardrijkskunde",
+      "difficulty": "Moeilijk",
+      "question": "Welke Europese hoofdstad heet lokaal Warszawa?",
+      "answer": "Warschau",
+      "alternatives": [
+        "Warsaw"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-040",
+      "subcategory": "Buitenlandse benamingen",
+      "tags": [
+        "uitbreiding-december",
+        "Buitenlandse benamingen"
+      ],
+      "type": "Buitenlandse benamingen",
+      "category": "Aardrijkskunde",
+      "difficulty": "Moeilijk",
+      "question": "Welke Zwitserse stad heet in het Frans Bâle?",
+      "answer": "Bazel",
+      "alternatives": [
+        "Basel"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-041",
+      "subcategory": "Buitenlandse benamingen",
+      "tags": [
+        "uitbreiding-december",
+        "Buitenlandse benamingen"
+      ],
+      "type": "Buitenlandse benamingen",
+      "category": "Aardrijkskunde",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet de Tsjechische hoofdstad Praha in het Nederlands?",
+      "answer": "Praag",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-042",
+      "subcategory": "Buitenlandse benamingen",
+      "tags": [
+        "uitbreiding-december",
+        "Buitenlandse benamingen"
+      ],
+      "type": "Buitenlandse benamingen",
+      "category": "Aardrijkskunde",
+      "difficulty": "Gemiddeld",
+      "question": "Welke stad heet in het Italiaans Venezia?",
+      "answer": "Venetië",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-043",
+      "subcategory": "Buitenlandse benamingen",
+      "tags": [
+        "uitbreiding-december",
+        "Buitenlandse benamingen"
+      ],
+      "type": "Buitenlandse benamingen",
+      "category": "Aardrijkskunde",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet de Franse havenstad Marseille in het Italiaans?",
+      "answer": "Marsiglia",
+      "alternatives": [
+        "Liège"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-044",
+      "subcategory": "Buitenlandse benamingen",
+      "tags": [
+        "uitbreiding-december",
+        "Buitenlandse benamingen"
+      ],
+      "type": "Buitenlandse benamingen",
+      "category": "Aardrijkskunde",
+      "difficulty": "Moeilijk",
+      "question": "Welke voormalige Duitse stadsnaam hoort bij de Poolse stad Wrocław?",
+      "answer": "Breslau",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-045",
+      "subcategory": "Buitenlandse benamingen",
+      "tags": [
+        "uitbreiding-december",
+        "Buitenlandse benamingen"
+      ],
+      "type": "Buitenlandse benamingen",
+      "category": "Taal & literatuur",
+      "difficulty": "Moeilijk",
+      "question": "Welk Italiaans woord betekent egel: riccio, tasso of lepre?",
+      "answer": "Riccio",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-046",
+      "subcategory": "Buitenlandse benamingen",
+      "tags": [
+        "uitbreiding-december",
+        "Buitenlandse benamingen"
+      ],
+      "type": "Buitenlandse benamingen",
+      "category": "Taal & literatuur",
+      "difficulty": "Gemiddeld",
+      "question": "Wat betekent het Spaanse woord 'mariposa'?",
+      "answer": "Vlinder",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-047",
+      "subcategory": "Echte namen",
+      "tags": [
+        "uitbreiding-december",
+        "Echte namen"
+      ],
+      "type": "Echte namen",
+      "category": "Muziek",
+      "difficulty": "Gemiddeld",
+      "question": "Welke artiest werd geboren als Peter Gene Hernandez?",
+      "answer": "Bruno Mars",
+      "alternatives": [],
+      "source": "Biography.com",
+      "verified": true,
+      "sourceUrl": "https://www.biography.com/musicians/bruno-mars"
+    },
+    {
+      "id": "qm-extra-dec18-048",
+      "subcategory": "Echte namen",
+      "tags": [
+        "uitbreiding-december",
+        "Echte namen"
+      ],
+      "type": "Echte namen",
+      "category": "Muziek",
+      "difficulty": "Moeilijk",
+      "question": "Welke zangeres is geboren als Eilleen Regina Edwards?",
+      "answer": "Shania Twain",
+      "alternatives": [],
+      "source": "National Music Centre",
+      "verified": true,
+      "sourceUrl": "https://nmc.emuseum.com/people/269/shania-twain"
+    },
+    {
+      "id": "qm-extra-dec18-049",
+      "subcategory": "Echte namen",
+      "tags": [
+        "uitbreiding-december",
+        "Echte namen"
+      ],
+      "type": "Echte namen",
+      "category": "Muziek",
+      "difficulty": "Moeilijk",
+      "question": "Welke Welshe zanger werd geboren als Thomas Jones Woodward?",
+      "answer": "Tom Jones",
+      "alternatives": [],
+      "source": "National Portrait Gallery",
+      "verified": true,
+      "sourceUrl": "https://www.npg.org.uk/collections/search/person/mp06065/sir-tom-jones-thomas-jones-woodward"
+    },
+    {
+      "id": "qm-extra-dec18-050",
+      "subcategory": "Echte namen",
+      "tags": [
+        "uitbreiding-december",
+        "Echte namen"
+      ],
+      "type": "Echte namen",
+      "category": "Muziek",
+      "difficulty": "Moeilijk",
+      "question": "Welke rapper is geboren als Calvin Cordozar Broadus Jr.?",
+      "answer": "Snoop Dogg",
+      "alternatives": [],
+      "source": "California Museum",
+      "verified": true,
+      "sourceUrl": "https://californiamuseum.org/inductee/snoop-dogg/"
+    },
+    {
+      "id": "qm-extra-dec18-051",
+      "subcategory": "Echte namen",
+      "tags": [
+        "uitbreiding-december",
+        "Echte namen"
+      ],
+      "type": "Echte namen",
+      "category": "Muziek",
+      "difficulty": "Moeilijk",
+      "question": "Welke Amerikaanse zanger werd geboren als Walden Robert Cassotto?",
+      "answer": "Bobby Darin",
+      "alternatives": [],
+      "source": "Bobby Darin – officiële biografie",
+      "verified": true,
+      "sourceUrl": "https://www.bobbydarin.com/about"
+    },
+    {
+      "id": "qm-extra-dec18-052",
+      "subcategory": "Echte namen",
+      "tags": [
+        "uitbreiding-december",
+        "Echte namen"
+      ],
+      "type": "Echte namen",
+      "category": "Muziek",
+      "difficulty": "Gemiddeld",
+      "question": "Welke artiest werd geboren als Alecia Beth Moore?",
+      "answer": "Pink",
+      "alternatives": [
+        "P!nk"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-053",
+      "subcategory": "Echte namen",
+      "tags": [
+        "uitbreiding-december",
+        "Echte namen"
+      ],
+      "type": "Echte namen",
+      "category": "Film & series",
+      "difficulty": "Moeilijk",
+      "question": "Welke acteur werd geboren als Maurice Joseph Micklewhite?",
+      "answer": "Michael Caine",
+      "alternatives": [],
+      "source": "Michael Caine – officiële biografie",
+      "verified": true,
+      "sourceUrl": "https://www.michaelcaine.com/biography"
+    },
+    {
+      "id": "qm-extra-dec18-054",
+      "subcategory": "Echte namen",
+      "tags": [
+        "uitbreiding-december",
+        "Echte namen"
+      ],
+      "type": "Echte namen",
+      "category": "Film & series",
+      "difficulty": "Moeilijk",
+      "question": "Welke acteur heette bij geboorte Issur Danielovitch?",
+      "answer": "Kirk Douglas",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-055",
+      "subcategory": "Echte namen",
+      "tags": [
+        "uitbreiding-december",
+        "Echte namen"
+      ],
+      "type": "Echte namen",
+      "category": "Film & series",
+      "difficulty": "Gemiddeld",
+      "question": "Welke actrice werd geboren als Norma Jeane Mortenson?",
+      "answer": "Marilyn Monroe",
+      "alternatives": [
+        "Marilyn Monroe (Norma Jeane Baker)"
+      ],
+      "source": "National Portrait Gallery",
+      "verified": true,
+      "sourceUrl": "https://www.npg.org.uk/assets/uploads/files/large-print_marilyn-monroe-v2.pdf#page=13"
+    },
+    {
+      "id": "qm-extra-dec18-056",
+      "subcategory": "Beroemde bijnamen",
+      "tags": [
+        "uitbreiding-december",
+        "Beroemde bijnamen"
+      ],
+      "type": "Beroemde bijnamen",
+      "category": "Sport",
+      "difficulty": "Gemiddeld",
+      "question": "Welke voetballer stond bekend als Der Kaiser?",
+      "answer": "Franz Beckenbauer",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-057",
+      "subcategory": "Beroemde bijnamen",
+      "tags": [
+        "uitbreiding-december",
+        "Beroemde bijnamen"
+      ],
+      "type": "Beroemde bijnamen",
+      "category": "Sport",
+      "difficulty": "Moeilijk",
+      "question": "Welke Franse wielrenner was bekend als Le Blaireau (de das)?",
+      "answer": "Bernard Hinault",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-058",
+      "subcategory": "Beroemde bijnamen",
+      "tags": [
+        "uitbreiding-december",
+        "Beroemde bijnamen"
+      ],
+      "type": "Beroemde bijnamen",
+      "category": "Sport",
+      "difficulty": "Moeilijk",
+      "question": "Welke wielrenner had de bijnaam De Kannibaal?",
+      "answer": "Eddy Merckx",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-059",
+      "subcategory": "Beroemde bijnamen",
+      "tags": [
+        "uitbreiding-december",
+        "Beroemde bijnamen"
+      ],
+      "type": "Beroemde bijnamen",
+      "category": "Sport",
+      "difficulty": "Moeilijk",
+      "question": "Welke Spaanse wielrenner stond bekend als De Adelaar van Toledo?",
+      "answer": "Federico Bahamontes",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-060",
+      "subcategory": "Beroemde bijnamen",
+      "tags": [
+        "uitbreiding-december",
+        "Beroemde bijnamen"
+      ],
+      "type": "Beroemde bijnamen",
+      "category": "Muziek",
+      "difficulty": "Moeilijk",
+      "question": "Welke jazzzangeres stond bekend als Lady Day?",
+      "answer": "Billie Holiday",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-061",
+      "subcategory": "Beroemde bijnamen",
+      "tags": [
+        "uitbreiding-december",
+        "Beroemde bijnamen"
+      ],
+      "type": "Beroemde bijnamen",
+      "category": "Muziek",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Amerikaanse zangeres werd de Queen of Soul genoemd?",
+      "answer": "Aretha Franklin",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-062",
+      "subcategory": "Beroemde bijnamen",
+      "tags": [
+        "uitbreiding-december",
+        "Beroemde bijnamen"
+      ],
+      "type": "Beroemde bijnamen",
+      "category": "Muziek",
+      "difficulty": "Moeilijk",
+      "question": "Welke artiest stond bekend als The Man in Black?",
+      "answer": "Johnny Cash",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-063",
+      "subcategory": "Beroemde bijnamen",
+      "tags": [
+        "uitbreiding-december",
+        "Beroemde bijnamen"
+      ],
+      "type": "Beroemde bijnamen",
+      "category": "Muziek",
+      "difficulty": "Moeilijk",
+      "question": "Welke zanger was bekend als Ol' Blue Eyes?",
+      "answer": "Frank Sinatra",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-064",
+      "subcategory": "Afkortingen",
+      "tags": [
+        "uitbreiding-december",
+        "Afkortingen"
+      ],
+      "type": "Afkortingen",
+      "category": "Technologie & gaming",
+      "difficulty": "Gemiddeld",
+      "question": "Waar staat USB volledig voor?",
+      "answer": "Universal Serial Bus",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-065",
+      "subcategory": "Afkortingen",
+      "tags": [
+        "uitbreiding-december",
+        "Afkortingen"
+      ],
+      "type": "Afkortingen",
+      "category": "Technologie & gaming",
+      "difficulty": "Moeilijk",
+      "question": "Waar staat de afkorting CAPTCHA volledig voor?",
+      "answer": "Completely Automated Public Turing test to tell Computers and Humans Apart",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-067",
+      "subcategory": "Afkortingen",
+      "tags": [
+        "uitbreiding-december",
+        "Afkortingen"
+      ],
+      "type": "Afkortingen",
+      "category": "Technologie & gaming",
+      "difficulty": "Moeilijk",
+      "question": "Waar staat de afkorting JPEG oorspronkelijk voor?",
+      "answer": "Joint Photographic Experts Group",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-068",
+      "subcategory": "Afkortingen",
+      "tags": [
+        "uitbreiding-december",
+        "Afkortingen"
+      ],
+      "type": "Afkortingen",
+      "category": "Algemene kennis",
+      "difficulty": "Gemiddeld",
+      "question": "Waar staat de Nederlandse afkorting ANWB van oorsprong voor?",
+      "answer": "Algemene Nederlandsche Wielrijdersbond",
+      "alternatives": [
+        "Algemene Nederlandse Wielrijdersbond"
+      ],
+      "source": "Instituut voor de Nederlandse Taal",
+      "verified": true,
+      "sourceUrl": "https://anw.ivdnt.org/article/ANWB?lang=nl"
+    },
+    {
+      "id": "qm-extra-dec18-069",
+      "subcategory": "Afkortingen",
+      "tags": [
+        "uitbreiding-december",
+        "Afkortingen"
+      ],
+      "type": "Afkortingen",
+      "category": "Algemene kennis",
+      "difficulty": "Moeilijk",
+      "question": "Waar staat OPEC in het Engels voor?",
+      "answer": "Organization of the Petroleum Exporting Countries",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-070",
+      "subcategory": "Afkortingen",
+      "tags": [
+        "uitbreiding-december",
+        "Afkortingen"
+      ],
+      "type": "Afkortingen",
+      "category": "Algemene kennis",
+      "difficulty": "Moeilijk",
+      "question": "Waar staat de afkorting ISBN voor?",
+      "answer": "International Standard Book Number",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-071",
+      "subcategory": "Afkortingen",
+      "tags": [
+        "uitbreiding-december",
+        "Afkortingen"
+      ],
+      "type": "Afkortingen",
+      "category": "Algemene kennis",
+      "difficulty": "Gemiddeld",
+      "question": "Waar staat de afkorting t.a.v. in een briefadres voor?",
+      "answer": "Ter attentie van",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-072",
+      "subcategory": "Reclameslogans",
+      "tags": [
+        "uitbreiding-december",
+        "Reclameslogans"
+      ],
+      "type": "Reclameslogans",
+      "category": "Merken & logo's",
+      "difficulty": "Gemiddeld",
+      "question": "Welk Nederlands biermerk is verbonden met de slogan ‘Heerlijk, helder ...’?",
+      "answer": "Heineken",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-073",
+      "subcategory": "Reclameslogans",
+      "tags": [
+        "uitbreiding-december",
+        "Reclameslogans"
+      ],
+      "type": "Reclameslogans",
+      "category": "Merken & logo's",
+      "difficulty": "Moeilijk",
+      "question": "Welk automerk associeer je met de Duitstalige slogan 'Vorsprung durch Technik'?",
+      "answer": "Audi",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-074",
+      "subcategory": "Reclameslogans",
+      "tags": [
+        "uitbreiding-december",
+        "Reclameslogans"
+      ],
+      "type": "Reclameslogans",
+      "category": "Merken & logo's",
+      "difficulty": "Moeilijk",
+      "question": "Van welke bezorgdienst is de slogan 'What can brown do for you?'",
+      "answer": "UPS",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-075",
+      "subcategory": "Reclameslogans",
+      "tags": [
+        "uitbreiding-december",
+        "Reclameslogans"
+      ],
+      "type": "Reclameslogans",
+      "category": "Merken & logo's",
+      "difficulty": "Gemiddeld",
+      "question": "Welk energiedrankmerk gebruikt de slogan 'Geeft je vleugels'?",
+      "answer": "Red Bull",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-076",
+      "subcategory": "Reclameslogans",
+      "tags": [
+        "uitbreiding-december",
+        "Reclameslogans"
+      ],
+      "type": "Reclameslogans",
+      "category": "Merken & logo's",
+      "difficulty": "Gemiddeld",
+      "question": "Welk merk was bekend van 'Connecting People'?",
+      "answer": "Nokia",
+      "alternatives": [],
+      "source": "Nokia jaarverslag 2003",
+      "verified": true,
+      "sourceUrl": "https://www.nokia.com/system/files/files/request-nokia-in-2003-pdf.pdf#page=72"
+    },
+    {
+      "id": "qm-extra-dec18-077",
+      "subcategory": "Reclameslogans",
+      "tags": [
+        "uitbreiding-december",
+        "Reclameslogans"
+      ],
+      "type": "Reclameslogans",
+      "category": "Merken & logo's",
+      "difficulty": "Moeilijk",
+      "question": "Van welk automerk was de campagne 'The Power of Dreams'?",
+      "answer": "Honda",
+      "alternatives": [],
+      "source": "Honda",
+      "verified": true,
+      "sourceUrl": "https://corporate.honda.com/about/"
+    },
+    {
+      "id": "qm-extra-dec18-078",
+      "subcategory": "Reclameslogans",
+      "tags": [
+        "uitbreiding-december",
+        "Reclameslogans"
+      ],
+      "type": "Reclameslogans",
+      "category": "Merken & logo's",
+      "difficulty": "Gemiddeld",
+      "question": "Van welk sportmerk is de slogan 'Impossible is Nothing'?",
+      "answer": "Adidas",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-079",
+      "subcategory": "Eten & drinken",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Eten & drinken",
+      "difficulty": "Gemiddeld",
+      "question": "Welke kaas wordt traditioneel gebruikt in een salade Caprese?",
+      "answer": "Mozzarella",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-080",
+      "subcategory": "Eten & drinken",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Eten & drinken",
+      "difficulty": "Gemiddeld",
+      "question": "Welk Provençaals groentegerecht bevat doorgaans aubergine, courgette en tomaat?",
+      "answer": "Ratatouille",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-081",
+      "subcategory": "Eten & drinken",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Eten & drinken",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Spaanse koude soep bevat doorgaans tomaten, komkommer, paprika en olijfolie?",
+      "answer": "Gazpacho",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-082",
+      "subcategory": "Eten & drinken",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Eten & drinken",
+      "difficulty": "Gemiddeld",
+      "question": "Welke specerij wordt gewonnen uit de stampers van een krokusbloem?",
+      "answer": "Saffraan",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-083",
+      "subcategory": "Wetenschap",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Wetenschap",
+      "difficulty": "Moeilijk",
+      "question": "Welke natuurkundige term duidt op de hoeveelheid materie per volume-eenheid?",
+      "answer": "Dichtheid",
+      "alternatives": [
+        "Massadichtheid"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-084",
+      "subcategory": "Wetenschap",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Wetenschap",
+      "difficulty": "Moeilijk",
+      "question": "Welke organellen in een cel worden vaak beschreven als de belangrijkste energieproducenten?",
+      "answer": "Mitochondriën",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-085",
+      "subcategory": "Wetenschap",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Wetenschap",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet het verschijnsel waarbij de frequentie van een golf verandert door beweging tussen bron en waarnemer?",
+      "answer": "Dopplereffect",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-086",
+      "subcategory": "Wetenschap",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Wetenschap",
+      "difficulty": "Moeilijk",
+      "question": "Hoe heet het proces waarbij een vaste stof rechtstreeks in de gasfase overgaat?",
+      "answer": "Sublimatie",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-087",
+      "subcategory": "Wetenschap",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Wetenschap",
+      "difficulty": "Gemiddeld",
+      "question": "Welke edelgasnaam verwijst naar de Griekse god van de zon, Helios?",
+      "answer": "Helium",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-088",
+      "subcategory": "Nederland",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Nederland",
+      "difficulty": "Makkelijk",
+      "question": "Welke Nederlandse provincie heeft Assen als hoofdstad?",
+      "answer": "Drenthe",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-089",
+      "subcategory": "Nederland",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Nederland",
+      "difficulty": "Moeilijk",
+      "question": "Welke plaats in Zuid-Holland staat bekend om de historische hofjes en de Burcht op een kunstmatige heuvel?",
+      "answer": "Leiden",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-091",
+      "subcategory": "Nederland",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Nederland",
+      "difficulty": "Moeilijk",
+      "question": "Welke Nederlandse schrijver en tekenaar bedacht het personage Olivier B. Bommel?",
+      "answer": "Marten Toonder",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-092",
+      "subcategory": "Auto’s",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Auto’s",
+      "difficulty": "Moeilijk",
+      "question": "Welk Italiaans automerk heeft een schorpioen als embleem?",
+      "answer": "Abarth",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-093",
+      "subcategory": "Auto’s",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Auto’s",
+      "difficulty": "Moeilijk",
+      "question": "Van welk Frans automerk waren de modellen Traction Avant en SM?",
+      "answer": "Citroën",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-094",
+      "subcategory": "Auto’s",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Auto’s",
+      "difficulty": "Moeilijk",
+      "question": "Welk Japans automerk bracht de sportcoupé Celica op de markt?",
+      "answer": "Toyota",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-095",
+      "subcategory": "Auto’s",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Auto’s",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Duitse fabrikant bouwde de sportwagen 300 SL met vleugeldeuren?",
+      "answer": "Mercedes-Benz",
+      "alternatives": [
+        "Mercedes"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-096",
+      "subcategory": "Kunst & literatuur",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Kunst & literatuur",
+      "difficulty": "Moeilijk",
+      "question": "Welke architect ontwierp het huis Fallingwater in Pennsylvania?",
+      "answer": "Frank Lloyd Wright",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-097",
+      "subcategory": "Kunst & literatuur",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Kunst & literatuur",
+      "difficulty": "Moeilijk",
+      "question": "Welke kunstenaar schilderde De geboorte van Venus?",
+      "answer": "Sandro Botticelli",
+      "alternatives": [
+        "Botticelli"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-098",
+      "subcategory": "Kunst & literatuur",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Kunst & literatuur",
+      "difficulty": "Moeilijk",
+      "question": "Welke Russische componist schreef de balletmuziek voor De vuurvogel?",
+      "answer": "Igor Stravinsky",
+      "alternatives": [
+        "Stravinsky"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-099",
+      "subcategory": "Kunst & literatuur",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Kunst & literatuur",
+      "difficulty": "Moeilijk",
+      "question": "Welke Nederlandse auteur schreef Het gouden ei?",
+      "answer": "Tim Krabbé",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-100",
+      "subcategory": "Kunst & literatuur",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Kunst & literatuur",
+      "difficulty": "Moeilijk",
+      "question": "Welke dichter schreef het lange gedicht Mei?",
+      "answer": "Herman Gorter",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-101",
+      "subcategory": "Televisie & media",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Televisie & media",
+      "difficulty": "Moeilijk",
+      "question": "Welke Nederlandse presentator was jarenlang het gezicht van het programma De Stoel?",
+      "answer": "Rik Felderhof",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-102",
+      "subcategory": "Televisie & media",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Televisie & media",
+      "difficulty": "Gemiddeld",
+      "question": "Welke Britse presentator is vooral bekend als natuurdocumentairemaker bij de BBC?",
+      "answer": "David Attenborough",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-103",
+      "subcategory": "Televisie & media",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Televisie & media",
+      "difficulty": "Moeilijk",
+      "question": "Wie speelde Basil Fawlty in Fawlty Towers?",
+      "answer": "John Cleese",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-104",
+      "subcategory": "Televisie & media",
+      "tags": [
+        "uitbreiding-december",
+        "Open vraag"
+      ],
+      "type": "Open vraag",
+      "category": "Televisie & media",
+      "difficulty": "Moeilijk",
+      "question": "Welke Nederlandse komiek was op televisie de vertolker van Willempie?",
+      "answer": "André van Duin",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-105",
+      "subcategory": "Wat kostte dat toen?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat kostte dat toen?"
+      ],
+      "type": "Wat kostte dat toen?",
+      "category": "Technologie & gaming",
+      "difficulty": "Moeilijk",
+      "question": "Wat kostte de oorspronkelijke iPhone met 4 GB bij zijn Amerikaanse introductie in 2007: 299, 499 of 699 dollar?",
+      "answer": "499 dollar",
+      "alternatives": [
+        "$499",
+        "499"
+      ],
+      "source": "Apple Newsroom",
+      "sourceUrl": "https://www.apple.com/newsroom/2007/06/28iPhone-Premieres-This-Friday-Night-at-Apple-Retail-Stores/",
+      "verified": true
+    },
+    {
+      "id": "qm-extra-dec18-106",
+      "subcategory": "Wat kostte dat toen?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat kostte dat toen?"
+      ],
+      "type": "Wat kostte dat toen?",
+      "category": "Technologie & gaming",
+      "difficulty": "Gemiddeld",
+      "question": "Wat was in 2010 de Amerikaanse adviesprijs van de oorspronkelijke iPad met 16 GB en wifi: 299, 499 of 799 dollar?",
+      "answer": "499 dollar",
+      "alternatives": [
+        "$499",
+        "499"
+      ],
+      "source": "Apple Newsroom",
+      "sourceUrl": "https://www.apple.com/newsroom/2010/01/27Apple-Launches-iPad/",
+      "verified": true
+    },
+    {
+      "id": "qm-extra-dec18-107",
+      "subcategory": "Wat kostte dat toen?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat kostte dat toen?"
+      ],
+      "type": "Wat kostte dat toen?",
+      "category": "Technologie & gaming",
+      "difficulty": "Moeilijk",
+      "question": "Wat was in Europa in 2013 de adviesprijs van de PlayStation 4: €299,99, €399,99 of €599,99?",
+      "answer": "€399,99",
+      "alternatives": [
+        "400 euro",
+        "399,99 euro"
+      ],
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/archive/2013/10/30/playstation-4-the-ultimate-faq",
+      "verified": true
+    },
+    {
+      "id": "qm-extra-dec18-108",
+      "subcategory": "Wat kostte dat toen?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat kostte dat toen?"
+      ],
+      "type": "Wat kostte dat toen?",
+      "category": "Technologie & gaming",
+      "difficulty": "Moeilijk",
+      "question": "Wat was de laagste Amerikaanse adviesprijs voor de Apple Watch Sport bij de introductie in 2015: 149, 349 of 649 dollar?",
+      "answer": "349 dollar",
+      "alternatives": [
+        "$349",
+        "349"
+      ],
+      "source": "Apple Newsroom",
+      "sourceUrl": "https://www.apple.com/newsroom/2015/03/09Apple-Watch-Available-in-Nine-Countries-on-April-24/",
+      "verified": true
+    },
+    {
+      "id": "qm-extra-dec18-109",
+      "subcategory": "Wat kostte dat toen?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat kostte dat toen?"
+      ],
+      "type": "Wat kostte dat toen?",
+      "category": "Geschiedenis",
+      "difficulty": "Moeilijk",
+      "question": "Hoeveel betaalden de Verenigde Staten in 1803 aan Frankrijk voor het Louisiana-territorium: 5, 15 of 50 miljoen dollar?",
+      "answer": "15 miljoen dollar",
+      "alternatives": [
+        "$15 miljoen"
+      ],
+      "source": "Office of the Historian",
+      "sourceUrl": "https://history.state.gov/milestones/1801-1829/louisiana-purchase",
+      "verified": true
+    },
+    {
+      "id": "qm-extra-dec18-110",
+      "subcategory": "Wat kostte dat toen?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat kostte dat toen?"
+      ],
+      "type": "Wat kostte dat toen?",
+      "category": "Auto’s",
+      "difficulty": "Moeilijk",
+      "question": "Voor welk bedrag werd de Ford Model T in 1908 in Amerikaanse advertenties aangeboden: 350, 850 of 1.850 dollar?",
+      "answer": "850 dollar",
+      "alternatives": [
+        "$850",
+        "850"
+      ],
+      "source": "Smithsonian Magazine",
+      "sourceUrl": "https://www.smithsonianmag.com/history/1908-7683115/",
+      "verified": true
+    },
+    {
+      "id": "qm-extra-dec18-111",
+      "subcategory": "Beroemde eerste zinnen",
+      "tags": [
+        "uitbreiding-december",
+        "Beroemde eerste zinnen"
+      ],
+      "type": "Beroemde eerste zinnen",
+      "category": "Kunst & literatuur",
+      "difficulty": "Moeilijk",
+      "question": "Welk boek begint in een Engelse vertaling met ‘I am a sick man…’?",
+      "answer": "Notes from the Underground",
+      "alternatives": [
+        "Aantekeningen uit het ondergrondse",
+        "Memoires uit het souterrain"
+      ],
+      "source": "Project Gutenberg",
+      "sourceUrl": "https://www.gutenberg.org/files/600/600-h/600-h.htm",
+      "verified": true
+    },
+    {
+      "id": "qm-extra-dec18-112",
+      "subcategory": "Beroemde eerste zinnen",
+      "tags": [
+        "uitbreiding-december",
+        "Beroemde eerste zinnen"
+      ],
+      "type": "Beroemde eerste zinnen",
+      "category": "Kunst & literatuur",
+      "difficulty": "Gemiddeld",
+      "question": "Welk boek begint met ‘Dorothy lived in the midst of the great Kansas prairies…’?",
+      "answer": "The Wonderful Wizard of Oz",
+      "alternatives": [
+        "De tovenaar van Oz",
+        "The Wizard of Oz"
+      ],
+      "source": "Project Gutenberg",
+      "sourceUrl": "https://www.gutenberg.org/files/43936/43936-h/43936-h",
+      "verified": true
+    },
+    {
+      "id": "qm-extra-dec18-113",
+      "subcategory": "Beroemde eerste zinnen",
+      "tags": [
+        "uitbreiding-december",
+        "Beroemde eerste zinnen"
+      ],
+      "type": "Beroemde eerste zinnen",
+      "category": "Kunst & literatuur",
+      "difficulty": "Moeilijk",
+      "question": "Welk boek begint met ‘The studio was filled with the rich odour of roses…’?",
+      "answer": "The Picture of Dorian Gray",
+      "alternatives": [
+        "Het portret van Dorian Gray"
+      ],
+      "source": "Project Gutenberg",
+      "sourceUrl": "https://dev.gutenberg.org/cache/epub/174/pg174-images.html",
+      "verified": true
+    },
+    {
+      "id": "qm-extra-dec18-114",
+      "subcategory": "Beroemde eerste zinnen",
+      "tags": [
+        "uitbreiding-december",
+        "Beroemde eerste zinnen"
+      ],
+      "type": "Beroemde eerste zinnen",
+      "category": "Kunst & literatuur",
+      "difficulty": "Moeilijk",
+      "question": "Welk kinderboek begint met ‘Once upon a time there were four little Rabbits…’?",
+      "answer": "The Tale of Peter Rabbit",
+      "alternatives": [
+        "Pieter Konijn",
+        "Peter Rabbit"
+      ],
+      "source": "Project Gutenberg",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/14838/pg14838-images.html",
+      "verified": true
+    },
+    {
+      "id": "qm-extra-dec18-115",
+      "subcategory": "Afkortingen",
+      "tags": [
+        "uitbreiding-december",
+        "Afkortingen"
+      ],
+      "type": "Afkortingen",
+      "category": "Speelgoed & spellen",
+      "difficulty": "Gemiddeld",
+      "question": "Welke twee Deense woorden vormen de naam LEGO?",
+      "answer": "Leg godt",
+      "alternatives": [
+        "Leg godt (speel goed)"
+      ],
+      "source": "LEGO Group",
+      "sourceUrl": "https://www.lego.com/en-us/aboutus/lego-group/the-lego-group-history?age-gate=grown_up&consent-modal=show&locale=en-us",
+      "verified": true
+    },
+    {
+      "id": "qm-extra-dec18-116",
+      "subcategory": "Wat was er eerder?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat was er eerder?"
+      ],
+      "type": "Wat was er eerder?",
+      "category": "Geschiedenis",
+      "difficulty": "Moeilijk",
+      "question": "Welke gebeurtenis kwam eerder: de val van Constantinopel of de ontdekking van Amerika door Columbus?",
+      "answer": "De val van Constantinopel",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-117",
+      "subcategory": "Wat was er eerder?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat was er eerder?"
+      ],
+      "type": "Wat was er eerder?",
+      "category": "Geschiedenis",
+      "difficulty": "Gemiddeld",
+      "question": "Wat gebeurde eerder: de Franse Revolutie of de kroning van Napoleon tot keizer?",
+      "answer": "De Franse Revolutie",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-118",
+      "subcategory": "Wat was er eerder?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat was er eerder?"
+      ],
+      "type": "Wat was er eerder?",
+      "category": "Geschiedenis",
+      "difficulty": "Moeilijk",
+      "question": "Wat werd eerder geopend: de Suezroute door het kanaal of de eerste metro in Londen?",
+      "answer": "De Londense metro",
+      "alternatives": [
+        "De eerste metro in Londen"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-119",
+      "subcategory": "Wat was er eerder?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat was er eerder?"
+      ],
+      "type": "Wat was er eerder?",
+      "category": "Geschiedenis",
+      "difficulty": "Moeilijk",
+      "question": "Welke organisatie werd eerder opgericht: de Verenigde Naties of de NAVO?",
+      "answer": "De Verenigde Naties",
+      "alternatives": [
+        "VN"
+      ],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-120",
+      "subcategory": "Wat was er eerder?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat was er eerder?"
+      ],
+      "type": "Wat was er eerder?",
+      "category": "Geschiedenis",
+      "difficulty": "Gemiddeld",
+      "question": "Wat kwam eerder: de eerste vlucht van de gebroeders Wright of het zinken van de Titanic?",
+      "answer": "De eerste vlucht van de gebroeders Wright",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-121",
+      "subcategory": "Wat was er eerder?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat was er eerder?"
+      ],
+      "type": "Wat was er eerder?",
+      "category": "Muziek",
+      "difficulty": "Gemiddeld",
+      "question": "Welk album verscheen eerder: Abbey Road van The Beatles of Rumours van Fleetwood Mac?",
+      "answer": "Abbey Road",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-122",
+      "subcategory": "Wat was er eerder?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat was er eerder?"
+      ],
+      "type": "Wat was er eerder?",
+      "category": "Muziek",
+      "difficulty": "Moeilijk",
+      "question": "Welk album verscheen eerder: Born to Run van Bruce Springsteen of Hotel California van Eagles?",
+      "answer": "Born to Run",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
+    },
+    {
+      "id": "qm-extra-dec18-123",
+      "subcategory": "Wat was er eerder?",
+      "tags": [
+        "uitbreiding-december",
+        "Wat was er eerder?"
+      ],
+      "type": "Wat was er eerder?",
+      "category": "Muziek",
+      "difficulty": "Gemiddeld",
+      "question": "Welke band gaf eerder zijn debuutalbum uit: Nirvana of Coldplay?",
+      "answer": "Nirvana",
+      "alternatives": [],
+      "source": "Algemene kennis – nog individueel te controleren",
+      "verified": false
     }
   ]
 }
