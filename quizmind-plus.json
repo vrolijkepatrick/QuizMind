@@ -10957,7 +10957,7 @@
       "id": "qm-rank-5",
       "category": "Aardrijkskunde",
       "subcategory": "EU-lidstaten",
-      "type": "Lijstjes",
+      "type": "Korte opsomming",
       "difficulty": "Moeilijk",
       "question": "Noem zoveel mogelijk van de 27 lidstaten van de Europese Unie (peildatum 18 december 2026).",
       "answer": "27 geldige antwoorden (volledige lijst bij de quizmaster).",
@@ -10966,7 +10966,7 @@
       "sourceUrl": "https://european-union.europa.eu/principles-countries-history/eu-countries_en",
       "verified": true,
       "tags": [
-        "Lijstjes",
+        "Korte opsomming",
         "Gesloten lijst",
         "Aardrijkskunde"
       ],
@@ -11176,7 +11176,7 @@
       "id": "qm-rank-6",
       "category": "Sport",
       "subcategory": "Formule 1-kampioenen",
-      "type": "Lijstjes",
+      "type": "Korte opsomming",
       "difficulty": "Moeilijk",
       "question": "Noem zoveel mogelijk van de 35 Formule 1-coureurs met minstens één wereldtitel bij de rijders van 1950 tot en met 2025.",
       "answer": "35 geldige antwoorden (volledige lijst bij de quizmaster).",
@@ -11185,7 +11185,7 @@
       "sourceUrl": "https://www.formula1.com/en/drivers/hall-of-fame",
       "verified": true,
       "tags": [
-        "Lijstjes",
+        "Korte opsomming",
         "Gesloten lijst",
         "Sport"
       ],
@@ -11517,7 +11517,7 @@
       "id": "qm-rank-7",
       "category": "Nederland",
       "subcategory": "UNESCO Werelderfgoed",
-      "type": "Lijstjes",
+      "type": "Korte opsomming",
       "difficulty": "Moeilijk",
       "question": "Noem zoveel mogelijk van de 13 UNESCO-werelderfgoedinschrijvingen van het Koninkrijk der Nederlanden (2026, inclusief Curaçao).",
       "answer": "13 geldige antwoorden (volledige lijst bij de quizmaster).",
@@ -11526,7 +11526,7 @@
       "sourceUrl": "https://whc.unesco.org/en/statesparties/nl/",
       "verified": true,
       "tags": [
-        "Lijstjes",
+        "Korte opsomming",
         "Gesloten lijst",
         "Nederland"
       ],
@@ -11674,7 +11674,7 @@
       "id": "qm-rank-8",
       "category": "Sport",
       "subcategory": "EK voetbal winnaars",
-      "type": "Lijstjes",
+      "type": "Korte opsomming",
       "difficulty": "Moeilijk",
       "question": "Noem de tien nationale teams die tot en met 2024 ooit het EK voetbal voor mannen wonnen.",
       "answer": "10 geldige antwoorden (volledige lijst bij de quizmaster).",
@@ -11683,7 +11683,7 @@
       "sourceUrl": "https://www.uefa.com/uefaeuro/history/news/0259-0e5e039dd8b6-ac24fc62a240-1000--all-the-euro-finals-scores-scorers-lineups-and-venues/",
       "verified": true,
       "tags": [
-        "Lijstjes",
+        "Korte opsomming",
         "Gesloten lijst",
         "Sport"
       ],
@@ -11773,6 +11773,2449 @@
         }
       ],
       "unrankedList": true
+    },
+    {
+      "id": "qm-rank-9",
+      "category": "Aardrijkskunde",
+      "subcategory": "Verenigde Staten",
+      "type": "Lijstjes",
+      "difficulty": "Gemiddeld",
+      "question": "Noem zoveel mogelijk van de 50 staten van de Verenigde Staten.",
+      "answer": "50 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "USAGov — State governments",
+      "sourceUrl": "https://www.usa.gov/state-governments/",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Volledige lijst",
+        "Aardrijkskunde"
+      ],
+      "explanation": "Washington D.C. en Amerikaanse territoria tellen niet mee. De volgorde maakt niet uit.",
+      "acceptedExamples": [
+        "Alabama",
+        "Alaska",
+        "Arizona",
+        "Arkansas",
+        "California",
+        "Colorado",
+        "Connecticut",
+        "Delaware",
+        "Florida",
+        "Georgia",
+        "Hawaii",
+        "Idaho",
+        "Illinois",
+        "Indiana",
+        "Iowa",
+        "Kansas",
+        "Kentucky",
+        "Louisiana",
+        "Maine",
+        "Maryland",
+        "Massachusetts",
+        "Michigan",
+        "Minnesota",
+        "Mississippi",
+        "Missouri",
+        "Montana",
+        "Nebraska",
+        "Nevada",
+        "New Hampshire",
+        "New Jersey",
+        "New Mexico",
+        "New York",
+        "North Carolina",
+        "North Dakota",
+        "Ohio",
+        "Oklahoma",
+        "Oregon",
+        "Pennsylvania",
+        "Rhode Island",
+        "South Carolina",
+        "South Dakota",
+        "Tennessee",
+        "Texas",
+        "Utah",
+        "Vermont",
+        "Virginia",
+        "Washington",
+        "West Virginia",
+        "Wisconsin",
+        "Wyoming"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Alabama"
+        },
+        {
+          "rank": 2,
+          "answer": "Alaska"
+        },
+        {
+          "rank": 3,
+          "answer": "Arizona"
+        },
+        {
+          "rank": 4,
+          "answer": "Arkansas"
+        },
+        {
+          "rank": 5,
+          "answer": "California",
+          "aliases": [
+            "Californië"
+          ]
+        },
+        {
+          "rank": 6,
+          "answer": "Colorado"
+        },
+        {
+          "rank": 7,
+          "answer": "Connecticut"
+        },
+        {
+          "rank": 8,
+          "answer": "Delaware"
+        },
+        {
+          "rank": 9,
+          "answer": "Florida"
+        },
+        {
+          "rank": 10,
+          "answer": "Georgia"
+        },
+        {
+          "rank": 11,
+          "answer": "Hawaii",
+          "aliases": [
+            "Hawaï"
+          ]
+        },
+        {
+          "rank": 12,
+          "answer": "Idaho"
+        },
+        {
+          "rank": 13,
+          "answer": "Illinois"
+        },
+        {
+          "rank": 14,
+          "answer": "Indiana"
+        },
+        {
+          "rank": 15,
+          "answer": "Iowa"
+        },
+        {
+          "rank": 16,
+          "answer": "Kansas"
+        },
+        {
+          "rank": 17,
+          "answer": "Kentucky"
+        },
+        {
+          "rank": 18,
+          "answer": "Louisiana"
+        },
+        {
+          "rank": 19,
+          "answer": "Maine"
+        },
+        {
+          "rank": 20,
+          "answer": "Maryland"
+        },
+        {
+          "rank": 21,
+          "answer": "Massachusetts"
+        },
+        {
+          "rank": 22,
+          "answer": "Michigan"
+        },
+        {
+          "rank": 23,
+          "answer": "Minnesota"
+        },
+        {
+          "rank": 24,
+          "answer": "Mississippi"
+        },
+        {
+          "rank": 25,
+          "answer": "Missouri"
+        },
+        {
+          "rank": 26,
+          "answer": "Montana"
+        },
+        {
+          "rank": 27,
+          "answer": "Nebraska"
+        },
+        {
+          "rank": 28,
+          "answer": "Nevada"
+        },
+        {
+          "rank": 29,
+          "answer": "New Hampshire"
+        },
+        {
+          "rank": 30,
+          "answer": "New Jersey"
+        },
+        {
+          "rank": 31,
+          "answer": "New Mexico",
+          "aliases": [
+            "Nieuw-Mexico"
+          ]
+        },
+        {
+          "rank": 32,
+          "answer": "New York"
+        },
+        {
+          "rank": 33,
+          "answer": "North Carolina",
+          "aliases": [
+            "Noord-Carolina"
+          ]
+        },
+        {
+          "rank": 34,
+          "answer": "North Dakota",
+          "aliases": [
+            "Noord-Dakota"
+          ]
+        },
+        {
+          "rank": 35,
+          "answer": "Ohio"
+        },
+        {
+          "rank": 36,
+          "answer": "Oklahoma"
+        },
+        {
+          "rank": 37,
+          "answer": "Oregon"
+        },
+        {
+          "rank": 38,
+          "answer": "Pennsylvania"
+        },
+        {
+          "rank": 39,
+          "answer": "Rhode Island"
+        },
+        {
+          "rank": 40,
+          "answer": "South Carolina",
+          "aliases": [
+            "Zuid-Carolina"
+          ]
+        },
+        {
+          "rank": 41,
+          "answer": "South Dakota",
+          "aliases": [
+            "Zuid-Dakota"
+          ]
+        },
+        {
+          "rank": 42,
+          "answer": "Tennessee"
+        },
+        {
+          "rank": 43,
+          "answer": "Texas"
+        },
+        {
+          "rank": 44,
+          "answer": "Utah"
+        },
+        {
+          "rank": 45,
+          "answer": "Vermont"
+        },
+        {
+          "rank": 46,
+          "answer": "Virginia"
+        },
+        {
+          "rank": 47,
+          "answer": "Washington"
+        },
+        {
+          "rank": 48,
+          "answer": "West Virginia",
+          "aliases": [
+            "West-Virginia"
+          ]
+        },
+        {
+          "rank": 49,
+          "answer": "Wisconsin"
+        },
+        {
+          "rank": 50,
+          "answer": "Wyoming"
+        }
+      ],
+      "unrankedList": true
+    },
+    {
+      "id": "qm-rank-10",
+      "category": "Aardrijkskunde",
+      "subcategory": "Afrika",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk van de 54 Afrikaanse lidstaten van de Verenigde Naties.",
+      "answer": "54 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "Verenigde Naties — African States",
+      "sourceUrl": "https://www.un.org/dgacm/en/node/3935",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Volledige lijst",
+        "Aardrijkskunde"
+      ],
+      "explanation": "De twee Congo's zijn afzonderlijke antwoorden; de Westelijke Sahara is geen VN-lidstaat.",
+      "acceptedExamples": [
+        "Algerije",
+        "Angola",
+        "Benin",
+        "Botswana",
+        "Burkina Faso",
+        "Burundi",
+        "Centraal-Afrikaanse Republiek",
+        "Comoren",
+        "Democratische Republiek Congo",
+        "Djibouti",
+        "Egypte",
+        "Equatoriaal-Guinea",
+        "Eritrea",
+        "Eswatini",
+        "Ethiopië",
+        "Gabon",
+        "Gambia",
+        "Ghana",
+        "Guinee",
+        "Guinee-Bissau",
+        "Ivoorkust",
+        "Kaapverdië",
+        "Kameroen",
+        "Kenia",
+        "Lesotho",
+        "Liberia",
+        "Libië",
+        "Madagaskar",
+        "Malawi",
+        "Mali",
+        "Marokko",
+        "Mauritanië",
+        "Mauritius",
+        "Mozambique",
+        "Namibië",
+        "Niger",
+        "Nigeria",
+        "Oeganda",
+        "Republiek Congo",
+        "Rwanda",
+        "Sao Tomé en Principe",
+        "Senegal",
+        "Seychellen",
+        "Sierra Leone",
+        "Soedan",
+        "Somalië",
+        "Tanzania",
+        "Togo",
+        "Tsjaad",
+        "Tunesië",
+        "Zambia",
+        "Zimbabwe",
+        "Zuid-Afrika",
+        "Zuid-Soedan"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Algerije"
+        },
+        {
+          "rank": 2,
+          "answer": "Angola"
+        },
+        {
+          "rank": 3,
+          "answer": "Benin"
+        },
+        {
+          "rank": 4,
+          "answer": "Botswana"
+        },
+        {
+          "rank": 5,
+          "answer": "Burkina Faso"
+        },
+        {
+          "rank": 6,
+          "answer": "Burundi"
+        },
+        {
+          "rank": 7,
+          "answer": "Centraal-Afrikaanse Republiek",
+          "aliases": [
+            "Central African Republic",
+            "CAR"
+          ]
+        },
+        {
+          "rank": 8,
+          "answer": "Comoren"
+        },
+        {
+          "rank": 9,
+          "answer": "Democratische Republiek Congo",
+          "aliases": [
+            "DR Congo",
+            "DRC",
+            "Congo-Kinshasa"
+          ]
+        },
+        {
+          "rank": 10,
+          "answer": "Djibouti"
+        },
+        {
+          "rank": 11,
+          "answer": "Egypte"
+        },
+        {
+          "rank": 12,
+          "answer": "Equatoriaal-Guinea",
+          "aliases": [
+            "Equatorial Guinea"
+          ]
+        },
+        {
+          "rank": 13,
+          "answer": "Eritrea"
+        },
+        {
+          "rank": 14,
+          "answer": "Eswatini",
+          "aliases": [
+            "Swaziland"
+          ]
+        },
+        {
+          "rank": 15,
+          "answer": "Ethiopië"
+        },
+        {
+          "rank": 16,
+          "answer": "Gabon"
+        },
+        {
+          "rank": 17,
+          "answer": "Gambia"
+        },
+        {
+          "rank": 18,
+          "answer": "Ghana"
+        },
+        {
+          "rank": 19,
+          "answer": "Guinee"
+        },
+        {
+          "rank": 20,
+          "answer": "Guinee-Bissau"
+        },
+        {
+          "rank": 21,
+          "answer": "Ivoorkust",
+          "aliases": [
+            "Côte d'Ivoire"
+          ]
+        },
+        {
+          "rank": 22,
+          "answer": "Kaapverdië",
+          "aliases": [
+            "Cabo Verde",
+            "Cape Verde"
+          ]
+        },
+        {
+          "rank": 23,
+          "answer": "Kameroen"
+        },
+        {
+          "rank": 24,
+          "answer": "Kenia",
+          "aliases": [
+            "Kenya"
+          ]
+        },
+        {
+          "rank": 25,
+          "answer": "Lesotho"
+        },
+        {
+          "rank": 26,
+          "answer": "Liberia"
+        },
+        {
+          "rank": 27,
+          "answer": "Libië"
+        },
+        {
+          "rank": 28,
+          "answer": "Madagaskar"
+        },
+        {
+          "rank": 29,
+          "answer": "Malawi"
+        },
+        {
+          "rank": 30,
+          "answer": "Mali"
+        },
+        {
+          "rank": 31,
+          "answer": "Marokko"
+        },
+        {
+          "rank": 32,
+          "answer": "Mauritanië"
+        },
+        {
+          "rank": 33,
+          "answer": "Mauritius"
+        },
+        {
+          "rank": 34,
+          "answer": "Mozambique"
+        },
+        {
+          "rank": 35,
+          "answer": "Namibië"
+        },
+        {
+          "rank": 36,
+          "answer": "Niger"
+        },
+        {
+          "rank": 37,
+          "answer": "Nigeria"
+        },
+        {
+          "rank": 38,
+          "answer": "Oeganda",
+          "aliases": [
+            "Uganda"
+          ]
+        },
+        {
+          "rank": 39,
+          "answer": "Republiek Congo",
+          "aliases": [
+            "Congo-Brazzaville"
+          ]
+        },
+        {
+          "rank": 40,
+          "answer": "Rwanda"
+        },
+        {
+          "rank": 41,
+          "answer": "Sao Tomé en Principe"
+        },
+        {
+          "rank": 42,
+          "answer": "Senegal"
+        },
+        {
+          "rank": 43,
+          "answer": "Seychellen"
+        },
+        {
+          "rank": 44,
+          "answer": "Sierra Leone"
+        },
+        {
+          "rank": 45,
+          "answer": "Soedan",
+          "aliases": [
+            "Sudan"
+          ]
+        },
+        {
+          "rank": 46,
+          "answer": "Somalië"
+        },
+        {
+          "rank": 47,
+          "answer": "Tanzania"
+        },
+        {
+          "rank": 48,
+          "answer": "Togo"
+        },
+        {
+          "rank": 49,
+          "answer": "Tsjaad",
+          "aliases": [
+            "Chad"
+          ]
+        },
+        {
+          "rank": 50,
+          "answer": "Tunesië"
+        },
+        {
+          "rank": 51,
+          "answer": "Zambia"
+        },
+        {
+          "rank": 52,
+          "answer": "Zimbabwe"
+        },
+        {
+          "rank": 53,
+          "answer": "Zuid-Afrika"
+        },
+        {
+          "rank": 54,
+          "answer": "Zuid-Soedan",
+          "aliases": [
+            "South Sudan"
+          ]
+        }
+      ],
+      "unrankedList": true
+    },
+    {
+      "id": "qm-rank-11",
+      "category": "Nederland",
+      "subcategory": "Gemeenten",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk van de 60 grootste Nederlandse gemeenten naar inwonertal op 1 januari 2026.",
+      "answer": "60 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "Deimel — Nederlandse gemeenten met aantal inwoners (CBS)",
+      "sourceUrl": "https://www.deimel.nl/statistieken/nederlandse-gemeenten-met-aantal-inwoners/",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Ranglijst",
+        "Nederland"
+      ],
+      "explanation": "De officiële gemeente (niet alleen de stad of plaats) telt. Rangorde niet nodig.",
+      "acceptedExamples": [
+        "Amsterdam",
+        "Rotterdam",
+        "'s-Gravenhage",
+        "Utrecht",
+        "Eindhoven",
+        "Groningen",
+        "Almere",
+        "Tilburg",
+        "Breda",
+        "Nijmegen",
+        "Arnhem",
+        "Apeldoorn",
+        "Haarlem",
+        "Haarlemmermeer",
+        "Zaanstad",
+        "Amersfoort",
+        "Enschede",
+        "'s-Hertogenbosch",
+        "Zwolle",
+        "Zoetermeer",
+        "Leiden",
+        "Leeuwarden",
+        "Maastricht",
+        "Ede",
+        "Dordrecht",
+        "Westland",
+        "Alphen aan den Rijn",
+        "Alkmaar",
+        "Delft",
+        "Emmen",
+        "Deventer",
+        "Venlo",
+        "Helmond",
+        "Purmerend",
+        "Amstelveen",
+        "Oss",
+        "Hilversum",
+        "Land van Cuijk",
+        "Sittard-Geleen",
+        "Hoeksche Waard",
+        "Dijk en Waard",
+        "Súdwest-Fryslân",
+        "Nissewaard",
+        "Heerlen",
+        "Lelystad",
+        "Meierijstad",
+        "Hengelo",
+        "Schiedam",
+        "Leidschendam-Voorburg",
+        "Roosendaal",
+        "Gouda",
+        "Vlaardingen",
+        "Hoorn",
+        "Almelo",
+        "Voorne aan Zee",
+        "Veenendaal",
+        "Assen",
+        "Bergen op Zoom",
+        "Velsen",
+        "Capelle aan den IJssel"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Amsterdam",
+          "detail": "941.927 inwoners"
+        },
+        {
+          "rank": 2,
+          "answer": "Rotterdam",
+          "detail": "673.804 inwoners"
+        },
+        {
+          "rank": 3,
+          "answer": "'s-Gravenhage",
+          "detail": "569.468 inwoners",
+          "aliases": [
+            "Den Haag"
+          ]
+        },
+        {
+          "rank": 4,
+          "answer": "Utrecht",
+          "detail": "378.121 inwoners"
+        },
+        {
+          "rank": 5,
+          "answer": "Eindhoven",
+          "detail": "249.783 inwoners"
+        },
+        {
+          "rank": 6,
+          "answer": "Groningen",
+          "detail": "244.427 inwoners"
+        },
+        {
+          "rank": 7,
+          "answer": "Almere",
+          "detail": "232.619 inwoners"
+        },
+        {
+          "rank": 8,
+          "answer": "Tilburg",
+          "detail": "230.746 inwoners"
+        },
+        {
+          "rank": 9,
+          "answer": "Breda",
+          "detail": "190.204 inwoners"
+        },
+        {
+          "rank": 10,
+          "answer": "Nijmegen",
+          "detail": "189.871 inwoners"
+        },
+        {
+          "rank": 11,
+          "answer": "Arnhem",
+          "detail": "171.822 inwoners"
+        },
+        {
+          "rank": 12,
+          "answer": "Apeldoorn",
+          "detail": "169.212 inwoners"
+        },
+        {
+          "rank": 13,
+          "answer": "Haarlem",
+          "detail": "168.898 inwoners"
+        },
+        {
+          "rank": 14,
+          "answer": "Haarlemmermeer",
+          "detail": "166.978 inwoners"
+        },
+        {
+          "rank": 15,
+          "answer": "Zaanstad",
+          "detail": "165.201 inwoners"
+        },
+        {
+          "rank": 16,
+          "answer": "Amersfoort",
+          "detail": "163.764 inwoners"
+        },
+        {
+          "rank": 17,
+          "answer": "Enschede",
+          "detail": "162.683 inwoners"
+        },
+        {
+          "rank": 18,
+          "answer": "'s-Hertogenbosch",
+          "detail": "162.295 inwoners",
+          "aliases": [
+            "Den Bosch"
+          ]
+        },
+        {
+          "rank": 19,
+          "answer": "Zwolle",
+          "detail": "134.147 inwoners"
+        },
+        {
+          "rank": 20,
+          "answer": "Zoetermeer",
+          "detail": "130.836 inwoners"
+        },
+        {
+          "rank": 21,
+          "answer": "Leiden",
+          "detail": "130.328 inwoners"
+        },
+        {
+          "rank": 22,
+          "answer": "Leeuwarden",
+          "detail": "130.162 inwoners"
+        },
+        {
+          "rank": 23,
+          "answer": "Maastricht",
+          "detail": "126.026 inwoners"
+        },
+        {
+          "rank": 24,
+          "answer": "Ede",
+          "detail": "125.331 inwoners"
+        },
+        {
+          "rank": 25,
+          "answer": "Dordrecht",
+          "detail": "122.991 inwoners"
+        },
+        {
+          "rank": 26,
+          "answer": "Westland",
+          "detail": "118.874 inwoners"
+        },
+        {
+          "rank": 27,
+          "answer": "Alphen aan den Rijn",
+          "detail": "117.284 inwoners",
+          "aliases": [
+            "Alphen a/d Rijn"
+          ]
+        },
+        {
+          "rank": 28,
+          "answer": "Alkmaar",
+          "detail": "113.196 inwoners"
+        },
+        {
+          "rank": 29,
+          "answer": "Delft",
+          "detail": "110.089 inwoners"
+        },
+        {
+          "rank": 30,
+          "answer": "Emmen",
+          "detail": "109.881 inwoners"
+        },
+        {
+          "rank": 31,
+          "answer": "Deventer",
+          "detail": "105.111 inwoners"
+        },
+        {
+          "rank": 32,
+          "answer": "Venlo",
+          "detail": "104.195 inwoners"
+        },
+        {
+          "rank": 33,
+          "answer": "Helmond",
+          "detail": "96.860 inwoners"
+        },
+        {
+          "rank": 34,
+          "answer": "Purmerend",
+          "detail": "96.182 inwoners"
+        },
+        {
+          "rank": 35,
+          "answer": "Amstelveen",
+          "detail": "95.840 inwoners"
+        },
+        {
+          "rank": 36,
+          "answer": "Oss",
+          "detail": "95.549 inwoners"
+        },
+        {
+          "rank": 37,
+          "answer": "Hilversum",
+          "detail": "94.595 inwoners"
+        },
+        {
+          "rank": 38,
+          "answer": "Land van Cuijk",
+          "detail": "93.645 inwoners"
+        },
+        {
+          "rank": 39,
+          "answer": "Sittard-Geleen",
+          "detail": "92.461 inwoners"
+        },
+        {
+          "rank": 40,
+          "answer": "Hoeksche Waard",
+          "detail": "91.445 inwoners"
+        },
+        {
+          "rank": 41,
+          "answer": "Dijk en Waard",
+          "detail": "91.411 inwoners"
+        },
+        {
+          "rank": 42,
+          "answer": "Súdwest-Fryslân",
+          "detail": "90.521 inwoners",
+          "aliases": [
+            "Zuidwest-Friesland",
+            "Sudwest Fryslan"
+          ]
+        },
+        {
+          "rank": 43,
+          "answer": "Nissewaard",
+          "detail": "89.112 inwoners"
+        },
+        {
+          "rank": 44,
+          "answer": "Heerlen",
+          "detail": "87.764 inwoners"
+        },
+        {
+          "rank": 45,
+          "answer": "Lelystad",
+          "detail": "85.781 inwoners"
+        },
+        {
+          "rank": 46,
+          "answer": "Meierijstad",
+          "detail": "85.236 inwoners"
+        },
+        {
+          "rank": 47,
+          "answer": "Hengelo",
+          "detail": "84.045 inwoners"
+        },
+        {
+          "rank": 48,
+          "answer": "Schiedam",
+          "detail": "81.931 inwoners"
+        },
+        {
+          "rank": 49,
+          "answer": "Leidschendam-Voorburg",
+          "detail": "78.916 inwoners"
+        },
+        {
+          "rank": 50,
+          "answer": "Roosendaal",
+          "detail": "78.165 inwoners"
+        },
+        {
+          "rank": 51,
+          "answer": "Gouda",
+          "detail": "77.818 inwoners"
+        },
+        {
+          "rank": 52,
+          "answer": "Vlaardingen",
+          "detail": "77.480 inwoners"
+        },
+        {
+          "rank": 53,
+          "answer": "Hoorn",
+          "detail": "76.202 inwoners"
+        },
+        {
+          "rank": 54,
+          "answer": "Almelo",
+          "detail": "75.166 inwoners"
+        },
+        {
+          "rank": 55,
+          "answer": "Voorne aan Zee",
+          "detail": "75.012 inwoners"
+        },
+        {
+          "rank": 56,
+          "answer": "Veenendaal",
+          "detail": "70.779 inwoners"
+        },
+        {
+          "rank": 57,
+          "answer": "Assen",
+          "detail": "70.769 inwoners"
+        },
+        {
+          "rank": 58,
+          "answer": "Bergen op Zoom",
+          "detail": "70.692 inwoners"
+        },
+        {
+          "rank": 59,
+          "answer": "Velsen",
+          "detail": "70.361 inwoners"
+        },
+        {
+          "rank": 60,
+          "answer": "Capelle aan den IJssel",
+          "detail": "69.698 inwoners",
+          "aliases": [
+            "Capelle a/d IJssel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qm-rank-12",
+      "category": "Sport",
+      "subcategory": "Formule 1",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk Formule 1-coureurs die minstens vijf Grand Prix-zeges hebben behaald (tot en met 6 december 2026).",
+      "answer": "59 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "Motorsport.com — Formula 1 all-time driver wins list",
+      "sourceUrl": "https://www.motorsport.com/f1/news/formula-1-all-time-driver-wins-list/10763731/",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Ranglijst",
+        "Sport"
+      ],
+      "explanation": "Alle 59 coureurs met minstens vijf zeges tellen mee. Bij gelijke aantallen volgt de bron wie het aantal eerder behaalde. Rangorde niet nodig.",
+      "acceptedExamples": [
+        "Lewis Hamilton",
+        "Michael Schumacher",
+        "Max Verstappen",
+        "Sebastian Vettel",
+        "Alain Prost",
+        "Ayrton Senna",
+        "Fernando Alonso",
+        "Nigel Mansell",
+        "Jackie Stewart",
+        "Jim Clark",
+        "Niki Lauda",
+        "Juan Manuel Fangio",
+        "Nelson Piquet",
+        "Nico Rosberg",
+        "Damon Hill",
+        "Kimi Räikkönen",
+        "Mika Häkkinen",
+        "Stirling Moss",
+        "Jenson Button",
+        "Graham Hill",
+        "Jack Brabham",
+        "Emerson Fittipaldi",
+        "Lando Norris",
+        "Alberto Ascari",
+        "David Coulthard",
+        "Mario Andretti",
+        "Carlos Reutemann",
+        "Alan Jones",
+        "Jacques Villeneuve",
+        "Felipe Massa",
+        "Rubens Barrichello",
+        "James Hunt",
+        "Ronnie Peterson",
+        "Jody Scheckter",
+        "Gerhard Berger",
+        "Valtteri Bottas",
+        "Kimi Antonelli",
+        "Mark Webber",
+        "Oscar Piastri",
+        "Charles Leclerc",
+        "Jacky Ickx",
+        "Denny Hulme",
+        "Daniel Ricciardo",
+        "George Russell",
+        "René Arnoux",
+        "Juan Pablo Montoya",
+        "Tony Brooks",
+        "John Surtees",
+        "Jochen Rindt",
+        "Gilles Villeneuve",
+        "Jacques Laffite",
+        "Riccardo Patrese",
+        "Ralf Schumacher",
+        "Sergio Pérez",
+        "Giuseppe Farina",
+        "Clay Regazzoni",
+        "John Watson",
+        "Michele Alboreto",
+        "Keke Rosberg"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Lewis Hamilton",
+          "detail": "106 Grand Prix-zeges",
+          "aliases": [
+            "Hamilton"
+          ]
+        },
+        {
+          "rank": 2,
+          "answer": "Michael Schumacher",
+          "detail": "91 Grand Prix-zeges"
+        },
+        {
+          "rank": 3,
+          "answer": "Max Verstappen",
+          "detail": "76 Grand Prix-zeges",
+          "aliases": [
+            "Verstappen"
+          ]
+        },
+        {
+          "rank": 4,
+          "answer": "Sebastian Vettel",
+          "detail": "53 Grand Prix-zeges",
+          "aliases": [
+            "Vettel"
+          ]
+        },
+        {
+          "rank": 5,
+          "answer": "Alain Prost",
+          "detail": "51 Grand Prix-zeges",
+          "aliases": [
+            "Prost"
+          ]
+        },
+        {
+          "rank": 6,
+          "answer": "Ayrton Senna",
+          "detail": "41 Grand Prix-zeges",
+          "aliases": [
+            "Senna"
+          ]
+        },
+        {
+          "rank": 7,
+          "answer": "Fernando Alonso",
+          "detail": "32 Grand Prix-zeges",
+          "aliases": [
+            "Alonso"
+          ]
+        },
+        {
+          "rank": 8,
+          "answer": "Nigel Mansell",
+          "detail": "31 Grand Prix-zeges",
+          "aliases": [
+            "Mansell"
+          ]
+        },
+        {
+          "rank": 9,
+          "answer": "Jackie Stewart",
+          "detail": "27 Grand Prix-zeges",
+          "aliases": [
+            "Stewart"
+          ]
+        },
+        {
+          "rank": 10,
+          "answer": "Jim Clark",
+          "detail": "25 Grand Prix-zeges",
+          "aliases": [
+            "Clark"
+          ]
+        },
+        {
+          "rank": 11,
+          "answer": "Niki Lauda",
+          "detail": "25 Grand Prix-zeges",
+          "aliases": [
+            "Lauda"
+          ]
+        },
+        {
+          "rank": 12,
+          "answer": "Juan Manuel Fangio",
+          "detail": "24 Grand Prix-zeges",
+          "aliases": [
+            "Fangio"
+          ]
+        },
+        {
+          "rank": 13,
+          "answer": "Nelson Piquet",
+          "detail": "23 Grand Prix-zeges",
+          "aliases": [
+            "Piquet"
+          ]
+        },
+        {
+          "rank": 14,
+          "answer": "Nico Rosberg",
+          "detail": "23 Grand Prix-zeges"
+        },
+        {
+          "rank": 15,
+          "answer": "Damon Hill",
+          "detail": "22 Grand Prix-zeges"
+        },
+        {
+          "rank": 16,
+          "answer": "Kimi Räikkönen",
+          "detail": "21 Grand Prix-zeges",
+          "aliases": [
+            "Räikkönen"
+          ]
+        },
+        {
+          "rank": 17,
+          "answer": "Mika Häkkinen",
+          "detail": "20 Grand Prix-zeges",
+          "aliases": [
+            "Häkkinen"
+          ]
+        },
+        {
+          "rank": 18,
+          "answer": "Stirling Moss",
+          "detail": "16 Grand Prix-zeges",
+          "aliases": [
+            "Moss"
+          ]
+        },
+        {
+          "rank": 19,
+          "answer": "Jenson Button",
+          "detail": "15 Grand Prix-zeges",
+          "aliases": [
+            "Button"
+          ]
+        },
+        {
+          "rank": 20,
+          "answer": "Graham Hill",
+          "detail": "14 Grand Prix-zeges"
+        },
+        {
+          "rank": 21,
+          "answer": "Jack Brabham",
+          "detail": "14 Grand Prix-zeges",
+          "aliases": [
+            "Brabham"
+          ]
+        },
+        {
+          "rank": 22,
+          "answer": "Emerson Fittipaldi",
+          "detail": "14 Grand Prix-zeges",
+          "aliases": [
+            "Fittipaldi"
+          ]
+        },
+        {
+          "rank": 23,
+          "answer": "Lando Norris",
+          "detail": "14 Grand Prix-zeges",
+          "aliases": [
+            "Norris"
+          ]
+        },
+        {
+          "rank": 24,
+          "answer": "Alberto Ascari",
+          "detail": "13 Grand Prix-zeges",
+          "aliases": [
+            "Ascari"
+          ]
+        },
+        {
+          "rank": 25,
+          "answer": "David Coulthard",
+          "detail": "13 Grand Prix-zeges",
+          "aliases": [
+            "Coulthard"
+          ]
+        },
+        {
+          "rank": 26,
+          "answer": "Mario Andretti",
+          "detail": "12 Grand Prix-zeges",
+          "aliases": [
+            "Andretti"
+          ]
+        },
+        {
+          "rank": 27,
+          "answer": "Carlos Reutemann",
+          "detail": "12 Grand Prix-zeges",
+          "aliases": [
+            "Reutemann"
+          ]
+        },
+        {
+          "rank": 28,
+          "answer": "Alan Jones",
+          "detail": "12 Grand Prix-zeges",
+          "aliases": [
+            "Jones"
+          ]
+        },
+        {
+          "rank": 29,
+          "answer": "Jacques Villeneuve",
+          "detail": "11 Grand Prix-zeges"
+        },
+        {
+          "rank": 30,
+          "answer": "Felipe Massa",
+          "detail": "11 Grand Prix-zeges",
+          "aliases": [
+            "Massa"
+          ]
+        },
+        {
+          "rank": 31,
+          "answer": "Rubens Barrichello",
+          "detail": "11 Grand Prix-zeges",
+          "aliases": [
+            "Barrichello"
+          ]
+        },
+        {
+          "rank": 32,
+          "answer": "James Hunt",
+          "detail": "10 Grand Prix-zeges",
+          "aliases": [
+            "Hunt"
+          ]
+        },
+        {
+          "rank": 33,
+          "answer": "Ronnie Peterson",
+          "detail": "10 Grand Prix-zeges",
+          "aliases": [
+            "Peterson"
+          ]
+        },
+        {
+          "rank": 34,
+          "answer": "Jody Scheckter",
+          "detail": "10 Grand Prix-zeges",
+          "aliases": [
+            "Scheckter"
+          ]
+        },
+        {
+          "rank": 35,
+          "answer": "Gerhard Berger",
+          "detail": "10 Grand Prix-zeges",
+          "aliases": [
+            "Berger"
+          ]
+        },
+        {
+          "rank": 36,
+          "answer": "Valtteri Bottas",
+          "detail": "10 Grand Prix-zeges",
+          "aliases": [
+            "Bottas"
+          ]
+        },
+        {
+          "rank": 37,
+          "answer": "Kimi Antonelli",
+          "detail": "10 Grand Prix-zeges",
+          "aliases": [
+            "Antonelli"
+          ]
+        },
+        {
+          "rank": 38,
+          "answer": "Mark Webber",
+          "detail": "9 Grand Prix-zeges",
+          "aliases": [
+            "Webber"
+          ]
+        },
+        {
+          "rank": 39,
+          "answer": "Oscar Piastri",
+          "detail": "9 Grand Prix-zeges",
+          "aliases": [
+            "Piastri"
+          ]
+        },
+        {
+          "rank": 40,
+          "answer": "Charles Leclerc",
+          "detail": "9 Grand Prix-zeges",
+          "aliases": [
+            "Leclerc"
+          ]
+        },
+        {
+          "rank": 41,
+          "answer": "Jacky Ickx",
+          "detail": "8 Grand Prix-zeges",
+          "aliases": [
+            "Ickx"
+          ]
+        },
+        {
+          "rank": 42,
+          "answer": "Denny Hulme",
+          "detail": "8 Grand Prix-zeges",
+          "aliases": [
+            "Hulme"
+          ]
+        },
+        {
+          "rank": 43,
+          "answer": "Daniel Ricciardo",
+          "detail": "8 Grand Prix-zeges",
+          "aliases": [
+            "Ricciardo"
+          ]
+        },
+        {
+          "rank": 44,
+          "answer": "George Russell",
+          "detail": "8 Grand Prix-zeges",
+          "aliases": [
+            "Russell"
+          ]
+        },
+        {
+          "rank": 45,
+          "answer": "René Arnoux",
+          "detail": "7 Grand Prix-zeges",
+          "aliases": [
+            "Arnoux"
+          ]
+        },
+        {
+          "rank": 46,
+          "answer": "Juan Pablo Montoya",
+          "detail": "7 Grand Prix-zeges",
+          "aliases": [
+            "Montoya"
+          ]
+        },
+        {
+          "rank": 47,
+          "answer": "Tony Brooks",
+          "detail": "6 Grand Prix-zeges",
+          "aliases": [
+            "Brooks"
+          ]
+        },
+        {
+          "rank": 48,
+          "answer": "John Surtees",
+          "detail": "6 Grand Prix-zeges",
+          "aliases": [
+            "Surtees"
+          ]
+        },
+        {
+          "rank": 49,
+          "answer": "Jochen Rindt",
+          "detail": "6 Grand Prix-zeges",
+          "aliases": [
+            "Rindt"
+          ]
+        },
+        {
+          "rank": 50,
+          "answer": "Gilles Villeneuve",
+          "detail": "6 Grand Prix-zeges"
+        },
+        {
+          "rank": 51,
+          "answer": "Jacques Laffite",
+          "detail": "6 Grand Prix-zeges",
+          "aliases": [
+            "Laffite"
+          ]
+        },
+        {
+          "rank": 52,
+          "answer": "Riccardo Patrese",
+          "detail": "6 Grand Prix-zeges",
+          "aliases": [
+            "Patrese"
+          ]
+        },
+        {
+          "rank": 53,
+          "answer": "Ralf Schumacher",
+          "detail": "6 Grand Prix-zeges"
+        },
+        {
+          "rank": 54,
+          "answer": "Sergio Pérez",
+          "detail": "6 Grand Prix-zeges",
+          "aliases": [
+            "Pérez"
+          ]
+        },
+        {
+          "rank": 55,
+          "answer": "Giuseppe Farina",
+          "detail": "5 Grand Prix-zeges",
+          "aliases": [
+            "Farina"
+          ]
+        },
+        {
+          "rank": 56,
+          "answer": "Clay Regazzoni",
+          "detail": "5 Grand Prix-zeges",
+          "aliases": [
+            "Regazzoni"
+          ]
+        },
+        {
+          "rank": 57,
+          "answer": "John Watson",
+          "detail": "5 Grand Prix-zeges",
+          "aliases": [
+            "Watson"
+          ]
+        },
+        {
+          "rank": 58,
+          "answer": "Michele Alboreto",
+          "detail": "5 Grand Prix-zeges",
+          "aliases": [
+            "Alboreto"
+          ]
+        },
+        {
+          "rank": 59,
+          "answer": "Keke Rosberg",
+          "detail": "5 Grand Prix-zeges"
+        }
+      ]
+    },
+    {
+      "id": "qm-rank-13",
+      "category": "Technologie & gaming",
+      "subcategory": "Computerspellen",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk games binnen de top 50 van de bestverkochte games volgens de lijst van HP (geraadpleegd 18 december 2026).",
+      "answer": "50 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "HP Tech Takes — The top 50 best-selling video games of all time",
+      "sourceUrl": "https://www.hp.com/gb-en/tech-takes/gaming/best/top-50-best-selling-video-games-all-time.html",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Ranglijst",
+        "Technologie & gaming"
+      ],
+      "explanation": "De lijst volgt de definities en verkoopaantallen van HP. Sommige versies zijn samengevoegd en tellen dan als één antwoord. Gelijke verkopen delen de bronpositie; rangorde niet nodig.",
+      "acceptedExamples": [
+        "Minecraft",
+        "Grand Theft Auto V",
+        "Wii Sports",
+        "Red Dead Redemption 2",
+        "Mario Kart 8 / Deluxe",
+        "PUBG: Battlegrounds",
+        "Terraria",
+        "The Witcher 3: Wild Hunt",
+        "Super Mario Bros.",
+        "Human: Fall Flat",
+        "Overwatch",
+        "The Sims",
+        "Stardew Valley",
+        "Animal Crossing: New Horizons",
+        "Pokémon Red / Blue / Yellow",
+        "Wii Fit / Plus",
+        "Call of Duty: Black Ops III",
+        "Call of Duty: Modern Warfare",
+        "Hogwarts Legacy",
+        "Payday 2",
+        "Sonic the Hedgehog",
+        "Super Smash Bros. Ultimate",
+        "Mario Kart Wii",
+        "The Legend of Zelda: Breath of the Wild",
+        "Tetris (Game Boy)",
+        "Cyberpunk 2077",
+        "Wii Sports Resort",
+        "New Super Mario Bros.",
+        "New Super Mario Bros. Wii",
+        "Super Mario Odyssey",
+        "Pokémon Gold / Silver / Crystal",
+        "Elden Ring",
+        "Borderlands 2",
+        "Call of Duty: Black Ops Cold War",
+        "The Elder Scrolls V: Skyrim",
+        "Monster Hunter: World",
+        "Duck Hunt",
+        "Pokémon Scarlet / Violet",
+        "Wii Play",
+        "Black Myth: Wukong",
+        "Grand Theft Auto: San Andreas",
+        "Pokémon Sword / Shield",
+        "It Takes Two",
+        "The Last of Us / Remastered",
+        "Call of Duty: Modern Warfare 3",
+        "Call of Duty: Black Ops",
+        "Marvel's Spider-Man / Remastered",
+        "Pokémon Sun / Moon / Ultra Sun / Ultra Moon",
+        "Garry's Mod",
+        "Pokémon Diamond / Pearl / Platinum"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Minecraft",
+          "detail": "350.000.000 exemplaren · 2011"
+        },
+        {
+          "rank": 2,
+          "answer": "Grand Theft Auto V",
+          "detail": "225.000.000 exemplaren · 2013",
+          "aliases": [
+            "GTA V",
+            "GTA 5",
+            "Grand Theft Auto 5"
+          ]
+        },
+        {
+          "rank": 3,
+          "answer": "Wii Sports",
+          "detail": "82.900.000 exemplaren · 2006"
+        },
+        {
+          "rank": 4,
+          "answer": "Red Dead Redemption 2",
+          "detail": "82.000.000 exemplaren · 2018",
+          "aliases": [
+            "RDR2",
+            "RDR 2"
+          ]
+        },
+        {
+          "rank": 5,
+          "answer": "Mario Kart 8 / Deluxe",
+          "detail": "79.050.000 exemplaren · 2014",
+          "aliases": [
+            "Mario Kart 8",
+            "Mario Kart 8 Deluxe"
+          ]
+        },
+        {
+          "rank": 6,
+          "answer": "PUBG: Battlegrounds",
+          "detail": "75.000.000 exemplaren · 2017",
+          "aliases": [
+            "PUBG",
+            "PlayerUnknown's Battlegrounds"
+          ]
+        },
+        {
+          "rank": 7,
+          "answer": "Terraria",
+          "detail": "64.000.000 exemplaren · 2011"
+        },
+        {
+          "rank": 8,
+          "answer": "The Witcher 3: Wild Hunt",
+          "detail": "60.000.000 exemplaren · 2015",
+          "aliases": [
+            "The Witcher 3",
+            "Witcher 3"
+          ]
+        },
+        {
+          "rank": 9,
+          "answer": "Super Mario Bros.",
+          "detail": "58.000.000 exemplaren · 1985"
+        },
+        {
+          "rank": 10,
+          "answer": "Human: Fall Flat",
+          "detail": "55.000.000 exemplaren · 2016"
+        },
+        {
+          "rank": 11,
+          "answer": "Overwatch",
+          "detail": "50.000.000 exemplaren · 2016"
+        },
+        {
+          "rank": 12,
+          "answer": "The Sims",
+          "detail": "50.000.000 exemplaren · 2000 · gedeelde bronpositie 11"
+        },
+        {
+          "rank": 13,
+          "answer": "Stardew Valley",
+          "detail": "50.000.000 exemplaren · 2016 · gedeelde bronpositie 11"
+        },
+        {
+          "rank": 14,
+          "answer": "Animal Crossing: New Horizons",
+          "detail": "49.320.000 exemplaren · 2020"
+        },
+        {
+          "rank": 15,
+          "answer": "Pokémon Red / Blue / Yellow",
+          "detail": "47.440.000 exemplaren · 1996",
+          "aliases": [
+            "Pokémon Red",
+            "Pokémon Blue",
+            "Pokémon Yellow",
+            "Pokémon Rood",
+            "Pokémon Blauw",
+            "Pokémon Geel"
+          ]
+        },
+        {
+          "rank": 16,
+          "answer": "Wii Fit / Plus",
+          "detail": "43.800.000 exemplaren · 2007",
+          "aliases": [
+            "Wii Fit",
+            "Wii Fit Plus"
+          ]
+        },
+        {
+          "rank": 17,
+          "answer": "Call of Duty: Black Ops III",
+          "detail": "43.000.000 exemplaren · 2015",
+          "aliases": [
+            "Black Ops 3",
+            "Call of Duty Black Ops 3"
+          ]
+        },
+        {
+          "rank": 18,
+          "answer": "Call of Duty: Modern Warfare",
+          "detail": "41.000.000 exemplaren · 2019"
+        },
+        {
+          "rank": 19,
+          "answer": "Hogwarts Legacy",
+          "detail": "40.000.000 exemplaren · 2023"
+        },
+        {
+          "rank": 20,
+          "answer": "Payday 2",
+          "detail": "40.000.000 exemplaren · 2013 · gedeelde bronpositie 19"
+        },
+        {
+          "rank": 21,
+          "answer": "Sonic the Hedgehog",
+          "detail": "40.000.000 exemplaren · 1991 · gedeelde bronpositie 19"
+        },
+        {
+          "rank": 22,
+          "answer": "Super Smash Bros. Ultimate",
+          "detail": "37.440.000 exemplaren · 2018"
+        },
+        {
+          "rank": 23,
+          "answer": "Mario Kart Wii",
+          "detail": "37.380.000 exemplaren · 2008"
+        },
+        {
+          "rank": 24,
+          "answer": "The Legend of Zelda: Breath of the Wild",
+          "detail": "35.340.000 exemplaren · 2017",
+          "aliases": [
+            "Zelda Breath of the Wild",
+            "Breath of the Wild"
+          ]
+        },
+        {
+          "rank": 25,
+          "answer": "Tetris (Game Boy)",
+          "detail": "35.000.000 exemplaren · 1989",
+          "aliases": [
+            "Tetris"
+          ]
+        },
+        {
+          "rank": 26,
+          "answer": "Cyberpunk 2077",
+          "detail": "35.000.000 exemplaren · 2020 · gedeelde bronpositie 25"
+        },
+        {
+          "rank": 27,
+          "answer": "Wii Sports Resort",
+          "detail": "33.140.000 exemplaren · 2009"
+        },
+        {
+          "rank": 28,
+          "answer": "New Super Mario Bros.",
+          "detail": "30.800.000 exemplaren · 2006"
+        },
+        {
+          "rank": 29,
+          "answer": "New Super Mario Bros. Wii",
+          "detail": "30.320.000 exemplaren · 2009"
+        },
+        {
+          "rank": 30,
+          "answer": "Super Mario Odyssey",
+          "detail": "30.270.000 exemplaren · 2017"
+        },
+        {
+          "rank": 31,
+          "answer": "Pokémon Gold / Silver / Crystal",
+          "detail": "30.120.000 exemplaren · 1999",
+          "aliases": [
+            "Pokémon Gold",
+            "Pokémon Silver",
+            "Pokémon Crystal"
+          ]
+        },
+        {
+          "rank": 32,
+          "answer": "Elden Ring",
+          "detail": "30.000.000 exemplaren · 2022"
+        },
+        {
+          "rank": 33,
+          "answer": "Borderlands 2",
+          "detail": "30.000.000 exemplaren · 2012 · gedeelde bronpositie 32"
+        },
+        {
+          "rank": 34,
+          "answer": "Call of Duty: Black Ops Cold War",
+          "detail": "30.000.000 exemplaren · 2020 · gedeelde bronpositie 32"
+        },
+        {
+          "rank": 35,
+          "answer": "The Elder Scrolls V: Skyrim",
+          "detail": "30.000.000 exemplaren · 2011 · gedeelde bronpositie 32",
+          "aliases": [
+            "Skyrim"
+          ]
+        },
+        {
+          "rank": 36,
+          "answer": "Monster Hunter: World",
+          "detail": "29.100.000 exemplaren · 2018"
+        },
+        {
+          "rank": 37,
+          "answer": "Duck Hunt",
+          "detail": "28.300.000 exemplaren · 1984"
+        },
+        {
+          "rank": 38,
+          "answer": "Pokémon Scarlet / Violet",
+          "detail": "28.080.000 exemplaren · 2022",
+          "aliases": [
+            "Pokémon Scarlet",
+            "Pokémon Violet"
+          ]
+        },
+        {
+          "rank": 39,
+          "answer": "Wii Play",
+          "detail": "28.020.000 exemplaren · 2006"
+        },
+        {
+          "rank": 40,
+          "answer": "Black Myth: Wukong",
+          "detail": "28.000.000 exemplaren · 2024"
+        },
+        {
+          "rank": 41,
+          "answer": "Grand Theft Auto: San Andreas",
+          "detail": "27.500.000 exemplaren · 2004",
+          "aliases": [
+            "GTA San Andreas"
+          ]
+        },
+        {
+          "rank": 42,
+          "answer": "Pokémon Sword / Shield",
+          "detail": "27.080.000 exemplaren · 2019",
+          "aliases": [
+            "Pokémon Sword",
+            "Pokémon Shield"
+          ]
+        },
+        {
+          "rank": 43,
+          "answer": "It Takes Two",
+          "detail": "27.000.000 exemplaren · 2021"
+        },
+        {
+          "rank": 44,
+          "answer": "The Last of Us / Remastered",
+          "detail": "26.600.000 exemplaren · 2013",
+          "aliases": [
+            "The Last of Us",
+            "The Last of Us Remastered"
+          ]
+        },
+        {
+          "rank": 45,
+          "answer": "Call of Duty: Modern Warfare 3",
+          "detail": "26.500.000 exemplaren · 2011"
+        },
+        {
+          "rank": 46,
+          "answer": "Call of Duty: Black Ops",
+          "detail": "26.200.000 exemplaren · 2010"
+        },
+        {
+          "rank": 47,
+          "answer": "Marvel's Spider-Man / Remastered",
+          "detail": "26.100.000 exemplaren · 2018",
+          "aliases": [
+            "Marvel's Spider-Man",
+            "Spider-Man 2018",
+            "Marvel's Spider-Man Remastered"
+          ]
+        },
+        {
+          "rank": 48,
+          "answer": "Pokémon Sun / Moon / Ultra Sun / Ultra Moon",
+          "detail": "25.590.000 exemplaren · 2016",
+          "aliases": [
+            "Pokémon Sun",
+            "Pokémon Moon",
+            "Pokémon Ultra Sun",
+            "Pokémon Ultra Moon"
+          ]
+        },
+        {
+          "rank": 49,
+          "answer": "Garry's Mod",
+          "detail": "25.560.000 exemplaren · 2006"
+        },
+        {
+          "rank": 50,
+          "answer": "Pokémon Diamond / Pearl / Platinum",
+          "detail": "25.500.000 exemplaren · 2006",
+          "aliases": [
+            "Pokémon Diamond",
+            "Pokémon Pearl",
+            "Pokémon Platinum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qm-rank-14",
+      "category": "Wetenschap",
+      "subcategory": "Scheikunde",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk van de eerste 50 scheikundige elementen, van atoomnummer 1 tot en met 50. Naam of symbool is goed.",
+      "answer": "50 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "Stichting C3 — Periodiek systeem der elementen",
+      "sourceUrl": "https://www.c3.nl/wp-content/uploads/2025/08/Exactwatjezoekt-A0-poster-Periodieke-systeem_druk.pdf",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Ranglijst",
+        "Wetenschap"
+      ],
+      "explanation": "Alleen de elementen met atoomnummer 1 t/m 50 tellen. Namen of correcte chemische symbolen zijn toegestaan. Rangorde niet nodig.",
+      "acceptedExamples": [
+        "Waterstof",
+        "Helium",
+        "Lithium",
+        "Beryllium",
+        "Boor",
+        "Koolstof",
+        "Stikstof",
+        "Zuurstof",
+        "Fluor",
+        "Neon",
+        "Natrium",
+        "Magnesium",
+        "Aluminium",
+        "Silicium",
+        "Fosfor",
+        "Zwavel",
+        "Chloor",
+        "Argon",
+        "Kalium",
+        "Calcium",
+        "Scandium",
+        "Titanium",
+        "Vanadium",
+        "Chroom",
+        "Mangaan",
+        "IJzer",
+        "Kobalt",
+        "Nikkel",
+        "Koper",
+        "Zink",
+        "Gallium",
+        "Germanium",
+        "Arseen",
+        "Seleen",
+        "Broom",
+        "Krypton",
+        "Rubidium",
+        "Strontium",
+        "Yttrium",
+        "Zirkonium",
+        "Niobium",
+        "Molybdeen",
+        "Technetium",
+        "Ruthenium",
+        "Rodium",
+        "Palladium",
+        "Zilver",
+        "Cadmium",
+        "Indium",
+        "Tin"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Waterstof",
+          "detail": "H",
+          "aliases": [
+            "H"
+          ]
+        },
+        {
+          "rank": 2,
+          "answer": "Helium",
+          "detail": "He",
+          "aliases": [
+            "He"
+          ]
+        },
+        {
+          "rank": 3,
+          "answer": "Lithium",
+          "detail": "Li",
+          "aliases": [
+            "Li"
+          ]
+        },
+        {
+          "rank": 4,
+          "answer": "Beryllium",
+          "detail": "Be",
+          "aliases": [
+            "Be"
+          ]
+        },
+        {
+          "rank": 5,
+          "answer": "Boor",
+          "detail": "B",
+          "aliases": [
+            "B",
+            "Borium"
+          ]
+        },
+        {
+          "rank": 6,
+          "answer": "Koolstof",
+          "detail": "C",
+          "aliases": [
+            "C"
+          ]
+        },
+        {
+          "rank": 7,
+          "answer": "Stikstof",
+          "detail": "N",
+          "aliases": [
+            "N"
+          ]
+        },
+        {
+          "rank": 8,
+          "answer": "Zuurstof",
+          "detail": "O",
+          "aliases": [
+            "O"
+          ]
+        },
+        {
+          "rank": 9,
+          "answer": "Fluor",
+          "detail": "F",
+          "aliases": [
+            "F"
+          ]
+        },
+        {
+          "rank": 10,
+          "answer": "Neon",
+          "detail": "Ne",
+          "aliases": [
+            "Ne"
+          ]
+        },
+        {
+          "rank": 11,
+          "answer": "Natrium",
+          "detail": "Na",
+          "aliases": [
+            "Na"
+          ]
+        },
+        {
+          "rank": 12,
+          "answer": "Magnesium",
+          "detail": "Mg",
+          "aliases": [
+            "Mg"
+          ]
+        },
+        {
+          "rank": 13,
+          "answer": "Aluminium",
+          "detail": "Al",
+          "aliases": [
+            "Al"
+          ]
+        },
+        {
+          "rank": 14,
+          "answer": "Silicium",
+          "detail": "Si",
+          "aliases": [
+            "Si"
+          ]
+        },
+        {
+          "rank": 15,
+          "answer": "Fosfor",
+          "detail": "P",
+          "aliases": [
+            "P"
+          ]
+        },
+        {
+          "rank": 16,
+          "answer": "Zwavel",
+          "detail": "S",
+          "aliases": [
+            "S"
+          ]
+        },
+        {
+          "rank": 17,
+          "answer": "Chloor",
+          "detail": "Cl",
+          "aliases": [
+            "Cl"
+          ]
+        },
+        {
+          "rank": 18,
+          "answer": "Argon",
+          "detail": "Ar",
+          "aliases": [
+            "Ar"
+          ]
+        },
+        {
+          "rank": 19,
+          "answer": "Kalium",
+          "detail": "K",
+          "aliases": [
+            "K"
+          ]
+        },
+        {
+          "rank": 20,
+          "answer": "Calcium",
+          "detail": "Ca",
+          "aliases": [
+            "Ca"
+          ]
+        },
+        {
+          "rank": 21,
+          "answer": "Scandium",
+          "detail": "Sc",
+          "aliases": [
+            "Sc"
+          ]
+        },
+        {
+          "rank": 22,
+          "answer": "Titanium",
+          "detail": "Ti",
+          "aliases": [
+            "Ti"
+          ]
+        },
+        {
+          "rank": 23,
+          "answer": "Vanadium",
+          "detail": "V",
+          "aliases": [
+            "V"
+          ]
+        },
+        {
+          "rank": 24,
+          "answer": "Chroom",
+          "detail": "Cr",
+          "aliases": [
+            "Cr"
+          ]
+        },
+        {
+          "rank": 25,
+          "answer": "Mangaan",
+          "detail": "Mn",
+          "aliases": [
+            "Mn"
+          ]
+        },
+        {
+          "rank": 26,
+          "answer": "IJzer",
+          "detail": "Fe",
+          "aliases": [
+            "Fe"
+          ]
+        },
+        {
+          "rank": 27,
+          "answer": "Kobalt",
+          "detail": "Co",
+          "aliases": [
+            "Co"
+          ]
+        },
+        {
+          "rank": 28,
+          "answer": "Nikkel",
+          "detail": "Ni",
+          "aliases": [
+            "Ni"
+          ]
+        },
+        {
+          "rank": 29,
+          "answer": "Koper",
+          "detail": "Cu",
+          "aliases": [
+            "Cu"
+          ]
+        },
+        {
+          "rank": 30,
+          "answer": "Zink",
+          "detail": "Zn",
+          "aliases": [
+            "Zn"
+          ]
+        },
+        {
+          "rank": 31,
+          "answer": "Gallium",
+          "detail": "Ga",
+          "aliases": [
+            "Ga"
+          ]
+        },
+        {
+          "rank": 32,
+          "answer": "Germanium",
+          "detail": "Ge",
+          "aliases": [
+            "Ge"
+          ]
+        },
+        {
+          "rank": 33,
+          "answer": "Arseen",
+          "detail": "As",
+          "aliases": [
+            "As",
+            "Arsenicum"
+          ]
+        },
+        {
+          "rank": 34,
+          "answer": "Seleen",
+          "detail": "Se",
+          "aliases": [
+            "Se",
+            "Selenium"
+          ]
+        },
+        {
+          "rank": 35,
+          "answer": "Broom",
+          "detail": "Br",
+          "aliases": [
+            "Br"
+          ]
+        },
+        {
+          "rank": 36,
+          "answer": "Krypton",
+          "detail": "Kr",
+          "aliases": [
+            "Kr"
+          ]
+        },
+        {
+          "rank": 37,
+          "answer": "Rubidium",
+          "detail": "Rb",
+          "aliases": [
+            "Rb"
+          ]
+        },
+        {
+          "rank": 38,
+          "answer": "Strontium",
+          "detail": "Sr",
+          "aliases": [
+            "Sr"
+          ]
+        },
+        {
+          "rank": 39,
+          "answer": "Yttrium",
+          "detail": "Y",
+          "aliases": [
+            "Y"
+          ]
+        },
+        {
+          "rank": 40,
+          "answer": "Zirkonium",
+          "detail": "Zr",
+          "aliases": [
+            "Zr"
+          ]
+        },
+        {
+          "rank": 41,
+          "answer": "Niobium",
+          "detail": "Nb",
+          "aliases": [
+            "Nb"
+          ]
+        },
+        {
+          "rank": 42,
+          "answer": "Molybdeen",
+          "detail": "Mo",
+          "aliases": [
+            "Mo"
+          ]
+        },
+        {
+          "rank": 43,
+          "answer": "Technetium",
+          "detail": "Tc",
+          "aliases": [
+            "Tc"
+          ]
+        },
+        {
+          "rank": 44,
+          "answer": "Ruthenium",
+          "detail": "Ru",
+          "aliases": [
+            "Ru"
+          ]
+        },
+        {
+          "rank": 45,
+          "answer": "Rodium",
+          "detail": "Rh",
+          "aliases": [
+            "Rh"
+          ]
+        },
+        {
+          "rank": 46,
+          "answer": "Palladium",
+          "detail": "Pd",
+          "aliases": [
+            "Pd"
+          ]
+        },
+        {
+          "rank": 47,
+          "answer": "Zilver",
+          "detail": "Ag",
+          "aliases": [
+            "Ag"
+          ]
+        },
+        {
+          "rank": 48,
+          "answer": "Cadmium",
+          "detail": "Cd",
+          "aliases": [
+            "Cd"
+          ]
+        },
+        {
+          "rank": 49,
+          "answer": "Indium",
+          "detail": "In",
+          "aliases": [
+            "In"
+          ]
+        },
+        {
+          "rank": 50,
+          "answer": "Tin",
+          "detail": "Sn",
+          "aliases": [
+            "Sn"
+          ]
+        }
+      ]
     }
   ]
 }
