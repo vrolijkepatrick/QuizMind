@@ -10539,6 +10539,1240 @@
       "alternatives": [],
       "source": "Algemene kennis – nog individueel te controleren",
       "verified": false
+    },
+    {
+      "id": "qm-rank-4",
+      "category": "Aardrijkskunde",
+      "subcategory": "Wereldbevolking",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk landen uit de top 50 van de wereld naar inwonertal op 1 januari 2025. De volgorde maakt niet uit.",
+      "answer": "50 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "PopulationCharts – bevolkingsranglijst 2025",
+      "sourceUrl": "https://populationcharts.org/en/population-by-country/",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Ranglijst",
+        "Aardrijkskunde"
+      ],
+      "explanation": "Schattingen per 1 januari 2025 volgens de definitie van de feitelijke bevolking. Ranglijst is brongebonden.",
+      "acceptedExamples": [
+        "India",
+        "China",
+        "Verenigde Staten",
+        "Indonesië",
+        "Pakistan",
+        "Nigeria",
+        "Brazilië",
+        "Bangladesh",
+        "Rusland",
+        "Ethiopië",
+        "Mexico",
+        "Japan",
+        "Egypte",
+        "Filipijnen",
+        "Democratische Republiek Congo",
+        "Vietnam",
+        "Iran",
+        "Turkije",
+        "Duitsland",
+        "Thailand",
+        "Tanzania",
+        "Verenigd Koninkrijk",
+        "Frankrijk",
+        "Zuid-Afrika",
+        "Italië",
+        "Kenia",
+        "Myanmar",
+        "Colombia",
+        "Zuid-Korea",
+        "Soedan",
+        "Oeganda",
+        "Spanje",
+        "Algerije",
+        "Irak",
+        "Argentinië",
+        "Afghanistan",
+        "Jemen",
+        "Canada",
+        "Angola",
+        "Polen",
+        "Oekraïne",
+        "Marokko",
+        "Oezbekistan",
+        "Maleisië",
+        "Mozambique",
+        "Ghana",
+        "Peru",
+        "Saoedi-Arabië",
+        "Madagaskar",
+        "Ivoorkust"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "India",
+          "detail": "1.457.435.338 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 2,
+          "answer": "China",
+          "detail": "1.417.733.636 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 3,
+          "answer": "Verenigde Staten",
+          "detail": "346.373.570 inwoners",
+          "aliases": [
+            "VS",
+            "USA",
+            "Verenigde Staten van Amerika",
+            "Amerika"
+          ]
+        },
+        {
+          "rank": 4,
+          "answer": "Indonesië",
+          "detail": "284.622.217 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 5,
+          "answer": "Pakistan",
+          "detail": "253.202.738 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 6,
+          "answer": "Nigeria",
+          "detail": "235.087.814 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 7,
+          "answer": "Brazilië",
+          "detail": "212.422.689 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 8,
+          "answer": "Bangladesh",
+          "detail": "174.617.260 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 9,
+          "answer": "Rusland",
+          "detail": "144.435.265 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 10,
+          "answer": "Ethiopië",
+          "detail": "133.764.511 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 11,
+          "answer": "Mexico",
+          "detail": "131.413.615 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 12,
+          "answer": "Japan",
+          "detail": "123.434.903 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 13,
+          "answer": "Egypte",
+          "detail": "117.498.106 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 14,
+          "answer": "Filipijnen",
+          "detail": "116.316.292 inwoners",
+          "aliases": [
+            "Filippijnen"
+          ]
+        },
+        {
+          "rank": 15,
+          "answer": "Democratische Republiek Congo",
+          "detail": "111.036.378 inwoners",
+          "aliases": [
+            "DR Congo",
+            "Congo Kinshasa",
+            "DRC"
+          ]
+        },
+        {
+          "rank": 16,
+          "answer": "Vietnam",
+          "detail": "101.300.081 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 17,
+          "answer": "Iran",
+          "detail": "92.020.698 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 18,
+          "answer": "Turkije",
+          "detail": "87.575.935 inwoners",
+          "aliases": [
+            "Türkiye"
+          ]
+        },
+        {
+          "rank": 19,
+          "answer": "Duitsland",
+          "detail": "84.408.921 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 20,
+          "answer": "Thailand",
+          "detail": "71.646.814 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 21,
+          "answer": "Tanzania",
+          "detail": "69.542.105 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 22,
+          "answer": "Verenigd Koninkrijk",
+          "detail": "69.353.340 inwoners",
+          "aliases": [
+            "VK",
+            "UK",
+            "Groot Brittannië"
+          ]
+        },
+        {
+          "rank": 23,
+          "answer": "Frankrijk",
+          "detail": "66.600.902 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 24,
+          "answer": "Zuid-Afrika",
+          "detail": "64.386.489 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 25,
+          "answer": "Italië",
+          "detail": "59.250.593 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 26,
+          "answer": "Kenia",
+          "detail": "56.981.395 inwoners",
+          "aliases": [
+            "Kenya"
+          ]
+        },
+        {
+          "rank": 27,
+          "answer": "Myanmar",
+          "detail": "54.679.701 inwoners",
+          "aliases": [
+            "Birma"
+          ]
+        },
+        {
+          "rank": 28,
+          "answer": "Colombia",
+          "detail": "53.163.026 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 29,
+          "answer": "Zuid-Korea",
+          "detail": "51.697.094 inwoners",
+          "aliases": [
+            "Republiek Korea"
+          ]
+        },
+        {
+          "rank": 30,
+          "answer": "Soedan",
+          "detail": "50.849.352 inwoners",
+          "aliases": [
+            "Sudan"
+          ]
+        },
+        {
+          "rank": 31,
+          "answer": "Oeganda",
+          "detail": "50.698.092 inwoners",
+          "aliases": [
+            "Uganda"
+          ]
+        },
+        {
+          "rank": 32,
+          "answer": "Spanje",
+          "detail": "47.905.238 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 33,
+          "answer": "Algerije",
+          "detail": "47.131.520 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 34,
+          "answer": "Irak",
+          "detail": "46.526.127 inwoners",
+          "aliases": [
+            "Iraq"
+          ]
+        },
+        {
+          "rank": 35,
+          "answer": "Argentinië",
+          "detail": "45.774.540 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 36,
+          "answer": "Afghanistan",
+          "detail": "43.250.330 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 37,
+          "answer": "Jemen",
+          "detail": "41.179.068 inwoners",
+          "aliases": [
+            "Yemen"
+          ]
+        },
+        {
+          "rank": 38,
+          "answer": "Canada",
+          "detail": "39.946.376 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 39,
+          "answer": "Angola",
+          "detail": "38.458.843 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 40,
+          "answer": "Polen",
+          "detail": "38.366.664 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 41,
+          "answer": "Oekraïne",
+          "detail": "38.279.183 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 42,
+          "answer": "Marokko",
+          "detail": "38.261.062 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 43,
+          "answer": "Oezbekistan",
+          "detail": "36.713.264 inwoners",
+          "aliases": [
+            "Uzbekistan"
+          ]
+        },
+        {
+          "rank": 44,
+          "answer": "Maleisië",
+          "detail": "35.771.105 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 45,
+          "answer": "Mozambique",
+          "detail": "35.133.838 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 46,
+          "answer": "Ghana",
+          "detail": "34.746.370 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 47,
+          "answer": "Peru",
+          "detail": "34.400.805 inwoners",
+          "aliases": []
+        },
+        {
+          "rank": 48,
+          "answer": "Saoedi-Arabië",
+          "detail": "34.264.272 inwoners",
+          "aliases": [
+            "Saudi Arabië",
+            "Saudi Arabia"
+          ]
+        },
+        {
+          "rank": 49,
+          "answer": "Madagaskar",
+          "detail": "32.351.522 inwoners",
+          "aliases": [
+            "Madagascar"
+          ]
+        },
+        {
+          "rank": 50,
+          "answer": "Ivoorkust",
+          "detail": "32.320.672 inwoners",
+          "aliases": [
+            "Côte d’Ivoire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qm-rank-5",
+      "category": "Aardrijkskunde",
+      "subcategory": "EU-lidstaten",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk van de 27 lidstaten van de Europese Unie (peildatum 18 december 2026).",
+      "answer": "27 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "Europese Unie – officiële lijst",
+      "sourceUrl": "https://european-union.europa.eu/principles-countries-history/eu-countries_en",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Gesloten lijst",
+        "Aardrijkskunde"
+      ],
+      "explanation": "Alleen EU-lidstaten; landen van de EER of Schengen die geen lid zijn, tellen niet mee. De lijst staat alfabetisch, niet op rang.",
+      "acceptedExamples": [
+        "België",
+        "Bulgarije",
+        "Cyprus",
+        "Denemarken",
+        "Duitsland",
+        "Estland",
+        "Finland",
+        "Frankrijk",
+        "Griekenland",
+        "Hongarije",
+        "Ierland",
+        "Italië",
+        "Kroatië",
+        "Letland",
+        "Litouwen",
+        "Luxemburg",
+        "Malta",
+        "Nederland",
+        "Oostenrijk",
+        "Polen",
+        "Portugal",
+        "Roemenië",
+        "Slovenië",
+        "Slowakije",
+        "Spanje",
+        "Tsjechië",
+        "Zweden"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "België",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 2,
+          "answer": "Bulgarije",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 3,
+          "answer": "Cyprus",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 4,
+          "answer": "Denemarken",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 5,
+          "answer": "Duitsland",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 6,
+          "answer": "Estland",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 7,
+          "answer": "Finland",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 8,
+          "answer": "Frankrijk",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 9,
+          "answer": "Griekenland",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 10,
+          "answer": "Hongarije",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 11,
+          "answer": "Ierland",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 12,
+          "answer": "Italië",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 13,
+          "answer": "Kroatië",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 14,
+          "answer": "Letland",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 15,
+          "answer": "Litouwen",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 16,
+          "answer": "Luxemburg",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 17,
+          "answer": "Malta",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 18,
+          "answer": "Nederland",
+          "detail": "",
+          "aliases": [
+            "Netherlands",
+            "Holland"
+          ]
+        },
+        {
+          "rank": 19,
+          "answer": "Oostenrijk",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 20,
+          "answer": "Polen",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 21,
+          "answer": "Portugal",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 22,
+          "answer": "Roemenië",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 23,
+          "answer": "Slovenië",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 24,
+          "answer": "Slowakije",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 25,
+          "answer": "Spanje",
+          "detail": "",
+          "aliases": []
+        },
+        {
+          "rank": 26,
+          "answer": "Tsjechië",
+          "detail": "",
+          "aliases": [
+            "Tsjechische Republiek",
+            "Czechia"
+          ]
+        },
+        {
+          "rank": 27,
+          "answer": "Zweden",
+          "detail": "",
+          "aliases": []
+        }
+      ],
+      "unrankedList": true
+    },
+    {
+      "id": "qm-rank-6",
+      "category": "Sport",
+      "subcategory": "Formule 1-kampioenen",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk van de 35 Formule 1-coureurs met minstens één wereldtitel bij de rijders van 1950 tot en met 2025.",
+      "answer": "35 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "Formula 1 – Hall of Fame",
+      "sourceUrl": "https://www.formula1.com/en/drivers/hall-of-fame",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Gesloten lijst",
+        "Sport"
+      ],
+      "explanation": "Alleen rijderskampioenen tot en met seizoen 2025. Een achternaam is voldoende tenzij meerdere kampioenen dezelfde achternaam hebben. De lijst volgt het jaar van de eerste titel.",
+      "acceptedExamples": [
+        "Nino Farina",
+        "Juan Manuel Fangio",
+        "Alberto Ascari",
+        "Mike Hawthorn",
+        "Jack Brabham",
+        "Phil Hill",
+        "Graham Hill",
+        "Jim Clark",
+        "John Surtees",
+        "Denny Hulme",
+        "Jackie Stewart",
+        "Jochen Rindt",
+        "Emerson Fittipaldi",
+        "Niki Lauda",
+        "James Hunt",
+        "Mario Andretti",
+        "Jody Scheckter",
+        "Alan Jones",
+        "Nelson Piquet",
+        "Keke Rosberg",
+        "Alain Prost",
+        "Ayrton Senna",
+        "Nigel Mansell",
+        "Michael Schumacher",
+        "Damon Hill",
+        "Jacques Villeneuve",
+        "Mika Häkkinen",
+        "Fernando Alonso",
+        "Kimi Räikkönen",
+        "Lewis Hamilton",
+        "Jenson Button",
+        "Sebastian Vettel",
+        "Nico Rosberg",
+        "Max Verstappen",
+        "Lando Norris"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Nino Farina",
+          "detail": "",
+          "aliases": [
+            "Farina",
+            "Giuseppe Farina",
+            "Giuseppe Antonio Farina"
+          ]
+        },
+        {
+          "rank": 2,
+          "answer": "Juan Manuel Fangio",
+          "detail": "",
+          "aliases": [
+            "Fangio"
+          ]
+        },
+        {
+          "rank": 3,
+          "answer": "Alberto Ascari",
+          "detail": "",
+          "aliases": [
+            "Ascari"
+          ]
+        },
+        {
+          "rank": 4,
+          "answer": "Mike Hawthorn",
+          "detail": "",
+          "aliases": [
+            "Hawthorn"
+          ]
+        },
+        {
+          "rank": 5,
+          "answer": "Jack Brabham",
+          "detail": "",
+          "aliases": [
+            "Brabham"
+          ]
+        },
+        {
+          "rank": 6,
+          "answer": "Phil Hill",
+          "detail": "",
+          "aliases": [
+            "Hill"
+          ]
+        },
+        {
+          "rank": 7,
+          "answer": "Graham Hill",
+          "detail": "",
+          "aliases": [
+            "Hill"
+          ]
+        },
+        {
+          "rank": 8,
+          "answer": "Jim Clark",
+          "detail": "",
+          "aliases": [
+            "Clark"
+          ]
+        },
+        {
+          "rank": 9,
+          "answer": "John Surtees",
+          "detail": "",
+          "aliases": [
+            "Surtees"
+          ]
+        },
+        {
+          "rank": 10,
+          "answer": "Denny Hulme",
+          "detail": "",
+          "aliases": [
+            "Hulme"
+          ]
+        },
+        {
+          "rank": 11,
+          "answer": "Jackie Stewart",
+          "detail": "",
+          "aliases": [
+            "Stewart"
+          ]
+        },
+        {
+          "rank": 12,
+          "answer": "Jochen Rindt",
+          "detail": "",
+          "aliases": [
+            "Rindt"
+          ]
+        },
+        {
+          "rank": 13,
+          "answer": "Emerson Fittipaldi",
+          "detail": "",
+          "aliases": [
+            "Fittipaldi"
+          ]
+        },
+        {
+          "rank": 14,
+          "answer": "Niki Lauda",
+          "detail": "",
+          "aliases": [
+            "Lauda"
+          ]
+        },
+        {
+          "rank": 15,
+          "answer": "James Hunt",
+          "detail": "",
+          "aliases": [
+            "Hunt"
+          ]
+        },
+        {
+          "rank": 16,
+          "answer": "Mario Andretti",
+          "detail": "",
+          "aliases": [
+            "Andretti"
+          ]
+        },
+        {
+          "rank": 17,
+          "answer": "Jody Scheckter",
+          "detail": "",
+          "aliases": [
+            "Scheckter"
+          ]
+        },
+        {
+          "rank": 18,
+          "answer": "Alan Jones",
+          "detail": "",
+          "aliases": [
+            "Jones"
+          ]
+        },
+        {
+          "rank": 19,
+          "answer": "Nelson Piquet",
+          "detail": "",
+          "aliases": [
+            "Piquet"
+          ]
+        },
+        {
+          "rank": 20,
+          "answer": "Keke Rosberg",
+          "detail": "",
+          "aliases": [
+            "Rosberg"
+          ]
+        },
+        {
+          "rank": 21,
+          "answer": "Alain Prost",
+          "detail": "",
+          "aliases": [
+            "Prost"
+          ]
+        },
+        {
+          "rank": 22,
+          "answer": "Ayrton Senna",
+          "detail": "",
+          "aliases": [
+            "Senna"
+          ]
+        },
+        {
+          "rank": 23,
+          "answer": "Nigel Mansell",
+          "detail": "",
+          "aliases": [
+            "Mansell"
+          ]
+        },
+        {
+          "rank": 24,
+          "answer": "Michael Schumacher",
+          "detail": "",
+          "aliases": [
+            "Schumacher"
+          ]
+        },
+        {
+          "rank": 25,
+          "answer": "Damon Hill",
+          "detail": "",
+          "aliases": [
+            "Hill"
+          ]
+        },
+        {
+          "rank": 26,
+          "answer": "Jacques Villeneuve",
+          "detail": "",
+          "aliases": [
+            "Villeneuve"
+          ]
+        },
+        {
+          "rank": 27,
+          "answer": "Mika Häkkinen",
+          "detail": "",
+          "aliases": [
+            "Häkkinen"
+          ]
+        },
+        {
+          "rank": 28,
+          "answer": "Fernando Alonso",
+          "detail": "",
+          "aliases": [
+            "Alonso"
+          ]
+        },
+        {
+          "rank": 29,
+          "answer": "Kimi Räikkönen",
+          "detail": "",
+          "aliases": [
+            "Räikkönen"
+          ]
+        },
+        {
+          "rank": 30,
+          "answer": "Lewis Hamilton",
+          "detail": "",
+          "aliases": [
+            "Hamilton"
+          ]
+        },
+        {
+          "rank": 31,
+          "answer": "Jenson Button",
+          "detail": "",
+          "aliases": [
+            "Button"
+          ]
+        },
+        {
+          "rank": 32,
+          "answer": "Sebastian Vettel",
+          "detail": "",
+          "aliases": [
+            "Vettel"
+          ]
+        },
+        {
+          "rank": 33,
+          "answer": "Nico Rosberg",
+          "detail": "",
+          "aliases": [
+            "Rosberg"
+          ]
+        },
+        {
+          "rank": 34,
+          "answer": "Max Verstappen",
+          "detail": "",
+          "aliases": [
+            "Verstappen"
+          ]
+        },
+        {
+          "rank": 35,
+          "answer": "Lando Norris",
+          "detail": "",
+          "aliases": [
+            "Norris"
+          ]
+        }
+      ],
+      "unrankedList": true
+    },
+    {
+      "id": "qm-rank-7",
+      "category": "Nederland",
+      "subcategory": "UNESCO Werelderfgoed",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk van de 13 UNESCO-werelderfgoedinschrijvingen van het Koninkrijk der Nederlanden (2026, inclusief Curaçao).",
+      "answer": "13 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "UNESCO – Netherlands (Kingdom of the)",
+      "sourceUrl": "https://whc.unesco.org/en/statesparties/nl/",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Gesloten lijst",
+        "Nederland"
+      ],
+      "explanation": "De Stelling van Amsterdam en de Nieuwe Hollandse Waterlinie vormen samen één inschrijving. Gedeeld erfgoed telt mee; één punt per inschrijving.",
+      "acceptedExamples": [
+        "Koloniën van Weldadigheid",
+        "Droogmakerij de Beemster",
+        "Hollandse Waterlinies",
+        "Eise Eisinga Planetarium in Franeker",
+        "Neder-Germaanse Limes",
+        "Historisch gebied van Willemstad, Curaçao",
+        "Ir. D.F. Woudagemaal",
+        "Molens van Kinderdijk-Elshout",
+        "Rietveld Schröderhuis",
+        "Schokland en omgeving",
+        "Grachtengordel Amsterdam",
+        "Van Nellefabriek",
+        "Waddenzee"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Koloniën van Weldadigheid",
+          "detail": "2021",
+          "aliases": [
+            "Kolonien van Weldadigheid",
+            "Frederiksoord",
+            "Veenhuizen",
+            "Wilhelminaoord"
+          ]
+        },
+        {
+          "rank": 2,
+          "answer": "Droogmakerij de Beemster",
+          "detail": "1999",
+          "aliases": [
+            "Beemster",
+            "Beemsterpolder"
+          ]
+        },
+        {
+          "rank": 3,
+          "answer": "Hollandse Waterlinies",
+          "detail": "1996/2021",
+          "aliases": [
+            "Stelling van Amsterdam",
+            "Nieuwe Hollandse Waterlinie",
+            "Waterlinies"
+          ]
+        },
+        {
+          "rank": 4,
+          "answer": "Eise Eisinga Planetarium in Franeker",
+          "detail": "2023",
+          "aliases": [
+            "Eise Eisinga Planetarium",
+            "Planetarium Franeker",
+            "Planetarium"
+          ]
+        },
+        {
+          "rank": 5,
+          "answer": "Neder-Germaanse Limes",
+          "detail": "2021",
+          "aliases": [
+            "Romeinse Limes",
+            "Limes",
+            "Nedergermaanse Limes"
+          ]
+        },
+        {
+          "rank": 6,
+          "answer": "Historisch gebied van Willemstad, Curaçao",
+          "detail": "1997",
+          "aliases": [
+            "Willemstad",
+            "Historisch Willemstad"
+          ]
+        },
+        {
+          "rank": 7,
+          "answer": "Ir. D.F. Woudagemaal",
+          "detail": "1998",
+          "aliases": [
+            "Woudagemaal",
+            "Stoomgemaal Lemmer"
+          ]
+        },
+        {
+          "rank": 8,
+          "answer": "Molens van Kinderdijk-Elshout",
+          "detail": "1997",
+          "aliases": [
+            "Kinderdijk",
+            "Molens van Kinderdijk"
+          ]
+        },
+        {
+          "rank": 9,
+          "answer": "Rietveld Schröderhuis",
+          "detail": "2000",
+          "aliases": [
+            "Rietveldhuis",
+            "Schroderhuis"
+          ]
+        },
+        {
+          "rank": 10,
+          "answer": "Schokland en omgeving",
+          "detail": "1995",
+          "aliases": [
+            "Schokland"
+          ]
+        },
+        {
+          "rank": 11,
+          "answer": "Grachtengordel Amsterdam",
+          "detail": "2010",
+          "aliases": [
+            "Amsterdamse grachtengordel",
+            "Grachten van Amsterdam"
+          ]
+        },
+        {
+          "rank": 12,
+          "answer": "Van Nellefabriek",
+          "detail": "2014",
+          "aliases": [
+            "Van Nelle fabriek"
+          ]
+        },
+        {
+          "rank": 13,
+          "answer": "Waddenzee",
+          "detail": "2009/2014",
+          "aliases": [
+            "Wadden",
+            "Wadden Sea"
+          ]
+        }
+      ],
+      "unrankedList": true
+    },
+    {
+      "id": "qm-rank-8",
+      "category": "Sport",
+      "subcategory": "EK voetbal winnaars",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem de tien nationale teams die tot en met 2024 ooit het EK voetbal voor mannen wonnen.",
+      "answer": "10 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "UEFA – geschiedenis EK-finales",
+      "sourceUrl": "https://www.uefa.com/uefaeuro/history/news/0259-0e5e039dd8b6-ac24fc62a240-1000--all-the-euro-finals-scores-scorers-lineups-and-venues/",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Gesloten lijst",
+        "Sport"
+      ],
+      "explanation": "Duitsland en West-Duitsland tellen als één land, zoals UEFA in het overzicht. Historische nationale teams Sovjet-Unie en Tsjecho-Slowakije tellen als afzonderlijke antwoorden.",
+      "acceptedExamples": [
+        "Spanje",
+        "Duitsland",
+        "Italië",
+        "Frankrijk",
+        "Sovjet-Unie",
+        "Tsjecho-Slowakije",
+        "Nederland",
+        "Denemarken",
+        "Griekenland",
+        "Portugal"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Spanje",
+          "detail": "1964, 2008, 2012, 2024",
+          "aliases": []
+        },
+        {
+          "rank": 2,
+          "answer": "Duitsland",
+          "detail": "1972, 1980, 1996",
+          "aliases": [
+            "West-Duitsland"
+          ]
+        },
+        {
+          "rank": 3,
+          "answer": "Italië",
+          "detail": "1968, 2020",
+          "aliases": []
+        },
+        {
+          "rank": 4,
+          "answer": "Frankrijk",
+          "detail": "1984, 2000",
+          "aliases": []
+        },
+        {
+          "rank": 5,
+          "answer": "Sovjet-Unie",
+          "detail": "1960",
+          "aliases": [
+            "USSR",
+            "Sovjetunie"
+          ]
+        },
+        {
+          "rank": 6,
+          "answer": "Tsjecho-Slowakije",
+          "detail": "1976",
+          "aliases": [
+            "Tsjechoslowakije",
+            "Czechoslovakia"
+          ]
+        },
+        {
+          "rank": 7,
+          "answer": "Nederland",
+          "detail": "1988",
+          "aliases": [
+            "Holland"
+          ]
+        },
+        {
+          "rank": 8,
+          "answer": "Denemarken",
+          "detail": "1992",
+          "aliases": []
+        },
+        {
+          "rank": 9,
+          "answer": "Griekenland",
+          "detail": "2004",
+          "aliases": []
+        },
+        {
+          "rank": 10,
+          "answer": "Portugal",
+          "detail": "2016",
+          "aliases": []
+        }
+      ],
+      "unrankedList": true
     }
   ]
 }

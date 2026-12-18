@@ -718,6 +718,496 @@
         "proefronde"
       ],
       "explanation": "Dit is een proeffragment; controleer vóór de quiz of de eerste seconde goed hoorbaar is."
+    },
+    {
+      "id": "audio-dec18-01",
+      "category": "Televisie & media",
+      "subcategory": "Stem herkennen",
+      "type": "Stem herkennen",
+      "difficulty": "Gemiddeld",
+      "question": "Van welke bekende persoon hoor je de stem?",
+      "answer": "David Attenborough",
+      "alternatives": [
+        "Sir David Attenborough"
+      ],
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Sir_David_Attenborough_BBC_Radio4_Desert_Island_Discs_29_Jan_2012_b01b8yy0.flac",
+      "audioStart": 8,
+      "audioLength": 15,
+      "source": "BBC Radio 4, Desert Island Discs · Wikimedia Commons · CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_David_Attenborough_BBC_Radio4_Desert_Island_Discs_29_Jan_2012_b01b8yy0.flac",
+      "verified": false,
+      "tags": [
+        "audio",
+        "archiefopname",
+        "proeffragment"
+      ],
+      "explanation": "Fragment uit originele opname. Startpunt en afspeelbaarheid nog vooraf beluisteren. BBC Radio 4, Desert Island Discs · CC BY 3.0."
+    },
+    {
+      "id": "audio-dec18-02",
+      "category": "Film & series",
+      "subcategory": "Stem herkennen",
+      "type": "Stem herkennen",
+      "difficulty": "Moeilijk",
+      "question": "Van welke bekende persoon hoor je de stem?",
+      "answer": "Michael Caine",
+      "alternatives": [
+        "Sir Michael Caine"
+      ],
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Michael_Caine_BBC_Radio4_Front_Row_29_Sept_2010_b00tyv8c.flac",
+      "audioStart": 9,
+      "audioLength": 15,
+      "source": "BBC Radio 4, Front Row · Wikimedia Commons · CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michael_Caine_BBC_Radio4_Front_Row_29_Sept_2010_b00tyv8c.flac",
+      "verified": false,
+      "tags": [
+        "audio",
+        "archiefopname",
+        "proeffragment"
+      ],
+      "explanation": "Fragment uit originele opname. Startpunt en afspeelbaarheid nog vooraf beluisteren. BBC Radio 4, Front Row · CC BY 3.0."
+    },
+    {
+      "id": "audio-dec18-03",
+      "category": "Muziek",
+      "subcategory": "Stem herkennen",
+      "type": "Stem herkennen",
+      "difficulty": "Moeilijk",
+      "question": "Van welke bekende persoon hoor je de stem?",
+      "answer": "Paul McCartney",
+      "alternatives": [
+        "Sir Paul McCartney"
+      ],
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Paul_McCartney_BBC_Radio4_Front_Row_26_Dec_2012_b01pg54v.flac",
+      "audioStart": 8,
+      "audioLength": 15,
+      "source": "BBC Radio 4, Front Row · Wikimedia Commons · CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paul_McCartney_BBC_Radio4_Front_Row_26_Dec_2012_b01pg54v.flac",
+      "verified": false,
+      "tags": [
+        "audio",
+        "archiefopname",
+        "proeffragment"
+      ],
+      "explanation": "Fragment uit originele opname. Startpunt en afspeelbaarheid nog vooraf beluisteren. BBC Radio 4, Front Row · CC BY 3.0."
+    },
+    {
+      "id": "audio-dec18-04",
+      "category": "Koningshuizen",
+      "subcategory": "Stem herkennen",
+      "type": "Stem herkennen",
+      "difficulty": "Gemiddeld",
+      "question": "Van welke bekende persoon hoor je de stem?",
+      "answer": "Elizabeth II",
+      "alternatives": [
+        "Queen Elizabeth",
+        "Koningin Elizabeth II"
+      ],
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Elizabeth_II_Coronation_speech.ogg",
+      "audioStart": 15,
+      "audioLength": 15,
+      "source": "Kroningstoespraak van Elizabeth II · Wikimedia Commons · Publiek domein (VK)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elizabeth_II_Coronation_speech.ogg",
+      "verified": false,
+      "tags": [
+        "audio",
+        "archiefopname",
+        "proeffragment"
+      ],
+      "explanation": "Fragment uit originele opname. Startpunt en afspeelbaarheid nog vooraf beluisteren. Kroningstoespraak van Elizabeth II · Publiek domein (VK)."
+    },
+    {
+      "id": "audio-dec18-05",
+      "category": "Geschiedenis",
+      "subcategory": "Stem herkennen",
+      "type": "Stem herkennen",
+      "difficulty": "Gemiddeld",
+      "question": "Van welke bekende persoon hoor je de stem?",
+      "answer": "John F. Kennedy",
+      "alternatives": [
+        "JFK",
+        "John Fitzgerald Kennedy"
+      ],
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/JFK_inaugural_address.ogg",
+      "audioStart": 35,
+      "audioLength": 15,
+      "source": "John F. Kennedy Presidential Library & Museum · Wikimedia Commons · Publiek domein (VS)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JFK_inaugural_address.ogg",
+      "verified": false,
+      "tags": [
+        "audio",
+        "archiefopname",
+        "proeffragment"
+      ],
+      "explanation": "Fragment uit originele opname. Startpunt en afspeelbaarheid nog vooraf beluisteren. John F. Kennedy Presidential Library & Museum · Publiek domein (VS)."
+    },
+    {
+      "id": "audio-dec18-06",
+      "category": "Geschiedenis",
+      "subcategory": "Stem herkennen",
+      "type": "Stem herkennen",
+      "difficulty": "Gemiddeld",
+      "question": "Van welke bekende persoon hoor je de stem?",
+      "answer": "Barack Obama",
+      "alternatives": [
+        "Obama"
+      ],
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Obama_MLK_Speech.ogg",
+      "audioStart": 20,
+      "audioLength": 15,
+      "source": "The White House · Wikimedia Commons · Publiek domein (VS)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Obama_MLK_Speech.ogg",
+      "verified": false,
+      "tags": [
+        "audio",
+        "archiefopname",
+        "proeffragment"
+      ],
+      "explanation": "Fragment uit originele opname. Startpunt en afspeelbaarheid nog vooraf beluisteren. The White House · Publiek domein (VS)."
+    },
+    {
+      "id": "audio-dec18-07",
+      "category": "Koningshuizen",
+      "subcategory": "Stem herkennen",
+      "type": "Stem herkennen",
+      "difficulty": "Moeilijk",
+      "question": "Van welke bekende persoon hoor je de stem?",
+      "answer": "Prins Bernhard",
+      "alternatives": [
+        "Bernhard van Lippe-Biesterfeld"
+      ],
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Toespraak_door_prins_Bernhard_Duitse_capitulatie.ogg",
+      "audioStart": 20,
+      "audioLength": 15,
+      "source": "Historische toespraak, via Wikimedia Commons · Wikimedia Commons · Publiek domein (NL)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toespraak_door_prins_Bernhard_Duitse_capitulatie.ogg",
+      "verified": false,
+      "tags": [
+        "audio",
+        "archiefopname",
+        "proeffragment"
+      ],
+      "explanation": "Fragment uit originele opname. Startpunt en afspeelbaarheid nog vooraf beluisteren. Historische toespraak, via Wikimedia Commons · Publiek domein (NL)."
+    },
+    {
+      "id": "audio-dec18-08",
+      "category": "Algemene kennis",
+      "subcategory": "Herken het geluid",
+      "type": "Herken het geluid",
+      "difficulty": "Moeilijk",
+      "question": "Welk apparaat, voorwerp of activiteit hoor je?",
+      "answer": "Kassa met kassalade",
+      "alternatives": [
+        "Kassa",
+        "Kasregister",
+        "Kassa in een winkel"
+      ],
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/WWS_Cashregister.ogg",
+      "audioStart": 4,
+      "audioLength": 15,
+      "source": "Work With Sounds / Werstas · Wikimedia Commons · CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WWS_Cashregister.ogg",
+      "verified": false,
+      "tags": [
+        "audio",
+        "archiefopname",
+        "proeffragment"
+      ],
+      "explanation": "Fragment uit originele opname. Startpunt en afspeelbaarheid nog vooraf beluisteren. Work With Sounds / Werstas · CC BY 4.0."
+    },
+    {
+      "id": "audio-dec18-09",
+      "category": "Eten & drinken",
+      "subcategory": "Herken het geluid",
+      "type": "Herken het geluid",
+      "difficulty": "Gemiddeld",
+      "question": "Welk apparaat, voorwerp of activiteit hoor je?",
+      "answer": "Koffiemolen",
+      "alternatives": [
+        "Koffiebonen malen",
+        "Koffiemaler"
+      ],
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Coffee_grinder.ogg",
+      "audioStart": 2,
+      "audioLength": 13,
+      "source": "smijen / PDSounds · Wikimedia Commons · Publiek domein",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffee_grinder.ogg",
+      "verified": false,
+      "tags": [
+        "audio",
+        "archiefopname",
+        "proeffragment"
+      ],
+      "explanation": "Fragment uit originele opname. Startpunt en afspeelbaarheid nog vooraf beluisteren. smijen / PDSounds · Publiek domein."
+    },
+    {
+      "id": "audio-dec18-10",
+      "category": "Nostalgie",
+      "subcategory": "Herken het geluid",
+      "type": "Herken het geluid",
+      "difficulty": "Gemiddeld",
+      "question": "Welk apparaat, voorwerp of activiteit hoor je?",
+      "answer": "Stoomfluit van een stoomlocomotief",
+      "alternatives": [
+        "Stoomtrein",
+        "Stoomfluit",
+        "Stoomlocomotief"
+      ],
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/WWS_SteamWhistle.ogg",
+      "audioStart": 0,
+      "audioLength": 10,
+      "source": "Work With Sounds / Konrad Gutkowski · Wikimedia Commons · CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WWS_SteamWhistle.ogg",
+      "verified": false,
+      "tags": [
+        "audio",
+        "archiefopname",
+        "proeffragment"
+      ],
+      "explanation": "Fragment uit originele opname. Startpunt en afspeelbaarheid nog vooraf beluisteren. Work With Sounds / Konrad Gutkowski · CC BY 4.0."
+    },
+    {
+      "id": "audio-dec18-11",
+      "category": "Nostalgie",
+      "subcategory": "Herken het geluid",
+      "type": "Herken het geluid",
+      "difficulty": "Moeilijk",
+      "question": "Welk apparaat, voorwerp of activiteit hoor je?",
+      "answer": "Naaimachine (knoopaanzetmachine)",
+      "alternatives": [
+        "Naaimachine",
+        "Knoopaanzetmachine"
+      ],
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/WWS_Buttonsewingmachine.ogg",
+      "audioStart": 12,
+      "audioLength": 15,
+      "source": "Work With Sounds / Konrad Gutkowski · Wikimedia Commons · CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WWS_Buttonsewingmachine.ogg",
+      "verified": false,
+      "tags": [
+        "audio",
+        "archiefopname",
+        "proeffragment"
+      ],
+      "explanation": "Fragment uit originele opname. Startpunt en afspeelbaarheid nog vooraf beluisteren. Work With Sounds / Konrad Gutkowski · CC BY 4.0."
+    },
+    {
+      "id": "audio-dec18-12",
+      "category": "Nostalgie",
+      "subcategory": "Herken het geluid",
+      "type": "Herken het geluid",
+      "difficulty": "Moeilijk",
+      "question": "Welk apparaat, voorwerp of activiteit hoor je?",
+      "answer": "Faxapparaat dat antwoordt",
+      "alternatives": [
+        "Fax",
+        "Faxmachine",
+        "Faxapparaat"
+      ],
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Faxhellorp.ogg",
+      "audioStart": 0,
+      "audioLength": 9,
+      "source": "Anton · Wikimedia Commons · CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faxhellorp.ogg",
+      "verified": false,
+      "tags": [
+        "audio",
+        "archiefopname",
+        "proeffragment"
+      ],
+      "explanation": "Fragment uit originele opname. Startpunt en afspeelbaarheid nog vooraf beluisteren. Anton · CC BY-SA 2.5."
+    },
+    {
+      "id": "audio-dec18-13",
+      "category": "Algemene kennis",
+      "subcategory": "Herken het geluid",
+      "type": "Herken het geluid",
+      "difficulty": "Moeilijk",
+      "question": "Welk apparaat, voorwerp of activiteit hoor je?",
+      "answer": "Barcodescanner bij een supermarktkassa",
+      "alternatives": [
+        "Barcodescanner",
+        "Winkelkassa",
+        "Supermarktkassa"
+      ],
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Supermarket_prize_scan_packing_bought_stuff_people.ogg",
+      "audioStart": 4,
+      "audioLength": 15,
+      "source": "natalie / PDSounds · Wikimedia Commons · Publiek domein",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Supermarket_prize_scan_packing_bought_stuff_people.ogg",
+      "verified": false,
+      "tags": [
+        "audio",
+        "archiefopname",
+        "proeffragment"
+      ],
+      "explanation": "Fragment uit originele opname. Startpunt en afspeelbaarheid nog vooraf beluisteren. natalie / PDSounds · Publiek domein."
+    },
+    {
+      "id": "audio-dec18-14",
+      "category": "Dieren & natuur",
+      "subcategory": "Herken het geluid",
+      "type": "Herken het geluid",
+      "difficulty": "Moeilijk",
+      "question": "Welk dier hoor je?",
+      "answer": "Specht (grote bonte specht)",
+      "alternatives": [
+        "Specht",
+        "Grote bonte specht"
+      ],
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Great_Spotted_Woodpecker_%28Picoides_major%29_%28W1CDR0001405_BD15%29.ogg",
+      "audioStart": 3,
+      "audioLength": 16,
+      "source": "Lawrence Shove · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Spotted_Woodpecker_(Picoides_major)_(W1CDR0001405_BD15).ogg",
+      "verified": false,
+      "tags": [
+        "audio",
+        "archiefopname",
+        "proeffragment"
+      ],
+      "explanation": "Fragment uit originele opname. Startpunt en afspeelbaarheid nog vooraf beluisteren. Lawrence Shove · CC BY-SA 4.0."
+    },
+    {
+      "id": "audio-dec18-15",
+      "category": "Dieren & natuur",
+      "subcategory": "Herken het geluid",
+      "type": "Herken het geluid",
+      "difficulty": "Moeilijk",
+      "question": "Welk dier hoor je?",
+      "answer": "Bultrugwalvis",
+      "alternatives": [
+        "Walvis",
+        "Bultrug"
+      ],
+      "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Humpbackwhale2.ogg",
+      "audioStart": 5,
+      "audioLength": 15,
+      "source": "Spyrogumas · Wikimedia Commons · CC0 1.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Humpbackwhale2.ogg",
+      "verified": false,
+      "tags": [
+        "audio",
+        "archiefopname",
+        "proeffragment"
+      ],
+      "explanation": "Fragment uit originele opname. Startpunt en afspeelbaarheid nog vooraf beluisteren. Spyrogumas · CC0 1.0."
+    },
+    {
+      "id": "audio-dec18-16",
+      "category": "Muziek",
+      "subcategory": "Eén seconde muziek",
+      "type": "Eén seconde muziek",
+      "question": "Welke titel en artiest herken je aan één seconde muziek?",
+      "answer": "The Weeknd – Blinding Lights",
+      "alternatives": [
+        "Blinding Lights – The Weeknd"
+      ],
+      "difficulty": "Moeilijk",
+      "youtubeId": "fHI8X4OXluQ",
+      "audioStart": 4,
+      "audioLength": 1,
+      "source": "The Weeknd – officieel artiestenkanaal · YouTube (fragment nog beluisteren)",
+      "sourceUrl": "https://www.youtube.com/watch?v=fHI8X4OXluQ",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proeffragment"
+      ],
+      "explanation": "Officiële upload; de gekozen starttijd en afspeelbaarheid vooraf nog controleren."
+    },
+    {
+      "id": "audio-dec18-17",
+      "category": "Muziek",
+      "subcategory": "Eén seconde muziek",
+      "type": "Eén seconde muziek",
+      "question": "Welke titel en artiest herken je aan één seconde muziek?",
+      "answer": "Daft Punk – Around the World",
+      "alternatives": [
+        "Around the World – Daft Punk"
+      ],
+      "difficulty": "Moeilijk",
+      "youtubeId": "dwDns8x3Jb4",
+      "audioStart": 5,
+      "audioLength": 1,
+      "source": "Daft Punk – officieel artiestenkanaal · YouTube (fragment nog beluisteren)",
+      "sourceUrl": "https://www.youtube.com/watch?v=dwDns8x3Jb4",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proeffragment"
+      ],
+      "explanation": "Officiële upload; de gekozen starttijd en afspeelbaarheid vooraf nog controleren."
+    },
+    {
+      "id": "audio-dec18-18",
+      "category": "Muziek",
+      "subcategory": "Eén seconde muziek",
+      "type": "Eén seconde muziek",
+      "question": "Welke titel en artiest herken je aan één seconde muziek?",
+      "answer": "Nirvana – Smells Like Teen Spirit",
+      "alternatives": [
+        "Smells Like Teen Spirit – Nirvana"
+      ],
+      "difficulty": "Moeilijk",
+      "youtubeId": "hTWKbfoikeg",
+      "audioStart": 3,
+      "audioLength": 1,
+      "source": "Nirvana – officieel artiestenkanaal · YouTube (fragment nog beluisteren)",
+      "sourceUrl": "https://www.youtube.com/watch?v=hTWKbfoikeg",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proeffragment"
+      ],
+      "explanation": "Officiële upload; de gekozen starttijd en afspeelbaarheid vooraf nog controleren."
+    },
+    {
+      "id": "audio-dec18-19",
+      "category": "Film & series",
+      "subcategory": "Filmmuziek",
+      "type": "Filmmuziek",
+      "question": "Uit welke filmreeks komt deze muziek?",
+      "answer": "The Pink Panther",
+      "alternatives": [
+        "De roze panter",
+        "Pink Panther"
+      ],
+      "difficulty": "Gemiddeld",
+      "youtubeId": "dtnNO5_Ao6U",
+      "audioStart": 5,
+      "audioLength": 15,
+      "source": "Henry Mancini – officieel artiestenkanaal · YouTube (fragment nog beluisteren)",
+      "sourceUrl": "https://www.youtube.com/watch?v=dtnNO5_Ao6U",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proeffragment"
+      ],
+      "explanation": "Officiële upload; de gekozen starttijd en afspeelbaarheid vooraf nog controleren."
+    },
+    {
+      "id": "audio-dec18-20",
+      "category": "Film & series",
+      "subcategory": "Seriestune",
+      "type": "Seriestune",
+      "question": "Uit welke televisieserie komt deze tune?",
+      "answer": "Game of Thrones",
+      "alternatives": [
+        "GoT"
+      ],
+      "difficulty": "Gemiddeld",
+      "youtubeId": "s7L2PVdrb_8",
+      "audioStart": 8,
+      "audioLength": 15,
+      "source": "HBO / Game of Thrones – officieel kanaal · YouTube (fragment nog beluisteren)",
+      "sourceUrl": "https://www.youtube.com/watch?v=s7L2PVdrb_8",
+      "verified": false,
+      "tags": [
+        "audio",
+        "proeffragment"
+      ],
+      "explanation": "Officiële upload; de gekozen starttijd en afspeelbaarheid vooraf nog controleren."
     }
   ]
 }
