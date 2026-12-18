@@ -14470,24 +14470,6 @@
       "verified": false
     },
     {
-      "id": "qm-fill-20261218-016",
-      "category": "Sport",
-      "subcategory": "Beroemde bijnamen",
-      "type": "Beroemde bijnamen",
-      "question": "Welke Jamaicaanse sprinter kreeg de bijnaam 'Lightning Bolt'?",
-      "answer": "Usain Bolt",
-      "difficulty": "Makkelijk",
-      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
-      "sourceUrl": "",
-      "explanation": "Antwoord: Usain Bolt.",
-      "alternatives": [],
-      "tags": [
-        "Beroemde bijnamen",
-        "Sport"
-      ],
-      "verified": false
-    },
-    {
       "id": "qm-fill-20261218-017",
       "category": "Sport",
       "subcategory": "Beroemde bijnamen",
@@ -14720,60 +14702,6 @@
       "tags": [
         "Echte namen",
         "Muziek"
-      ],
-      "verified": false
-    },
-    {
-      "id": "qm-fill-20261218-033",
-      "category": "Algemene kennis",
-      "subcategory": "Afkortingen",
-      "type": "Afkortingen",
-      "question": "Waar staat de afkorting GPS voor?",
-      "answer": "Global Positioning System",
-      "difficulty": "Makkelijk",
-      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
-      "sourceUrl": "",
-      "explanation": "Antwoord: Global Positioning System.",
-      "alternatives": [],
-      "tags": [
-        "Afkortingen",
-        "Algemene kennis"
-      ],
-      "verified": false
-    },
-    {
-      "id": "qm-fill-20261218-034",
-      "category": "Algemene kennis",
-      "subcategory": "Afkortingen",
-      "type": "Afkortingen",
-      "question": "Waar staat de afkorting PDF voor?",
-      "answer": "Portable Document Format",
-      "difficulty": "Gemiddeld",
-      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
-      "sourceUrl": "",
-      "explanation": "Antwoord: Portable Document Format.",
-      "alternatives": [],
-      "tags": [
-        "Afkortingen",
-        "Algemene kennis"
-      ],
-      "verified": false
-    },
-    {
-      "id": "qm-fill-20261218-035",
-      "category": "Algemene kennis",
-      "subcategory": "Afkortingen",
-      "type": "Afkortingen",
-      "question": "Waar staat de afkorting HTML voor?",
-      "answer": "HyperText Markup Language",
-      "difficulty": "Gemiddeld",
-      "source": "Algemene kennis (uit het hoofd; nog te controleren)",
-      "sourceUrl": "",
-      "explanation": "Antwoord: HyperText Markup Language.",
-      "alternatives": [],
-      "tags": [
-        "Afkortingen",
-        "Algemene kennis"
       ],
       "verified": false
     },
@@ -17081,6 +17009,2798 @@
         "Nostalgie"
       ],
       "verified": false
+    },
+    {
+      "id": "qm-final-city-rome",
+      "type": "Stadspaspoort",
+      "category": "Aardrijkskunde",
+      "subcategory": "Stadspaspoort",
+      "difficulty": "Makkelijk",
+      "question": "Welke stad hoort bij deze zes voorwerpen?",
+      "answer": "Rome",
+      "alternatives": [
+        "Roma"
+      ],
+      "source": "Origineel AI-beeld – visueel gecontroleerd",
+      "sourceUrl": "",
+      "tags": [
+        "Stadspaspoort",
+        "Aardrijkskunde"
+      ],
+      "verified": true,
+      "explanation": "Colosseum, Romeinse helm, Trevifontein, Vespa, carbonara en Pantheon.",
+      "imageUrl": "images/quizmind-final-city-rome.png"
+    },
+    {
+      "id": "qm-final-city-london",
+      "type": "Stadspaspoort",
+      "category": "Aardrijkskunde",
+      "subcategory": "Stadspaspoort",
+      "difficulty": "Makkelijk",
+      "question": "Welke stad hoort bij deze zes voorwerpen?",
+      "answer": "Londen",
+      "alternatives": [
+        "London"
+      ],
+      "source": "Origineel AI-beeld – visueel gecontroleerd",
+      "sourceUrl": "",
+      "tags": [
+        "Stadspaspoort",
+        "Aardrijkskunde"
+      ],
+      "verified": true,
+      "explanation": "Rode dubbeldekker, zwarte taxi, Tower Bridge, telefooncel, bolhoed en Big Ben.",
+      "imageUrl": "images/quizmind-final-city-london.png"
+    },
+    {
+      "id": "qm-final-brand-adidas",
+      "type": "Merkpaspoort",
+      "category": "Merken & logo's",
+      "subcategory": "Merkpaspoort",
+      "difficulty": "Gemiddeld",
+      "question": "Welk merk herken je aan deze zes voorwerpen?",
+      "answer": "Adidas",
+      "alternatives": [],
+      "source": "Origineel AI-beeld – visueel gecontroleerd",
+      "sourceUrl": "",
+      "tags": [
+        "Merkpaspoort",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Voetbalschoenen, sneakers, trainingsjack, voetbal, klaverblad en schoenendoos met drie strepen.",
+      "imageUrl": "images/quizmind-final-brand-adidas.png"
+    },
+    {
+      "id": "qm-final-brand-sony",
+      "type": "Merkpaspoort",
+      "category": "Merken & logo's",
+      "subcategory": "Merkpaspoort",
+      "difficulty": "Gemiddeld",
+      "question": "Welk merk herken je aan deze zes voorwerpen?",
+      "answer": "Sony",
+      "alternatives": [],
+      "source": "Origineel AI-beeld – visueel gecontroleerd",
+      "sourceUrl": "",
+      "tags": [
+        "Merkpaspoort",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Walkman, PlayStation-controller, compactcamera, koptelefoon, beeldbuistelevisie en MiniDisc-speler.",
+      "imageUrl": "images/quizmind-final-brand-sony.png"
+    },
+    {
+      "id": "qm-final-detail-umbrella",
+      "type": "Het ontbrekende detail",
+      "category": "Algemene kennis",
+      "subcategory": "Het ontbrekende detail",
+      "difficulty": "Gemiddeld",
+      "question": "Welk essentieel onderdeel ontbreekt aan deze paraplu?",
+      "answer": "Steel",
+      "alternatives": [
+        "Handvat",
+        "Handgreep",
+        "Paraplusteel",
+        "Stok",
+        "Steel en handvat"
+      ],
+      "source": "Origineel AI-beeld – visueel gecontroleerd",
+      "sourceUrl": "",
+      "tags": [
+        "Het ontbrekende detail",
+        "Algemene kennis"
+      ],
+      "verified": true,
+      "explanation": "De steel met het handvat ontbreekt.",
+      "imageUrl": "images/quizmind-final-detail-umbrella.png"
+    },
+    {
+      "id": "qm-final-detail-guitar",
+      "type": "Het ontbrekende detail",
+      "category": "Muziek",
+      "subcategory": "Het ontbrekende detail",
+      "difficulty": "Gemiddeld",
+      "question": "Welk essentieel onderdeel ontbreekt aan deze gitaar?",
+      "answer": "Snaren",
+      "alternatives": [
+        "Gitaarsnaren",
+        "De snaren",
+        "Zes snaren"
+      ],
+      "source": "Origineel AI-beeld – visueel gecontroleerd",
+      "sourceUrl": "",
+      "tags": [
+        "Het ontbrekende detail",
+        "Muziek"
+      ],
+      "verified": true,
+      "explanation": "Er lopen geen snaren over de hals en klankkast.",
+      "imageUrl": "images/quizmind-final-detail-guitar.png"
+    },
+    {
+      "id": "qm-rank-15",
+      "category": "Film & series",
+      "subcategory": "Oscars",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk films uit de filmjaren 1965 t/m 2024 die de Oscar voor beste film wonnen.",
+      "answer": "60 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "ABC7 — All Best Picture Oscar winners",
+      "sourceUrl": "https://abc7news.com/post/oscar-best-picture-winners-list-heres-every-movie-win-top-prize-academy-awards/18672051/",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Volledige lijst",
+        "Film & series"
+      ],
+      "explanation": "Zestig bekroonde films; filmjaar 1965 t/m 2024, ceremonies 1966 t/m 2025. De volgorde maakt niet uit.",
+      "acceptedExamples": [
+        "Anora",
+        "Oppenheimer",
+        "Everything Everywhere All At Once",
+        "CODA",
+        "Nomadland",
+        "Parasite",
+        "Green Book",
+        "The Shape of Water",
+        "Moonlight",
+        "Spotlight",
+        "Birdman",
+        "12 Years a Slave",
+        "Argo",
+        "The Artist",
+        "The King's Speech",
+        "The Hurt Locker",
+        "Slumdog Millionaire",
+        "No Country for Old Men",
+        "The Departed",
+        "Crash",
+        "Million Dollar Baby",
+        "The Lord of the Rings: The Return of the King",
+        "Chicago",
+        "A Beautiful Mind",
+        "Gladiator",
+        "American Beauty",
+        "Shakespeare in Love",
+        "Titanic",
+        "The English Patient",
+        "Braveheart",
+        "Forrest Gump",
+        "Schindler's List",
+        "Unforgiven",
+        "The Silence of the Lambs",
+        "Dances with Wolves",
+        "Driving Miss Daisy",
+        "Rain Man",
+        "The Last Emperor",
+        "Platoon",
+        "Out of Africa",
+        "Amadeus",
+        "Terms of Endearment",
+        "Gandhi",
+        "Chariots of Fire",
+        "Ordinary People",
+        "Kramer vs. Kramer",
+        "The Deer Hunter",
+        "Annie Hall",
+        "Rocky",
+        "One Flew Over the Cuckoo's Nest",
+        "The Godfather Part II",
+        "The Sting",
+        "The Godfather",
+        "The French Connection",
+        "Patton",
+        "Midnight Cowboy",
+        "Oliver!",
+        "In the Heat of the Night",
+        "A Man for All Seasons",
+        "The Sound of Music"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Anora",
+          "detail": "Filmjaar 2024 · Oscar in 2025"
+        },
+        {
+          "rank": 2,
+          "answer": "Oppenheimer",
+          "detail": "Filmjaar 2023 · Oscar in 2024"
+        },
+        {
+          "rank": 3,
+          "answer": "Everything Everywhere All At Once",
+          "detail": "Filmjaar 2022 · Oscar in 2023"
+        },
+        {
+          "rank": 4,
+          "answer": "CODA",
+          "detail": "Filmjaar 2021 · Oscar in 2022"
+        },
+        {
+          "rank": 5,
+          "answer": "Nomadland",
+          "detail": "Filmjaar 2020 · Oscar in 2021"
+        },
+        {
+          "rank": 6,
+          "answer": "Parasite",
+          "detail": "Filmjaar 2019 · Oscar in 2020"
+        },
+        {
+          "rank": 7,
+          "answer": "Green Book",
+          "detail": "Filmjaar 2018 · Oscar in 2019"
+        },
+        {
+          "rank": 8,
+          "answer": "The Shape of Water",
+          "detail": "Filmjaar 2017 · Oscar in 2018"
+        },
+        {
+          "rank": 9,
+          "answer": "Moonlight",
+          "detail": "Filmjaar 2016 · Oscar in 2017"
+        },
+        {
+          "rank": 10,
+          "answer": "Spotlight",
+          "detail": "Filmjaar 2015 · Oscar in 2016"
+        },
+        {
+          "rank": 11,
+          "answer": "Birdman",
+          "detail": "Filmjaar 2014 · Oscar in 2015",
+          "aliases": [
+            "Birdman or (The Unexpected Virtue of Ignorance)"
+          ]
+        },
+        {
+          "rank": 12,
+          "answer": "12 Years a Slave",
+          "detail": "Filmjaar 2013 · Oscar in 2014"
+        },
+        {
+          "rank": 13,
+          "answer": "Argo",
+          "detail": "Filmjaar 2012 · Oscar in 2013"
+        },
+        {
+          "rank": 14,
+          "answer": "The Artist",
+          "detail": "Filmjaar 2011 · Oscar in 2012"
+        },
+        {
+          "rank": 15,
+          "answer": "The King's Speech",
+          "detail": "Filmjaar 2010 · Oscar in 2011"
+        },
+        {
+          "rank": 16,
+          "answer": "The Hurt Locker",
+          "detail": "Filmjaar 2009 · Oscar in 2010"
+        },
+        {
+          "rank": 17,
+          "answer": "Slumdog Millionaire",
+          "detail": "Filmjaar 2008 · Oscar in 2009"
+        },
+        {
+          "rank": 18,
+          "answer": "No Country for Old Men",
+          "detail": "Filmjaar 2007 · Oscar in 2008"
+        },
+        {
+          "rank": 19,
+          "answer": "The Departed",
+          "detail": "Filmjaar 2006 · Oscar in 2007"
+        },
+        {
+          "rank": 20,
+          "answer": "Crash",
+          "detail": "Filmjaar 2005 · Oscar in 2006"
+        },
+        {
+          "rank": 21,
+          "answer": "Million Dollar Baby",
+          "detail": "Filmjaar 2004 · Oscar in 2005"
+        },
+        {
+          "rank": 22,
+          "answer": "The Lord of the Rings: The Return of the King",
+          "detail": "Filmjaar 2003 · Oscar in 2004",
+          "aliases": [
+            "The Return of the King",
+            "Lord of the Rings Return of the King",
+            "LOTR 3"
+          ]
+        },
+        {
+          "rank": 23,
+          "answer": "Chicago",
+          "detail": "Filmjaar 2002 · Oscar in 2003"
+        },
+        {
+          "rank": 24,
+          "answer": "A Beautiful Mind",
+          "detail": "Filmjaar 2001 · Oscar in 2002"
+        },
+        {
+          "rank": 25,
+          "answer": "Gladiator",
+          "detail": "Filmjaar 2000 · Oscar in 2001"
+        },
+        {
+          "rank": 26,
+          "answer": "American Beauty",
+          "detail": "Filmjaar 1999 · Oscar in 2000"
+        },
+        {
+          "rank": 27,
+          "answer": "Shakespeare in Love",
+          "detail": "Filmjaar 1998 · Oscar in 1999"
+        },
+        {
+          "rank": 28,
+          "answer": "Titanic",
+          "detail": "Filmjaar 1997 · Oscar in 1998"
+        },
+        {
+          "rank": 29,
+          "answer": "The English Patient",
+          "detail": "Filmjaar 1996 · Oscar in 1997"
+        },
+        {
+          "rank": 30,
+          "answer": "Braveheart",
+          "detail": "Filmjaar 1995 · Oscar in 1996"
+        },
+        {
+          "rank": 31,
+          "answer": "Forrest Gump",
+          "detail": "Filmjaar 1994 · Oscar in 1995"
+        },
+        {
+          "rank": 32,
+          "answer": "Schindler's List",
+          "detail": "Filmjaar 1993 · Oscar in 1994"
+        },
+        {
+          "rank": 33,
+          "answer": "Unforgiven",
+          "detail": "Filmjaar 1992 · Oscar in 1993"
+        },
+        {
+          "rank": 34,
+          "answer": "The Silence of the Lambs",
+          "detail": "Filmjaar 1991 · Oscar in 1992"
+        },
+        {
+          "rank": 35,
+          "answer": "Dances with Wolves",
+          "detail": "Filmjaar 1990 · Oscar in 1991"
+        },
+        {
+          "rank": 36,
+          "answer": "Driving Miss Daisy",
+          "detail": "Filmjaar 1989 · Oscar in 1990"
+        },
+        {
+          "rank": 37,
+          "answer": "Rain Man",
+          "detail": "Filmjaar 1988 · Oscar in 1989"
+        },
+        {
+          "rank": 38,
+          "answer": "The Last Emperor",
+          "detail": "Filmjaar 1987 · Oscar in 1988"
+        },
+        {
+          "rank": 39,
+          "answer": "Platoon",
+          "detail": "Filmjaar 1986 · Oscar in 1987"
+        },
+        {
+          "rank": 40,
+          "answer": "Out of Africa",
+          "detail": "Filmjaar 1985 · Oscar in 1986"
+        },
+        {
+          "rank": 41,
+          "answer": "Amadeus",
+          "detail": "Filmjaar 1984 · Oscar in 1985"
+        },
+        {
+          "rank": 42,
+          "answer": "Terms of Endearment",
+          "detail": "Filmjaar 1983 · Oscar in 1984"
+        },
+        {
+          "rank": 43,
+          "answer": "Gandhi",
+          "detail": "Filmjaar 1982 · Oscar in 1983"
+        },
+        {
+          "rank": 44,
+          "answer": "Chariots of Fire",
+          "detail": "Filmjaar 1981 · Oscar in 1982"
+        },
+        {
+          "rank": 45,
+          "answer": "Ordinary People",
+          "detail": "Filmjaar 1980 · Oscar in 1981"
+        },
+        {
+          "rank": 46,
+          "answer": "Kramer vs. Kramer",
+          "detail": "Filmjaar 1979 · Oscar in 1980"
+        },
+        {
+          "rank": 47,
+          "answer": "The Deer Hunter",
+          "detail": "Filmjaar 1978 · Oscar in 1979"
+        },
+        {
+          "rank": 48,
+          "answer": "Annie Hall",
+          "detail": "Filmjaar 1977 · Oscar in 1978"
+        },
+        {
+          "rank": 49,
+          "answer": "Rocky",
+          "detail": "Filmjaar 1976 · Oscar in 1977"
+        },
+        {
+          "rank": 50,
+          "answer": "One Flew Over the Cuckoo's Nest",
+          "detail": "Filmjaar 1975 · Oscar in 1976"
+        },
+        {
+          "rank": 51,
+          "answer": "The Godfather Part II",
+          "detail": "Filmjaar 1974 · Oscar in 1975",
+          "aliases": [
+            "The Godfather 2",
+            "Godfather II"
+          ]
+        },
+        {
+          "rank": 52,
+          "answer": "The Sting",
+          "detail": "Filmjaar 1973 · Oscar in 1974"
+        },
+        {
+          "rank": 53,
+          "answer": "The Godfather",
+          "detail": "Filmjaar 1972 · Oscar in 1973"
+        },
+        {
+          "rank": 54,
+          "answer": "The French Connection",
+          "detail": "Filmjaar 1971 · Oscar in 1972"
+        },
+        {
+          "rank": 55,
+          "answer": "Patton",
+          "detail": "Filmjaar 1970 · Oscar in 1971"
+        },
+        {
+          "rank": 56,
+          "answer": "Midnight Cowboy",
+          "detail": "Filmjaar 1969 · Oscar in 1970"
+        },
+        {
+          "rank": 57,
+          "answer": "Oliver!",
+          "detail": "Filmjaar 1968 · Oscar in 1969"
+        },
+        {
+          "rank": 58,
+          "answer": "In the Heat of the Night",
+          "detail": "Filmjaar 1967 · Oscar in 1968"
+        },
+        {
+          "rank": 59,
+          "answer": "A Man for All Seasons",
+          "detail": "Filmjaar 1966 · Oscar in 1967"
+        },
+        {
+          "rank": 60,
+          "answer": "The Sound of Music",
+          "detail": "Filmjaar 1965 · Oscar in 1966"
+        }
+      ],
+      "unrankedList": true
+    },
+    {
+      "id": "qm-rank-16",
+      "category": "Sport",
+      "subcategory": "Premier League",
+      "type": "Lijstjes",
+      "difficulty": "Gemiddeld",
+      "question": "Noem zoveel mogelijk clubs die ooit in de Engelse Premier League speelden sinds de oprichting in 1992, inclusief het seizoen 2026/27.",
+      "answer": "51 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "Footygami — Every Premier League club",
+      "sourceUrl": "https://footygami.com/clubs",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Volledige lijst",
+        "Sport"
+      ],
+      "explanation": "Alle 51 clubs uit de bron; Wimbledon is de historische club, niet AFC Wimbledon. Rangorde niet nodig.",
+      "acceptedExamples": [
+        "Arsenal",
+        "Aston Villa",
+        "Barnsley",
+        "Birmingham City",
+        "Blackburn Rovers",
+        "Blackpool",
+        "Bolton Wanderers",
+        "AFC Bournemouth",
+        "Bradford City",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Burnley",
+        "Cardiff City",
+        "Charlton Athletic",
+        "Chelsea",
+        "Coventry City",
+        "Crystal Palace",
+        "Derby County",
+        "Everton",
+        "Fulham",
+        "Huddersfield Town",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Leicester City",
+        "Liverpool",
+        "Luton Town",
+        "Manchester City",
+        "Manchester United",
+        "Middlesbrough",
+        "Newcastle United",
+        "Norwich City",
+        "Nottingham Forest",
+        "Oldham Athletic",
+        "Portsmouth",
+        "Queens Park Rangers",
+        "Reading",
+        "Sheffield United",
+        "Sheffield Wednesday",
+        "Southampton",
+        "Stoke City",
+        "Sunderland",
+        "Swansea City",
+        "Swindon Town",
+        "Tottenham Hotspur",
+        "Watford",
+        "West Bromwich Albion",
+        "West Ham United",
+        "Wigan Athletic",
+        "Wimbledon",
+        "Wolverhampton Wanderers"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Arsenal",
+          "detail": "35 seizoenen · since 1992/93"
+        },
+        {
+          "rank": 2,
+          "answer": "Aston Villa",
+          "detail": "32 seizoenen · since 1992/93"
+        },
+        {
+          "rank": 3,
+          "answer": "Barnsley",
+          "detail": "1 seizoenen · 1997/98"
+        },
+        {
+          "rank": 4,
+          "answer": "Birmingham City",
+          "detail": "7 seizoenen · 2002/03–2010/11",
+          "aliases": [
+            "Birmingham"
+          ]
+        },
+        {
+          "rank": 5,
+          "answer": "Blackburn Rovers",
+          "detail": "18 seizoenen · 1992/93–2011/12",
+          "aliases": [
+            "Blackburn"
+          ]
+        },
+        {
+          "rank": 6,
+          "answer": "Blackpool",
+          "detail": "1 seizoenen · 2010/11"
+        },
+        {
+          "rank": 7,
+          "answer": "Bolton Wanderers",
+          "detail": "13 seizoenen · 1995/96–2011/12",
+          "aliases": [
+            "Bolton"
+          ]
+        },
+        {
+          "rank": 8,
+          "answer": "AFC Bournemouth",
+          "detail": "10 seizoenen · since 2015/16",
+          "aliases": [
+            "Bournemouth"
+          ]
+        },
+        {
+          "rank": 9,
+          "answer": "Bradford City",
+          "detail": "2 seizoenen · 1999/00–2000/01"
+        },
+        {
+          "rank": 10,
+          "answer": "Brentford",
+          "detail": "6 seizoenen · since 2021/22"
+        },
+        {
+          "rank": 11,
+          "answer": "Brighton & Hove Albion",
+          "detail": "10 seizoenen · since 2017/18",
+          "aliases": [
+            "Brighton"
+          ]
+        },
+        {
+          "rank": 12,
+          "answer": "Burnley",
+          "detail": "10 seizoenen · 2009/10–2025/26"
+        },
+        {
+          "rank": 13,
+          "answer": "Cardiff City",
+          "detail": "2 seizoenen · 2013/14–2018/19",
+          "aliases": [
+            "Cardiff"
+          ]
+        },
+        {
+          "rank": 14,
+          "answer": "Charlton Athletic",
+          "detail": "8 seizoenen · 1998/99–2006/07",
+          "aliases": [
+            "Charlton"
+          ]
+        },
+        {
+          "rank": 15,
+          "answer": "Chelsea",
+          "detail": "35 seizoenen · since 1992/93"
+        },
+        {
+          "rank": 16,
+          "answer": "Coventry City",
+          "detail": "10 seizoenen · since 1992/93"
+        },
+        {
+          "rank": 17,
+          "answer": "Crystal Palace",
+          "detail": "18 seizoenen · since 1992/93"
+        },
+        {
+          "rank": 18,
+          "answer": "Derby County",
+          "detail": "7 seizoenen · 1996/97–2007/08",
+          "aliases": [
+            "Derby"
+          ]
+        },
+        {
+          "rank": 19,
+          "answer": "Everton",
+          "detail": "35 seizoenen · since 1992/93"
+        },
+        {
+          "rank": 20,
+          "answer": "Fulham",
+          "detail": "20 seizoenen · since 2001/02"
+        },
+        {
+          "rank": 21,
+          "answer": "Huddersfield Town",
+          "detail": "2 seizoenen · 2017/18–2018/19",
+          "aliases": [
+            "Huddersfield"
+          ]
+        },
+        {
+          "rank": 22,
+          "answer": "Hull City",
+          "detail": "6 seizoenen · since 2008/09",
+          "aliases": [
+            "Hull"
+          ]
+        },
+        {
+          "rank": 23,
+          "answer": "Ipswich Town",
+          "detail": "7 seizoenen · since 1992/93",
+          "aliases": [
+            "Ipswich"
+          ]
+        },
+        {
+          "rank": 24,
+          "answer": "Leeds United",
+          "detail": "17 seizoenen · since 1992/93",
+          "aliases": [
+            "Leeds"
+          ]
+        },
+        {
+          "rank": 25,
+          "answer": "Leicester City",
+          "detail": "18 seizoenen · 1994/95–2024/25",
+          "aliases": [
+            "Leicester"
+          ]
+        },
+        {
+          "rank": 26,
+          "answer": "Liverpool",
+          "detail": "35 seizoenen · since 1992/93"
+        },
+        {
+          "rank": 27,
+          "answer": "Luton Town",
+          "detail": "1 seizoenen · 2023/24",
+          "aliases": [
+            "Luton"
+          ]
+        },
+        {
+          "rank": 28,
+          "answer": "Manchester City",
+          "detail": "30 seizoenen · since 1992/93",
+          "aliases": [
+            "Man City"
+          ]
+        },
+        {
+          "rank": 29,
+          "answer": "Manchester United",
+          "detail": "35 seizoenen · since 1992/93",
+          "aliases": [
+            "Man United",
+            "Man Utd"
+          ]
+        },
+        {
+          "rank": 30,
+          "answer": "Middlesbrough",
+          "detail": "15 seizoenen · 1992/93–2016/17"
+        },
+        {
+          "rank": 31,
+          "answer": "Newcastle United",
+          "detail": "32 seizoenen · since 1993/94",
+          "aliases": [
+            "Newcastle"
+          ]
+        },
+        {
+          "rank": 32,
+          "answer": "Norwich City",
+          "detail": "10 seizoenen · 1992/93–2021/22",
+          "aliases": [
+            "Norwich"
+          ]
+        },
+        {
+          "rank": 33,
+          "answer": "Nottingham Forest",
+          "detail": "10 seizoenen · since 1992/93",
+          "aliases": [
+            "Nottingham"
+          ]
+        },
+        {
+          "rank": 34,
+          "answer": "Oldham Athletic",
+          "detail": "2 seizoenen · 1992/93–1993/94",
+          "aliases": [
+            "Oldham"
+          ]
+        },
+        {
+          "rank": 35,
+          "answer": "Portsmouth",
+          "detail": "7 seizoenen · 2003/04–2009/10"
+        },
+        {
+          "rank": 36,
+          "answer": "Queens Park Rangers",
+          "detail": "7 seizoenen · 1992/93–2014/15",
+          "aliases": [
+            "QPR"
+          ]
+        },
+        {
+          "rank": 37,
+          "answer": "Reading",
+          "detail": "3 seizoenen · 2006/07–2012/13"
+        },
+        {
+          "rank": 38,
+          "answer": "Sheffield United",
+          "detail": "6 seizoenen · 1992/93–2023/24"
+        },
+        {
+          "rank": 39,
+          "answer": "Sheffield Wednesday",
+          "detail": "8 seizoenen · 1992/93–1999/00"
+        },
+        {
+          "rank": 40,
+          "answer": "Southampton",
+          "detail": "25 seizoenen · 1992/93–2024/25"
+        },
+        {
+          "rank": 41,
+          "answer": "Stoke City",
+          "detail": "10 seizoenen · 2008/09–2017/18",
+          "aliases": [
+            "Stoke"
+          ]
+        },
+        {
+          "rank": 42,
+          "answer": "Sunderland",
+          "detail": "18 seizoenen · since 1996/97"
+        },
+        {
+          "rank": 43,
+          "answer": "Swansea City",
+          "detail": "7 seizoenen · 2011/12–2017/18",
+          "aliases": [
+            "Swansea"
+          ]
+        },
+        {
+          "rank": 44,
+          "answer": "Swindon Town",
+          "detail": "1 seizoenen · 1993/94",
+          "aliases": [
+            "Swindon"
+          ]
+        },
+        {
+          "rank": 45,
+          "answer": "Tottenham Hotspur",
+          "detail": "35 seizoenen · since 1992/93",
+          "aliases": [
+            "Tottenham",
+            "Spurs"
+          ]
+        },
+        {
+          "rank": 46,
+          "answer": "Watford",
+          "detail": "8 seizoenen · 1999/00–2021/22"
+        },
+        {
+          "rank": 47,
+          "answer": "West Bromwich Albion",
+          "detail": "13 seizoenen · 2002/03–2020/21",
+          "aliases": [
+            "West Brom",
+            "WBA"
+          ]
+        },
+        {
+          "rank": 48,
+          "answer": "West Ham United",
+          "detail": "30 seizoenen · 1993/94–2025/26",
+          "aliases": [
+            "West Ham"
+          ]
+        },
+        {
+          "rank": 49,
+          "answer": "Wigan Athletic",
+          "detail": "8 seizoenen · 2005/06–2012/13",
+          "aliases": [
+            "Wigan"
+          ]
+        },
+        {
+          "rank": 50,
+          "answer": "Wimbledon",
+          "detail": "8 seizoenen · 1992/93–1999/00"
+        },
+        {
+          "rank": 51,
+          "answer": "Wolverhampton Wanderers",
+          "detail": "12 seizoenen · 2003/04–2025/26",
+          "aliases": [
+            "Wolves",
+            "Wolverhampton"
+          ]
+        }
+      ],
+      "unrankedList": true
+    },
+    {
+      "id": "qm-rank-17",
+      "category": "Muziek",
+      "subcategory": "Eurovisie",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk winnende liedjes van het Eurovisie Songfestival tussen 1975 en 2025.",
+      "answer": "50 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "Official Charts — Every winner of the Eurovision Song Contest",
+      "sourceUrl": "https://www.officialcharts.com/chart-news/every-winner-of-the-eurovision-song-contest/",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Volledige lijst",
+        "Muziek"
+      ],
+      "explanation": "50 liedjes: in 2020 werd het festival niet gehouden. De titel telt; artiest of land alleen is niet voldoende.",
+      "acceptedExamples": [
+        "Ding-a-Dong",
+        "Save Your Kisses for Me",
+        "L'oiseau et l'enfant",
+        "A-Ba-Ni-Bi",
+        "Hallelujah",
+        "What's Another Year",
+        "Making Your Mind Up",
+        "Ein bisschen Frieden",
+        "Si la vie est cadeau",
+        "Diggi-Loo Diggi-Ley",
+        "La det swinge",
+        "J'aime la vie",
+        "Hold Me Now",
+        "Ne partez pas sans moi",
+        "Rock Me",
+        "Insieme: 1992",
+        "Fångad av en stormvind",
+        "Why Me?",
+        "In Your Eyes",
+        "Rock 'n' Roll Kids",
+        "Nocturne",
+        "The Voice",
+        "Love Shine a Light",
+        "Diva",
+        "Take Me To Your Heaven",
+        "Fly on the Wings of Love",
+        "Everybody",
+        "I Wanna",
+        "Everyway That I Can",
+        "Wild Dances",
+        "My Number One",
+        "Hard Rock Hallelujah",
+        "Molitva",
+        "Believe",
+        "Fairytale",
+        "Satellite",
+        "Running Scared",
+        "Euphoria",
+        "Only Teardrops",
+        "Rise Like a Phoenix",
+        "Heroes",
+        "1944",
+        "Amar pelos dois",
+        "Toy",
+        "Arcade",
+        "Zitti e Buoni",
+        "Stefania",
+        "Tattoo",
+        "The Code",
+        "Wasted Love"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Ding-a-Dong",
+          "detail": "1975 · Teach-In · Nederland",
+          "aliases": [
+            "Dingedong"
+          ]
+        },
+        {
+          "rank": 2,
+          "answer": "Save Your Kisses for Me",
+          "detail": "1976 · Brotherhood of Man · UK"
+        },
+        {
+          "rank": 3,
+          "answer": "L'oiseau et l'enfant",
+          "detail": "1977 · Marie Myriam · France"
+        },
+        {
+          "rank": 4,
+          "answer": "A-Ba-Ni-Bi",
+          "detail": "1978 · Izhar Cohen and the Alphabeta · Israel"
+        },
+        {
+          "rank": 5,
+          "answer": "Hallelujah",
+          "detail": "1979 · Milk and Honey · Israel"
+        },
+        {
+          "rank": 6,
+          "answer": "What's Another Year",
+          "detail": "1980 · Johnny Logan · Ireland"
+        },
+        {
+          "rank": 7,
+          "answer": "Making Your Mind Up",
+          "detail": "1981 · Bucks Fizz · UK"
+        },
+        {
+          "rank": 8,
+          "answer": "Ein bisschen Frieden",
+          "detail": "1982 · Nicole · Germany"
+        },
+        {
+          "rank": 9,
+          "answer": "Si la vie est cadeau",
+          "detail": "1983 · Corinne Hermes · Luxembourg"
+        },
+        {
+          "rank": 10,
+          "answer": "Diggi-Loo Diggi-Ley",
+          "detail": "1984 · Herreys · Sweden"
+        },
+        {
+          "rank": 11,
+          "answer": "La det swinge",
+          "detail": "1985 · Bobbysocks! · Norway"
+        },
+        {
+          "rank": 12,
+          "answer": "J'aime la vie",
+          "detail": "1986 · Sandra Kim · Belgium"
+        },
+        {
+          "rank": 13,
+          "answer": "Hold Me Now",
+          "detail": "1987 · Johnny Logan · Ireland"
+        },
+        {
+          "rank": 14,
+          "answer": "Ne partez pas sans moi",
+          "detail": "1988 · Celine Dion · Switzerland"
+        },
+        {
+          "rank": 15,
+          "answer": "Rock Me",
+          "detail": "1989 · Riva · Yugoslavia"
+        },
+        {
+          "rank": 16,
+          "answer": "Insieme: 1992",
+          "detail": "1990 · Toto Cutugno · Italy"
+        },
+        {
+          "rank": 17,
+          "answer": "Fångad av en stormvind",
+          "detail": "1991 · Carola · Sweden"
+        },
+        {
+          "rank": 18,
+          "answer": "Why Me?",
+          "detail": "1992 · Linda Martin · Ireland"
+        },
+        {
+          "rank": 19,
+          "answer": "In Your Eyes",
+          "detail": "1993 · Niamh Kavanagh · Ireland"
+        },
+        {
+          "rank": 20,
+          "answer": "Rock 'n' Roll Kids",
+          "detail": "1994 · Paul Harrington and Charlie McGettigan · Ireland"
+        },
+        {
+          "rank": 21,
+          "answer": "Nocturne",
+          "detail": "1995 · Secret Garden · Norway"
+        },
+        {
+          "rank": 22,
+          "answer": "The Voice",
+          "detail": "1996 · Eimear Quinn · Ireland"
+        },
+        {
+          "rank": 23,
+          "answer": "Love Shine a Light",
+          "detail": "1997 · Katrina and the Waves · UK"
+        },
+        {
+          "rank": 24,
+          "answer": "Diva",
+          "detail": "1998 · Dana International · Israel"
+        },
+        {
+          "rank": 25,
+          "answer": "Take Me To Your Heaven",
+          "detail": "1999 · Charlotte Nilsson · Sweden"
+        },
+        {
+          "rank": 26,
+          "answer": "Fly on the Wings of Love",
+          "detail": "2000 · Olsen Brothers · Denmark"
+        },
+        {
+          "rank": 27,
+          "answer": "Everybody",
+          "detail": "2001 · Tanel Padar, Dave Benton and 2XL · Estonia"
+        },
+        {
+          "rank": 28,
+          "answer": "I Wanna",
+          "detail": "2002 · Marie N · Latvia"
+        },
+        {
+          "rank": 29,
+          "answer": "Everyway That I Can",
+          "detail": "2003 · Sertab Erener · Turkey"
+        },
+        {
+          "rank": 30,
+          "answer": "Wild Dances",
+          "detail": "2004 · Ruslana · Ukraine"
+        },
+        {
+          "rank": 31,
+          "answer": "My Number One",
+          "detail": "2005 · Helena Paparizou · Greece"
+        },
+        {
+          "rank": 32,
+          "answer": "Hard Rock Hallelujah",
+          "detail": "2006 · Lordi · Finland"
+        },
+        {
+          "rank": 33,
+          "answer": "Molitva",
+          "detail": "2007 · Marija Serifovic · Serbia"
+        },
+        {
+          "rank": 34,
+          "answer": "Believe",
+          "detail": "2008 · Dima Bilan · Russia"
+        },
+        {
+          "rank": 35,
+          "answer": "Fairytale",
+          "detail": "2009 · Alexander Rybak · Norway"
+        },
+        {
+          "rank": 36,
+          "answer": "Satellite",
+          "detail": "2010 · Lena · Germany"
+        },
+        {
+          "rank": 37,
+          "answer": "Running Scared",
+          "detail": "2011 · Ell & Nikki · Azerbaijan"
+        },
+        {
+          "rank": 38,
+          "answer": "Euphoria",
+          "detail": "2012 · Loreen · Sweden"
+        },
+        {
+          "rank": 39,
+          "answer": "Only Teardrops",
+          "detail": "2013 · Emmelie de Forest · Denmark"
+        },
+        {
+          "rank": 40,
+          "answer": "Rise Like a Phoenix",
+          "detail": "2014 · Conchita Wurst · Austria"
+        },
+        {
+          "rank": 41,
+          "answer": "Heroes",
+          "detail": "2015 · Mans Zelmerlow · Sweden"
+        },
+        {
+          "rank": 42,
+          "answer": "1944",
+          "detail": "2016 · Jamala · Ukraine"
+        },
+        {
+          "rank": 43,
+          "answer": "Amar pelos dois",
+          "detail": "2017 · Salvador Sobral · Portugal"
+        },
+        {
+          "rank": 44,
+          "answer": "Toy",
+          "detail": "2018 · Netta · Israel"
+        },
+        {
+          "rank": 45,
+          "answer": "Arcade",
+          "detail": "2019 · Duncan Laurence · Netherlands"
+        },
+        {
+          "rank": 46,
+          "answer": "Zitti e Buoni",
+          "detail": "2021 · Måneskin · Italy"
+        },
+        {
+          "rank": 47,
+          "answer": "Stefania",
+          "detail": "2022 · Kalush Orchestra · Ukraine"
+        },
+        {
+          "rank": 48,
+          "answer": "Tattoo",
+          "detail": "2023 · Loreen · Sweden"
+        },
+        {
+          "rank": 49,
+          "answer": "The Code",
+          "detail": "2024 · Nemo · Switzerland"
+        },
+        {
+          "rank": 50,
+          "answer": "Wasted Love",
+          "detail": "2025 · JJ · Austria"
+        }
+      ],
+      "unrankedList": true
+    },
+    {
+      "id": "qm-rank-18",
+      "category": "Aardrijkskunde",
+      "subcategory": "Oppervlakte",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk van de 60 grootste landen naar totale oppervlakte volgens WorldAtlas.",
+      "answer": "60 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "WorldAtlas — Countries by Area",
+      "sourceUrl": "https://www.worldatlas.com/features/countries-by-area.html",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Ranglijst",
+        "Aardrijkskunde"
+      ],
+      "explanation": "Deze lijst volgt de totale oppervlakte (land en water) en de territoriale definities van WorldAtlas. Rangorde niet nodig.",
+      "acceptedExamples": [
+        "Rusland",
+        "Canada",
+        "Verenigde Staten",
+        "China",
+        "Brazilië",
+        "Australië",
+        "India",
+        "Argentinië",
+        "Kazachstan",
+        "Algerije",
+        "Democratische Republiek Congo",
+        "Saoedi-Arabië",
+        "Mexico",
+        "Indonesië",
+        "Soedan",
+        "Libië",
+        "Iran",
+        "Mongolië",
+        "Peru",
+        "Tsjaad",
+        "Niger",
+        "Angola",
+        "Mali",
+        "Zuid-Afrika",
+        "Colombia",
+        "Ethiopië",
+        "Bolivia",
+        "Mauritanië",
+        "Egypte",
+        "Tanzania",
+        "Nigeria",
+        "Venezuela",
+        "Namibië",
+        "Mozambique",
+        "Pakistan",
+        "Turkije",
+        "Chili",
+        "Zambia",
+        "Marokko",
+        "Myanmar",
+        "Afghanistan",
+        "Zuid-Soedan",
+        "Frankrijk",
+        "Somalië",
+        "Centraal-Afrikaanse Republiek",
+        "Oekraïne",
+        "Madagaskar",
+        "Botswana",
+        "Kenia",
+        "Jemen",
+        "Thailand",
+        "Spanje",
+        "Turkmenistan",
+        "Kameroen",
+        "Papoea-Nieuw-Guinea",
+        "Zweden",
+        "Oezbekistan",
+        "Irak",
+        "Paraguay",
+        "Zimbabwe"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Rusland",
+          "detail": "17.098.242 km²",
+          "aliases": [
+            "Russia"
+          ]
+        },
+        {
+          "rank": 2,
+          "answer": "Canada",
+          "detail": "9.984.670 km²",
+          "aliases": [
+            "Canada"
+          ]
+        },
+        {
+          "rank": 3,
+          "answer": "Verenigde Staten",
+          "detail": "9.833.517 km²",
+          "aliases": [
+            "United States",
+            "VS",
+            "USA",
+            "Amerika"
+          ]
+        },
+        {
+          "rank": 4,
+          "answer": "China",
+          "detail": "9.596.960 km²",
+          "aliases": [
+            "China"
+          ]
+        },
+        {
+          "rank": 5,
+          "answer": "Brazilië",
+          "detail": "8.515.770 km²",
+          "aliases": [
+            "Brazil"
+          ]
+        },
+        {
+          "rank": 6,
+          "answer": "Australië",
+          "detail": "7.741.220 km²",
+          "aliases": [
+            "Australia"
+          ]
+        },
+        {
+          "rank": 7,
+          "answer": "India",
+          "detail": "3.287.263 km²",
+          "aliases": [
+            "India"
+          ]
+        },
+        {
+          "rank": 8,
+          "answer": "Argentinië",
+          "detail": "2.780.400 km²",
+          "aliases": [
+            "Argentina"
+          ]
+        },
+        {
+          "rank": 9,
+          "answer": "Kazachstan",
+          "detail": "2.724.900 km²",
+          "aliases": [
+            "Kazakhstan"
+          ]
+        },
+        {
+          "rank": 10,
+          "answer": "Algerije",
+          "detail": "2.381.740 km²",
+          "aliases": [
+            "Algeria"
+          ]
+        },
+        {
+          "rank": 11,
+          "answer": "Democratische Republiek Congo",
+          "detail": "2.344.858 km²",
+          "aliases": [
+            "Congo, Democratic Republic of the",
+            "DR Congo",
+            "Congo-Kinshasa"
+          ]
+        },
+        {
+          "rank": 12,
+          "answer": "Saoedi-Arabië",
+          "detail": "2.149.690 km²",
+          "aliases": [
+            "Saudi Arabia"
+          ]
+        },
+        {
+          "rank": 13,
+          "answer": "Mexico",
+          "detail": "1.964.375 km²",
+          "aliases": [
+            "Mexico"
+          ]
+        },
+        {
+          "rank": 14,
+          "answer": "Indonesië",
+          "detail": "1.904.569 km²",
+          "aliases": [
+            "Indonesia"
+          ]
+        },
+        {
+          "rank": 15,
+          "answer": "Soedan",
+          "detail": "1.861.484 km²",
+          "aliases": [
+            "Sudan"
+          ]
+        },
+        {
+          "rank": 16,
+          "answer": "Libië",
+          "detail": "1.759.540 km²",
+          "aliases": [
+            "Libya"
+          ]
+        },
+        {
+          "rank": 17,
+          "answer": "Iran",
+          "detail": "1.648.195 km²",
+          "aliases": [
+            "Iran"
+          ]
+        },
+        {
+          "rank": 18,
+          "answer": "Mongolië",
+          "detail": "1.564.116 km²",
+          "aliases": [
+            "Mongolia"
+          ]
+        },
+        {
+          "rank": 19,
+          "answer": "Peru",
+          "detail": "1.285.216 km²",
+          "aliases": [
+            "Peru"
+          ]
+        },
+        {
+          "rank": 20,
+          "answer": "Tsjaad",
+          "detail": "1.284.000 km²",
+          "aliases": [
+            "Chad"
+          ]
+        },
+        {
+          "rank": 21,
+          "answer": "Niger",
+          "detail": "1.267.000 km²",
+          "aliases": [
+            "Niger"
+          ]
+        },
+        {
+          "rank": 22,
+          "answer": "Angola",
+          "detail": "1.246.700 km²",
+          "aliases": [
+            "Angola"
+          ]
+        },
+        {
+          "rank": 23,
+          "answer": "Mali",
+          "detail": "1.240.192 km²",
+          "aliases": [
+            "Mali"
+          ]
+        },
+        {
+          "rank": 24,
+          "answer": "Zuid-Afrika",
+          "detail": "1.219.090 km²",
+          "aliases": [
+            "South Africa"
+          ]
+        },
+        {
+          "rank": 25,
+          "answer": "Colombia",
+          "detail": "1.138.910 km²",
+          "aliases": [
+            "Colombia"
+          ]
+        },
+        {
+          "rank": 26,
+          "answer": "Ethiopië",
+          "detail": "1.104.300 km²",
+          "aliases": [
+            "Ethiopia"
+          ]
+        },
+        {
+          "rank": 27,
+          "answer": "Bolivia",
+          "detail": "1.098.581 km²",
+          "aliases": [
+            "Bolivia"
+          ]
+        },
+        {
+          "rank": 28,
+          "answer": "Mauritanië",
+          "detail": "1.030.700 km²",
+          "aliases": [
+            "Mauritania"
+          ]
+        },
+        {
+          "rank": 29,
+          "answer": "Egypte",
+          "detail": "1.001.450 km²",
+          "aliases": [
+            "Egypt"
+          ]
+        },
+        {
+          "rank": 30,
+          "answer": "Tanzania",
+          "detail": "947.300 km²",
+          "aliases": [
+            "Tanzania"
+          ]
+        },
+        {
+          "rank": 31,
+          "answer": "Nigeria",
+          "detail": "923.768 km²",
+          "aliases": [
+            "Nigeria"
+          ]
+        },
+        {
+          "rank": 32,
+          "answer": "Venezuela",
+          "detail": "912.050 km²",
+          "aliases": [
+            "Venezuela"
+          ]
+        },
+        {
+          "rank": 33,
+          "answer": "Namibië",
+          "detail": "824.292 km²",
+          "aliases": [
+            "Namibia"
+          ]
+        },
+        {
+          "rank": 34,
+          "answer": "Mozambique",
+          "detail": "799.380 km²",
+          "aliases": [
+            "Mozambique"
+          ]
+        },
+        {
+          "rank": 35,
+          "answer": "Pakistan",
+          "detail": "796.095 km²",
+          "aliases": [
+            "Pakistan"
+          ]
+        },
+        {
+          "rank": 36,
+          "answer": "Turkije",
+          "detail": "783.562 km²",
+          "aliases": [
+            "Turkey"
+          ]
+        },
+        {
+          "rank": 37,
+          "answer": "Chili",
+          "detail": "756.102 km²",
+          "aliases": [
+            "Chile"
+          ]
+        },
+        {
+          "rank": 38,
+          "answer": "Zambia",
+          "detail": "752.618 km²",
+          "aliases": [
+            "Zambia"
+          ]
+        },
+        {
+          "rank": 39,
+          "answer": "Marokko",
+          "detail": "716.550 km²",
+          "aliases": [
+            "Morocco"
+          ]
+        },
+        {
+          "rank": 40,
+          "answer": "Myanmar",
+          "detail": "676.578 km²",
+          "aliases": [
+            "Burma",
+            "Birma"
+          ]
+        },
+        {
+          "rank": 41,
+          "answer": "Afghanistan",
+          "detail": "652.230 km²",
+          "aliases": [
+            "Afghanistan"
+          ]
+        },
+        {
+          "rank": 42,
+          "answer": "Zuid-Soedan",
+          "detail": "644.329 km²",
+          "aliases": [
+            "South Sudan"
+          ]
+        },
+        {
+          "rank": 43,
+          "answer": "Frankrijk",
+          "detail": "643.801 km²",
+          "aliases": [
+            "France"
+          ]
+        },
+        {
+          "rank": 44,
+          "answer": "Somalië",
+          "detail": "637.657 km²",
+          "aliases": [
+            "Somalia"
+          ]
+        },
+        {
+          "rank": 45,
+          "answer": "Centraal-Afrikaanse Republiek",
+          "detail": "622.984 km²",
+          "aliases": [
+            "Central African Republic"
+          ]
+        },
+        {
+          "rank": 46,
+          "answer": "Oekraïne",
+          "detail": "603.550 km²",
+          "aliases": [
+            "Ukraine"
+          ]
+        },
+        {
+          "rank": 47,
+          "answer": "Madagaskar",
+          "detail": "587.041 km²",
+          "aliases": [
+            "Madagascar"
+          ]
+        },
+        {
+          "rank": 48,
+          "answer": "Botswana",
+          "detail": "581.730 km²",
+          "aliases": [
+            "Botswana"
+          ]
+        },
+        {
+          "rank": 49,
+          "answer": "Kenia",
+          "detail": "580.367 km²",
+          "aliases": [
+            "Kenya"
+          ]
+        },
+        {
+          "rank": 50,
+          "answer": "Jemen",
+          "detail": "527.968 km²",
+          "aliases": [
+            "Yemen"
+          ]
+        },
+        {
+          "rank": 51,
+          "answer": "Thailand",
+          "detail": "513.120 km²",
+          "aliases": [
+            "Thailand"
+          ]
+        },
+        {
+          "rank": 52,
+          "answer": "Spanje",
+          "detail": "505.370 km²",
+          "aliases": [
+            "Spain"
+          ]
+        },
+        {
+          "rank": 53,
+          "answer": "Turkmenistan",
+          "detail": "488.100 km²",
+          "aliases": [
+            "Turkmenistan"
+          ]
+        },
+        {
+          "rank": 54,
+          "answer": "Kameroen",
+          "detail": "475.440 km²",
+          "aliases": [
+            "Cameroon"
+          ]
+        },
+        {
+          "rank": 55,
+          "answer": "Papoea-Nieuw-Guinea",
+          "detail": "462.840 km²",
+          "aliases": [
+            "Papua New Guinea"
+          ]
+        },
+        {
+          "rank": 56,
+          "answer": "Zweden",
+          "detail": "450.295 km²",
+          "aliases": [
+            "Sweden"
+          ]
+        },
+        {
+          "rank": 57,
+          "answer": "Oezbekistan",
+          "detail": "447.400 km²",
+          "aliases": [
+            "Uzbekistan"
+          ]
+        },
+        {
+          "rank": 58,
+          "answer": "Irak",
+          "detail": "438.317 km²",
+          "aliases": [
+            "Iraq"
+          ]
+        },
+        {
+          "rank": 59,
+          "answer": "Paraguay",
+          "detail": "406.752 km²",
+          "aliases": [
+            "Paraguay"
+          ]
+        },
+        {
+          "rank": 60,
+          "answer": "Zimbabwe",
+          "detail": "390.757 km²",
+          "aliases": [
+            "Zimbabwe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qm-rank-19",
+      "category": "Muziek",
+      "subcategory": "Top 2000",
+      "type": "Lijstjes",
+      "difficulty": "Gemiddeld",
+      "question": "Noem zoveel mogelijk nummers uit de top 60 van de NPO Radio 2 Top 2000 van 2026.",
+      "answer": "60 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "NPO Radio 2 — Officiële Top 2000-lijst 2026",
+      "sourceUrl": "https://cms-assets.nporadio.nl/npoRadio2/NPORADIO2TOP2000-2026.pdf",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Ranglijst",
+        "Muziek"
+      ],
+      "explanation": "De titels van de nummers tellen; de volgorde en artiest zijn niet vereist. De lijst is de editie 2026.",
+      "acceptedExamples": [
+        "Bohemian Rhapsody",
+        "Piano Man",
+        "Hotel California",
+        "Fix You",
+        "Black",
+        "Avond",
+        "Roller Coaster",
+        "Stairway To Heaven",
+        "Wish You Were Here",
+        "Jolene",
+        "Brothers In Arms",
+        "Sultans Of Swing",
+        "Purple Rain",
+        "Nothing Else Matters",
+        "November Rain",
+        "Comfortably Numb",
+        "Telegraph Road",
+        "Soldier On",
+        "Love Of My Life",
+        "Radar Love",
+        "A Forest",
+        "The Chain",
+        "Oceaan",
+        "Child In Time",
+        "Shine On You Crazy Diamond",
+        "Africa",
+        "God Only Knows",
+        "Heroes",
+        "Go Your Own Way",
+        "One",
+        "The Sound Of Silence",
+        "Smells Like Teen Spirit",
+        "In The Air Tonight",
+        "Creep",
+        "In The End",
+        "Over De Muur",
+        "Master Of Puppets",
+        "Impossible",
+        "Thunderstruck",
+        "Innuendo",
+        "Enter Sandman",
+        "Cold Little Heart",
+        "Mr. Brightside",
+        "The River",
+        "Viva La Vida",
+        "Het Dorp",
+        "Yellow",
+        "Paradise by the Dashboard Light",
+        "Dancing Queen",
+        "Killing In The Name",
+        "Zombie",
+        "Who Wants To Live Forever",
+        "Just Breathe",
+        "Iris",
+        "Sweet Child O' Mine",
+        "Flappie",
+        "Lose Yourself",
+        "School",
+        "Fool's Overture",
+        "Back To Black"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Bohemian Rhapsody",
+          "detail": "Queen",
+          "aliases": [
+            "Bohemian Rhapsody Queen",
+            "Queen Bohemian Rhapsody"
+          ]
+        },
+        {
+          "rank": 2,
+          "answer": "Piano Man",
+          "detail": "Billy Joel",
+          "aliases": [
+            "Piano Man Billy Joel",
+            "Billy Joel Piano Man"
+          ]
+        },
+        {
+          "rank": 3,
+          "answer": "Hotel California",
+          "detail": "Eagles",
+          "aliases": [
+            "Hotel California Eagles",
+            "Eagles Hotel California"
+          ]
+        },
+        {
+          "rank": 4,
+          "answer": "Fix You",
+          "detail": "Coldplay",
+          "aliases": [
+            "Fix You Coldplay",
+            "Coldplay Fix You"
+          ]
+        },
+        {
+          "rank": 5,
+          "answer": "Black",
+          "detail": "Pearl Jam",
+          "aliases": [
+            "Black Pearl Jam",
+            "Pearl Jam Black"
+          ]
+        },
+        {
+          "rank": 6,
+          "answer": "Avond",
+          "detail": "Boudewijn de Groot",
+          "aliases": [
+            "Avond Boudewijn de Groot",
+            "Boudewijn de Groot Avond"
+          ]
+        },
+        {
+          "rank": 7,
+          "answer": "Roller Coaster",
+          "detail": "Danny Vera",
+          "aliases": [
+            "Roller Coaster Danny Vera",
+            "Danny Vera Roller Coaster"
+          ]
+        },
+        {
+          "rank": 8,
+          "answer": "Stairway To Heaven",
+          "detail": "Led Zeppelin",
+          "aliases": [
+            "Stairway To Heaven Led Zeppelin",
+            "Led Zeppelin Stairway To Heaven"
+          ]
+        },
+        {
+          "rank": 9,
+          "answer": "Wish You Were Here",
+          "detail": "Pink Floyd",
+          "aliases": [
+            "Wish You Were Here Pink Floyd",
+            "Pink Floyd Wish You Were Here"
+          ]
+        },
+        {
+          "rank": 10,
+          "answer": "Jolene",
+          "detail": "Dolly Parton",
+          "aliases": [
+            "Jolene Dolly Parton",
+            "Dolly Parton Jolene"
+          ]
+        },
+        {
+          "rank": 11,
+          "answer": "Brothers In Arms",
+          "detail": "Dire Straits",
+          "aliases": [
+            "Brothers In Arms Dire Straits",
+            "Dire Straits Brothers In Arms"
+          ]
+        },
+        {
+          "rank": 12,
+          "answer": "Sultans Of Swing",
+          "detail": "Dire Straits",
+          "aliases": [
+            "Sultans Of Swing Dire Straits",
+            "Dire Straits Sultans Of Swing"
+          ]
+        },
+        {
+          "rank": 13,
+          "answer": "Purple Rain",
+          "detail": "Prince & The Revolution",
+          "aliases": [
+            "Purple Rain Prince & The Revolution",
+            "Prince & The Revolution Purple Rain"
+          ]
+        },
+        {
+          "rank": 14,
+          "answer": "Nothing Else Matters",
+          "detail": "Metallica",
+          "aliases": [
+            "Nothing Else Matters Metallica",
+            "Metallica Nothing Else Matters"
+          ]
+        },
+        {
+          "rank": 15,
+          "answer": "November Rain",
+          "detail": "Guns N' Roses",
+          "aliases": [
+            "November Rain Guns N' Roses",
+            "Guns N' Roses November Rain"
+          ]
+        },
+        {
+          "rank": 16,
+          "answer": "Comfortably Numb",
+          "detail": "Pink Floyd",
+          "aliases": [
+            "Comfortably Numb Pink Floyd",
+            "Pink Floyd Comfortably Numb"
+          ]
+        },
+        {
+          "rank": 17,
+          "answer": "Telegraph Road",
+          "detail": "Dire Straits",
+          "aliases": [
+            "Telegraph Road Dire Straits",
+            "Dire Straits Telegraph Road"
+          ]
+        },
+        {
+          "rank": 18,
+          "answer": "Soldier On",
+          "detail": "DI-RECT",
+          "aliases": [
+            "Soldier On DI-RECT",
+            "DI-RECT Soldier On"
+          ]
+        },
+        {
+          "rank": 19,
+          "answer": "Love Of My Life",
+          "detail": "Queen",
+          "aliases": [
+            "Love Of My Life Queen",
+            "Queen Love Of My Life"
+          ]
+        },
+        {
+          "rank": 20,
+          "answer": "Radar Love",
+          "detail": "Golden Earring",
+          "aliases": [
+            "Radar Love Golden Earring",
+            "Golden Earring Radar Love"
+          ]
+        },
+        {
+          "rank": 21,
+          "answer": "A Forest",
+          "detail": "The Cure",
+          "aliases": [
+            "A Forest The Cure",
+            "The Cure A Forest"
+          ]
+        },
+        {
+          "rank": 22,
+          "answer": "The Chain",
+          "detail": "Fleetwood Mac",
+          "aliases": [
+            "The Chain Fleetwood Mac",
+            "Fleetwood Mac The Chain"
+          ]
+        },
+        {
+          "rank": 23,
+          "answer": "Oceaan",
+          "detail": "Racoon",
+          "aliases": [
+            "Oceaan Racoon",
+            "Racoon Oceaan"
+          ]
+        },
+        {
+          "rank": 24,
+          "answer": "Child In Time",
+          "detail": "Deep Purple",
+          "aliases": [
+            "Child In Time Deep Purple",
+            "Deep Purple Child In Time"
+          ]
+        },
+        {
+          "rank": 25,
+          "answer": "Shine On You Crazy Diamond",
+          "detail": "Pink Floyd",
+          "aliases": [
+            "Shine On You Crazy Diamond Pink Floyd",
+            "Pink Floyd Shine On You Crazy Diamond"
+          ]
+        },
+        {
+          "rank": 26,
+          "answer": "Africa",
+          "detail": "Toto",
+          "aliases": [
+            "Africa Toto",
+            "Toto Africa"
+          ]
+        },
+        {
+          "rank": 27,
+          "answer": "God Only Knows",
+          "detail": "The Beach Boys",
+          "aliases": [
+            "God Only Knows The Beach Boys",
+            "The Beach Boys God Only Knows"
+          ]
+        },
+        {
+          "rank": 28,
+          "answer": "Heroes",
+          "detail": "David Bowie",
+          "aliases": [
+            "Heroes David Bowie",
+            "David Bowie Heroes"
+          ]
+        },
+        {
+          "rank": 29,
+          "answer": "Go Your Own Way",
+          "detail": "Fleetwood Mac",
+          "aliases": [
+            "Go Your Own Way Fleetwood Mac",
+            "Fleetwood Mac Go Your Own Way"
+          ]
+        },
+        {
+          "rank": 30,
+          "answer": "One",
+          "detail": "Metallica",
+          "aliases": [
+            "One Metallica",
+            "Metallica One"
+          ]
+        },
+        {
+          "rank": 31,
+          "answer": "The Sound Of Silence",
+          "detail": "Disturbed",
+          "aliases": [
+            "The Sound Of Silence Disturbed",
+            "Disturbed The Sound Of Silence"
+          ]
+        },
+        {
+          "rank": 32,
+          "answer": "Smells Like Teen Spirit",
+          "detail": "Nirvana",
+          "aliases": [
+            "Smells Like Teen Spirit Nirvana",
+            "Nirvana Smells Like Teen Spirit"
+          ]
+        },
+        {
+          "rank": 33,
+          "answer": "In The Air Tonight",
+          "detail": "Phil Collins",
+          "aliases": [
+            "In The Air Tonight Phil Collins",
+            "Phil Collins In The Air Tonight"
+          ]
+        },
+        {
+          "rank": 34,
+          "answer": "Creep",
+          "detail": "Radiohead",
+          "aliases": [
+            "Creep Radiohead",
+            "Radiohead Creep"
+          ]
+        },
+        {
+          "rank": 35,
+          "answer": "In The End",
+          "detail": "Linkin Park",
+          "aliases": [
+            "In The End Linkin Park",
+            "Linkin Park In The End"
+          ]
+        },
+        {
+          "rank": 36,
+          "answer": "Over De Muur",
+          "detail": "Klein Orkest",
+          "aliases": [
+            "Over De Muur Klein Orkest",
+            "Klein Orkest Over De Muur"
+          ]
+        },
+        {
+          "rank": 37,
+          "answer": "Master Of Puppets",
+          "detail": "Metallica",
+          "aliases": [
+            "Master Of Puppets Metallica",
+            "Metallica Master Of Puppets"
+          ]
+        },
+        {
+          "rank": 38,
+          "answer": "Impossible",
+          "detail": "Nothing But Thieves",
+          "aliases": [
+            "Impossible Nothing But Thieves",
+            "Nothing But Thieves Impossible"
+          ]
+        },
+        {
+          "rank": 39,
+          "answer": "Thunderstruck",
+          "detail": "AC/DC",
+          "aliases": [
+            "Thunderstruck AC/DC",
+            "AC/DC Thunderstruck"
+          ]
+        },
+        {
+          "rank": 40,
+          "answer": "Innuendo",
+          "detail": "Queen",
+          "aliases": [
+            "Innuendo Queen",
+            "Queen Innuendo"
+          ]
+        },
+        {
+          "rank": 41,
+          "answer": "Enter Sandman",
+          "detail": "Metallica",
+          "aliases": [
+            "Enter Sandman Metallica",
+            "Metallica Enter Sandman"
+          ]
+        },
+        {
+          "rank": 42,
+          "answer": "Cold Little Heart",
+          "detail": "Michael Kiwanuka",
+          "aliases": [
+            "Cold Little Heart Michael Kiwanuka",
+            "Michael Kiwanuka Cold Little Heart"
+          ]
+        },
+        {
+          "rank": 43,
+          "answer": "Mr. Brightside",
+          "detail": "The Killers",
+          "aliases": [
+            "Mr. Brightside The Killers",
+            "The Killers Mr. Brightside"
+          ]
+        },
+        {
+          "rank": 44,
+          "answer": "The River",
+          "detail": "Bruce Springsteen",
+          "aliases": [
+            "The River Bruce Springsteen",
+            "Bruce Springsteen The River"
+          ]
+        },
+        {
+          "rank": 45,
+          "answer": "Viva La Vida",
+          "detail": "Coldplay",
+          "aliases": [
+            "Viva La Vida Coldplay",
+            "Coldplay Viva La Vida"
+          ]
+        },
+        {
+          "rank": 46,
+          "answer": "Het Dorp",
+          "detail": "Wim Sonneveld",
+          "aliases": [
+            "Het Dorp Wim Sonneveld",
+            "Wim Sonneveld Het Dorp"
+          ]
+        },
+        {
+          "rank": 47,
+          "answer": "Yellow",
+          "detail": "Coldplay",
+          "aliases": [
+            "Yellow Coldplay",
+            "Coldplay Yellow"
+          ]
+        },
+        {
+          "rank": 48,
+          "answer": "Paradise by the Dashboard Light",
+          "detail": "Meat Loaf",
+          "aliases": [
+            "Paradise By The Dashboard",
+            "Paradise by the Dashboard Light Meat Loaf"
+          ]
+        },
+        {
+          "rank": 49,
+          "answer": "Dancing Queen",
+          "detail": "ABBA",
+          "aliases": [
+            "Dancing Queen ABBA",
+            "ABBA Dancing Queen"
+          ]
+        },
+        {
+          "rank": 50,
+          "answer": "Killing In The Name",
+          "detail": "Rage Against The Machine",
+          "aliases": [
+            "Killing In The Name Rage Against The Machine",
+            "Rage Against The Machine Killing In The Name"
+          ]
+        },
+        {
+          "rank": 51,
+          "answer": "Zombie",
+          "detail": "The Cranberries",
+          "aliases": [
+            "Zombie The Cranberries",
+            "The Cranberries Zombie"
+          ]
+        },
+        {
+          "rank": 52,
+          "answer": "Who Wants To Live Forever",
+          "detail": "Queen",
+          "aliases": [
+            "Who Wants To Live Forever Queen",
+            "Queen Who Wants To Live Forever"
+          ]
+        },
+        {
+          "rank": 53,
+          "answer": "Just Breathe",
+          "detail": "Pearl Jam",
+          "aliases": [
+            "Just Breathe Pearl Jam",
+            "Pearl Jam Just Breathe"
+          ]
+        },
+        {
+          "rank": 54,
+          "answer": "Iris",
+          "detail": "The Goo Goo Dolls",
+          "aliases": [
+            "Iris The Goo Goo Dolls",
+            "The Goo Goo Dolls Iris"
+          ]
+        },
+        {
+          "rank": 55,
+          "answer": "Sweet Child O' Mine",
+          "detail": "Guns N' Roses",
+          "aliases": [
+            "Sweet Child O' Mine Guns N' Roses",
+            "Guns N' Roses Sweet Child O' Mine"
+          ]
+        },
+        {
+          "rank": 56,
+          "answer": "Flappie",
+          "detail": "Youp van 't Hek",
+          "aliases": [
+            "Flappie Youp van 't Hek",
+            "Youp van 't Hek Flappie"
+          ]
+        },
+        {
+          "rank": 57,
+          "answer": "Lose Yourself",
+          "detail": "Eminem",
+          "aliases": [
+            "Lose Yourself Eminem",
+            "Eminem Lose Yourself"
+          ]
+        },
+        {
+          "rank": 58,
+          "answer": "School",
+          "detail": "Supertramp",
+          "aliases": [
+            "School Supertramp",
+            "Supertramp School"
+          ]
+        },
+        {
+          "rank": 59,
+          "answer": "Fool's Overture",
+          "detail": "Supertramp",
+          "aliases": [
+            "Fool's Overture Supertramp",
+            "Supertramp Fool's Overture"
+          ]
+        },
+        {
+          "rank": 60,
+          "answer": "Back To Black",
+          "detail": "Amy Winehouse",
+          "aliases": [
+            "Back To Black Amy Winehouse",
+            "Amy Winehouse Back To Black"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qm-rank-20",
+      "category": "Aardrijkskunde",
+      "subcategory": "Amerikaanse hoofdsteden",
+      "type": "Lijstjes",
+      "difficulty": "Moeilijk",
+      "question": "Noem zoveel mogelijk hoofdsteden van de 50 staten van de Verenigde Staten.",
+      "answer": "50 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "50states — US States and Capitals",
+      "sourceUrl": "https://www.50states.com/tools/thelist.htm",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Volledige lijst",
+        "Aardrijkskunde"
+      ],
+      "explanation": "Washington D.C. telt niet mee: dat is de federale hoofdstad, niet een staatshoofdstad.",
+      "acceptedExamples": [
+        "Montgomery",
+        "Juneau",
+        "Phoenix",
+        "Little Rock",
+        "Sacramento",
+        "Denver",
+        "Hartford",
+        "Dover",
+        "Tallahassee",
+        "Atlanta",
+        "Honolulu",
+        "Boise",
+        "Springfield",
+        "Indianapolis",
+        "Des Moines",
+        "Topeka",
+        "Frankfort",
+        "Baton Rouge",
+        "Augusta",
+        "Annapolis",
+        "Boston",
+        "Lansing",
+        "St. Paul",
+        "Jackson",
+        "Jefferson City",
+        "Helena",
+        "Lincoln",
+        "Carson City",
+        "Concord",
+        "Trenton",
+        "Santa Fe",
+        "Albany",
+        "Raleigh",
+        "Bismarck",
+        "Columbus",
+        "Oklahoma City",
+        "Salem",
+        "Harrisburg",
+        "Providence",
+        "Columbia",
+        "Pierre",
+        "Nashville",
+        "Austin",
+        "Salt Lake City",
+        "Montpelier",
+        "Richmond",
+        "Olympia",
+        "Charleston",
+        "Madison",
+        "Cheyenne"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Montgomery",
+          "detail": "Alabama"
+        },
+        {
+          "rank": 2,
+          "answer": "Juneau",
+          "detail": "Alaska"
+        },
+        {
+          "rank": 3,
+          "answer": "Phoenix",
+          "detail": "Arizona"
+        },
+        {
+          "rank": 4,
+          "answer": "Little Rock",
+          "detail": "Arkansas"
+        },
+        {
+          "rank": 5,
+          "answer": "Sacramento",
+          "detail": "California"
+        },
+        {
+          "rank": 6,
+          "answer": "Denver",
+          "detail": "Colorado"
+        },
+        {
+          "rank": 7,
+          "answer": "Hartford",
+          "detail": "Connecticut"
+        },
+        {
+          "rank": 8,
+          "answer": "Dover",
+          "detail": "Delaware"
+        },
+        {
+          "rank": 9,
+          "answer": "Tallahassee",
+          "detail": "Florida"
+        },
+        {
+          "rank": 10,
+          "answer": "Atlanta",
+          "detail": "Georgia"
+        },
+        {
+          "rank": 11,
+          "answer": "Honolulu",
+          "detail": "Hawaii"
+        },
+        {
+          "rank": 12,
+          "answer": "Boise",
+          "detail": "Idaho"
+        },
+        {
+          "rank": 13,
+          "answer": "Springfield",
+          "detail": "Illinois"
+        },
+        {
+          "rank": 14,
+          "answer": "Indianapolis",
+          "detail": "Indiana"
+        },
+        {
+          "rank": 15,
+          "answer": "Des Moines",
+          "detail": "Iowa"
+        },
+        {
+          "rank": 16,
+          "answer": "Topeka",
+          "detail": "Kansas"
+        },
+        {
+          "rank": 17,
+          "answer": "Frankfort",
+          "detail": "Kentucky"
+        },
+        {
+          "rank": 18,
+          "answer": "Baton Rouge",
+          "detail": "Louisiana"
+        },
+        {
+          "rank": 19,
+          "answer": "Augusta",
+          "detail": "Maine"
+        },
+        {
+          "rank": 20,
+          "answer": "Annapolis",
+          "detail": "Maryland"
+        },
+        {
+          "rank": 21,
+          "answer": "Boston",
+          "detail": "Massachusetts"
+        },
+        {
+          "rank": 22,
+          "answer": "Lansing",
+          "detail": "Michigan"
+        },
+        {
+          "rank": 23,
+          "answer": "St. Paul",
+          "detail": "Minnesota",
+          "aliases": [
+            "Saint Paul",
+            "St Paul"
+          ]
+        },
+        {
+          "rank": 24,
+          "answer": "Jackson",
+          "detail": "Mississippi"
+        },
+        {
+          "rank": 25,
+          "answer": "Jefferson City",
+          "detail": "Missouri"
+        },
+        {
+          "rank": 26,
+          "answer": "Helena",
+          "detail": "Montana"
+        },
+        {
+          "rank": 27,
+          "answer": "Lincoln",
+          "detail": "Nebraska"
+        },
+        {
+          "rank": 28,
+          "answer": "Carson City",
+          "detail": "Nevada"
+        },
+        {
+          "rank": 29,
+          "answer": "Concord",
+          "detail": "New Hampshire"
+        },
+        {
+          "rank": 30,
+          "answer": "Trenton",
+          "detail": "New Jersey"
+        },
+        {
+          "rank": 31,
+          "answer": "Santa Fe",
+          "detail": "New Mexico"
+        },
+        {
+          "rank": 32,
+          "answer": "Albany",
+          "detail": "New York"
+        },
+        {
+          "rank": 33,
+          "answer": "Raleigh",
+          "detail": "North Carolina"
+        },
+        {
+          "rank": 34,
+          "answer": "Bismarck",
+          "detail": "North Dakota"
+        },
+        {
+          "rank": 35,
+          "answer": "Columbus",
+          "detail": "Ohio"
+        },
+        {
+          "rank": 36,
+          "answer": "Oklahoma City",
+          "detail": "Oklahoma"
+        },
+        {
+          "rank": 37,
+          "answer": "Salem",
+          "detail": "Oregon"
+        },
+        {
+          "rank": 38,
+          "answer": "Harrisburg",
+          "detail": "Pennsylvania"
+        },
+        {
+          "rank": 39,
+          "answer": "Providence",
+          "detail": "Rhode Island"
+        },
+        {
+          "rank": 40,
+          "answer": "Columbia",
+          "detail": "South Carolina"
+        },
+        {
+          "rank": 41,
+          "answer": "Pierre",
+          "detail": "South Dakota"
+        },
+        {
+          "rank": 42,
+          "answer": "Nashville",
+          "detail": "Tennessee"
+        },
+        {
+          "rank": 43,
+          "answer": "Austin",
+          "detail": "Texas"
+        },
+        {
+          "rank": 44,
+          "answer": "Salt Lake City",
+          "detail": "Utah"
+        },
+        {
+          "rank": 45,
+          "answer": "Montpelier",
+          "detail": "Vermont"
+        },
+        {
+          "rank": 46,
+          "answer": "Richmond",
+          "detail": "Virginia"
+        },
+        {
+          "rank": 47,
+          "answer": "Olympia",
+          "detail": "Washington"
+        },
+        {
+          "rank": 48,
+          "answer": "Charleston",
+          "detail": "West Virginia"
+        },
+        {
+          "rank": 49,
+          "answer": "Madison",
+          "detail": "Wisconsin"
+        },
+        {
+          "rank": 50,
+          "answer": "Cheyenne",
+          "detail": "Wyoming"
+        }
+      ],
+      "unrankedList": true
     }
   ]
 }
