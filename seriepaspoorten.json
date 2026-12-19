@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "qm-series-001",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Gemiddeld",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "Dexter",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "Dexter",
+        "Misdaadseries"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/dexter.jpg",
+      "explanation": "De donker­groene trui, de donuts, het laboratorium en Miami zijn aanwijzingen."
+    }
+  ]
+}
