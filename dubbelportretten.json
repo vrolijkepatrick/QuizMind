@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "qm-morph-rock-hart",
+      "category": "Film & series",
+      "subcategory": "Dubbelportret",
+      "type": "Dubbelportret",
+      "difficulty": "Gemiddeld",
+      "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
+      "answer": "Dwayne Johnson & Kevin Hart",
+      "alternatives": [
+        "The Rock & Kevin Hart"
+      ],
+      "source": "Eigen AI-dubbelportret",
+      "tags": [
+        "Dubbelportret",
+        "Dwayne Johnson & Kevin Hart"
+      ],
+      "verified": true,
+      "imageUrl": "images/dubbelportretten/rock-hart.jpg",
+      "explanation": "Een punt per correct herkende persoon."
+    },
+    {
+      "id": "qm-morph-holland-hiddleston",
+      "category": "Film & series",
+      "subcategory": "Dubbelportret",
+      "type": "Dubbelportret",
+      "difficulty": "Gemiddeld",
+      "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
+      "answer": "Tom Holland & Tom Hiddleston",
+      "alternatives": [],
+      "source": "Eigen AI-dubbelportret",
+      "tags": [
+        "Dubbelportret",
+        "Tom Holland & Tom Hiddleston"
+      ],
+      "verified": true,
+      "imageUrl": "images/dubbelportretten/holland-hiddleston.jpg",
+      "explanation": "Een punt per correct herkende persoon."
+    },
+    {
+      "id": "qm-morph-reynolds-gosling",
+      "category": "Film & series",
+      "subcategory": "Dubbelportret",
+      "type": "Dubbelportret",
+      "difficulty": "Gemiddeld",
+      "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
+      "answer": "Ryan Reynolds & Ryan Gosling",
+      "alternatives": [],
+      "source": "Eigen AI-dubbelportret",
+      "tags": [
+        "Dubbelportret",
+        "Ryan Reynolds & Ryan Gosling"
+      ],
+      "verified": true,
+      "imageUrl": "images/dubbelportretten/reynolds-gosling.jpg",
+      "explanation": "Een punt per correct herkende persoon."
+    },
+    {
+      "id": "qm-morph-robbie-pugh",
+      "category": "Film & series",
+      "subcategory": "Dubbelportret",
+      "type": "Dubbelportret",
+      "difficulty": "Gemiddeld",
+      "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
+      "answer": "Margot Robbie & Florence Pugh",
+      "alternatives": [],
+      "source": "Eigen AI-dubbelportret",
+      "tags": [
+        "Dubbelportret",
+        "Margot Robbie & Florence Pugh"
+      ],
+      "verified": true,
+      "imageUrl": "images/dubbelportretten/robbie-pugh.jpg",
+      "explanation": "Een punt per correct herkende persoon."
+    },
+    {
+      "id": "qm-morph-joling-gordon",
+      "category": "Televisie & media",
+      "subcategory": "Dubbelportret",
+      "type": "Dubbelportret",
+      "difficulty": "Makkelijk",
+      "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
+      "answer": "Gerard Joling & Gordon",
+      "alternatives": [
+        "Geer & Goor",
+        "Gerard Joling & Gordon Heuckeroth"
+      ],
+      "source": "Eigen AI-dubbelportret",
+      "tags": [
+        "Dubbelportret",
+        "Gerard Joling & Gordon"
+      ],
+      "verified": true,
+      "imageUrl": "images/dubbelportretten/joling-gordon.jpg",
+      "explanation": "Een punt per correct herkende persoon."
+    }
+  ]
+}
