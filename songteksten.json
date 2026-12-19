@@ -965,20 +965,24 @@
       "id": "qm-songtext-050",
       "category": "Muziek",
       "subcategory": "Nederlands naar Engels",
-      "difficulty": "Moeilijk",
+      "difficulty": "Makkelijk",
       "type": "Songtekst vertaald",
-      "question": "Noem artiest en titel (1 punt elk). Vrije Engelse voordracht: “A man wishes his infatuation could be treated like a medical condition. Unfortunately, there seems to be no simple remedy for his intense desire. His emotions have become so overwhelming that normal life feels almost impossible. He treats the entire romantic situation with the urgency of a crisis. The exaggeration makes his predicament both funny and recognisable.”",
+      "question": "Noem artiest en titel (1 punt elk). Engelse voordracht: “This is an emergency.\nHelp me out of this mess.\n\nThis is an emergency.\nI can't keep it under control anymore.\n\nOne-one-two.\nNine-one-one.\nOne-one-two.\nCome on, help me.”",
       "answer": "Goldband – Noodgeval",
       "alternatives": [],
-      "source": "Eigen originele liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "source": "Engelse vertaling van door quizmaker aangeleverde tekst",
       "tags": [
         "Songtekst vertaald",
         "Nederlands naar Engels",
         "Goldband"
       ],
       "verified": true,
-      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De voordracht is een originele, vrije omschrijving van het lied, geen letterlijke songtekst.",
-      "previousQuestion": "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “The narrator is so overwhelmed by an intense romantic obsession that he describes his emotional condition as if it were a medical emergency.”"
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. Lees rustig voor met instrumentale achtergrondmuziek.",
+      "previousQuestion": "Noem artiest en titel (1 punt elk). Vrije Engelse voordracht: “A man wishes his infatuation could be treated like a medical condition. Unfortunately, there seems to be no simple remedy for his intense desire. His emotions have become so overwhelming that normal life feels almost impossible. He treats the entire romantic situation with the urgency of a crisis. The exaggeration makes his predicament both funny and recognisable.”",
+      "previousQuestions": [
+        "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “The narrator is so overwhelmed by an intense romantic obsession that he describes his emotional condition as if it were a medical emergency.”",
+        "Noem artiest en titel (1 punt elk). Vrije Engelse voordracht: “A man wishes his infatuation could be treated like a medical condition. Unfortunately, there seems to be no simple remedy for his intense desire. His emotions have become so overwhelming that normal life feels almost impossible. He treats the entire romantic situation with the urgency of a crisis. The exaggeration makes his predicament both funny and recognisable.”"
+      ]
     },
     {
       "id": "qm-songtext-051",
