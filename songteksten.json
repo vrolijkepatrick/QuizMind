@@ -649,18 +649,22 @@
       "subcategory": "Nederlands naar Engels",
       "difficulty": "Gemiddeld",
       "type": "Songtekst vertaald",
-      "question": "Noem artiest en titel (1 punt elk). Vrije Engelse voordracht: “Two people try to understand the emotional distance between them. The activities of the day provide a convenient distraction. Once the world grows quieter, their unanswered questions return. Both would like to know what the other is really feeling. Their relationship seems to depend on finding a way to speak honestly during those quiet hours.”",
+      "question": "Noem artiest en titel (1 punt elk). Engelse voordracht: “I can't stand it when evening comes, oh, because I often miss you in the evenings.\n\nYou know I don't listen when you talk like this, when you get to me like this and then walk away.\n\nTell me that things will be all right. Give me glimpses of a future. Or should I just let you go?\n\nI can't stand it when evening comes. I really have missed you so often.”",
       "answer": "Suzan & Freek – Als het avond is",
       "alternatives": [],
-      "source": "Eigen originele liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "source": "Engelse vertaling van door quizmaker aangeleverde tekst",
       "tags": [
         "Songtekst vertaald",
         "Nederlands naar Engels",
         "Suzan & Freek"
       ],
       "verified": true,
-      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De voordracht is een originele, vrije omschrijving van het lied, geen letterlijke songtekst.",
-      "previousQuestion": "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “Two lovers reflect on how they struggle to reach each other emotionally, especially when day turns into night and there is time to think.”"
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. Lees rustig voor met instrumentale achtergrondmuziek.",
+      "previousQuestion": "Noem artiest en titel (1 punt elk). Vrije Engelse voordracht: “Two people try to understand the emotional distance between them. The activities of the day provide a convenient distraction. Once the world grows quieter, their unanswered questions return. Both would like to know what the other is really feeling. Their relationship seems to depend on finding a way to speak honestly during those quiet hours.”",
+      "previousQuestions": [
+        "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “Two lovers reflect on how they struggle to reach each other emotionally, especially when day turns into night and there is time to think.”",
+        "Noem artiest en titel (1 punt elk). Vrije Engelse voordracht: “Two people try to understand the emotional distance between them. The activities of the day provide a convenient distraction. Once the world grows quieter, their unanswered questions return. Both would like to know what the other is really feeling. Their relationship seems to depend on finding a way to speak honestly during those quiet hours.”"
+      ]
     },
     {
       "id": "qm-songtext-035",
@@ -993,6 +997,24 @@
         "Engels naar Nederlands",
         "Wham!",
         "Kerst"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. Lees rustig voor met instrumentale achtergrondmuziek."
+    },
+    {
+      "id": "qm-songtext-052",
+      "category": "Muziek",
+      "subcategory": "Nederlands naar Engels",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Engelse voordracht: “This had seriously been planned for about seven weeks.\n\nBut we were mercilessly ditched. (My fault.)\n\nYou leave us no choice. We're pulling out all the stops. Tomorrow, you'll know what you missed.\n\nBecause we're not leaving this place until a quarter to six. And with just the four of us, the evening will still be a great success.”",
+      "answer": "Bankzitters – Huisfeestje",
+      "alternatives": [],
+      "source": "Engelse vertaling van door quizmaker aangeleverde tekst",
+      "tags": [
+        "Songtekst vertaald",
+        "Nederlands naar Engels",
+        "Bankzitters"
       ],
       "verified": true,
       "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. Lees rustig voor met instrumentale achtergrondmuziek."
