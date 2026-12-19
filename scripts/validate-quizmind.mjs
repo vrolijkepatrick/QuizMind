@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-const files=['questions.json','quizmind-plus.json','filmpaspoorten.json','fotozoom.json','muziekpaspoorten.json','audiofragmenten.json','kunst-geschiedenis.json','aardrijkskunde-beelden.json','songteksten.json','dubbelportretten.json'];
+const files=['questions.json','quizmind-plus.json','filmpaspoorten.json','fotozoom.json','muziekpaspoorten.json','audiofragmenten.json','kunst-geschiedenis.json','aardrijkskunde-beelden.json','songteksten.json','dubbelportretten.json','lijstjes-extra.json'];
 const bank=files.flatMap(file=>{const data=JSON.parse(fs.readFileSync(file,'utf8'));if(data.schemaVersion!==1||!Array.isArray(data.questions))throw Error(file+': invalid schema');return data.questions});
 const errors=[], ids=new Set(), links=new Set();
 for(const q of bank){

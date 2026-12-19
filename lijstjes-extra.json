@@ -1,0 +1,2059 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "qm-rank-extra-disney",
+      "category": "Film & series",
+      "subcategory": "Disney animatiefilms",
+      "type": "Lijstjes",
+      "difficulty": "Makkelijk",
+      "question": "Noem zoveel mogelijk lange animatiefilms uit de officiële Walt Disney Animation Studios-reeks, van 1937 tot en met 2025. Pixar-films, live-actionremakes en thuisvideosequels tellen niet mee.",
+      "answer": "64 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "Walt Disney Animation Studios",
+      "sourceUrl": "https://www.disneyanimation.com/films/",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Disney animatiefilms"
+      ],
+      "explanation": "Volgorde maakt niet uit. Eén punt per uniek goed antwoord.",
+      "acceptedExamples": [
+        "Snow White and the Seven Dwarfs",
+        "Pinocchio",
+        "Fantasia",
+        "Dumbo",
+        "Bambi",
+        "Saludos Amigos",
+        "The Three Caballeros",
+        "Make Mine Music",
+        "Fun and Fancy Free",
+        "Melody Time",
+        "The Adventures of Ichabod and Mr. Toad",
+        "Cinderella",
+        "Alice in Wonderland",
+        "Peter Pan",
+        "Lady and the Tramp",
+        "Sleeping Beauty",
+        "One Hundred and One Dalmatians",
+        "The Sword in the Stone",
+        "The Jungle Book",
+        "The Aristocats",
+        "Robin Hood",
+        "The Many Adventures of Winnie the Pooh",
+        "The Rescuers",
+        "The Fox and the Hound",
+        "The Black Cauldron",
+        "The Great Mouse Detective",
+        "Oliver & Company",
+        "The Little Mermaid",
+        "The Rescuers Down Under",
+        "Beauty and the Beast",
+        "Aladdin",
+        "The Lion King",
+        "Pocahontas",
+        "The Hunchback of Notre Dame",
+        "Hercules",
+        "Mulan",
+        "Tarzan",
+        "Fantasia 2000",
+        "Dinosaur",
+        "The Emperor's New Groove",
+        "Atlantis: The Lost Empire",
+        "Lilo & Stitch",
+        "Treasure Planet",
+        "Brother Bear",
+        "Home on the Range",
+        "Chicken Little",
+        "Meet the Robinsons",
+        "Bolt",
+        "The Princess and the Frog",
+        "Tangled",
+        "Winnie the Pooh",
+        "Wreck-It Ralph",
+        "Frozen",
+        "Big Hero 6",
+        "Zootopia",
+        "Moana",
+        "Ralph Breaks the Internet",
+        "Frozen 2",
+        "Raya and the Last Dragon",
+        "Encanto",
+        "Strange World",
+        "Wish",
+        "Moana 2",
+        "Zootopia 2"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Snow White and the Seven Dwarfs",
+          "aliases": [
+            "Sneeuwwitje",
+            "Sneeuwwitje en de zeven dwergen"
+          ]
+        },
+        {
+          "rank": 2,
+          "answer": "Pinocchio"
+        },
+        {
+          "rank": 3,
+          "answer": "Fantasia"
+        },
+        {
+          "rank": 4,
+          "answer": "Dumbo"
+        },
+        {
+          "rank": 5,
+          "answer": "Bambi"
+        },
+        {
+          "rank": 6,
+          "answer": "Saludos Amigos"
+        },
+        {
+          "rank": 7,
+          "answer": "The Three Caballeros"
+        },
+        {
+          "rank": 8,
+          "answer": "Make Mine Music"
+        },
+        {
+          "rank": 9,
+          "answer": "Fun and Fancy Free"
+        },
+        {
+          "rank": 10,
+          "answer": "Melody Time"
+        },
+        {
+          "rank": 11,
+          "answer": "The Adventures of Ichabod and Mr. Toad"
+        },
+        {
+          "rank": 12,
+          "answer": "Cinderella",
+          "aliases": [
+            "Assepoester"
+          ]
+        },
+        {
+          "rank": 13,
+          "answer": "Alice in Wonderland",
+          "aliases": [
+            "Alice in Wonderland"
+          ]
+        },
+        {
+          "rank": 14,
+          "answer": "Peter Pan"
+        },
+        {
+          "rank": 15,
+          "answer": "Lady and the Tramp",
+          "aliases": [
+            "Lady en de Vagebond"
+          ]
+        },
+        {
+          "rank": 16,
+          "answer": "Sleeping Beauty",
+          "aliases": [
+            "Doornroosje"
+          ]
+        },
+        {
+          "rank": 17,
+          "answer": "One Hundred and One Dalmatians",
+          "aliases": [
+            "101 Dalmatians",
+            "101 Dalmatiërs"
+          ]
+        },
+        {
+          "rank": 18,
+          "answer": "The Sword in the Stone",
+          "aliases": [
+            "Merlijn de Tovenaar"
+          ]
+        },
+        {
+          "rank": 19,
+          "answer": "The Jungle Book",
+          "aliases": [
+            "Jungle Boek",
+            "Jungleboek"
+          ]
+        },
+        {
+          "rank": 20,
+          "answer": "The Aristocats"
+        },
+        {
+          "rank": 21,
+          "answer": "Robin Hood"
+        },
+        {
+          "rank": 22,
+          "answer": "The Many Adventures of Winnie the Pooh"
+        },
+        {
+          "rank": 23,
+          "answer": "The Rescuers",
+          "aliases": [
+            "De Reddertjes"
+          ]
+        },
+        {
+          "rank": 24,
+          "answer": "The Fox and the Hound",
+          "aliases": [
+            "Frank en Frey"
+          ]
+        },
+        {
+          "rank": 25,
+          "answer": "The Black Cauldron"
+        },
+        {
+          "rank": 26,
+          "answer": "The Great Mouse Detective",
+          "aliases": [
+            "Basil de Grote Muisdetective"
+          ]
+        },
+        {
+          "rank": 27,
+          "answer": "Oliver & Company"
+        },
+        {
+          "rank": 28,
+          "answer": "The Little Mermaid",
+          "aliases": [
+            "De Kleine Zeemeermin"
+          ]
+        },
+        {
+          "rank": 29,
+          "answer": "The Rescuers Down Under",
+          "aliases": [
+            "De Reddertjes in Kangoeroeland"
+          ]
+        },
+        {
+          "rank": 30,
+          "answer": "Beauty and the Beast",
+          "aliases": [
+            "Belle en het Beest"
+          ]
+        },
+        {
+          "rank": 31,
+          "answer": "Aladdin"
+        },
+        {
+          "rank": 32,
+          "answer": "The Lion King",
+          "aliases": [
+            "De Leeuwenkoning"
+          ]
+        },
+        {
+          "rank": 33,
+          "answer": "Pocahontas"
+        },
+        {
+          "rank": 34,
+          "answer": "The Hunchback of Notre Dame",
+          "aliases": [
+            "De Klokkenluider van de Notre Dame"
+          ]
+        },
+        {
+          "rank": 35,
+          "answer": "Hercules"
+        },
+        {
+          "rank": 36,
+          "answer": "Mulan"
+        },
+        {
+          "rank": 37,
+          "answer": "Tarzan"
+        },
+        {
+          "rank": 38,
+          "answer": "Fantasia 2000"
+        },
+        {
+          "rank": 39,
+          "answer": "Dinosaur"
+        },
+        {
+          "rank": 40,
+          "answer": "The Emperor's New Groove",
+          "aliases": [
+            "Keizer Kuzco"
+          ]
+        },
+        {
+          "rank": 41,
+          "answer": "Atlantis: The Lost Empire"
+        },
+        {
+          "rank": 42,
+          "answer": "Lilo & Stitch"
+        },
+        {
+          "rank": 43,
+          "answer": "Treasure Planet",
+          "aliases": [
+            "Piratenplaneet"
+          ]
+        },
+        {
+          "rank": 44,
+          "answer": "Brother Bear"
+        },
+        {
+          "rank": 45,
+          "answer": "Home on the Range"
+        },
+        {
+          "rank": 46,
+          "answer": "Chicken Little"
+        },
+        {
+          "rank": 47,
+          "answer": "Meet the Robinsons"
+        },
+        {
+          "rank": 48,
+          "answer": "Bolt"
+        },
+        {
+          "rank": 49,
+          "answer": "The Princess and the Frog",
+          "aliases": [
+            "De Prinses en de Kikker"
+          ]
+        },
+        {
+          "rank": 50,
+          "answer": "Tangled",
+          "aliases": [
+            "Rapunzel"
+          ]
+        },
+        {
+          "rank": 51,
+          "answer": "Winnie the Pooh"
+        },
+        {
+          "rank": 52,
+          "answer": "Wreck-It Ralph"
+        },
+        {
+          "rank": 53,
+          "answer": "Frozen"
+        },
+        {
+          "rank": 54,
+          "answer": "Big Hero 6"
+        },
+        {
+          "rank": 55,
+          "answer": "Zootopia",
+          "aliases": [
+            "Zootropolis"
+          ]
+        },
+        {
+          "rank": 56,
+          "answer": "Moana",
+          "aliases": [
+            "Vaiana"
+          ]
+        },
+        {
+          "rank": 57,
+          "answer": "Ralph Breaks the Internet"
+        },
+        {
+          "rank": 58,
+          "answer": "Frozen 2",
+          "aliases": [
+            "Frozen II"
+          ]
+        },
+        {
+          "rank": 59,
+          "answer": "Raya and the Last Dragon"
+        },
+        {
+          "rank": 60,
+          "answer": "Encanto"
+        },
+        {
+          "rank": 61,
+          "answer": "Strange World"
+        },
+        {
+          "rank": 62,
+          "answer": "Wish"
+        },
+        {
+          "rank": 63,
+          "answer": "Moana 2",
+          "aliases": [
+            "Vaiana 2"
+          ]
+        },
+        {
+          "rank": 64,
+          "answer": "Zootopia 2",
+          "aliases": [
+            "Zootropolis 2"
+          ]
+        }
+      ],
+      "unrankedList": true
+    },
+    {
+      "id": "qm-rank-extra-boys",
+      "category": "Nederland",
+      "subcategory": "Babynamen 2025",
+      "type": "Lijstjes",
+      "difficulty": "Makkelijk",
+      "question": "Noem zoveel mogelijk van de 60 populairste jongensnamen in Nederland in 2025 volgens de SVB. De exacte naamvariant telt; volgorde niet nodig.",
+      "answer": "60 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "SVB-kindernamen 2025 via NameBarometer",
+      "sourceUrl": "https://namebarometer.com/nl/ranglijsten/jaar/2025",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Babynamen 2025"
+      ],
+      "explanation": "Gelijke aantallen zijn opgenomen volgens de gepubliceerde top 60. Varianten als Sara en Sarah zijn afzonderlijke namen.",
+      "acceptedExamples": [
+        "Noah",
+        "Liam",
+        "Luca",
+        "Sem",
+        "Mees",
+        "James",
+        "Lucas",
+        "Sam",
+        "Finn",
+        "Levi",
+        "Noud",
+        "Adam",
+        "Milan",
+        "Daan",
+        "Mats",
+        "Zayn",
+        "Mason",
+        "Luuk",
+        "Guus",
+        "Bram",
+        "Olivier",
+        "Otis",
+        "Siem",
+        "Floris",
+        "Oliver",
+        "Teun",
+        "Tobias",
+        "Gijs",
+        "Morris",
+        "Benjamin",
+        "Moos",
+        "Elias",
+        "Owen",
+        "Boaz",
+        "Thomas",
+        "Joep",
+        "Julian",
+        "Jesse",
+        "Kai",
+        "Max",
+        "Abel",
+        "Hugo",
+        "Jens",
+        "Lio",
+        "Ted",
+        "Ties",
+        "Milo",
+        "Mohammed",
+        "Jan",
+        "David",
+        "Jake",
+        "Jack",
+        "Jip",
+        "Mick",
+        "Dean",
+        "Fedde",
+        "Jurre",
+        "Nolan",
+        "Willem",
+        "Samuel"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Noah"
+        },
+        {
+          "rank": 2,
+          "answer": "Liam"
+        },
+        {
+          "rank": 3,
+          "answer": "Luca"
+        },
+        {
+          "rank": 4,
+          "answer": "Sem"
+        },
+        {
+          "rank": 5,
+          "answer": "Mees"
+        },
+        {
+          "rank": 6,
+          "answer": "James"
+        },
+        {
+          "rank": 7,
+          "answer": "Lucas"
+        },
+        {
+          "rank": 8,
+          "answer": "Sam"
+        },
+        {
+          "rank": 9,
+          "answer": "Finn"
+        },
+        {
+          "rank": 10,
+          "answer": "Levi"
+        },
+        {
+          "rank": 11,
+          "answer": "Noud"
+        },
+        {
+          "rank": 12,
+          "answer": "Adam"
+        },
+        {
+          "rank": 13,
+          "answer": "Milan"
+        },
+        {
+          "rank": 14,
+          "answer": "Daan"
+        },
+        {
+          "rank": 15,
+          "answer": "Mats"
+        },
+        {
+          "rank": 16,
+          "answer": "Zayn"
+        },
+        {
+          "rank": 17,
+          "answer": "Mason"
+        },
+        {
+          "rank": 18,
+          "answer": "Luuk"
+        },
+        {
+          "rank": 19,
+          "answer": "Guus"
+        },
+        {
+          "rank": 20,
+          "answer": "Bram"
+        },
+        {
+          "rank": 21,
+          "answer": "Olivier"
+        },
+        {
+          "rank": 22,
+          "answer": "Otis"
+        },
+        {
+          "rank": 23,
+          "answer": "Siem"
+        },
+        {
+          "rank": 24,
+          "answer": "Floris"
+        },
+        {
+          "rank": 25,
+          "answer": "Oliver"
+        },
+        {
+          "rank": 26,
+          "answer": "Teun"
+        },
+        {
+          "rank": 27,
+          "answer": "Tobias"
+        },
+        {
+          "rank": 28,
+          "answer": "Gijs"
+        },
+        {
+          "rank": 29,
+          "answer": "Morris"
+        },
+        {
+          "rank": 30,
+          "answer": "Benjamin"
+        },
+        {
+          "rank": 31,
+          "answer": "Moos"
+        },
+        {
+          "rank": 32,
+          "answer": "Elias"
+        },
+        {
+          "rank": 33,
+          "answer": "Owen"
+        },
+        {
+          "rank": 34,
+          "answer": "Boaz"
+        },
+        {
+          "rank": 35,
+          "answer": "Thomas"
+        },
+        {
+          "rank": 36,
+          "answer": "Joep"
+        },
+        {
+          "rank": 37,
+          "answer": "Julian"
+        },
+        {
+          "rank": 38,
+          "answer": "Jesse"
+        },
+        {
+          "rank": 39,
+          "answer": "Kai"
+        },
+        {
+          "rank": 40,
+          "answer": "Max"
+        },
+        {
+          "rank": 41,
+          "answer": "Abel"
+        },
+        {
+          "rank": 42,
+          "answer": "Hugo"
+        },
+        {
+          "rank": 43,
+          "answer": "Jens"
+        },
+        {
+          "rank": 44,
+          "answer": "Lio"
+        },
+        {
+          "rank": 45,
+          "answer": "Ted"
+        },
+        {
+          "rank": 46,
+          "answer": "Ties"
+        },
+        {
+          "rank": 47,
+          "answer": "Milo"
+        },
+        {
+          "rank": 48,
+          "answer": "Mohammed"
+        },
+        {
+          "rank": 49,
+          "answer": "Jan"
+        },
+        {
+          "rank": 50,
+          "answer": "David"
+        },
+        {
+          "rank": 51,
+          "answer": "Jake"
+        },
+        {
+          "rank": 52,
+          "answer": "Jack"
+        },
+        {
+          "rank": 53,
+          "answer": "Jip"
+        },
+        {
+          "rank": 54,
+          "answer": "Mick"
+        },
+        {
+          "rank": 55,
+          "answer": "Dean"
+        },
+        {
+          "rank": 56,
+          "answer": "Fedde"
+        },
+        {
+          "rank": 57,
+          "answer": "Jurre"
+        },
+        {
+          "rank": 58,
+          "answer": "Nolan"
+        },
+        {
+          "rank": 59,
+          "answer": "Willem"
+        },
+        {
+          "rank": 60,
+          "answer": "Samuel"
+        }
+      ],
+      "unrankedList": true
+    },
+    {
+      "id": "qm-rank-extra-girls",
+      "category": "Nederland",
+      "subcategory": "Babynamen 2025",
+      "type": "Lijstjes",
+      "difficulty": "Makkelijk",
+      "question": "Noem zoveel mogelijk van de 60 populairste meisjesnamen in Nederland in 2025 volgens de SVB. De exacte naamvariant telt; volgorde niet nodig.",
+      "answer": "60 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "SVB-kindernamen 2025 via NameBarometer",
+      "sourceUrl": "https://namebarometer.com/nl/ranglijsten/jaar/2025",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Babynamen 2025"
+      ],
+      "explanation": "Gelijke aantallen zijn opgenomen volgens de gepubliceerde top 60. Varianten als Sara en Sarah zijn afzonderlijke namen.",
+      "acceptedExamples": [
+        "Noor",
+        "Olivia",
+        "Nora",
+        "Julia",
+        "Mila",
+        "Sophie",
+        "Emma",
+        "Yara",
+        "Milou",
+        "Sara",
+        "Nina",
+        "Luna",
+        "Sofia",
+        "Tess",
+        "Lily",
+        "Zoë",
+        "Julie",
+        "Maeve",
+        "Saar",
+        "Mia",
+        "Anna",
+        "Lotte",
+        "Eva",
+        "Emily",
+        "Evi",
+        "Elin",
+        "Liv",
+        "Sarah",
+        "Lina",
+        "Maud",
+        "Sofie",
+        "Lieke",
+        "Hailey",
+        "Lynn",
+        "Loïs",
+        "Nova",
+        "Livia",
+        "Isa",
+        "Noé",
+        "Lauren",
+        "Ella",
+        "Sophia",
+        "Romée",
+        "Noa",
+        "Fenna",
+        "Hannah",
+        "Ayla",
+        "Roos",
+        "Rosa",
+        "Yuna",
+        "Maya",
+        "Elena",
+        "Fleur",
+        "Jasmijn",
+        "Fien",
+        "Loua",
+        "Lara",
+        "Rosie",
+        "Isabella",
+        "June"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Noor"
+        },
+        {
+          "rank": 2,
+          "answer": "Olivia"
+        },
+        {
+          "rank": 3,
+          "answer": "Nora"
+        },
+        {
+          "rank": 4,
+          "answer": "Julia"
+        },
+        {
+          "rank": 5,
+          "answer": "Mila"
+        },
+        {
+          "rank": 6,
+          "answer": "Sophie"
+        },
+        {
+          "rank": 7,
+          "answer": "Emma"
+        },
+        {
+          "rank": 8,
+          "answer": "Yara"
+        },
+        {
+          "rank": 9,
+          "answer": "Milou"
+        },
+        {
+          "rank": 10,
+          "answer": "Sara"
+        },
+        {
+          "rank": 11,
+          "answer": "Nina"
+        },
+        {
+          "rank": 12,
+          "answer": "Luna"
+        },
+        {
+          "rank": 13,
+          "answer": "Sofia"
+        },
+        {
+          "rank": 14,
+          "answer": "Tess"
+        },
+        {
+          "rank": 15,
+          "answer": "Lily"
+        },
+        {
+          "rank": 16,
+          "answer": "Zoë"
+        },
+        {
+          "rank": 17,
+          "answer": "Julie"
+        },
+        {
+          "rank": 18,
+          "answer": "Maeve"
+        },
+        {
+          "rank": 19,
+          "answer": "Saar"
+        },
+        {
+          "rank": 20,
+          "answer": "Mia"
+        },
+        {
+          "rank": 21,
+          "answer": "Anna"
+        },
+        {
+          "rank": 22,
+          "answer": "Lotte"
+        },
+        {
+          "rank": 23,
+          "answer": "Eva"
+        },
+        {
+          "rank": 24,
+          "answer": "Emily"
+        },
+        {
+          "rank": 25,
+          "answer": "Evi"
+        },
+        {
+          "rank": 26,
+          "answer": "Elin"
+        },
+        {
+          "rank": 27,
+          "answer": "Liv"
+        },
+        {
+          "rank": 28,
+          "answer": "Sarah"
+        },
+        {
+          "rank": 29,
+          "answer": "Lina"
+        },
+        {
+          "rank": 30,
+          "answer": "Maud"
+        },
+        {
+          "rank": 31,
+          "answer": "Sofie"
+        },
+        {
+          "rank": 32,
+          "answer": "Lieke"
+        },
+        {
+          "rank": 33,
+          "answer": "Hailey"
+        },
+        {
+          "rank": 34,
+          "answer": "Lynn"
+        },
+        {
+          "rank": 35,
+          "answer": "Loïs"
+        },
+        {
+          "rank": 36,
+          "answer": "Nova"
+        },
+        {
+          "rank": 37,
+          "answer": "Livia"
+        },
+        {
+          "rank": 38,
+          "answer": "Isa"
+        },
+        {
+          "rank": 39,
+          "answer": "Noé"
+        },
+        {
+          "rank": 40,
+          "answer": "Lauren"
+        },
+        {
+          "rank": 41,
+          "answer": "Ella"
+        },
+        {
+          "rank": 42,
+          "answer": "Sophia"
+        },
+        {
+          "rank": 43,
+          "answer": "Romée"
+        },
+        {
+          "rank": 44,
+          "answer": "Noa"
+        },
+        {
+          "rank": 45,
+          "answer": "Fenna"
+        },
+        {
+          "rank": 46,
+          "answer": "Hannah"
+        },
+        {
+          "rank": 47,
+          "answer": "Ayla"
+        },
+        {
+          "rank": 48,
+          "answer": "Roos"
+        },
+        {
+          "rank": 49,
+          "answer": "Rosa"
+        },
+        {
+          "rank": 50,
+          "answer": "Yuna"
+        },
+        {
+          "rank": 51,
+          "answer": "Maya"
+        },
+        {
+          "rank": 52,
+          "answer": "Elena"
+        },
+        {
+          "rank": 53,
+          "answer": "Fleur"
+        },
+        {
+          "rank": 54,
+          "answer": "Jasmijn"
+        },
+        {
+          "rank": 55,
+          "answer": "Fien"
+        },
+        {
+          "rank": 56,
+          "answer": "Loua"
+        },
+        {
+          "rank": 57,
+          "answer": "Lara"
+        },
+        {
+          "rank": 58,
+          "answer": "Rosie"
+        },
+        {
+          "rank": 59,
+          "answer": "Isabella"
+        },
+        {
+          "rank": 60,
+          "answer": "June"
+        }
+      ],
+      "unrankedList": true
+    },
+    {
+      "id": "qm-rank-extra-uefa",
+      "category": "Sport",
+      "subcategory": "Europese voetbalbonden",
+      "type": "Lijstjes",
+      "difficulty": "Makkelijk",
+      "question": "Noem zoveel mogelijk van de nationale voetbalbonden die lid zijn van de UEFA (55 leden; ook bonden buiten geografisch Europa tellen).",
+      "answer": "55 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "UEFA",
+      "sourceUrl": "https://www.uefa.com/nationalassociations/",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Europese voetbalbonden"
+      ],
+      "explanation": "Volgorde maakt niet uit. Eén punt per uniek goed antwoord.",
+      "acceptedExamples": [
+        "Albanië",
+        "Andorra",
+        "Armenië",
+        "Oostenrijk",
+        "Azerbeidzjan",
+        "Belarus",
+        "België",
+        "Bosnië en Herzegovina",
+        "Bulgarije",
+        "Kroatië",
+        "Cyprus",
+        "Tsjechië",
+        "Denemarken",
+        "Engeland",
+        "Estland",
+        "Faeröer",
+        "Finland",
+        "Frankrijk",
+        "Georgië",
+        "Duitsland",
+        "Gibraltar",
+        "Griekenland",
+        "Hongarije",
+        "IJsland",
+        "Israël",
+        "Italië",
+        "Kazachstan",
+        "Kosovo",
+        "Letland",
+        "Liechtenstein",
+        "Litouwen",
+        "Luxemburg",
+        "Malta",
+        "Moldavië",
+        "Montenegro",
+        "Nederland",
+        "Noord-Macedonië",
+        "Noord-Ierland",
+        "Noorwegen",
+        "Polen",
+        "Portugal",
+        "Ierland",
+        "Roemenië",
+        "Rusland",
+        "San Marino",
+        "Schotland",
+        "Servië",
+        "Slowakije",
+        "Slovenië",
+        "Spanje",
+        "Zweden",
+        "Zwitserland",
+        "Turkije",
+        "Oekraïne",
+        "Wales"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Albanië"
+        },
+        {
+          "rank": 2,
+          "answer": "Andorra"
+        },
+        {
+          "rank": 3,
+          "answer": "Armenië"
+        },
+        {
+          "rank": 4,
+          "answer": "Oostenrijk"
+        },
+        {
+          "rank": 5,
+          "answer": "Azerbeidzjan"
+        },
+        {
+          "rank": 6,
+          "answer": "Belarus",
+          "aliases": [
+            "Wit-Rusland"
+          ]
+        },
+        {
+          "rank": 7,
+          "answer": "België"
+        },
+        {
+          "rank": 8,
+          "answer": "Bosnië en Herzegovina"
+        },
+        {
+          "rank": 9,
+          "answer": "Bulgarije"
+        },
+        {
+          "rank": 10,
+          "answer": "Kroatië"
+        },
+        {
+          "rank": 11,
+          "answer": "Cyprus"
+        },
+        {
+          "rank": 12,
+          "answer": "Tsjechië"
+        },
+        {
+          "rank": 13,
+          "answer": "Denemarken"
+        },
+        {
+          "rank": 14,
+          "answer": "Engeland"
+        },
+        {
+          "rank": 15,
+          "answer": "Estland"
+        },
+        {
+          "rank": 16,
+          "answer": "Faeröer",
+          "aliases": [
+            "Faeröereilanden"
+          ]
+        },
+        {
+          "rank": 17,
+          "answer": "Finland"
+        },
+        {
+          "rank": 18,
+          "answer": "Frankrijk"
+        },
+        {
+          "rank": 19,
+          "answer": "Georgië"
+        },
+        {
+          "rank": 20,
+          "answer": "Duitsland"
+        },
+        {
+          "rank": 21,
+          "answer": "Gibraltar"
+        },
+        {
+          "rank": 22,
+          "answer": "Griekenland"
+        },
+        {
+          "rank": 23,
+          "answer": "Hongarije"
+        },
+        {
+          "rank": 24,
+          "answer": "IJsland"
+        },
+        {
+          "rank": 25,
+          "answer": "Israël"
+        },
+        {
+          "rank": 26,
+          "answer": "Italië"
+        },
+        {
+          "rank": 27,
+          "answer": "Kazachstan"
+        },
+        {
+          "rank": 28,
+          "answer": "Kosovo"
+        },
+        {
+          "rank": 29,
+          "answer": "Letland"
+        },
+        {
+          "rank": 30,
+          "answer": "Liechtenstein"
+        },
+        {
+          "rank": 31,
+          "answer": "Litouwen"
+        },
+        {
+          "rank": 32,
+          "answer": "Luxemburg"
+        },
+        {
+          "rank": 33,
+          "answer": "Malta"
+        },
+        {
+          "rank": 34,
+          "answer": "Moldavië"
+        },
+        {
+          "rank": 35,
+          "answer": "Montenegro"
+        },
+        {
+          "rank": 36,
+          "answer": "Nederland"
+        },
+        {
+          "rank": 37,
+          "answer": "Noord-Macedonië",
+          "aliases": [
+            "Macedonië"
+          ]
+        },
+        {
+          "rank": 38,
+          "answer": "Noord-Ierland"
+        },
+        {
+          "rank": 39,
+          "answer": "Noorwegen"
+        },
+        {
+          "rank": 40,
+          "answer": "Polen"
+        },
+        {
+          "rank": 41,
+          "answer": "Portugal"
+        },
+        {
+          "rank": 42,
+          "answer": "Ierland",
+          "aliases": [
+            "Republiek Ierland"
+          ]
+        },
+        {
+          "rank": 43,
+          "answer": "Roemenië"
+        },
+        {
+          "rank": 44,
+          "answer": "Rusland"
+        },
+        {
+          "rank": 45,
+          "answer": "San Marino"
+        },
+        {
+          "rank": 46,
+          "answer": "Schotland"
+        },
+        {
+          "rank": 47,
+          "answer": "Servië"
+        },
+        {
+          "rank": 48,
+          "answer": "Slowakije"
+        },
+        {
+          "rank": 49,
+          "answer": "Slovenië"
+        },
+        {
+          "rank": 50,
+          "answer": "Spanje"
+        },
+        {
+          "rank": 51,
+          "answer": "Zweden"
+        },
+        {
+          "rank": 52,
+          "answer": "Zwitserland"
+        },
+        {
+          "rank": 53,
+          "answer": "Turkije"
+        },
+        {
+          "rank": 54,
+          "answer": "Oekraïne"
+        },
+        {
+          "rank": 55,
+          "answer": "Wales"
+        }
+      ],
+      "unrankedList": true
+    },
+    {
+      "id": "qm-rank-extra-merken",
+      "category": "Merken & logo's",
+      "subcategory": "Wereldmerken",
+      "type": "Lijstjes",
+      "difficulty": "Makkelijk",
+      "question": "Noem zoveel mogelijk merken uit de top 60 van Interbrand Best Global Brands 2026 (op merkwaarde).",
+      "answer": "60 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "Interbrand Best Global Brands 2026",
+      "sourceUrl": "https://www.interbrand.com/best-global-brands/global/",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Wereldmerken"
+      ],
+      "explanation": "Volgorde maakt niet uit. Eén punt per uniek goed antwoord.",
+      "acceptedExamples": [
+        "Apple",
+        "Microsoft",
+        "Google",
+        "Amazon",
+        "Samsung",
+        "NVIDIA",
+        "Instagram",
+        "Coca-Cola",
+        "Toyota",
+        "YouTube",
+        "Cisco",
+        "McDonald's",
+        "Oracle",
+        "Facebook",
+        "Hermès",
+        "Louis Vuitton",
+        "SAP",
+        "IBM",
+        "Adobe",
+        "Mercedes-Benz",
+        "Disney",
+        "BMW",
+        "Netflix",
+        "Chanel",
+        "J.P. Morgan",
+        "Allianz",
+        "Booking.com",
+        "BlackRock",
+        "Hyundai",
+        "Visa",
+        "MasterCard",
+        "Nike",
+        "Zara",
+        "Accenture",
+        "Sony",
+        "Qualcomm",
+        "Salesforce",
+        "UNIQLO",
+        "Spotify",
+        "GE Aerospace",
+        "AXA",
+        "Pepsi",
+        "Dell",
+        "Airbnb",
+        "Honda",
+        "IKEA",
+        "Siemens",
+        "LEGO",
+        "PayPal",
+        "Tesla",
+        "Ferrari",
+        "Uber",
+        "Goldman Sachs",
+        "Nintendo",
+        "UPS",
+        "adidas",
+        "L'Oréal Paris",
+        "Zurich",
+        "eBay",
+        "Citi"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Apple"
+        },
+        {
+          "rank": 2,
+          "answer": "Microsoft"
+        },
+        {
+          "rank": 3,
+          "answer": "Google"
+        },
+        {
+          "rank": 4,
+          "answer": "Amazon"
+        },
+        {
+          "rank": 5,
+          "answer": "Samsung"
+        },
+        {
+          "rank": 6,
+          "answer": "NVIDIA"
+        },
+        {
+          "rank": 7,
+          "answer": "Instagram"
+        },
+        {
+          "rank": 8,
+          "answer": "Coca-Cola",
+          "aliases": [
+            "Coca Cola"
+          ]
+        },
+        {
+          "rank": 9,
+          "answer": "Toyota"
+        },
+        {
+          "rank": 10,
+          "answer": "YouTube"
+        },
+        {
+          "rank": 11,
+          "answer": "Cisco"
+        },
+        {
+          "rank": 12,
+          "answer": "McDonald's",
+          "aliases": [
+            "McDonalds"
+          ]
+        },
+        {
+          "rank": 13,
+          "answer": "Oracle"
+        },
+        {
+          "rank": 14,
+          "answer": "Facebook"
+        },
+        {
+          "rank": 15,
+          "answer": "Hermès"
+        },
+        {
+          "rank": 16,
+          "answer": "Louis Vuitton"
+        },
+        {
+          "rank": 17,
+          "answer": "SAP"
+        },
+        {
+          "rank": 18,
+          "answer": "IBM"
+        },
+        {
+          "rank": 19,
+          "answer": "Adobe"
+        },
+        {
+          "rank": 20,
+          "answer": "Mercedes-Benz",
+          "aliases": [
+            "Mercedes"
+          ]
+        },
+        {
+          "rank": 21,
+          "answer": "Disney"
+        },
+        {
+          "rank": 22,
+          "answer": "BMW"
+        },
+        {
+          "rank": 23,
+          "answer": "Netflix"
+        },
+        {
+          "rank": 24,
+          "answer": "Chanel"
+        },
+        {
+          "rank": 25,
+          "answer": "J.P. Morgan",
+          "aliases": [
+            "JP Morgan"
+          ]
+        },
+        {
+          "rank": 26,
+          "answer": "Allianz"
+        },
+        {
+          "rank": 27,
+          "answer": "Booking.com",
+          "aliases": [
+            "Booking"
+          ]
+        },
+        {
+          "rank": 28,
+          "answer": "BlackRock"
+        },
+        {
+          "rank": 29,
+          "answer": "Hyundai"
+        },
+        {
+          "rank": 30,
+          "answer": "Visa"
+        },
+        {
+          "rank": 31,
+          "answer": "MasterCard"
+        },
+        {
+          "rank": 32,
+          "answer": "Nike"
+        },
+        {
+          "rank": 33,
+          "answer": "Zara"
+        },
+        {
+          "rank": 34,
+          "answer": "Accenture"
+        },
+        {
+          "rank": 35,
+          "answer": "Sony"
+        },
+        {
+          "rank": 36,
+          "answer": "Qualcomm"
+        },
+        {
+          "rank": 37,
+          "answer": "Salesforce"
+        },
+        {
+          "rank": 38,
+          "answer": "UNIQLO"
+        },
+        {
+          "rank": 39,
+          "answer": "Spotify"
+        },
+        {
+          "rank": 40,
+          "answer": "GE Aerospace"
+        },
+        {
+          "rank": 41,
+          "answer": "AXA"
+        },
+        {
+          "rank": 42,
+          "answer": "Pepsi"
+        },
+        {
+          "rank": 43,
+          "answer": "Dell"
+        },
+        {
+          "rank": 44,
+          "answer": "Airbnb"
+        },
+        {
+          "rank": 45,
+          "answer": "Honda"
+        },
+        {
+          "rank": 46,
+          "answer": "IKEA"
+        },
+        {
+          "rank": 47,
+          "answer": "Siemens"
+        },
+        {
+          "rank": 48,
+          "answer": "LEGO"
+        },
+        {
+          "rank": 49,
+          "answer": "PayPal"
+        },
+        {
+          "rank": 50,
+          "answer": "Tesla"
+        },
+        {
+          "rank": 51,
+          "answer": "Ferrari"
+        },
+        {
+          "rank": 52,
+          "answer": "Uber"
+        },
+        {
+          "rank": 53,
+          "answer": "Goldman Sachs"
+        },
+        {
+          "rank": 54,
+          "answer": "Nintendo"
+        },
+        {
+          "rank": 55,
+          "answer": "UPS"
+        },
+        {
+          "rank": 56,
+          "answer": "adidas"
+        },
+        {
+          "rank": 57,
+          "answer": "L'Oréal Paris",
+          "aliases": [
+            "L'Oréal"
+          ]
+        },
+        {
+          "rank": 58,
+          "answer": "Zurich"
+        },
+        {
+          "rank": 59,
+          "answer": "eBay"
+        },
+        {
+          "rank": 60,
+          "answer": "Citi"
+        }
+      ]
+    },
+    {
+      "id": "qm-rank-extra-uk2010",
+      "category": "Muziek",
+      "subcategory": "Hits 2010–2019",
+      "type": "Lijstjes",
+      "difficulty": "Gemiddeld",
+      "question": "Noem zoveel mogelijk titels uit de Britse top 60 van de grootste hits van het decennium 2010–2019 volgens Official Charts. Alleen de titel is nodig.",
+      "answer": "60 geldige antwoorden (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "Official Charts Company",
+      "sourceUrl": "https://www.officialcharts.com/chart-news/the-uks-official-top-100-biggest-songs-of-the-decade-2010-2019__27936/",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Hits 2010–2019"
+      ],
+      "explanation": "Volgorde maakt niet uit. Eén punt per uniek goed antwoord.",
+      "acceptedExamples": [
+        "Shape of You",
+        "Uptown Funk",
+        "Thinking Out Loud",
+        "Despacito (Remix)",
+        "Perfect",
+        "One Dance",
+        "Happy",
+        "All of Me",
+        "Sorry",
+        "Rather Be",
+        "Castle on the Hill",
+        "Mr Brightside",
+        "Wake Me Up",
+        "Love Yourself",
+        "Shotgun",
+        "Someone Like You",
+        "Take Me to Church",
+        "Cheap Thrills",
+        "Let Her Go",
+        "Budapest",
+        "Pompeii",
+        "Cheerleader (Felix Jaehn Remix)",
+        "Say You Won't Let Go",
+        "Someone You Loved",
+        "Hello",
+        "Unforgettable",
+        "New Rules",
+        "Can't Stop the Feeling",
+        "What Do You Mean",
+        "7 Years",
+        "Titanium",
+        "Blurred Lines",
+        "Stay with Me",
+        "The A Team",
+        "Closer",
+        "Get Lucky",
+        "Havana",
+        "One Kiss",
+        "Counting Stars",
+        "Chandelier",
+        "Waves",
+        "Somebody That I Used to Know",
+        "We Found Love",
+        "Shut Up & Dance",
+        "Love the Way You Lie",
+        "This Is Me",
+        "Human",
+        "Stitches",
+        "Lean On",
+        "Rockstar",
+        "Moves Like Jagger",
+        "I Took a Pill in Ibiza",
+        "Galway Girl",
+        "Dancing on My Own",
+        "Just the Way You Are (Amazing)",
+        "Symphony",
+        "Rockabye",
+        "Photograph",
+        "God's Plan",
+        "This Is What You Came For"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Shape of You"
+        },
+        {
+          "rank": 2,
+          "answer": "Uptown Funk"
+        },
+        {
+          "rank": 3,
+          "answer": "Thinking Out Loud"
+        },
+        {
+          "rank": 4,
+          "answer": "Despacito (Remix)",
+          "aliases": [
+            "Despacito"
+          ]
+        },
+        {
+          "rank": 5,
+          "answer": "Perfect"
+        },
+        {
+          "rank": 6,
+          "answer": "One Dance"
+        },
+        {
+          "rank": 7,
+          "answer": "Happy"
+        },
+        {
+          "rank": 8,
+          "answer": "All of Me"
+        },
+        {
+          "rank": 9,
+          "answer": "Sorry"
+        },
+        {
+          "rank": 10,
+          "answer": "Rather Be"
+        },
+        {
+          "rank": 11,
+          "answer": "Castle on the Hill"
+        },
+        {
+          "rank": 12,
+          "answer": "Mr Brightside"
+        },
+        {
+          "rank": 13,
+          "answer": "Wake Me Up"
+        },
+        {
+          "rank": 14,
+          "answer": "Love Yourself"
+        },
+        {
+          "rank": 15,
+          "answer": "Shotgun"
+        },
+        {
+          "rank": 16,
+          "answer": "Someone Like You"
+        },
+        {
+          "rank": 17,
+          "answer": "Take Me to Church"
+        },
+        {
+          "rank": 18,
+          "answer": "Cheap Thrills"
+        },
+        {
+          "rank": 19,
+          "answer": "Let Her Go"
+        },
+        {
+          "rank": 20,
+          "answer": "Budapest"
+        },
+        {
+          "rank": 21,
+          "answer": "Pompeii"
+        },
+        {
+          "rank": 22,
+          "answer": "Cheerleader (Felix Jaehn Remix)",
+          "aliases": [
+            "Cheerleader"
+          ]
+        },
+        {
+          "rank": 23,
+          "answer": "Say You Won't Let Go"
+        },
+        {
+          "rank": 24,
+          "answer": "Someone You Loved"
+        },
+        {
+          "rank": 25,
+          "answer": "Hello"
+        },
+        {
+          "rank": 26,
+          "answer": "Unforgettable"
+        },
+        {
+          "rank": 27,
+          "answer": "New Rules"
+        },
+        {
+          "rank": 28,
+          "answer": "Can't Stop the Feeling"
+        },
+        {
+          "rank": 29,
+          "answer": "What Do You Mean"
+        },
+        {
+          "rank": 30,
+          "answer": "7 Years",
+          "aliases": [
+            "Seven Years"
+          ]
+        },
+        {
+          "rank": 31,
+          "answer": "Titanium"
+        },
+        {
+          "rank": 32,
+          "answer": "Blurred Lines"
+        },
+        {
+          "rank": 33,
+          "answer": "Stay with Me"
+        },
+        {
+          "rank": 34,
+          "answer": "The A Team",
+          "aliases": [
+            "A Team"
+          ]
+        },
+        {
+          "rank": 35,
+          "answer": "Closer"
+        },
+        {
+          "rank": 36,
+          "answer": "Get Lucky"
+        },
+        {
+          "rank": 37,
+          "answer": "Havana"
+        },
+        {
+          "rank": 38,
+          "answer": "One Kiss"
+        },
+        {
+          "rank": 39,
+          "answer": "Counting Stars"
+        },
+        {
+          "rank": 40,
+          "answer": "Chandelier"
+        },
+        {
+          "rank": 41,
+          "answer": "Waves"
+        },
+        {
+          "rank": 42,
+          "answer": "Somebody That I Used to Know"
+        },
+        {
+          "rank": 43,
+          "answer": "We Found Love"
+        },
+        {
+          "rank": 44,
+          "answer": "Shut Up & Dance"
+        },
+        {
+          "rank": 45,
+          "answer": "Love the Way You Lie"
+        },
+        {
+          "rank": 46,
+          "answer": "This Is Me"
+        },
+        {
+          "rank": 47,
+          "answer": "Human"
+        },
+        {
+          "rank": 48,
+          "answer": "Stitches"
+        },
+        {
+          "rank": 49,
+          "answer": "Lean On"
+        },
+        {
+          "rank": 50,
+          "answer": "Rockstar"
+        },
+        {
+          "rank": 51,
+          "answer": "Moves Like Jagger"
+        },
+        {
+          "rank": 52,
+          "answer": "I Took a Pill in Ibiza"
+        },
+        {
+          "rank": 53,
+          "answer": "Galway Girl"
+        },
+        {
+          "rank": 54,
+          "answer": "Dancing on My Own"
+        },
+        {
+          "rank": 55,
+          "answer": "Just the Way You Are (Amazing)",
+          "aliases": [
+            "Just the Way You Are"
+          ]
+        },
+        {
+          "rank": 56,
+          "answer": "Symphony"
+        },
+        {
+          "rank": 57,
+          "answer": "Rockabye"
+        },
+        {
+          "rank": 58,
+          "answer": "Photograph"
+        },
+        {
+          "rank": 59,
+          "answer": "God's Plan"
+        },
+        {
+          "rank": 60,
+          "answer": "This Is What You Came For"
+        }
+      ]
+    }
+  ]
+}
