@@ -975,6 +975,27 @@
       "verified": true,
       "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De voordracht is een originele, vrije omschrijving van het lied, geen letterlijke songtekst.",
       "previousQuestion": "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “The narrator is so overwhelmed by an intense romantic obsession that he describes his emotional condition as if it were a medical emergency.”"
+    },
+    {
+      "id": "qm-songtext-051",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Nederlandse voordracht: “Eén keer gekwetst, de tweede keer voorzichtig.\n\nIk houd afstand, maar toch trek je nog steeds mijn aandacht. Zeg eens, lieverd, herken je me nog? Ach, er is een jaar verstreken, dus het verbaast me niet.\n\n(Vrolijk kerstfeest.) Ik pakte het in en stuurde het naar je op, met een briefje waarop stond: ‘Ik hou van je.’ En dat meende ik.\n\nNu besef ik wat een dwaas ik ben geweest. Maar als je me nu zou kussen, weet ik dat je me opnieuw voor de gek zou houden.”",
+      "answer": "Wham! – Last Christmas",
+      "alternatives": [
+        "Wham - Last Christmas"
+      ],
+      "source": "Nederlandse vertaling van door quizmaker aangeleverde tekst",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Wham!",
+        "Kerst"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. Lees rustig voor met instrumentale achtergrondmuziek."
     }
   ]
 }
