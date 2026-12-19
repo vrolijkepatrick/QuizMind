@@ -1,0 +1,930 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "qm-songtext-001",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een jongeman heeft iets onherstelbaars gedaan, zoekt troost bij zijn moeder en vraagt zich af of hij nog aan zijn lot kan ontsnappen.”",
+      "answer": "Queen – Bohemian Rhapsody",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Queen"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-002",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een jonge vrouw gaat uit, geniet van de muziek en voelt zich op de dansvloer even het middelpunt van de wereld.”",
+      "answer": "ABBA – Dancing Queen",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "ABBA"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-003",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “De zanger probeert een onzekere geliefde duidelijk te maken dat ze niets aan haar uiterlijk hoeft te veranderen.”",
+      "answer": "Bruno Mars – Just the Way You Are",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Bruno Mars"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-004",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een vrouw hoort dat haar vroegere liefde inmiddels een nieuw leven heeft opgebouwd. Ze gunt hem het geluk, maar is zelf nog niet over hem heen.”",
+      "answer": "Adele – Someone Like You",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Adele"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-005",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Na een verbroken relatie besluit een vrouw dat ze prima in haar eentje voor romantiek, aandacht en geluk kan zorgen.”",
+      "answer": "Miley Cyrus – Flowers",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Miley Cyrus"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-006",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een man stelt zich voor dat hij en zijn geliefde samen bejaard worden, terwijl hun aantrekkingskracht en genegenheid blijven bestaan.”",
+      "answer": "Ed Sheeran – Thinking Out Loud",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Ed Sheeran"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-007",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een man in Afrika worstelt met zijn verlangen naar iemand en zijn fascinatie voor het continent; het weer en de landschappen krijgen voor hem bijna iets mythisch.”",
+      "answer": "Toto – Africa",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Toto"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-008",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een vermoeide reiziger belandt in een luxueus verblijf dat geleidelijk iets onheilspellends krijgt: wegkomen blijkt niet vanzelfsprekend.”",
+      "answer": "Eagles – Hotel California",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Eagles"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-009",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Iemand die eerst kapot was van een relatiebreuk, heeft haar zelfvertrouwen herwonnen. De ex hoeft niet meer terug te komen.”",
+      "answer": "Gloria Gaynor – I Will Survive",
+      "alternatives": [
+        "Hermes House Band – I Will Survive"
+      ],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Gloria Gaynor"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-010",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “De zanger stelt zich een vreedzame wereld voor waarin grenzen, bezit en religieuze verdeeldheid tussen mensen geen rol meer spelen.”",
+      "answer": "John Lennon – Imagine",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "John Lennon"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-011",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “De verteller beschrijft een vrolijk fantasiebestaan met vrienden onder het zeeoppervlak, in een opvallend gekleurd vaartuig.”",
+      "answer": "The Beatles – Yellow Submarine",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "The Beatles"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-012",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een jonge vrouw verzet zich tegen de verwachtingen van haar ouders en wil vooral vrij zijn om plezier te maken.”",
+      "answer": "Cyndi Lauper – Girls Just Want to Have Fun",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Cyndi Lauper"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-013",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Iemand neemt afscheid van een geliefde omdat samenblijven niet de goede keuze is, maar haar genegenheid zal niet verdwijnen.”",
+      "answer": "Whitney Houston – I Will Always Love You",
+      "alternatives": [
+        "Dolly Parton – I Will Always Love You"
+      ],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Whitney Houston"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-014",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “De zangeres moedigt iemand met weinig zelfvertrouwen aan om zich niet langer klein te maken en zijn eigen kracht aan iedereen te laten zien.”",
+      "answer": "Katy Perry – Firework",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Katy Perry"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-015",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een man doolt 's nachts door een stad vol fel licht en verlangt zo naar zijn geliefde dat niets anders hem nog goed lijkt te doen.”",
+      "answer": "The Weeknd – Blinding Lights",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "The Weeknd"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-016",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een tiener haalt eindelijk haar rijbewijs, maar de vrijheid voelt bitter omdat de jongen met wie ze dit moment wilde delen inmiddels weg is.”",
+      "answer": "Olivia Rodrigo – drivers license",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Olivia Rodrigo"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-017",
+      "category": "Muziek",
+      "subcategory": "Nederlands naar Engels",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “A man remembers an extraordinary evening with his lover, when the experience felt almost too wonderful to be real.”",
+      "answer": "Guus Meeuwis & Vagant – Het is een nacht... (Levensecht)",
+      "alternatives": [
+        "Guus Meeuwis – Het is een nacht"
+      ],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Nederlands naar Engels",
+        "Guus Meeuwis & Vagant"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-018",
+      "category": "Muziek",
+      "subcategory": "Nederlands naar Engels",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “A man named Herman disappears from his familiar life. News of his apparent death makes him realise that he has suddenly been given the freedom to begin again.”",
+      "answer": "Acda en De Munnik – Het regent zonnestralen",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Nederlands naar Engels",
+        "Acda en De Munnik"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-019",
+      "category": "Muziek",
+      "subcategory": "Nederlands naar Engels",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “A man travels across Europe and celebrates the freedom to cross its borders, but beneath his exuberance lies a moving tribute to his late father.”",
+      "answer": "Joost Klein – Europapa",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd via bron",
+      "sourceUrl": "https://www.avrotros.nl/article/this-is-europapa-by-joost-klein-for-eurovision-2024~411/",
+      "tags": [
+        "Songtekst vertaald",
+        "Nederlands naar Engels",
+        "Joost Klein"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-020",
+      "category": "Muziek",
+      "subcategory": "Nederlands naar Engels",
+      "difficulty": "Makkelijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “The singer looks back on the pain and hard work of his life and realises that genuine friends are the ones who stick with you during difficult times.”",
+      "answer": "André Hazes – Bloed, zweet en tranen",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Nederlands naar Engels",
+        "André Hazes"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-021",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Gemiddeld",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een vrouw speelt met het beeld van de onverschrokken stoere man en suggereert op ironische wijze dat zij minstens zo intimiderend kan zijn.”",
+      "answer": "Billie Eilish – bad guy",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd via bron",
+      "sourceUrl": "https://www.officialcharts.com/chart-news/billie-eilishs-official-top-20-biggest-songs-in-the-uk/",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Billie Eilish"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-022",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Gemiddeld",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een vrouw ligt wakker van haar onzekerheden en beseft dat ze in de problemen die ze anderen verwijt zelf geregeld de hoofdrol speelt.”",
+      "answer": "Taylor Swift – Anti-Hero",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Taylor Swift"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-023",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Gemiddeld",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “De verteller wil iemand bijstaan die alles heeft geprobeerd maar toch teleurgesteld en verdrietig is, en hoopt diegene weer op de been te helpen.”",
+      "answer": "Coldplay – Fix You",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Coldplay"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-024",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Gemiddeld",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een man mist degene bij wie hij zich emotioneel veilig voelde. Nu die persoon verdwenen is, moet hij opnieuw leren hoe hij alleen verdergaat.”",
+      "answer": "Lewis Capaldi – Someone You Loved",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Lewis Capaldi"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-025",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Gemiddeld",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een arbeidersstel, Tommy en Gina, komt financieel nauwelijks rond. Hun liefde helpt hen vol te houden, ondanks de uitzichtloze omstandigheden.”",
+      "answer": "Bon Jovi – Livin' on a Prayer",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Bon Jovi"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-026",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Gemiddeld",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een pianist speelt in een kroeg waar een bont gezelschap vaste klanten tijdelijk ontsnapt aan eenzaamheid en onvervulde dromen.”",
+      "answer": "Billy Joel – Piano Man",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Billy Joel"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-027",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Gemiddeld",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Twee mensen vragen zich af of hun oppervlakkige, moderne bestaan werkelijk bevredigend is en verlangen naar een eerlijkere, intensere verbinding.”",
+      "answer": "Lady Gaga & Bradley Cooper – Shallow",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd via bron",
+      "sourceUrl": "https://www.officialcharts.com/chart-news/lady-gaga-talks-about-writing-shallow-as-she-wins-golden-globe-for-best-original-song__25278/",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Lady Gaga & Bradley Cooper"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-028",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Gemiddeld",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een man zoekt troost in het idee dat een beschermende aanwezigheid hem ook in donkere tijden onvoorwaardelijk zal blijven steunen.”",
+      "answer": "Robbie Williams – Angels",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Robbie Williams"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-029",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Gemiddeld",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een vrouw legt uit dat ze bij vroegere keuzes nog niet de ervaring en vrijheid had die ze nu bezit. Ze vraagt om begrip terwijl ze haar leven opnieuw vormgeeft.”",
+      "answer": "Adele – Easy on Me",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Adele"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-030",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Gemiddeld",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een stel worstelt met wederzijds onbegrip. De vrouw vreest dat hun relatie is beschadigd, terwijl de man denkt dat herstel nog mogelijk is.”",
+      "answer": "P!nk feat. Nate Ruess – Just Give Me a Reason",
+      "alternatives": [
+        "P!nk – Just Give Me a Reason",
+        "Pink & Nate Ruess – Just Give Me a Reason"
+      ],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd via bron",
+      "sourceUrl": "https://www.officialcharts.com/charts/scottish-singles-chart/20190222/41/",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "P!nk feat. Nate Ruess"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-031",
+      "category": "Muziek",
+      "subcategory": "Nederlands naar Engels",
+      "difficulty": "Gemiddeld",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “The narrator longs for inner peace and emotional freedom on a vast scale, yet finds it hard to handle his own pride, fears and feelings.”",
+      "answer": "Racoon – Oceaan",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd via bron",
+      "sourceUrl": "https://npo.nl/pers/persberichten-en-publicaties/adele-hoogste-nieuwe-binnenkomer-in-npo-radio-2-top-2000",
+      "tags": [
+        "Songtekst vertaald",
+        "Nederlands naar Engels",
+        "Racoon"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-032",
+      "category": "Muziek",
+      "subcategory": "Nederlands naar Engels",
+      "difficulty": "Gemiddeld",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “A man reaches for closeness with someone he loves, wanting to shut out the complications of the world for a brief, intimate moment.”",
+      "answer": "BLØF – Omarm",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Nederlands naar Engels",
+        "BLØF"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-033",
+      "category": "Muziek",
+      "subcategory": "Nederlands naar Engels",
+      "difficulty": "Gemiddeld",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “A woman describes the loneliness of being stuck in her own sadness while still longing for a person she cannot quite let go of.”",
+      "answer": "S10 – De diepte",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd via bron",
+      "sourceUrl": "https://www.eurovision.com/eurovision-song-contest/turin-2022/participants/s10-1/",
+      "tags": [
+        "Songtekst vertaald",
+        "Nederlands naar Engels",
+        "S10"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-034",
+      "category": "Muziek",
+      "subcategory": "Nederlands naar Engels",
+      "difficulty": "Gemiddeld",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “Two lovers reflect on how they struggle to reach each other emotionally, especially when day turns into night and there is time to think.”",
+      "answer": "Suzan & Freek – Als het avond is",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Nederlands naar Engels",
+        "Suzan & Freek"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-035",
+      "category": "Muziek",
+      "subcategory": "Nederlands naar Engels",
+      "difficulty": "Gemiddeld",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “A man in his early thirties is surprised to discover that a new infatuation makes him feel like an awkward teenager again.”",
+      "answer": "Doe Maar – Sinds 1 dag of 2 (32 jaar)",
+      "alternatives": [
+        "Doe Maar – 32 jaar"
+      ],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd via bron",
+      "sourceUrl": "https://www.nporadio2.nl/nieuws/npo-radio-2/54c56f60-4bf7-4304-9010-d544abd32a07/dit-is-de-koninklijke-500-van-2023",
+      "tags": [
+        "Songtekst vertaald",
+        "Nederlands naar Engels",
+        "Doe Maar"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-036",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Moeilijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een jaloerse man ziet in gedachten hoe de vrouw op wie hij verliefd is met iemand anders intimiteit beleeft. De beelden laten hem niet los.”",
+      "answer": "The Killers – Mr. Brightside",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "The Killers"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-037",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Moeilijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een vrouw ziet haar geliefde terugkeren naar een ander. Zelf valt ze terug in haar oude, destructieve verdriet.”",
+      "answer": "Amy Winehouse – Back to Black",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Amy Winehouse"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-038",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Moeilijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een man is gefrustreerd dat zijn geliefde niet voor hem kiest, en geeft haar uiteindelijk de vrijheid om haar eigen leven te leiden.”",
+      "answer": "Fleetwood Mac – Go Your Own Way",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Fleetwood Mac"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-039",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Moeilijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een vrouw fantaseert dat een bovennatuurlijke afspraak haar en haar partner tijdelijk elkaars ervaringen zou laten beleven, zodat ze elkaar beter begrijpen.”",
+      "answer": "Kate Bush – Running Up That Hill (A Deal with God)",
+      "alternatives": [
+        "Kate Bush – Running Up That Hill"
+      ],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Kate Bush"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-040",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Moeilijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Twee ex-geliefden vertellen hun tegenstrijdige versies van een relatiebreuk. De een voelt zich gewist uit het leven van de ander.”",
+      "answer": "Gotye feat. Kimbra – Somebody That I Used to Know",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Gotye feat. Kimbra"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-041",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Moeilijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “De verteller beschrijft romantische en lichamelijke liefde als iets heiligs, in contrast met religieuze instituties die zulke liefde veroordelen.”",
+      "answer": "Hozier – Take Me to Church",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Hozier"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-042",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Moeilijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “De terugkeer van de herfst herinnert de verteller aan verlies en rouw; hij wil de pijnlijke periode liever niet bewust meemaken.”",
+      "answer": "Green Day – Wake Me Up When September Ends",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Green Day"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-043",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Moeilijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een man is geobsedeerd door de aandacht van iemand anders, overdenkt alles wat hij zegt en vreest dat hij te veel van zichzelf heeft laten zien.”",
+      "answer": "R.E.M. – Losing My Religion",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "R.E.M."
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-044",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Moeilijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een vrouw hoopt met een geliefde en een auto te ontsnappen aan armoede en familieproblemen, maar merkt dat het oude patroon zich in haar nieuwe leven herhaalt.”",
+      "answer": "Tracy Chapman – Fast Car",
+      "alternatives": [
+        "Luke Combs – Fast Car"
+      ],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Tracy Chapman"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-045",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Moeilijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “De verteller ziet een vervreemde samenleving waarin mensen voortdurend communiceren zonder elkaar werkelijk te bereiken.”",
+      "answer": "Simon & Garfunkel – The Sound of Silence",
+      "alternatives": [
+        "Disturbed – The Sound of Silence"
+      ],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Simon & Garfunkel"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-046",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Moeilijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een arbeidersjongen wordt jong vader en trouwt met zijn vriendin. De economische werkelijkheid verdringt langzaam de toekomst waarvan ze samen droomden.”",
+      "answer": "Bruce Springsteen – The River",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "Bruce Springsteen"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-047",
+      "category": "Muziek",
+      "subcategory": "Engels naar Nederlands",
+      "difficulty": "Moeilijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Nederlandse liedomschrijving: “Een man schaamt zich omdat hij het vertrouwen van een geliefde heeft beschaamd; zelfs samen dansen voelt niet meer zoals vroeger.”",
+      "answer": "George Michael – Careless Whisper",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Engels naar Nederlands",
+        "George Michael"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-048",
+      "category": "Muziek",
+      "subcategory": "Nederlands naar Engels",
+      "difficulty": "Moeilijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “After the darkness settles outside, a man finds security in being with the person he loves, regardless of what the wider world brings.”",
+      "answer": "Boudewijn de Groot – Avond",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd via bron",
+      "sourceUrl": "https://npo.nl/pers/persberichten-en-publicaties/adele-hoogste-nieuwe-binnenkomer-in-npo-radio-2-top-2000",
+      "tags": [
+        "Songtekst vertaald",
+        "Nederlands naar Engels",
+        "Boudewijn de Groot"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-049",
+      "category": "Muziek",
+      "subcategory": "Nederlands naar Engels",
+      "difficulty": "Moeilijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “The narrator realises how empty ordinary daily life feels when the woman he loves is away, despite everything that usually keeps him occupied.”",
+      "answer": "De Dijk – Als ze er niet is",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Nederlands naar Engels",
+        "De Dijk"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    },
+    {
+      "id": "qm-songtext-050",
+      "category": "Muziek",
+      "subcategory": "Nederlands naar Engels",
+      "difficulty": "Moeilijk",
+      "type": "Songtekst vertaald",
+      "question": "Noem artiest en titel (1 punt elk). Vrije Engelse liedomschrijving: “The narrator is so overwhelmed by an intense romantic obsession that he describes his emotional condition as if it were a medical emergency.”",
+      "answer": "Goldband – Noodgeval",
+      "alternatives": [],
+      "source": "Eigen vrije liedomschrijving; artiest en titel gecontroleerd in Top2000Mind",
+      "tags": [
+        "Songtekst vertaald",
+        "Nederlands naar Engels",
+        "Goldband"
+      ],
+      "verified": true,
+      "explanation": "1 punt voor de juiste artiest en 1 punt voor de juiste titel. De omschrijving is geen letterlijke songtekst."
+    }
+  ]
+}
