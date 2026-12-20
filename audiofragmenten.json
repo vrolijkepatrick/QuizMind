@@ -1208,6 +1208,234 @@
         "proeffragment"
       ],
       "explanation": "Officiële upload; de gekozen starttijd en afspeelbaarheid vooraf nog controleren."
+    },
+    {
+      "id": "audio-nostalgie-kick-buttowski",
+      "category": "Televisie & media",
+      "subcategory": "Kinderprogrammatune",
+      "difficulty": "Makkelijk",
+      "type": "Kinderprogrammatune",
+      "question": "Welk kinderprogramma of welke tekenfilm herken je?",
+      "answer": "Kick Buttowski",
+      "alternatives": [
+        "Kick Buttowski: Durfal met lef"
+      ],
+      "youtubeId": "xlN_I4oQ0aQ",
+      "audioStart": 0,
+      "audioLength": 12,
+      "source": "YouTube – Kevin Lefers (Nederlandse intro)",
+      "sourceUrl": "https://www.youtube.com/watch?v=xlN_I4oQ0aQ",
+      "verified": false,
+      "tags": [
+        "audio",
+        "nostalgie",
+        "jeugd"
+      ]
+    },
+    {
+      "id": "audio-nostalgie-zack-cody",
+      "category": "Televisie & media",
+      "subcategory": "Kinderprogrammatune",
+      "difficulty": "Makkelijk",
+      "type": "Kinderprogrammatune",
+      "question": "Welk kinderprogramma of welke tekenfilm herken je?",
+      "answer": "Het hotelleven van Zack en Cody",
+      "alternatives": [
+        "Zack en Cody",
+        "The Suite Life of Zack & Cody",
+        "The Suite Life of Zack and Cody"
+      ],
+      "youtubeId": "6sOmdsxNBG4",
+      "audioStart": 0,
+      "audioLength": 12,
+      "source": "YouTube – ABTube27 (Nederlandse intro)",
+      "sourceUrl": "https://www.youtube.com/watch?v=6sOmdsxNBG4",
+      "verified": false,
+      "tags": [
+        "audio",
+        "nostalgie",
+        "jeugd"
+      ]
+    },
+    {
+      "id": "audio-nostalgie-phineas-ferb",
+      "category": "Televisie & media",
+      "subcategory": "Kinderprogrammatune",
+      "difficulty": "Makkelijk",
+      "type": "Kinderprogrammatune",
+      "question": "Welk kinderprogramma of welke tekenfilm herken je?",
+      "answer": "Phineas en Ferb",
+      "alternatives": [
+        "Phineas and Ferb"
+      ],
+      "youtubeId": "y5_exRLh7pk",
+      "audioStart": 0,
+      "audioLength": 14,
+      "source": "YouTube – ho jo (Nederlandse intro)",
+      "sourceUrl": "https://www.youtube.com/watch?v=y5_exRLh7pk",
+      "verified": false,
+      "tags": [
+        "audio",
+        "nostalgie",
+        "jeugd"
+      ]
+    },
+    {
+      "id": "audio-nostalgie-spongebob",
+      "category": "Televisie & media",
+      "subcategory": "Kinderprogrammatune",
+      "difficulty": "Makkelijk",
+      "type": "Kinderprogrammatune",
+      "question": "Welk kinderprogramma of welke tekenfilm herken je?",
+      "answer": "SpongeBob SquarePants",
+      "alternatives": [
+        "SpongeBob",
+        "SpongeBob Squarepants"
+      ],
+      "youtubeId": "sey8rFdvq6M",
+      "audioStart": 1101,
+      "audioLength": 13,
+      "source": "SpongeBob SquarePants Official (Nederlandse versie vanaf 18:21)",
+      "sourceUrl": "https://www.youtube.com/watch?v=sey8rFdvq6M",
+      "verified": false,
+      "tags": [
+        "audio",
+        "nostalgie",
+        "jeugd"
+      ]
+    },
+    {
+      "id": "audio-nostalgie-kim-possible",
+      "category": "Televisie & media",
+      "subcategory": "Kinderprogrammatune",
+      "difficulty": "Makkelijk",
+      "type": "Kinderprogrammatune",
+      "question": "Welk kinderprogramma of welke tekenfilm herken je?",
+      "answer": "Kim Possible",
+      "alternatives": [],
+      "youtubeId": "GIgLqN_rAXU",
+      "audioStart": 0,
+      "audioLength": 12,
+      "source": "Disney Channel Animation",
+      "sourceUrl": "https://www.youtube.com/watch?v=GIgLqN_rAXU",
+      "verified": false,
+      "tags": [
+        "audio",
+        "nostalgie",
+        "jeugd"
+      ]
+    },
+    {
+      "id": "audio-nostalgie-hannah-montana",
+      "category": "Televisie & media",
+      "subcategory": "Kinderprogrammatune",
+      "difficulty": "Makkelijk",
+      "type": "Kinderprogrammatune",
+      "question": "Welk kinderprogramma of welke tekenfilm herken je?",
+      "answer": "Hannah Montana",
+      "alternatives": [],
+      "youtubeId": "nDMIuuO_PQo",
+      "audioStart": 0,
+      "audioLength": 14,
+      "source": "Disney Channel",
+      "sourceUrl": "https://www.youtube.com/watch?v=nDMIuuO_PQo",
+      "verified": false,
+      "tags": [
+        "audio",
+        "nostalgie",
+        "jeugd"
+      ]
+    },
+    {
+      "id": "audio-nostalgie-icarly",
+      "category": "Televisie & media",
+      "subcategory": "Kinderprogrammatune",
+      "difficulty": "Makkelijk",
+      "type": "Kinderprogrammatune",
+      "question": "Welk kinderprogramma of welke tekenfilm herken je?",
+      "answer": "iCarly",
+      "alternatives": [],
+      "youtubeId": "HPM05dQgdig",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "Miranda Cosgrove – officiële videoclip",
+      "sourceUrl": "https://www.youtube.com/watch?v=HPM05dQgdig",
+      "verified": false,
+      "tags": [
+        "audio",
+        "nostalgie",
+        "jeugd"
+      ]
+    },
+    {
+      "id": "audio-nostalgie-zoey-101",
+      "category": "Televisie & media",
+      "subcategory": "Kinderprogrammatune",
+      "difficulty": "Makkelijk",
+      "type": "Kinderprogrammatune",
+      "question": "Welk kinderprogramma of welke tekenfilm herken je?",
+      "answer": "Zoey 101",
+      "alternatives": [],
+      "youtubeId": "RX6YeYT3ed8",
+      "audioStart": 0,
+      "audioLength": 14,
+      "source": "Nickelodeon",
+      "sourceUrl": "https://www.youtube.com/watch?v=RX6YeYT3ed8",
+      "verified": false,
+      "tags": [
+        "audio",
+        "nostalgie",
+        "jeugd"
+      ]
+    },
+    {
+      "id": "audio-nostalgie-wizards",
+      "category": "Televisie & media",
+      "subcategory": "Kinderprogrammatune",
+      "difficulty": "Makkelijk",
+      "type": "Kinderprogrammatune",
+      "question": "Welk kinderprogramma of welke tekenfilm herken je?",
+      "answer": "Wizards of Waverly Place",
+      "alternatives": [
+        "Wizards of Waverly Place",
+        "Wizards of Waverly Place (Disney)"
+      ],
+      "youtubeId": "XAM5olzIrsE",
+      "audioStart": 0,
+      "audioLength": 14,
+      "source": "Disney Club UK",
+      "sourceUrl": "https://www.youtube.com/watch?v=XAM5olzIrsE",
+      "verified": false,
+      "tags": [
+        "audio",
+        "nostalgie",
+        "jeugd"
+      ]
+    },
+    {
+      "id": "audio-nostalgie-cars",
+      "category": "Film & series",
+      "subcategory": "Filmmuziek",
+      "difficulty": "Makkelijk",
+      "type": "Filmmuziek",
+      "question": "Uit welke film komt dit muziekfragment?",
+      "answer": "Cars",
+      "alternatives": [
+        "Cars (2006)",
+        "Radiator Springs",
+        "Disney Pixar Cars"
+      ],
+      "youtubeId": "Zh-ZUrc-aLI",
+      "audioStart": 0,
+      "audioLength": 15,
+      "source": "Walt Disney Records / Universal Music Group – Rascal Flatts, Life Is a Highway",
+      "sourceUrl": "https://www.youtube.com/watch?v=Zh-ZUrc-aLI",
+      "verified": false,
+      "tags": [
+        "audio",
+        "nostalgie",
+        "jeugd"
+      ]
     }
   ]
 }
