@@ -19,6 +19,24 @@
       "verified": true,
       "imageUrl": "images/seriepaspoorten/dexter.jpg",
       "explanation": "De donker­groene trui, de donuts, het laboratorium en Miami zijn aanwijzingen."
+    },
+    {
+      "id": "qm-series-002",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "Stranger Things",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "Stranger Things"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/stranger-things.jpg",
+      "explanation": "De kerstlampjes, wafels, fiets, walkietalkies, de mysterieuze wereld en het rollenspel zijn aanwijzingen."
     }
   ]
 }
