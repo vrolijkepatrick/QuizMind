@@ -19801,6 +19801,1164 @@
         }
       ],
       "unrankedList": true
+    },
+    {
+      "id": "qm-logo-extra-01",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Dropbox",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/dropbox.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Dropbox.",
+      "imageUrl": "images/logos-extra/logo-01.svg"
+    },
+    {
+      "id": "qm-logo-extra-02",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Firefox",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/firefox.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Firefox.",
+      "imageUrl": "images/logos-extra/logo-02.svg"
+    },
+    {
+      "id": "qm-logo-extra-03",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Google Chrome",
+      "alternatives": [
+        "Chrome"
+      ],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/googlechrome.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Google Chrome.",
+      "imageUrl": "images/logos-extra/logo-03.svg"
+    },
+    {
+      "id": "qm-logo-extra-04",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Instagram",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/instagram.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Instagram.",
+      "imageUrl": "images/logos-extra/logo-04.svg"
+    },
+    {
+      "id": "qm-logo-extra-05",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Ferrari",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/ferrari.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Ferrari.",
+      "imageUrl": "images/logos-extra/logo-05.svg"
+    },
+    {
+      "id": "qm-logo-extra-06",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Red Bull",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/redbull.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Red Bull.",
+      "imageUrl": "images/logos-extra/logo-06.svg"
+    },
+    {
+      "id": "qm-logo-extra-07",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "TikTok",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/tiktok.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van TikTok.",
+      "imageUrl": "images/logos-extra/logo-07.svg"
+    },
+    {
+      "id": "qm-logo-extra-08",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Discord",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/discord.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Discord.",
+      "imageUrl": "images/logos-extra/logo-08.svg"
+    },
+    {
+      "id": "qm-logo-extra-09",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Reddit",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/reddit.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Reddit.",
+      "imageUrl": "images/logos-extra/logo-09.svg"
+    },
+    {
+      "id": "qm-logo-extra-10",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Telegram",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/telegram.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Telegram.",
+      "imageUrl": "images/logos-extra/logo-10.svg"
+    },
+    {
+      "id": "qm-logo-extra-11",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Audi",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/audi.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Audi.",
+      "imageUrl": "images/logos-extra/logo-11.svg"
+    },
+    {
+      "id": "qm-logo-extra-12",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Opel",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/opel.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Opel.",
+      "imageUrl": "images/logos-extra/logo-12.svg"
+    },
+    {
+      "id": "qm-logo-extra-13",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Mazda",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/mazda.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Mazda.",
+      "imageUrl": "images/logos-extra/logo-13.svg"
+    },
+    {
+      "id": "qm-logo-extra-14",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Subaru",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/subaru.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Subaru.",
+      "imageUrl": "images/logos-extra/logo-14.svg"
+    },
+    {
+      "id": "qm-logo-extra-15",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Reebok",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/reebok.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Reebok.",
+      "imageUrl": "images/logos-extra/logo-15.svg"
+    },
+    {
+      "id": "qm-logo-extra-16",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Tripadvisor",
+      "alternatives": [
+        "Trip Advisor"
+      ],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/tripadvisor.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Tripadvisor.",
+      "imageUrl": "images/logos-extra/logo-16.svg"
+    },
+    {
+      "id": "qm-logo-extra-17",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Duolingo",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/duolingo.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Duolingo.",
+      "imageUrl": "images/logos-extra/logo-17.svg"
+    },
+    {
+      "id": "qm-logo-extra-18",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "SoundCloud",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/soundcloud.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van SoundCloud.",
+      "imageUrl": "images/logos-extra/logo-18.svg"
+    },
+    {
+      "id": "qm-logo-extra-19",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Roblox",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/roblox.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Roblox.",
+      "imageUrl": "images/logos-extra/logo-19.svg"
+    },
+    {
+      "id": "qm-logo-extra-20",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Makkelijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Steam",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/steam.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Steam.",
+      "imageUrl": "images/logos-extra/logo-20.svg"
+    },
+    {
+      "id": "qm-logo-extra-21",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Razer",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/razer.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Razer.",
+      "imageUrl": "images/logos-extra/logo-21.svg"
+    },
+    {
+      "id": "qm-logo-extra-22",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Figma",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/figma.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Figma.",
+      "imageUrl": "images/logos-extra/logo-22.svg"
+    },
+    {
+      "id": "qm-logo-extra-23",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Meta",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/meta.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Meta.",
+      "imageUrl": "images/logos-extra/logo-23.svg"
+    },
+    {
+      "id": "qm-logo-extra-24",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Messenger",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/messenger.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Messenger.",
+      "imageUrl": "images/logos-extra/logo-24.svg"
+    },
+    {
+      "id": "qm-logo-extra-25",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Safari",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/safari.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Safari.",
+      "imageUrl": "images/logos-extra/logo-25.svg"
+    },
+    {
+      "id": "qm-logo-extra-26",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Fitbit",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/fitbit.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Fitbit.",
+      "imageUrl": "images/logos-extra/logo-26.svg"
+    },
+    {
+      "id": "qm-logo-extra-27",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "NVIDIA",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/nvidia.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van NVIDIA.",
+      "imageUrl": "images/logos-extra/logo-27.svg"
+    },
+    {
+      "id": "qm-logo-extra-28",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Corsair",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/corsair.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Corsair.",
+      "imageUrl": "images/logos-extra/logo-28.svg"
+    },
+    {
+      "id": "qm-logo-extra-29",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Alienware",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/alienware.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Alienware.",
+      "imageUrl": "images/logos-extra/logo-29.svg"
+    },
+    {
+      "id": "qm-logo-extra-30",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Steelseries",
+      "alternatives": [
+        "SteelSeries"
+      ],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/steelseries.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Steelseries.",
+      "imageUrl": "images/logos-extra/logo-30.svg"
+    },
+    {
+      "id": "qm-logo-extra-31",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "TIDAL",
+      "alternatives": [
+        "Tidal"
+      ],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/tidal.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van TIDAL.",
+      "imageUrl": "images/logos-extra/logo-31.svg"
+    },
+    {
+      "id": "qm-logo-extra-32",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Deezer",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/deezer.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Deezer.",
+      "imageUrl": "images/logos-extra/logo-32.svg"
+    },
+    {
+      "id": "qm-logo-extra-33",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "DPD",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/dpd.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van DPD.",
+      "imageUrl": "images/logos-extra/logo-33.svg"
+    },
+    {
+      "id": "qm-logo-extra-34",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "ŠKODA",
+      "alternatives": [
+        "Skoda"
+      ],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/skoda.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van ŠKODA.",
+      "imageUrl": "images/logos-extra/logo-34.svg"
+    },
+    {
+      "id": "qm-logo-extra-35",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Air Canada",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/aircanada.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Air Canada.",
+      "imageUrl": "images/logos-extra/logo-35.svg"
+    },
+    {
+      "id": "qm-logo-extra-36",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Turkish Airlines",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/turkishairlines.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Turkish Airlines.",
+      "imageUrl": "images/logos-extra/logo-36.svg"
+    },
+    {
+      "id": "qm-logo-extra-37",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Bosch",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/bosch.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Bosch.",
+      "imageUrl": "images/logos-extra/logo-37.svg"
+    },
+    {
+      "id": "qm-logo-extra-38",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Chevrolet",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/chevrolet.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Chevrolet.",
+      "imageUrl": "images/logos-extra/logo-38.svg"
+    },
+    {
+      "id": "qm-logo-extra-39",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Zalando",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/zalando.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Zalando.",
+      "imageUrl": "images/logos-extra/logo-39.svg"
+    },
+    {
+      "id": "qm-logo-extra-40",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Gemiddeld",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Deliveroo",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/deliveroo.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Deliveroo.",
+      "imageUrl": "images/logos-extra/logo-40.svg"
+    },
+    {
+      "id": "qm-logo-extra-41",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Atlassian",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/atlassian.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Atlassian.",
+      "imageUrl": "images/logos-extra/logo-41.svg"
+    },
+    {
+      "id": "qm-logo-extra-42",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Zendesk",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/zendesk.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Zendesk.",
+      "imageUrl": "images/logos-extra/logo-42.svg"
+    },
+    {
+      "id": "qm-logo-extra-43",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Bandcamp",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/bandcamp.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Bandcamp.",
+      "imageUrl": "images/logos-extra/logo-43.svg"
+    },
+    {
+      "id": "qm-logo-extra-44",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Koenigsegg",
+      "alternatives": [
+        "Koenigsegg Automotive"
+      ],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/koenigsegg.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Koenigsegg.",
+      "imageUrl": "images/logos-extra/logo-44.svg"
+    },
+    {
+      "id": "qm-logo-extra-45",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Acura",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/acura.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Acura.",
+      "imageUrl": "images/logos-extra/logo-45.svg"
+    },
+    {
+      "id": "qm-logo-extra-46",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "INFINITI",
+      "alternatives": [
+        "Infiniti"
+      ],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/infiniti.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van INFINITI.",
+      "imageUrl": "images/logos-extra/logo-46.svg"
+    },
+    {
+      "id": "qm-logo-extra-47",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "American Airlines",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/americanairlines.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van American Airlines.",
+      "imageUrl": "images/logos-extra/logo-47.svg"
+    },
+    {
+      "id": "qm-logo-extra-48",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Taco Bell",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/tacobell.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Taco Bell.",
+      "imageUrl": "images/logos-extra/logo-48.svg"
+    },
+    {
+      "id": "qm-logo-extra-49",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Raspberry Pi",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/raspberrypi.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Raspberry Pi.",
+      "imageUrl": "images/logos-extra/logo-49.svg"
+    },
+    {
+      "id": "qm-logo-extra-50",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "MSI",
+      "alternatives": [
+        "Micro-Star International"
+      ],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/msi.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van MSI.",
+      "imageUrl": "images/logos-extra/logo-50.svg"
+    },
+    {
+      "id": "qm-logo-extra-51",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "AllTrails",
+      "alternatives": [
+        "All Trails"
+      ],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/alltrails.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van AllTrails.",
+      "imageUrl": "images/logos-extra/logo-51.svg"
+    },
+    {
+      "id": "qm-logo-extra-52",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Singapore Airlines",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/singaporeairlines.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Singapore Airlines.",
+      "imageUrl": "images/logos-extra/logo-52.svg"
+    },
+    {
+      "id": "qm-logo-extra-53",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Qantas",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/qantas.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Qantas.",
+      "imageUrl": "images/logos-extra/logo-53.svg"
+    },
+    {
+      "id": "qm-logo-extra-54",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Komoot",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/komoot.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Komoot.",
+      "imageUrl": "images/logos-extra/logo-54.svg"
+    },
+    {
+      "id": "qm-logo-extra-55",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "DoorDash",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/doordash.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van DoorDash.",
+      "imageUrl": "images/logos-extra/logo-55.svg"
+    },
+    {
+      "id": "qm-logo-extra-56",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "foodpanda",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/foodpanda.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van foodpanda.",
+      "imageUrl": "images/logos-extra/logo-56.svg"
+    },
+    {
+      "id": "qm-logo-extra-57",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "HelloFresh",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/hellofresh.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van HelloFresh.",
+      "imageUrl": "images/logos-extra/logo-57.svg"
+    },
+    {
+      "id": "qm-logo-extra-58",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Ubisoft",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/ubisoft.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Ubisoft.",
+      "imageUrl": "images/logos-extra/logo-58.svg"
+    },
+    {
+      "id": "qm-logo-extra-59",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Unity",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/unity.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Unity.",
+      "imageUrl": "images/logos-extra/logo-59.svg"
+    },
+    {
+      "id": "qm-logo-extra-60",
+      "category": "Merken & logo's",
+      "subcategory": "Logo's",
+      "difficulty": "Moeilijk",
+      "type": "Logovraag",
+      "question": "Welk merk herken je aan dit logo?",
+      "answer": "Blender",
+      "alternatives": [],
+      "source": "Simple Icons · beeldmerk zonder merknaam",
+      "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/blender.svg",
+      "tags": [
+        "Logovraag",
+        "Merken & logo's"
+      ],
+      "verified": true,
+      "explanation": "Dit is het logo van Blender.",
+      "imageUrl": "images/logos-extra/logo-60.svg"
     }
   ]
 }
