@@ -139,6 +139,224 @@
       ],
       "verified": true,
       "imageUrl": "images/seriepaspoorten/suits.png"
+    },
+    {
+      "id": "qm-series-009",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Gemiddeld",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "The Office (US)",
+      "alternatives": [
+        "The Office",
+        "The Office US"
+      ],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "The Office (US)"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/the-office.png"
+    },
+    {
+      "id": "qm-series-010",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "Wednesday",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "Wednesday"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/wednesday.png"
+    },
+    {
+      "id": "qm-series-011",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "Game of Thrones",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "Game of Thrones"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/game-of-thrones.png"
+    },
+    {
+      "id": "qm-series-012",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "La casa de papel (Money Heist)",
+      "alternatives": [
+        "La casa de papel",
+        "Money Heist"
+      ],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "La casa de papel (Money Heist)"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/la-casa-de-papel.png"
+    },
+    {
+      "id": "qm-series-013",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Gemiddeld",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "Peaky Blinders",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "Peaky Blinders"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/peaky-blinders.png"
+    },
+    {
+      "id": "qm-series-014",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "The Big Bang Theory",
+      "alternatives": [
+        "Big Bang Theory"
+      ],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "The Big Bang Theory"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/the-big-bang-theory.png"
+    },
+    {
+      "id": "qm-series-015",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Gemiddeld",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "How I Met Your Mother",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "How I Met Your Mother"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/how-i-met-your-mother.png"
+    },
+    {
+      "id": "qm-series-016",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Gemiddeld",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "Lost",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "Lost"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/lost.png"
+    },
+    {
+      "id": "qm-series-017",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "The Walking Dead",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "The Walking Dead"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/the-walking-dead.png"
+    },
+    {
+      "id": "qm-series-018",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Gemiddeld",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "House M.D.",
+      "alternatives": [
+        "House",
+        "House MD",
+        "Dr. House"
+      ],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "House M.D."
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/house.png"
+    },
+    {
+      "id": "qm-series-019",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "The Crown",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "The Crown"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/the-crown.png"
+    },
+    {
+      "id": "qm-series-020",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Gemiddeld",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "Sherlock (BBC)",
+      "alternatives": [
+        "Sherlock"
+      ],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "Sherlock (BBC)"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/sherlock.png"
     }
   ]
 }
