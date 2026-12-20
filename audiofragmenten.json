@@ -1436,6 +1436,31 @@
         "nostalgie",
         "jeugd"
       ]
+    },
+    {
+      "id": "audio-nostalgie-oggy",
+      "category": "Televisie & media",
+      "subcategory": "Kinderprogrammatune",
+      "difficulty": "Makkelijk",
+      "type": "Kinderprogrammatune",
+      "question": "Welk kinderprogramma of welke tekenfilm herken je?",
+      "answer": "Oggy en de kakkerlakken",
+      "alternatives": [
+        "Oggy",
+        "Oggy and the Cockroaches",
+        "Oggy et les cafards"
+      ],
+      "youtubeId": "ULU_DBzuVek",
+      "audioStart": 0,
+      "audioLength": 14,
+      "source": "YouTube – stef297 (intro)",
+      "sourceUrl": "https://www.youtube.com/watch?v=ULU_DBzuVek",
+      "verified": false,
+      "tags": [
+        "audio",
+        "nostalgie",
+        "jeugd"
+      ]
     }
   ]
 }
