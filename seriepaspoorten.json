@@ -37,6 +37,108 @@
       "verified": true,
       "imageUrl": "images/seriepaspoorten/stranger-things.jpg",
       "explanation": "De kerstlampjes, wafels, fiets, walkietalkies, de mysterieuze wereld en het rollenspel zijn aanwijzingen."
+    },
+    {
+      "id": "qm-series-003",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Gemiddeld",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "The Sopranos",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "The Sopranos"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/the-sopranos.png"
+    },
+    {
+      "id": "qm-series-004",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "Grey’s Anatomy",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "Grey’s Anatomy"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/greys-anatomy.png"
+    },
+    {
+      "id": "qm-series-005",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "Breaking Bad",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "Breaking Bad"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/breaking-bad.png"
+    },
+    {
+      "id": "qm-series-006",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "Friends",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "Friends"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/friends.png"
+    },
+    {
+      "id": "qm-series-007",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "Prison Break",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "Prison Break"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/prison-break.png"
+    },
+    {
+      "id": "qm-series-008",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Gemiddeld",
+      "type": "Seriepaspoort",
+      "question": "Welke televisieserie zoeken we aan de hand van deze zes beelden?",
+      "answer": "Suits",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen",
+      "tags": [
+        "Seriepaspoort",
+        "Suits"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/suits.png"
     }
   ]
 }
