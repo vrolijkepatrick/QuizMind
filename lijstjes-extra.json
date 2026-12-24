@@ -2054,6 +2054,337 @@
           "answer": "This Is What You Came For"
         }
       ]
+    },
+    {
+      "id": "qm-rank-extra-landen-bms",
+      "category": "Aardrijkskunde",
+      "subcategory": "Landen op beginletter",
+      "type": "Lijstjes",
+      "difficulty": "Gemiddeld",
+      "question": "Noem zoveel mogelijk onafhankelijke landen waarvan de gangbare Nederlandse naam begint met een B, M of S. Tel alleen de 193 VN-lidstaten en de twee VN-waarnemersstaten; gebruik Belarus en Eswatini als landnamen.",
+      "answer": "56 geldige antwoorden (B: 17, M: 18, S: 21).",
+      "alternatives": [],
+      "source": "Verenigde Naties (https://research.un.org/en/unmembers/) en Nederlandse Taalunie",
+      "sourceUrl": "https://namen.taalunie.org/landen",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Landen",
+        "Beginletters"
+      ],
+      "explanation": "Volgorde maakt niet uit. Eén punt per uniek goed antwoord. Belarus telt onder B; Eswatini (voorheen Swaziland) telt niet mee. Afhankelijke gebieden tellen niet mee.",
+      "acceptedExamples": [
+        "Bahama's",
+        "Bahrein",
+        "Bangladesh",
+        "Barbados",
+        "Belarus",
+        "België",
+        "Belize",
+        "Benin",
+        "Bhutan",
+        "Bolivia",
+        "Bosnië en Herzegovina",
+        "Botswana",
+        "Brazilië",
+        "Brunei",
+        "Bulgarije",
+        "Burkina Faso",
+        "Burundi",
+        "Madagaskar",
+        "Malawi",
+        "Maldiven",
+        "Maleisië",
+        "Mali",
+        "Malta",
+        "Marokko",
+        "Marshalleilanden",
+        "Mauritanië",
+        "Mauritius",
+        "Mexico",
+        "Micronesië",
+        "Moldavië",
+        "Monaco",
+        "Mongolië",
+        "Montenegro",
+        "Mozambique",
+        "Myanmar",
+        "Saint Kitts en Nevis",
+        "Saint Lucia",
+        "Saint Vincent en de Grenadines",
+        "Salomonseilanden",
+        "Samoa",
+        "San Marino",
+        "Sao Tomé en Principe",
+        "Saoedi-Arabië",
+        "Senegal",
+        "Servië",
+        "Seychellen",
+        "Sierra Leone",
+        "Singapore",
+        "Slowakije",
+        "Slovenië",
+        "Soedan",
+        "Somalië",
+        "Spanje",
+        "Sri Lanka",
+        "Suriname",
+        "Syrië"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Bahama's"
+        },
+        {
+          "rank": 2,
+          "answer": "Bahrein"
+        },
+        {
+          "rank": 3,
+          "answer": "Bangladesh"
+        },
+        {
+          "rank": 4,
+          "answer": "Barbados"
+        },
+        {
+          "rank": 5,
+          "answer": "Belarus"
+        },
+        {
+          "rank": 6,
+          "answer": "België"
+        },
+        {
+          "rank": 7,
+          "answer": "Belize"
+        },
+        {
+          "rank": 8,
+          "answer": "Benin"
+        },
+        {
+          "rank": 9,
+          "answer": "Bhutan"
+        },
+        {
+          "rank": 10,
+          "answer": "Bolivia",
+          "aliases": [
+            "Bolivië"
+          ]
+        },
+        {
+          "rank": 11,
+          "answer": "Bosnië en Herzegovina"
+        },
+        {
+          "rank": 12,
+          "answer": "Botswana"
+        },
+        {
+          "rank": 13,
+          "answer": "Brazilië"
+        },
+        {
+          "rank": 14,
+          "answer": "Brunei"
+        },
+        {
+          "rank": 15,
+          "answer": "Bulgarije"
+        },
+        {
+          "rank": 16,
+          "answer": "Burkina Faso"
+        },
+        {
+          "rank": 17,
+          "answer": "Burundi"
+        },
+        {
+          "rank": 18,
+          "answer": "Madagaskar"
+        },
+        {
+          "rank": 19,
+          "answer": "Malawi"
+        },
+        {
+          "rank": 20,
+          "answer": "Maldiven",
+          "aliases": [
+            "Malediven"
+          ]
+        },
+        {
+          "rank": 21,
+          "answer": "Maleisië"
+        },
+        {
+          "rank": 22,
+          "answer": "Mali"
+        },
+        {
+          "rank": 23,
+          "answer": "Malta"
+        },
+        {
+          "rank": 24,
+          "answer": "Marokko"
+        },
+        {
+          "rank": 25,
+          "answer": "Marshalleilanden"
+        },
+        {
+          "rank": 26,
+          "answer": "Mauritanië"
+        },
+        {
+          "rank": 27,
+          "answer": "Mauritius"
+        },
+        {
+          "rank": 28,
+          "answer": "Mexico"
+        },
+        {
+          "rank": 29,
+          "answer": "Micronesië"
+        },
+        {
+          "rank": 30,
+          "answer": "Moldavië"
+        },
+        {
+          "rank": 31,
+          "answer": "Monaco"
+        },
+        {
+          "rank": 32,
+          "answer": "Mongolië"
+        },
+        {
+          "rank": 33,
+          "answer": "Montenegro"
+        },
+        {
+          "rank": 34,
+          "answer": "Mozambique"
+        },
+        {
+          "rank": 35,
+          "answer": "Myanmar"
+        },
+        {
+          "rank": 36,
+          "answer": "Saint Kitts en Nevis",
+          "aliases": [
+            "St. Kitts en Nevis"
+          ]
+        },
+        {
+          "rank": 37,
+          "answer": "Saint Lucia",
+          "aliases": [
+            "St. Lucia"
+          ]
+        },
+        {
+          "rank": 38,
+          "answer": "Saint Vincent en de Grenadines",
+          "aliases": [
+            "St. Vincent en de Grenadines"
+          ]
+        },
+        {
+          "rank": 39,
+          "answer": "Salomonseilanden"
+        },
+        {
+          "rank": 40,
+          "answer": "Samoa"
+        },
+        {
+          "rank": 41,
+          "answer": "San Marino"
+        },
+        {
+          "rank": 42,
+          "answer": "Sao Tomé en Principe",
+          "aliases": [
+            "São Tomé en Príncipe"
+          ]
+        },
+        {
+          "rank": 43,
+          "answer": "Saoedi-Arabië",
+          "aliases": [
+            "Saudi-Arabië"
+          ]
+        },
+        {
+          "rank": 44,
+          "answer": "Senegal"
+        },
+        {
+          "rank": 45,
+          "answer": "Servië"
+        },
+        {
+          "rank": 46,
+          "answer": "Seychellen"
+        },
+        {
+          "rank": 47,
+          "answer": "Sierra Leone"
+        },
+        {
+          "rank": 48,
+          "answer": "Singapore"
+        },
+        {
+          "rank": 49,
+          "answer": "Slowakije",
+          "aliases": [
+            "Slovakije"
+          ]
+        },
+        {
+          "rank": 50,
+          "answer": "Slovenië"
+        },
+        {
+          "rank": 51,
+          "answer": "Soedan",
+          "aliases": [
+            "Sudan"
+          ]
+        },
+        {
+          "rank": 52,
+          "answer": "Somalië"
+        },
+        {
+          "rank": 53,
+          "answer": "Spanje"
+        },
+        {
+          "rank": 54,
+          "answer": "Sri Lanka"
+        },
+        {
+          "rank": 55,
+          "answer": "Suriname"
+        },
+        {
+          "rank": 56,
+          "answer": "Syrië"
+        }
+      ],
+      "unrankedList": true
     }
   ]
 }
