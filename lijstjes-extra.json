@@ -2385,6 +2385,835 @@
         }
       ],
       "unrankedList": true
+    },
+    {
+      "id": "qm-rank-extra-export-nl-2025",
+      "category": "Nederland",
+      "subcategory": "Nederlandse export",
+      "type": "Lijstjes",
+      "difficulty": "Gemiddeld",
+      "question": "Noem zoveel mogelijk producten uit de 60 grootste exportcategorieën van Nederland in 2025, gemeten naar exportwaarde. Concrete voorbeelden mogen ook.",
+      "answer": "60 geldige categorieën (volledige lijst bij de quizmaster).",
+      "alternatives": [],
+      "source": "CBS StatLine 85428NED, SITC 3-digit, 2025, totaal landen",
+      "sourceUrl": "https://www.cbs.nl/nl-nl/cijfers/detail/85428NED",
+      "verified": true,
+      "tags": [
+        "Lijstjes",
+        "Nederlandse export",
+        "Economie"
+      ],
+      "explanation": "Totale uitvoerwaarde inclusief wederuitvoer, cijfers 2025. De CBS-groepen zijn vertaald naar herkenbare producten. Per team één punt per unieke groep; aardappelen en verse groenten bijvoorbeeld vallen onder dezelfde groep. ASML maakt chipmachines, die apart staan van chips zelf.",
+      "acceptedExamples": [
+        "Benzine, diesel en andere geraffineerde aardolieproducten",
+        "Chipmachines en andere gespecialiseerde machines",
+        "Telefoons, modems en routers",
+        "Geneesmiddelen",
+        "Bloemen, planten en andere plantaardige producten",
+        "Computers, laptops en tablets",
+        "Ruwe aardolie",
+        "Overige chemische producten",
+        "Farmaceutische grondstoffen en producten",
+        "Medische instrumenten en apparaten",
+        "Overige industriële fabricaten",
+        "Overige bereide voedingsmiddelen",
+        "Verse of diepgevroren groenten en aardappelen",
+        "Fruit en noten",
+        "Meet-, controle- en analyseapparatuur",
+        "Overige elektrische machines en apparaten",
+        "Varkensvlees, kip en ander vlees (geen rund)",
+        "Kantoormachines",
+        "Kunststofproducten",
+        "Cacao",
+        "Elektromedische en radiologische apparaten",
+        "Veevoer",
+        "Aardolieresiduen",
+        "Kaas en wrongel",
+        "Overige kunststof in grondstofvorm",
+        "Huishoudelijke apparaten",
+        "Schoenen",
+        "Elektrische schakelaars en isolatiemateriaal",
+        "Chemische alcoholen en fenolen",
+        "Speelgoed, spellen en sportartikelen",
+        "Auto- en tractoronderdelen",
+        "Schepen en boten",
+        "Hef- en transportmachines",
+        "Kleding en babykleding",
+        "Parfum en cosmetica",
+        "Rundvlees",
+        "Bussen en overige motorvoertuigen",
+        "Transformatoren en overige elektrische krachtwerktuigen",
+        "Bereide en geconserveerde groenten en aardappelproducten",
+        "Chips, transistors en andere halfgeleiders",
+        "Metaalwaren",
+        "Melk, room en andere zuivel (geen kaas of boter)",
+        "Brood, pasta en andere graanproducten",
+        "Metalen constructies en onderdelen",
+        "Pompen, compressors, ventilatoren en filters",
+        "Aluminium",
+        "Personenauto’s",
+        "Overige koolwaterstoffen",
+        "Verwarmings- en koelmachines",
+        "Landbouwmachines",
+        "Graafmachines en bouwmachines",
+        "Overige organische chemicaliën",
+        "Zetmeel, eiwitstoffen en lijm",
+        "Verse en diepgevroren vis",
+        "Straalmotoren en gasturbines",
+        "Fietsen, motorfietsen en scooters",
+        "Chocolade en cacaoproducten",
+        "Alcoholhoudende dranken",
+        "Meubels en bedden",
+        "Vrachtwagens en speciale voertuigen"
+      ],
+      "rankedAnswers": [
+        {
+          "rank": 1,
+          "answer": "Benzine, diesel en andere geraffineerde aardolieproducten",
+          "aliases": [
+            "Geraffineerde producten van aardolie",
+            "benzine",
+            "diesel",
+            "kerosine",
+            "geraffineerde aardolie",
+            "stookolie"
+          ],
+          "detail": "€ 42.644 miljoen · SITC 334"
+        },
+        {
+          "rank": 2,
+          "answer": "Chipmachines en andere gespecialiseerde machines",
+          "aliases": [
+            "Machines en toestellen n.a.g.",
+            "ASML",
+            "chipmachine",
+            "chipmachines",
+            "lithografiemachines",
+            "machines van ASML",
+            "chipfabricagemachines"
+          ],
+          "detail": "€ 29.200 miljoen · SITC 728"
+        },
+        {
+          "rank": 3,
+          "answer": "Telefoons, modems en routers",
+          "aliases": [
+            "Toestellen voor telecommunicatie; delen en onderdelen",
+            "telefoon",
+            "telefoons",
+            "smartphone",
+            "smartphones",
+            "mobieltjes",
+            "mobiele telefoons",
+            "modems",
+            "routers"
+          ],
+          "detail": "€ 27.149 miljoen · SITC 764"
+        },
+        {
+          "rank": 4,
+          "answer": "Geneesmiddelen",
+          "aliases": [
+            "Geneesmiddelen (m.i.v. veterinaire geneesmiddelen)",
+            "medicijnen",
+            "medicatie",
+            "geneesmiddel"
+          ],
+          "detail": "€ 16.451 miljoen · SITC 542"
+        },
+        {
+          "rank": 5,
+          "answer": "Bloemen, planten en andere plantaardige producten",
+          "aliases": [
+            "Ruwe plantaardige producten, n.a.g.",
+            "bloemen",
+            "snijbloemen",
+            "tulpen",
+            "rozen",
+            "bloembollen",
+            "planten",
+            "kamerplanten"
+          ],
+          "detail": "€ 15.153 miljoen · SITC 292"
+        },
+        {
+          "rank": 6,
+          "answer": "Computers, laptops en tablets",
+          "aliases": [
+            "Automatische gegevens verwerkende machines",
+            "computer",
+            "computers",
+            "laptop",
+            "laptops",
+            "tablet",
+            "tablets",
+            "pc",
+            "pcs"
+          ],
+          "detail": "€ 13.880 miljoen · SITC 752"
+        },
+        {
+          "rank": 7,
+          "answer": "Ruwe aardolie",
+          "aliases": [
+            "Ruwe aardolie",
+            "ruwe olie",
+            "aardolie",
+            "crude oil"
+          ],
+          "detail": "€ 13.247 miljoen · SITC 333"
+        },
+        {
+          "rank": 8,
+          "answer": "Overige chemische producten",
+          "aliases": [
+            "Andere chemische producten n.a.g.",
+            "chemische producten",
+            "chemicaliën",
+            "chemie"
+          ],
+          "detail": "€ 12.130 miljoen · SITC 598"
+        },
+        {
+          "rank": 9,
+          "answer": "Farmaceutische grondstoffen en producten",
+          "aliases": [
+            "Medicinale en farmaceutische producten, m.u.v. geneesmiddelen bedoeld bij groep 542",
+            "farmaceutische producten",
+            "farmaceutische grondstoffen"
+          ],
+          "detail": "€ 12.111 miljoen · SITC 541"
+        },
+        {
+          "rank": 10,
+          "answer": "Medische instrumenten en apparaten",
+          "aliases": [
+            "Medische instrumenten en apparaten",
+            "medische apparatuur",
+            "medische instrumenten",
+            "chirurgische instrumenten"
+          ],
+          "detail": "€ 11.173 miljoen · SITC 872"
+        },
+        {
+          "rank": 11,
+          "answer": "Overige industriële fabricaten",
+          "aliases": [
+            "Gefabriceerde artikelen, n.a.g.",
+            "overige fabricaten",
+            "overige gefabriceerde artikelen"
+          ],
+          "detail": "€ 10.063 miljoen · SITC 899"
+        },
+        {
+          "rank": 12,
+          "answer": "Overige bereide voedingsmiddelen",
+          "aliases": [
+            "Bereide voedingsmiddelen n.a.g.",
+            "bereide voedingsmiddelen",
+            "voedingspreparaten"
+          ],
+          "detail": "€ 9.510 miljoen · SITC 098"
+        },
+        {
+          "rank": 13,
+          "answer": "Verse of diepgevroren groenten en aardappelen",
+          "aliases": [
+            "Groenten en wortels, vers; gekoeld of bevroren",
+            "groenten",
+            "groente",
+            "aardappel",
+            "aardappels",
+            "aardappelen",
+            "tomaten",
+            "paprika",
+            "paprika's",
+            "uien",
+            "wortelen",
+            "komkommers",
+            "diepvriesgroenten"
+          ],
+          "detail": "€ 9.132 miljoen · SITC 054"
+        },
+        {
+          "rank": 14,
+          "answer": "Fruit en noten",
+          "aliases": [
+            "Fruit en noten (m.u.v. olienoten); vers of gedroogd",
+            "fruit",
+            "noten",
+            "appels",
+            "peren",
+            "bananen",
+            "sinaasappels"
+          ],
+          "detail": "€ 8.968 miljoen · SITC 057"
+        },
+        {
+          "rank": 15,
+          "answer": "Meet-, controle- en analyseapparatuur",
+          "aliases": [
+            "Meet-, controle- en analyseinstrumenten en toestellen",
+            "meetinstrumenten",
+            "meetapparatuur",
+            "analyseapparatuur",
+            "controleapparatuur"
+          ],
+          "detail": "€ 7.656 miljoen · SITC 874"
+        },
+        {
+          "rank": 16,
+          "answer": "Overige elektrische machines en apparaten",
+          "aliases": [
+            "Elektrische machines, apparaten en toestellen, n.a.g.",
+            "elektrische machines",
+            "elektrische apparaten"
+          ],
+          "detail": "€ 7.283 miljoen · SITC 778"
+        },
+        {
+          "rank": 17,
+          "answer": "Varkensvlees, kip en ander vlees (geen rund)",
+          "aliases": [
+            "Ander vlees en eetbare slachtafvallen, vers, gekoeld of bevroren",
+            "vlees",
+            "varkensvlees",
+            "kip",
+            "kippenvlees",
+            "pluimveevlees",
+            "kalkoenvlees"
+          ],
+          "detail": "€ 6.679 miljoen · SITC 012"
+        },
+        {
+          "rank": 18,
+          "answer": "Kantoormachines",
+          "aliases": [
+            "Kantoormachines",
+            "kantoorapparatuur",
+            "kopieerapparaten"
+          ],
+          "detail": "€ 6.193 miljoen · SITC 751"
+        },
+        {
+          "rank": 19,
+          "answer": "Kunststofproducten",
+          "aliases": [
+            "Werken van kunstmatige plastische stoffen, n.a.g.",
+            "plastic producten",
+            "kunststof producten",
+            "plastic artikelen"
+          ],
+          "detail": "€ 6.125 miljoen · SITC 893"
+        },
+        {
+          "rank": 20,
+          "answer": "Cacao",
+          "aliases": [
+            "Cacao",
+            "cacaobonen",
+            "cacaopoeder",
+            "cacaoboter",
+            "cacaomassa"
+          ],
+          "detail": "€ 6.045 miljoen · SITC 072"
+        },
+        {
+          "rank": 21,
+          "answer": "Elektromedische en radiologische apparaten",
+          "aliases": [
+            "Elektromedische en radiologische apparaten",
+            "röntgenapparatuur",
+            "röntgenapparaten",
+            "radiologische apparatuur",
+            "elektromedische apparaten"
+          ],
+          "detail": "€ 6.017 miljoen · SITC 774"
+        },
+        {
+          "rank": 22,
+          "answer": "Veevoer",
+          "aliases": [
+            "Veevoeder (m.u.v. niet gemalen granen)",
+            "veevoeder",
+            "diervoeder",
+            "dierenvoer",
+            "petfood"
+          ],
+          "detail": "€ 5.930 miljoen · SITC 081"
+        },
+        {
+          "rank": 23,
+          "answer": "Aardolieresiduen",
+          "aliases": [
+            "Residuen van aardoliën",
+            "residuen van aardolie",
+            "bitumen",
+            "asfaltbitumen"
+          ],
+          "detail": "€ 5.925 miljoen · SITC 335"
+        },
+        {
+          "rank": 24,
+          "answer": "Kaas en wrongel",
+          "aliases": [
+            "Kaas en wrongel",
+            "kaas",
+            "goudse kaas",
+            "edammer",
+            "edammer kaas",
+            "wrongel"
+          ],
+          "detail": "€ 5.548 miljoen · SITC 024"
+        },
+        {
+          "rank": 25,
+          "answer": "Overige kunststof in grondstofvorm",
+          "aliases": [
+            "Andere kunststof, in primaire vormen",
+            "plastic grondstoffen",
+            "kunststofgranulaat",
+            "kunststof grondstoffen"
+          ],
+          "detail": "€ 5.281 miljoen · SITC 575"
+        },
+        {
+          "rank": 26,
+          "answer": "Huishoudelijke apparaten",
+          "aliases": [
+            "Apparaten voor huishoudelijk gebruik",
+            "witgoed",
+            "wasmachines",
+            "stofzuigers",
+            "koelkasten",
+            "huishoudapparaten"
+          ],
+          "detail": "€ 5.253 miljoen · SITC 775"
+        },
+        {
+          "rank": 27,
+          "answer": "Schoenen",
+          "aliases": [
+            "Schoeisel",
+            "schoeisel",
+            "sneakers",
+            "laarzen"
+          ],
+          "detail": "€ 5.227 miljoen · SITC 851"
+        },
+        {
+          "rank": 28,
+          "answer": "Elektrische schakelaars en isolatiemateriaal",
+          "aliases": [
+            "Materiaal voor het geleiden en isoleren van elektrische stroom",
+            "schakelaars",
+            "elektrische schakelaars",
+            "isolatiemateriaal",
+            "stekkers",
+            "zekeringen",
+            "stroomschakelaars"
+          ],
+          "detail": "€ 4.720 miljoen · SITC 772"
+        },
+        {
+          "rank": 29,
+          "answer": "Chemische alcoholen en fenolen",
+          "aliases": [
+            "Alcoholen, fenolen en derivaten",
+            "chemische alcohol",
+            "fenolen",
+            "methanol"
+          ],
+          "detail": "€ 4.629 miljoen · SITC 512"
+        },
+        {
+          "rank": 30,
+          "answer": "Speelgoed, spellen en sportartikelen",
+          "aliases": [
+            "Kinderwagens, speelgoed, spellen en sportartikelen",
+            "speelgoed",
+            "spelletjes",
+            "spellen",
+            "sportartikelen",
+            "kinderwagens"
+          ],
+          "detail": "€ 4.569 miljoen · SITC 894"
+        },
+        {
+          "rank": 31,
+          "answer": "Auto- en tractoronderdelen",
+          "aliases": [
+            "Delen en onderdelen voor automobielen en tractors",
+            "auto onderdelen",
+            "auto-onderdelen",
+            "tractoronderdelen",
+            "autoparts"
+          ],
+          "detail": "€ 4.418 miljoen · SITC 784"
+        },
+        {
+          "rank": 32,
+          "answer": "Schepen en boten",
+          "aliases": [
+            "Schepen en boten",
+            "schepen",
+            "boten",
+            "jachten",
+            "zeilboten",
+            "scheepvaart"
+          ],
+          "detail": "€ 4.396 miljoen · SITC 793"
+        },
+        {
+          "rank": 33,
+          "answer": "Hef- en transportmachines",
+          "aliases": [
+            "Mechanisch transportmaterieel",
+            "heftrucks",
+            "transportbanden",
+            "hijskranen",
+            "transportmaterieel"
+          ],
+          "detail": "€ 4.315 miljoen · SITC 744"
+        },
+        {
+          "rank": 34,
+          "answer": "Kleding en babykleding",
+          "aliases": [
+            "Kleding en kledingtoebehoren van textiel voor baby's; kleding van textiel, n.a.g.",
+            "kleding",
+            "babykleding",
+            "textielkleding"
+          ],
+          "detail": "€ 4.302 miljoen · SITC 845"
+        },
+        {
+          "rank": 35,
+          "answer": "Parfum en cosmetica",
+          "aliases": [
+            "Parfumerieën en kosmetische artikelen (m.u.v. zeep)",
+            "parfum",
+            "cosmetica",
+            "make-up",
+            "makeup",
+            "huidverzorging"
+          ],
+          "detail": "€ 4.298 miljoen · SITC 553"
+        },
+        {
+          "rank": 36,
+          "answer": "Rundvlees",
+          "aliases": [
+            "Vlees van runderen, vers, gekoeld of bevroren",
+            "rundvlees",
+            "kalfsvlees",
+            "biefstuk",
+            "rund"
+          ],
+          "detail": "€ 4.196 miljoen · SITC 011"
+        },
+        {
+          "rank": 37,
+          "answer": "Bussen en overige motorvoertuigen",
+          "aliases": [
+            "Overige automobielen",
+            "bussen",
+            "autobussen",
+            "touringcars"
+          ],
+          "detail": "€ 4.134 miljoen · SITC 783"
+        },
+        {
+          "rank": 38,
+          "answer": "Transformatoren en overige elektrische krachtwerktuigen",
+          "aliases": [
+            "Elektrische krachtwerktuigen, n.a.g., behalve elektrische roterende machines",
+            "transformator",
+            "transformatoren",
+            "elektrische transformatoren"
+          ],
+          "detail": "€ 4.092 miljoen · SITC 771"
+        },
+        {
+          "rank": 39,
+          "answer": "Bereide en geconserveerde groenten en aardappelproducten",
+          "aliases": [
+            "Groenten en wortels; bereid of verduurzaamd",
+            "friet",
+            "patat",
+            "diepvriesfriet",
+            "aardappelchips",
+            "aardappelproducten",
+            "groenteconserven",
+            "bereide groenten"
+          ],
+          "detail": "€ 4.082 miljoen · SITC 056"
+        },
+        {
+          "rank": 40,
+          "answer": "Chips, transistors en andere halfgeleiders",
+          "aliases": [
+            "Elektronenbuizen, transistors e.d. halfgeleiderelementen",
+            "chips",
+            "chip",
+            "microchips",
+            "microchip",
+            "halfgeleiders",
+            "transistors",
+            "halfgeleiderchips"
+          ],
+          "detail": "€ 4.052 miljoen · SITC 776"
+        },
+        {
+          "rank": 41,
+          "answer": "Metaalwaren",
+          "aliases": [
+            "Metaalwaren, n.a.g.",
+            "metaalproducten",
+            "metalen artikelen",
+            "schroeven",
+            "bouten"
+          ],
+          "detail": "€ 4.048 miljoen · SITC 699"
+        },
+        {
+          "rank": 42,
+          "answer": "Melk, room en andere zuivel (geen kaas of boter)",
+          "aliases": [
+            "Melk, room en melkproducten, m.u.v. boter en kaas",
+            "melk",
+            "room",
+            "zuivel",
+            "yoghurt",
+            "melkpoeder"
+          ],
+          "detail": "€ 4.009 miljoen · SITC 022"
+        },
+        {
+          "rank": 43,
+          "answer": "Brood, pasta en andere graanproducten",
+          "aliases": [
+            "Graanpreparaten, m.i.v. vruchtenmeel- en groentemeelpreparaten",
+            "brood",
+            "pasta",
+            "koekjes",
+            "beschuit",
+            "graanproducten",
+            "bakkerijproducten"
+          ],
+          "detail": "€ 3.890 miljoen · SITC 048"
+        },
+        {
+          "rank": 44,
+          "answer": "Metalen constructies en onderdelen",
+          "aliases": [
+            "Constructiewerken en afgewerkte delen",
+            "staalconstructies",
+            "metalen constructies",
+            "constructiewerken"
+          ],
+          "detail": "€ 3.870 miljoen · SITC 691"
+        },
+        {
+          "rank": 45,
+          "answer": "Pompen, compressors, ventilatoren en filters",
+          "aliases": [
+            "Andere pompen; compressoren, ventilatoren, centrifuges en toestellen voor het filtreren of zuiveren van vloeistoffen of van gassen",
+            "pompen",
+            "compressoren",
+            "compressors",
+            "ventilatoren",
+            "filters"
+          ],
+          "detail": "€ 3.721 miljoen · SITC 743"
+        },
+        {
+          "rank": 46,
+          "answer": "Aluminium",
+          "aliases": [
+            "Aluminium en aluminiumlegeringen (ruw, staven, platen, draad, buizen enz.)",
+            "aluminiumlegeringen",
+            "aluminium producten",
+            "aluminium"
+          ],
+          "detail": "€ 3.674 miljoen · SITC 684"
+        },
+        {
+          "rank": 47,
+          "answer": "Personenauto’s",
+          "aliases": [
+            "Automobielen voor personenvervoer (behalve voor gemeenschappelijk vervoer)",
+            "autos",
+            "auto",
+            "personenautos",
+            "personenauto",
+            "personenwagens"
+          ],
+          "detail": "€ 3.545 miljoen · SITC 781"
+        },
+        {
+          "rank": 48,
+          "answer": "Overige koolwaterstoffen",
+          "aliases": [
+            "Koolwaterstoffen n.a.g.",
+            "koolwaterstoffen"
+          ],
+          "detail": "€ 3.541 miljoen · SITC 511"
+        },
+        {
+          "rank": 49,
+          "answer": "Verwarmings- en koelmachines",
+          "aliases": [
+            "Verwarmings- en koelmachines",
+            "warmtepompen",
+            "airconditioning",
+            "airco",
+            "koelmachines",
+            "verwarmingsmachines"
+          ],
+          "detail": "€ 3.528 miljoen · SITC 741"
+        },
+        {
+          "rank": 50,
+          "answer": "Landbouwmachines",
+          "aliases": [
+            "Landbouwmachines (behalve tractors)",
+            "landbouwmachines",
+            "landbouwapparatuur",
+            "landbouwwerktuigen"
+          ],
+          "detail": "€ 3.496 miljoen · SITC 721"
+        },
+        {
+          "rank": 51,
+          "answer": "Graafmachines en bouwmachines",
+          "aliases": [
+            "Delf- en graafmachines; machines voor grondwerken; heimachines en sneeuwploegen",
+            "graafmachine",
+            "graafmachines",
+            "grondverzetmachines",
+            "bouwmachines",
+            "heimachines"
+          ],
+          "detail": "€ 3.454 miljoen · SITC 723"
+        },
+        {
+          "rank": 52,
+          "answer": "Overige organische chemicaliën",
+          "aliases": [
+            "Andere organische chemische producten",
+            "organische chemicalien",
+            "organische chemische producten"
+          ],
+          "detail": "€ 3.214 miljoen · SITC 516"
+        },
+        {
+          "rank": 53,
+          "answer": "Zetmeel, eiwitstoffen en lijm",
+          "aliases": [
+            "Zetmeel, inuline en tarwegluten; eiwitstoffen en lijm",
+            "zetmeel",
+            "aardappelzetmeel",
+            "lijm",
+            "tarwegluten",
+            "inuline"
+          ],
+          "detail": "€ 3.186 miljoen · SITC 592"
+        },
+        {
+          "rank": 54,
+          "answer": "Verse en diepgevroren vis",
+          "aliases": [
+            "Vis; vers, gekoeld of bevroren",
+            "vis",
+            "verse vis",
+            "diepvriesvis",
+            "haring",
+            "zalm",
+            "kabeljauw"
+          ],
+          "detail": "€ 3.128 miljoen · SITC 034"
+        },
+        {
+          "rank": 55,
+          "answer": "Straalmotoren en gasturbines",
+          "aliases": [
+            "(Turbine)straalmotoren; schroefturbines en andere gasturbines",
+            "straalmotoren",
+            "gasturbines",
+            "turbines",
+            "vliegtuigmotoren"
+          ],
+          "detail": "€ 3.077 miljoen · SITC 714"
+        },
+        {
+          "rank": 56,
+          "answer": "Fietsen, motorfietsen en scooters",
+          "aliases": [
+            "Motorrijwielen, rijwielen met of zonder hulpmotor, scooters en invalidenwagens.",
+            "fiets",
+            "fietsen",
+            "e bikes",
+            "ebikes",
+            "elektrische fietsen",
+            "motorfietsen",
+            "motoren",
+            "scooters"
+          ],
+          "detail": "€ 3.073 miljoen · SITC 785"
+        },
+        {
+          "rank": 57,
+          "answer": "Chocolade en cacaoproducten",
+          "aliases": [
+            "Chocolade en bereidingen met cacao",
+            "chocolade",
+            "chocola",
+            "bonbons"
+          ],
+          "detail": "€ 2.934 miljoen · SITC 073"
+        },
+        {
+          "rank": 58,
+          "answer": "Alcoholhoudende dranken",
+          "aliases": [
+            "Alcoholhoudende dranken",
+            "bier",
+            "wijn",
+            "jenever",
+            "likeur",
+            "alcoholische dranken"
+          ],
+          "detail": "€ 2.882 miljoen · SITC 112"
+        },
+        {
+          "rank": 59,
+          "answer": "Meubels en bedden",
+          "aliases": [
+            "Meubelen en toebehoren; artikelen voor bedden e.d. artikelen",
+            "meubels",
+            "meubelen",
+            "bedden",
+            "matrassen",
+            "stoelen"
+          ],
+          "detail": "€ 2.875 miljoen · SITC 821"
+        },
+        {
+          "rank": 60,
+          "answer": "Vrachtwagens en speciale voertuigen",
+          "aliases": [
+            "Automobielen voor goederenvervoer en voor bijzondere doeleinden",
+            "vrachtwagen",
+            "vrachtwagens",
+            "trucks",
+            "truck",
+            "bestelwagens",
+            "bestelautos"
+          ],
+          "detail": "€ 2.852 miljoen · SITC 782"
+        }
+      ]
     }
   ]
 }
