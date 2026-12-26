@@ -239,7 +239,7 @@
       "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
       "answer": "Jos Brink & Willem Ruis",
       "alternatives": [],
-      "source": "Eigen AI-dubbelportret",
+      "source": "Eigen AI-dubbelportret op basis van aangeleverde referentiefoto's",
       "tags": [
         "Dubbelportret",
         "Nederlandse televisie",
@@ -247,7 +247,7 @@
         "Jos Brink & Willem Ruis"
       ],
       "verified": true,
-      "imageUrl": "images/dubbelportretten/brink-ruis-v2.png",
+      "imageUrl": "images/dubbelportretten/brink-ruis-v3.png",
       "explanation": "Een punt per correct herkende persoon."
     }
   ]
