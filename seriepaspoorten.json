@@ -357,6 +357,258 @@
       ],
       "verified": true,
       "imageUrl": "images/seriepaspoorten/sherlock.png"
+    },
+    {
+      "id": "qm-series-nl-flodder",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke Nederlandse televisieserie of welk programma zoeken we aan de hand van deze zes beelden?",
+      "answer": "Flodder",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen; Beeld & Geluid Wiki",
+      "sourceUrl": "https://www.beeldengeluidwiki.nl/index.php/Flodder",
+      "tags": [
+        "Seriepaspoort",
+        "Nederlandse televisie",
+        "Nostalgie",
+        "Flodder"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/nl-flodder.png",
+      "explanation": "Een buitenissige familie in een chique villawijk, een gemeentelijk sociaal project en de botsing met de nette buren."
+    },
+    {
+      "id": "qm-series-nl-baantjer",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke Nederlandse televisieserie of welk programma zoeken we aan de hand van deze zes beelden?",
+      "answer": "Baantjer",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen; Beeld & Geluid Wiki",
+      "sourceUrl": "https://www.beeldengeluidwiki.nl/index.php/Baantjer",
+      "tags": [
+        "Seriepaspoort",
+        "Nederlandse televisie",
+        "Nostalgie",
+        "Baantjer"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/nl-baantjer.png",
+      "explanation": "Amsterdam, de rechercheur, het bruine café en het moordonderzoek."
+    },
+    {
+      "id": "qm-series-nl-zegnsaaa",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke Nederlandse televisieserie of welk programma zoeken we aan de hand van deze zes beelden?",
+      "answer": "Zeg ’ns Aaa",
+      "alternatives": [
+        "Zeg eens Aaa",
+        "Zeg 'ns AAA",
+        "Zeg ns Aaa"
+      ],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen; Beeld & Geluid Wiki",
+      "sourceUrl": "https://www.beeldengeluidwiki.nl/index.php/Zeg_%27ns_AAA",
+      "tags": [
+        "Seriepaspoort",
+        "Nederlandse televisie",
+        "Nostalgie",
+        "Zeg ’ns Aaa"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/nl-zegnsaaa.png",
+      "explanation": "Huisarts, huishoudster, telefoon en het ontbijt om kwart over acht."
+    },
+    {
+      "id": "qm-series-nl-oppassen",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Gemiddeld",
+      "type": "Seriepaspoort",
+      "question": "Welke Nederlandse televisieserie of welk programma zoeken we aan de hand van deze zes beelden?",
+      "answer": "Oppassen!!!",
+      "alternatives": [
+        "Oppassen"
+      ],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen; Beeld & Geluid Wiki",
+      "sourceUrl": "https://wiki.beeldengeluid.nl/index.php/Oppassen%21%21%21",
+      "tags": [
+        "Seriepaspoort",
+        "Nederlandse televisie",
+        "Nostalgie",
+        "Oppassen!!!"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/nl-oppassen.png",
+      "explanation": "Twee opa’s passen op de kleinkinderen: een oud-burgemeester en een voormalig vakbondsleider, terwijl hun kinderen druk zijn met politiek en toneel."
+    },
+    {
+      "id": "qm-series-nl-toenwasgeluk",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Gemiddeld",
+      "type": "Seriepaspoort",
+      "question": "Welke Nederlandse televisieserie of welk programma zoeken we aan de hand van deze zes beelden?",
+      "answer": "Toen was geluk heel gewoon",
+      "alternatives": [
+        "Toen was geluk heel gewoon!"
+      ],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen; Beeld & Geluid Wiki",
+      "sourceUrl": "https://wiki.beeldengeluid.nl/index.php/Toen_was_geluk_heel_gewoon",
+      "tags": [
+        "Seriepaspoort",
+        "Nederlandse televisie",
+        "Nostalgie",
+        "Toen was geluk heel gewoon"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/nl-toenwasgeluk.png",
+      "explanation": "Een Rotterdamse arbeiderswijk in de jaren vijftig en zestig, buschauffeur Jaap en de twee echtparen."
+    },
+    {
+      "id": "qm-series-nl-mcw",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Gemiddeld",
+      "type": "Seriepaspoort",
+      "question": "Welke Nederlandse televisieserie of welk programma zoeken we aan de hand van deze zes beelden?",
+      "answer": "Medisch Centrum West",
+      "alternatives": [
+        "MCW"
+      ],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen; Beeld & Geluid Wiki",
+      "sourceUrl": "https://wiki.beeldengeluid.nl/index.php/Medisch_Centrum_West",
+      "tags": [
+        "Seriepaspoort",
+        "Nederlandse televisie",
+        "Nostalgie",
+        "Medisch Centrum West"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/nl-mcw.png",
+      "explanation": "Een Nederlands ziekenhuisdrama met artsen, verpleegkundigen en een westelijke windrichting als laatste hint."
+    },
+    {
+      "id": "qm-series-nl-spijkerhoek",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Moeilijk",
+      "type": "Seriepaspoort",
+      "question": "Welke Nederlandse televisieserie of welk programma zoeken we aan de hand van deze zes beelden?",
+      "answer": "Spijkerhoek",
+      "alternatives": [],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen; Beeld & Geluid Wiki",
+      "sourceUrl": "https://beeldengeluidwiki.nl/index.php/Spijkerhoek",
+      "tags": [
+        "Seriepaspoort",
+        "Nederlandse televisie",
+        "Nostalgie",
+        "Spijkerhoek"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/nl-spijkerhoek.png",
+      "explanation": "De spijkers en de hoek vormen een rebus; de serie volgt twee families aan een plein in een provinciestad."
+    },
+    {
+      "id": "qm-series-nl-unit13",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Moeilijk",
+      "type": "Seriepaspoort",
+      "question": "Welke Nederlandse televisieserie of welk programma zoeken we aan de hand van deze zes beelden?",
+      "answer": "Unit 13",
+      "alternatives": [
+        "Unit dertien"
+      ],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen; Beeld & Geluid Wiki",
+      "sourceUrl": "https://wiki.beeldengeluid.nl/index.php/Unit_13",
+      "tags": [
+        "Seriepaspoort",
+        "Nederlandse televisie",
+        "Nostalgie",
+        "Unit 13"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/nl-unit13.png",
+      "explanation": "Een speciale recherche-eenheid met undercoveragenten en computeranalisten; het nummer op de deur is een extra aanwijzing."
+    },
+    {
+      "id": "qm-series-nl-lamas",
+      "category": "Televisie & media",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke Nederlandse televisieserie of welk programma zoeken we aan de hand van deze zes beelden?",
+      "answer": "De Lama’s",
+      "alternatives": [
+        "De Lama's",
+        "De Lamas",
+        "Lama's"
+      ],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen; Beeld & Geluid Wiki",
+      "sourceUrl": "https://www.beeldengeluidwiki.nl/index.php/De_Lama%27s",
+      "tags": [
+        "Seriepaspoort",
+        "Nederlandse televisie",
+        "Nostalgie",
+        "De Lama’s"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/nl-lamas.png",
+      "explanation": "Een lama, improvisatie, publiek, datingshow en spelvormen uit het comedyprogramma."
+    },
+    {
+      "id": "qm-series-nl-gooischevrouwen",
+      "category": "Film & series",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Makkelijk",
+      "type": "Seriepaspoort",
+      "question": "Welke Nederlandse televisieserie of welk programma zoeken we aan de hand van deze zes beelden?",
+      "answer": "Gooische Vrouwen",
+      "alternatives": [
+        "Gooise Vrouwen"
+      ],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen; Beeld & Geluid Wiki",
+      "sourceUrl": "https://wiki.beeldengeluid.nl/index.php/Gooische_vrouwen",
+      "tags": [
+        "Seriepaspoort",
+        "Nederlandse televisie",
+        "Nostalgie",
+        "Gooische Vrouwen"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/nl-gooischevrouwen.png",
+      "explanation": "Vier vriendinnen, dure auto’s, luxe villa’s en het Gooi."
+    },
+    {
+      "id": "qm-series-nl-soundmixshow",
+      "category": "Televisie & media",
+      "subcategory": "Seriepaspoort",
+      "difficulty": "Gemiddeld",
+      "type": "Seriepaspoort",
+      "question": "Welke Nederlandse televisieserie of welk programma zoeken we aan de hand van deze zes beelden?",
+      "answer": "Soundmixshow",
+      "alternatives": [
+        "Soundmix Show",
+        "Soundmix-playbackshow"
+      ],
+      "source": "Originele AI-illustratie van herkenbare serie-elementen; Beeld & Geluid Wiki",
+      "sourceUrl": "https://www.beeldengeluidwiki.nl/index.php/Soundmixshow",
+      "tags": [
+        "Seriepaspoort",
+        "Nederlandse televisie",
+        "Nostalgie",
+        "Soundmixshow"
+      ],
+      "verified": true,
+      "imageUrl": "images/seriepaspoorten/nl-soundmixshow.png",
+      "explanation": "Zangimitaties, een driekoppige jury en telefonische publieksstemmen."
     }
   ]
 }
