@@ -209,6 +209,46 @@
       "verified": true,
       "imageUrl": "images/dubbelportretten/vanduin-deleeuw.png",
       "explanation": "Een punt per correct herkende persoon."
+    },
+    {
+      "id": "qm-morph-huisman-johndemol",
+      "category": "Televisie & media",
+      "subcategory": "Dubbelportret",
+      "type": "Dubbelportret",
+      "difficulty": "Gemiddeld",
+      "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
+      "answer": "Henny Huisman & John de Mol",
+      "alternatives": [],
+      "source": "Eigen AI-dubbelportret",
+      "tags": [
+        "Dubbelportret",
+        "Nederlandse televisie",
+        "Nostalgie",
+        "Henny Huisman & John de Mol"
+      ],
+      "verified": true,
+      "imageUrl": "images/dubbelportretten/huisman-johndemol.png",
+      "explanation": "Een punt per correct herkende persoon."
+    },
+    {
+      "id": "qm-morph-brink-ruis",
+      "category": "Televisie & media",
+      "subcategory": "Dubbelportret",
+      "type": "Dubbelportret",
+      "difficulty": "Gemiddeld",
+      "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
+      "answer": "Jos Brink & Willem Ruis",
+      "alternatives": [],
+      "source": "Eigen AI-dubbelportret",
+      "tags": [
+        "Dubbelportret",
+        "Nederlandse televisie",
+        "Nostalgie",
+        "Jos Brink & Willem Ruis"
+      ],
+      "verified": true,
+      "imageUrl": "images/dubbelportretten/brink-ruis.png",
+      "explanation": "Een punt per correct herkende persoon."
     }
   ]
 }
