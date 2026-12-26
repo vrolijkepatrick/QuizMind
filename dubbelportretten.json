@@ -105,14 +105,14 @@
       "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
       "answer": "Peter Gillis & Oos Kesbeke",
       "alternatives": [],
-      "source": "Eigen AI-dubbelportret",
+      "source": "Eigen AI-dubbelportret op basis van referentiefoto's",
       "tags": [
         "Dubbelportret",
         "Nederlandse televisie",
         "Peter Gillis & Oos Kesbeke"
       ],
       "verified": true,
-      "imageUrl": "images/dubbelportretten/gillis-kesbeke.png",
+      "imageUrl": "images/dubbelportretten/gillis-kesbeke-v2.png",
       "explanation": "Een punt per correct herkende persoon."
     },
     {
@@ -124,14 +124,14 @@
       "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
       "answer": "Arno Kantelberg & Aran Bade",
       "alternatives": [],
-      "source": "Eigen AI-dubbelportret",
+      "source": "Eigen AI-dubbelportret op basis van referentiefoto's",
       "tags": [
         "Dubbelportret",
         "Nederlandse televisie",
         "Arno Kantelberg & Aran Bade"
       ],
       "verified": true,
-      "imageUrl": "images/dubbelportretten/kantelberg-bade.png",
+      "imageUrl": "images/dubbelportretten/kantelberg-bade-v2.png",
       "explanation": "Een punt per correct herkende persoon."
     },
     {
@@ -143,14 +143,14 @@
       "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
       "answer": "Henny Huisman & Ron Brandsteder",
       "alternatives": [],
-      "source": "Eigen AI-dubbelportret",
+      "source": "Eigen AI-dubbelportret op basis van referentiefoto's",
       "tags": [
         "Dubbelportret",
         "Nederlandse televisie",
         "Henny Huisman & Ron Brandsteder"
       ],
       "verified": true,
-      "imageUrl": "images/dubbelportretten/huisman-brandsteder.png",
+      "imageUrl": "images/dubbelportretten/huisman-brandsteder-v2.png",
       "explanation": "Een punt per correct herkende persoon."
     },
     {
