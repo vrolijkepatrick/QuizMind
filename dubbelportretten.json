@@ -95,6 +95,120 @@
       "verified": true,
       "imageUrl": "images/dubbelportretten/joling-gordon.jpg",
       "explanation": "Een punt per correct herkende persoon."
+    },
+    {
+      "id": "qm-morph-gillis-kesbeke",
+      "category": "Televisie & media",
+      "subcategory": "Dubbelportret",
+      "type": "Dubbelportret",
+      "difficulty": "Gemiddeld",
+      "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
+      "answer": "Peter Gillis & Oos Kesbeke",
+      "alternatives": [],
+      "source": "Eigen AI-dubbelportret",
+      "tags": [
+        "Dubbelportret",
+        "Nederlandse televisie",
+        "Peter Gillis & Oos Kesbeke"
+      ],
+      "verified": true,
+      "imageUrl": "images/dubbelportretten/gillis-kesbeke.png",
+      "explanation": "Een punt per correct herkende persoon."
+    },
+    {
+      "id": "qm-morph-kantelberg-bade",
+      "category": "Televisie & media",
+      "subcategory": "Dubbelportret",
+      "type": "Dubbelportret",
+      "difficulty": "Moeilijk",
+      "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
+      "answer": "Arno Kantelberg & Aran Bade",
+      "alternatives": [],
+      "source": "Eigen AI-dubbelportret",
+      "tags": [
+        "Dubbelportret",
+        "Nederlandse televisie",
+        "Arno Kantelberg & Aran Bade"
+      ],
+      "verified": true,
+      "imageUrl": "images/dubbelportretten/kantelberg-bade.png",
+      "explanation": "Een punt per correct herkende persoon."
+    },
+    {
+      "id": "qm-morph-huisman-brandsteder",
+      "category": "Televisie & media",
+      "subcategory": "Dubbelportret",
+      "type": "Dubbelportret",
+      "difficulty": "Gemiddeld",
+      "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
+      "answer": "Henny Huisman & Ron Brandsteder",
+      "alternatives": [],
+      "source": "Eigen AI-dubbelportret",
+      "tags": [
+        "Dubbelportret",
+        "Nederlandse televisie",
+        "Henny Huisman & Ron Brandsteder"
+      ],
+      "verified": true,
+      "imageUrl": "images/dubbelportretten/huisman-brandsteder.png",
+      "explanation": "Een punt per correct herkende persoon."
+    },
+    {
+      "id": "qm-morph-tensen-demol",
+      "category": "Televisie & media",
+      "subcategory": "Dubbelportret",
+      "type": "Dubbelportret",
+      "difficulty": "Gemiddeld",
+      "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
+      "answer": "Caroline Tensen & Linda de Mol",
+      "alternatives": [],
+      "source": "Eigen AI-dubbelportret",
+      "tags": [
+        "Dubbelportret",
+        "Nederlandse televisie",
+        "Caroline Tensen & Linda de Mol"
+      ],
+      "verified": true,
+      "imageUrl": "images/dubbelportretten/tensen-demol.png",
+      "explanation": "Een punt per correct herkende persoon."
+    },
+    {
+      "id": "qm-morph-meiland-gijp",
+      "category": "Televisie & media",
+      "subcategory": "Dubbelportret",
+      "type": "Dubbelportret",
+      "difficulty": "Moeilijk",
+      "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
+      "answer": "Martien Meiland & René van der Gijp",
+      "alternatives": [],
+      "source": "Eigen AI-dubbelportret",
+      "tags": [
+        "Dubbelportret",
+        "Nederlandse televisie",
+        "Martien Meiland & René van der Gijp"
+      ],
+      "verified": true,
+      "imageUrl": "images/dubbelportretten/meiland-gijp.png",
+      "explanation": "Een punt per correct herkende persoon."
+    },
+    {
+      "id": "qm-morph-vanduin-deleeuw",
+      "category": "Televisie & media",
+      "subcategory": "Dubbelportret",
+      "type": "Dubbelportret",
+      "difficulty": "Makkelijk",
+      "question": "Welke twee bekende personen zie je in dit dubbelportret? (1 punt per persoon)",
+      "answer": "André van Duin & Paul de Leeuw",
+      "alternatives": [],
+      "source": "Eigen AI-dubbelportret",
+      "tags": [
+        "Dubbelportret",
+        "Nederlandse televisie",
+        "André van Duin & Paul de Leeuw"
+      ],
+      "verified": true,
+      "imageUrl": "images/dubbelportretten/vanduin-deleeuw.png",
+      "explanation": "Een punt per correct herkende persoon."
     }
   ]
 }
