@@ -10230,148 +10230,92 @@
       "subcategory": "Automerken",
       "type": "Lijstjes",
       "difficulty": "Gemiddeld",
-      "question": "Noem zoveel mogelijk bestaande of historische automerken die personenauto’s hebben geproduceerd. Modellen en tuningbedrijven zonder eigen automerk tellen niet.",
-      "answer": "130 voorbeeldantwoorden (andere juiste antwoorden zijn ook goed).",
+      "question": "Noem zoveel mogelijk automerken waarvan je op 27 december 2026 in Nederland officieel een nieuwe personenauto kunt kopen of bestellen. Historische merken, alleen occasions, grijze import en modellen tellen niet.",
+      "answer": "74 voorbeeldantwoorden (andere aantoonbaar juiste merken zijn ook goed).",
       "alternatives": [],
-      "source": "Marsh Finance – A to Z Car Brands; Consumer Reports – car brands",
-      "sourceUrl": "https://www.marshfinance.com/blog/a-to-z-of-car-brands",
+      "source": "AutoWeek Nieuwe auto's; ANWB Chinese automerken; actuele Nederlandse fabrikanten/importeurs (o.a. Donkervoort, Genesis, Lucid, Firefly, Morgan); Pon Bugatti; Caterham officiële dealer",
+      "sourceUrl": "https://www.autoweek.nl/nieuwe-autos/",
       "verified": false,
       "tags": [
         "Lijstjes",
         "Automerken"
       ],
-      "explanation": "Open lijst: de quizmaster mag een aantoonbaar juist antwoord dat ontbreekt handmatig goedkeuren. Eén punt per uniek antwoord. Een merk telt één keer, ongeacht de modellen. Bij een twijfelgeval controleer je of het merk daadwerkelijk personenauto’s heeft verkocht.",
+      "explanation": "Open lijst, peildatum 27 december 2026. Eén punt per uniek merk dat officieel nieuwe personenauto’s in Nederland aanbiedt. Lada en Daihatsu tellen niet; uitsluitend historische modellen, tweedehands, grijze import, bedrijfswagens en toekomstige introducties zonder open verkoop tellen niet. Ontbrekend merk? Controleer het actuele officiële Nederlandse aanbod en keur alleen daarna handmatig goed.",
       "acceptedExamples": [
         "Abarth",
-        "Acura",
         "Alfa Romeo",
-        "Alpina",
         "Alpine",
         "Aston Martin",
         "Audi",
-        "Austin",
-        "Austin-Healey",
-        "BAIC",
         "Bentley",
         "BMW",
         "Bugatti",
-        "Buick",
         "BYD",
-        "Cadillac",
         "Caterham",
         "Changan",
         "Chery",
         "Chevrolet",
-        "Chrysler",
         "Citroën",
         "Cupra",
         "Dacia",
-        "Daewoo",
-        "DAF",
-        "Daihatsu",
-        "Datsun",
-        "DeLorean",
-        "De Tomaso",
+        "Denza",
         "Dodge",
+        "Dongfeng",
+        "Donkervoort",
         "DS Automobiles",
-        "Eagle",
         "Ferrari",
         "Fiat",
-        "Fisker",
+        "Firefly",
         "Ford",
         "Geely",
         "Genesis",
-        "GMC",
-        "Great Wall",
-        "Haval",
-        "Hillman",
-        "Holden",
         "Honda",
         "Hongqi",
-        "Hummer",
         "Hyundai",
-        "Infiniti",
-        "Isuzu",
-        "Jaguar",
+        "Jaecoo",
         "Jeep",
+        "KGM",
         "Kia",
-        "Koenigsegg",
-        "Lada",
         "Lamborghini",
         "Lancia",
         "Land Rover",
         "Leapmotor",
         "Lexus",
-        "Lincoln",
         "Lotus",
         "Lucid",
         "Lynk & Co",
-        "Mahindra",
+        "M-Hero",
         "Maserati",
-        "Maybach",
+        "Maxus",
         "Mazda",
         "McLaren",
         "Mercedes-Benz",
-        "Mercury",
         "MG",
         "MINI",
         "Mitsubishi",
         "Morgan",
-        "Moskvich",
         "NIO",
         "Nissan",
-        "NSU",
-        "Oldsmobile",
+        "Omoda",
         "Opel",
-        "Ora",
-        "Pagani",
-        "Perodua",
         "Peugeot",
-        "Plymouth",
         "Polestar",
-        "Pontiac",
         "Porsche",
-        "Proton",
-        "Reliant",
         "Renault",
-        "Rivian",
         "Rolls-Royce",
-        "Rover",
-        "Saab",
-        "Saturn",
         "SEAT",
         "Škoda",
-        "Smart",
-        "SsangYong",
+        "smart",
         "Subaru",
         "Suzuki",
-        "Talbot",
-        "Tata",
         "Tesla",
         "Toyota",
-        "Trabant",
-        "Triumph",
-        "TVR",
-        "Vauxhall",
         "VinFast",
         "Volkswagen",
         "Volvo",
-        "Wartburg",
-        "Wiesmann",
+        "Voyah",
         "XPeng",
-        "Zeekr",
-        "Zastava",
-        "Panoz",
-        "Spyker",
-        "Donkervoort",
-        "Borgward",
-        "Studebaker",
-        "Packard",
-        "Scion",
-        "Hindustan",
-        "Pininfarina",
-        "Rimac",
-        "Yugo"
+        "Zeekr"
       ],
       "rankedAnswers": [
         {
@@ -10380,308 +10324,225 @@
         },
         {
           "rank": 2,
-          "answer": "Acura"
-        },
-        {
-          "rank": 3,
           "answer": "Alfa Romeo",
           "aliases": [
             "Alfa"
           ]
         },
         {
-          "rank": 4,
-          "answer": "Alpina"
-        },
-        {
-          "rank": 5,
+          "rank": 3,
           "answer": "Alpine"
         },
         {
-          "rank": 6,
+          "rank": 4,
           "answer": "Aston Martin"
         },
         {
-          "rank": 7,
+          "rank": 5,
           "answer": "Audi"
         },
         {
-          "rank": 8,
-          "answer": "Austin"
-        },
-        {
-          "rank": 9,
-          "answer": "Austin-Healey"
-        },
-        {
-          "rank": 10,
-          "answer": "BAIC"
-        },
-        {
-          "rank": 11,
+          "rank": 6,
           "answer": "Bentley"
         },
         {
-          "rank": 12,
+          "rank": 7,
           "answer": "BMW"
         },
         {
-          "rank": 13,
-          "answer": "Bugatti"
+          "answer": "Bugatti",
+          "rank": 8
         },
         {
-          "rank": 14,
-          "answer": "Buick"
-        },
-        {
-          "rank": 15,
+          "rank": 9,
           "answer": "BYD"
         },
         {
-          "rank": 16,
-          "answer": "Cadillac"
+          "answer": "Caterham",
+          "rank": 10
         },
         {
-          "rank": 17,
-          "answer": "Caterham"
+          "rank": 11,
+          "answer": "Changan",
+          "aliases": [
+            "Deepal",
+            "Changan Deepal"
+          ]
         },
         {
-          "rank": 18,
-          "answer": "Changan"
-        },
-        {
-          "rank": 19,
+          "rank": 12,
           "answer": "Chery"
         },
         {
-          "rank": 20,
+          "rank": 13,
           "answer": "Chevrolet",
           "aliases": [
             "Chevy"
           ]
         },
         {
-          "rank": 21,
-          "answer": "Chrysler"
-        },
-        {
-          "rank": 22,
+          "rank": 14,
           "answer": "Citroën",
           "aliases": [
             "Citroen"
           ]
         },
         {
-          "rank": 23,
+          "rank": 15,
           "answer": "Cupra"
         },
         {
-          "rank": 24,
+          "rank": 16,
           "answer": "Dacia"
         },
         {
-          "rank": 25,
-          "answer": "Daewoo"
+          "rank": 17,
+          "answer": "Denza"
         },
         {
-          "rank": 26,
-          "answer": "DAF"
-        },
-        {
-          "rank": 27,
-          "answer": "Daihatsu"
-        },
-        {
-          "rank": 28,
-          "answer": "Datsun"
-        },
-        {
-          "rank": 29,
-          "answer": "DeLorean",
-          "aliases": [
-            "DMC"
-          ]
-        },
-        {
-          "rank": 30,
-          "answer": "De Tomaso"
-        },
-        {
-          "rank": 31,
+          "rank": 18,
           "answer": "Dodge"
         },
         {
-          "rank": 32,
+          "rank": 19,
+          "answer": "Dongfeng"
+        },
+        {
+          "rank": 20,
+          "answer": "Donkervoort"
+        },
+        {
+          "rank": 21,
           "answer": "DS Automobiles",
           "aliases": [
             "DS"
           ]
         },
         {
-          "rank": 33,
-          "answer": "Eagle"
-        },
-        {
-          "rank": 34,
+          "rank": 22,
           "answer": "Ferrari"
         },
         {
-          "rank": 35,
+          "rank": 23,
           "answer": "Fiat"
         },
         {
-          "rank": 36,
-          "answer": "Fisker"
+          "rank": 24,
+          "answer": "Firefly"
         },
         {
-          "rank": 37,
+          "rank": 25,
           "answer": "Ford"
         },
         {
-          "rank": 38,
+          "rank": 26,
           "answer": "Geely"
         },
         {
-          "rank": 39,
+          "rank": 27,
           "answer": "Genesis"
         },
         {
-          "rank": 40,
-          "answer": "GMC"
-        },
-        {
-          "rank": 41,
-          "answer": "Great Wall",
-          "aliases": [
-            "GWM"
-          ]
-        },
-        {
-          "rank": 42,
-          "answer": "Haval"
-        },
-        {
-          "rank": 43,
-          "answer": "Hillman"
-        },
-        {
-          "rank": 44,
-          "answer": "Holden"
-        },
-        {
-          "rank": 45,
+          "rank": 28,
           "answer": "Honda"
         },
         {
-          "rank": 46,
+          "rank": 29,
           "answer": "Hongqi"
         },
         {
-          "rank": 47,
-          "answer": "Hummer"
-        },
-        {
-          "rank": 48,
+          "rank": 30,
           "answer": "Hyundai"
         },
         {
-          "rank": 49,
-          "answer": "Infiniti"
+          "rank": 31,
+          "answer": "Jaecoo"
         },
         {
-          "rank": 50,
-          "answer": "Isuzu"
-        },
-        {
-          "rank": 51,
-          "answer": "Jaguar"
-        },
-        {
-          "rank": 52,
+          "rank": 32,
           "answer": "Jeep"
         },
         {
-          "rank": 53,
-          "answer": "Kia"
-        },
-        {
-          "rank": 54,
-          "answer": "Koenigsegg"
-        },
-        {
-          "rank": 55,
-          "answer": "Lada",
+          "rank": 33,
+          "answer": "KGM",
           "aliases": [
-            "VAZ"
+            "KG Mobility"
           ]
         },
         {
-          "rank": 56,
+          "rank": 34,
+          "answer": "Kia"
+        },
+        {
+          "rank": 35,
           "answer": "Lamborghini",
           "aliases": [
             "Lambo"
           ]
         },
         {
-          "rank": 57,
+          "rank": 36,
           "answer": "Lancia"
         },
         {
-          "rank": 58,
+          "rank": 37,
           "answer": "Land Rover",
           "aliases": [
-            "Landrover"
+            "Landrover",
+            "Range Rover"
           ]
         },
         {
-          "rank": 59,
+          "rank": 38,
           "answer": "Leapmotor"
         },
         {
-          "rank": 60,
+          "rank": 39,
           "answer": "Lexus"
         },
         {
-          "rank": 61,
-          "answer": "Lincoln"
-        },
-        {
-          "rank": 62,
+          "rank": 40,
           "answer": "Lotus"
         },
         {
-          "rank": 63,
+          "rank": 41,
           "answer": "Lucid"
         },
         {
-          "rank": 64,
+          "rank": 42,
           "answer": "Lynk & Co",
           "aliases": [
-            "Lynk and Co"
+            "Lynk and Co",
+            "Lynk en Co"
           ]
         },
         {
-          "rank": 65,
-          "answer": "Mahindra"
+          "rank": 43,
+          "answer": "M-Hero",
+          "aliases": [
+            "M Hero",
+            "MHERO",
+            "Mengshi"
+          ]
         },
         {
-          "rank": 66,
+          "rank": 44,
           "answer": "Maserati"
         },
         {
-          "rank": 67,
-          "answer": "Maybach"
+          "rank": 45,
+          "answer": "Maxus"
         },
         {
-          "rank": 68,
+          "rank": 46,
           "answer": "Mazda"
         },
         {
-          "rank": 69,
+          "rank": 47,
           "answer": "McLaren"
         },
         {
-          "rank": 70,
+          "rank": 48,
           "answer": "Mercedes-Benz",
           "aliases": [
             "Mercedes",
@@ -10689,269 +10550,126 @@
           ]
         },
         {
-          "rank": 71,
-          "answer": "Mercury"
-        },
-        {
-          "rank": 72,
+          "rank": 49,
           "answer": "MG"
         },
         {
-          "rank": 73,
-          "answer": "MINI",
-          "aliases": []
+          "rank": 50,
+          "answer": "MINI"
         },
         {
-          "rank": 74,
+          "rank": 51,
           "answer": "Mitsubishi"
         },
         {
-          "rank": 75,
+          "rank": 52,
           "answer": "Morgan"
         },
         {
-          "rank": 76,
-          "answer": "Moskvich",
-          "aliases": [
-            "Moskvitch"
-          ]
-        },
-        {
-          "rank": 77,
+          "rank": 53,
           "answer": "NIO"
         },
         {
-          "rank": 78,
+          "rank": 54,
           "answer": "Nissan"
         },
         {
-          "rank": 79,
-          "answer": "NSU"
+          "rank": 55,
+          "answer": "Omoda"
         },
         {
-          "rank": 80,
-          "answer": "Oldsmobile"
-        },
-        {
-          "rank": 81,
+          "rank": 56,
           "answer": "Opel"
         },
         {
-          "rank": 82,
-          "answer": "Ora"
-        },
-        {
-          "rank": 83,
-          "answer": "Pagani"
-        },
-        {
-          "rank": 84,
-          "answer": "Perodua"
-        },
-        {
-          "rank": 85,
+          "rank": 57,
           "answer": "Peugeot"
         },
         {
-          "rank": 86,
-          "answer": "Plymouth"
-        },
-        {
-          "rank": 87,
+          "rank": 58,
           "answer": "Polestar"
         },
         {
-          "rank": 88,
-          "answer": "Pontiac"
-        },
-        {
-          "rank": 89,
+          "rank": 59,
           "answer": "Porsche"
         },
         {
-          "rank": 90,
-          "answer": "Proton"
-        },
-        {
-          "rank": 91,
-          "answer": "Reliant"
-        },
-        {
-          "rank": 92,
+          "rank": 60,
           "answer": "Renault"
         },
         {
-          "rank": 93,
-          "answer": "Rivian"
-        },
-        {
-          "rank": 94,
+          "rank": 61,
           "answer": "Rolls-Royce",
           "aliases": [
             "Rolls Royce"
           ]
         },
         {
-          "rank": 95,
-          "answer": "Rover"
-        },
-        {
-          "rank": 96,
-          "answer": "Saab"
-        },
-        {
-          "rank": 97,
-          "answer": "Saturn"
-        },
-        {
-          "rank": 98,
+          "rank": 62,
           "answer": "SEAT"
         },
         {
-          "rank": 99,
+          "rank": 63,
           "answer": "Škoda",
           "aliases": [
             "Skoda"
           ]
         },
         {
-          "rank": 100,
-          "answer": "Smart"
+          "rank": 64,
+          "answer": "smart"
         },
         {
-          "rank": 101,
-          "answer": "SsangYong",
-          "aliases": [
-            "KGM",
-            "KG Mobility",
-            "Ssang Yong"
-          ]
-        },
-        {
-          "rank": 102,
+          "rank": 65,
           "answer": "Subaru"
         },
         {
-          "rank": 103,
+          "rank": 66,
           "answer": "Suzuki"
         },
         {
-          "rank": 104,
-          "answer": "Talbot"
-        },
-        {
-          "rank": 105,
-          "answer": "Tata"
-        },
-        {
-          "rank": 106,
+          "rank": 67,
           "answer": "Tesla"
         },
         {
-          "rank": 107,
+          "rank": 68,
           "answer": "Toyota"
         },
         {
-          "rank": 108,
-          "answer": "Trabant"
-        },
-        {
-          "rank": 109,
-          "answer": "Triumph"
-        },
-        {
-          "rank": 110,
-          "answer": "TVR"
-        },
-        {
-          "rank": 111,
-          "answer": "Vauxhall"
-        },
-        {
-          "rank": 112,
+          "rank": 69,
           "answer": "VinFast"
         },
         {
-          "rank": 113,
+          "rank": 70,
           "answer": "Volkswagen",
           "aliases": [
             "VW"
           ]
         },
         {
-          "rank": 114,
+          "rank": 71,
           "answer": "Volvo"
         },
         {
-          "rank": 115,
-          "answer": "Wartburg"
+          "rank": 72,
+          "answer": "Voyah"
         },
         {
-          "rank": 116,
-          "answer": "Wiesmann"
+          "rank": 73,
+          "answer": "XPeng",
+          "aliases": [
+            "X Peng"
+          ]
         },
         {
-          "rank": 117,
-          "answer": "XPeng"
-        },
-        {
-          "rank": 118,
+          "rank": 74,
           "answer": "Zeekr"
-        },
-        {
-          "rank": 119,
-          "answer": "Zastava",
-          "aliases": []
-        },
-        {
-          "rank": 120,
-          "answer": "Panoz"
-        },
-        {
-          "rank": 121,
-          "answer": "Spyker"
-        },
-        {
-          "rank": 122,
-          "answer": "Donkervoort"
-        },
-        {
-          "rank": 123,
-          "answer": "Borgward"
-        },
-        {
-          "rank": 124,
-          "answer": "Studebaker"
-        },
-        {
-          "rank": 125,
-          "answer": "Packard"
-        },
-        {
-          "rank": 126,
-          "answer": "Scion"
-        },
-        {
-          "rank": 127,
-          "answer": "Hindustan"
-        },
-        {
-          "rank": 128,
-          "answer": "Pininfarina"
-        },
-        {
-          "rank": 129,
-          "answer": "Rimac"
-        },
-        {
-          "answer": "Yugo",
-          "aliases": [],
-          "rank": 130
         }
       ],
       "unrankedList": true,
       "allowShortList": true,
-      "openList": true
+      "openList": true,
+      "dataVersion": 2
     },
     {
       "id": "qm-rank-extra-harry-potter",
